@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-09T21:17:00Z",
-  "previous_scan_at": null,
-  "scan_id": "scan_20261209_2117_xscan",
-  "bot_version": "idea-hunter (canvas import)",
+  "generated_at": "2026-12-09T22:45:00Z",
+  "previous_scan_at": "2026-12-09T21:17:00Z",
+  "scan_id": "scan_20261209_2245_6h",
+  "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
       "id": "music-memory-gifts",
@@ -14,7 +14,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 1,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T21:17:00Z",
@@ -96,7 +96,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 2,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T21:17:00Z",
@@ -187,7 +187,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 3,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T21:17:00Z",
@@ -237,11 +237,16 @@
           "metric": "Selling price: median $29.99, range $13-$99.35 on Etsy (RankHero)",
           "value": "",
           "source_url": "https://www.rankhero.com/keywords/coloring-blanket"
+        },
+        {
+          "metric": "PrintKK supplier base price $7.92 for the DIY Coloring Blanket 50x60 (page data, checked 10 Dec 2026); shipping to the US listed from $20.16 first item, $7.17 each additional",
+          "value": "",
+          "source_url": "https://www.printkk.com/product/info/diy-coloring-blanket-50-60-24colors"
         }
       ],
       "trend_data": [],
       "startup_cost_usd": null,
-      "startup_cost_note": "Low, estimate: one sample order plus design time. Base cost not verified.",
+      "startup_cost_note": "Low, estimate: one sample order plus design time. Supplier base price $7.92 per blanket (PrintKK, checked 10 Dec 2026); US shipping listed from $20.16 for the first item, $7.17 each additional.",
       "est_margin_pct": null,
       "time_to_launch": null,
       "difficulty": null,
@@ -271,7 +276,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 4,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T21:17:00Z",
@@ -368,7 +373,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 5,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T21:17:00Z",
@@ -442,6 +447,196 @@
       ]
     },
     {
+      "id": "meme-tshirt-brand",
+      "title": "Meme t-shirt brand promoted through an Instagram meme page",
+      "one_line_pitch": "Grow a niche Instagram meme page, then sell matching funny print-on-demand t-shirts through the bio link.",
+      "why_its_hot": "Model page @drunkviking.com_ shows 416K Instagram followers; its store riveroftees.com lists 284 products, tees $23.10",
+      "category": "content",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 6,
+      "rank_change": null,
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "hero_image_url": "images/meme-shirts-riveroftees.jpg",
+      "image_credit": "Product images from riveroftees.com: 'Beer calling...' and 'LOCK IN LIVER DADDY HAD A TOUGH WEEK', two designs the store published on 7 Dec 2026.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Drunk Viking on Instagram (416K followers)",
+          "url": "https://www.instagram.com/drunkviking.com_/"
+        },
+        {
+          "label": "River Of Tees store",
+          "url": "https://riveroftees.com/"
+        },
+        {
+          "label": "Beer calling t-shirt",
+          "url": "https://riveroftees.com/products/beer-calling-t-shirt"
+        },
+        {
+          "label": "Lock in liver t-shirt",
+          "url": "https://riveroftees.com/products/lock-in-liver-daddy-had-a-tough-week-t-shirt"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Verified 9 Dec 2026: the Instagram profile's public preview shows 416K followers, 20 following and 3,197 posts. Posts were behind a login wall.",
+          "value": "",
+          "source_url": "https://www.instagram.com/drunkviking.com_/"
+        },
+        {
+          "metric": "Verified 9 Dec 2026: riveroftees.com lists 284 published products in USD, and Israel is among the countries it ships to. 8 designs were added on 7 to 9 Dec 2026.",
+          "value": "",
+          "source_url": "https://riveroftees.com/"
+        },
+        {
+          "metric": "The store's homepage says \"5,000+ happy customers\". The store's own claim, no review app to check it.",
+          "value": "",
+          "source_url": "https://riveroftees.com/"
+        },
+        {
+          "metric": "Estimate from Bookmarks Scout's report, not verified: about 53 orders a week (range 8 to 225), about $1,790 revenue and $770 profit a week in the mid case, before Shopify and app fees.",
+          "value": "",
+          "source_url": null
+        },
+        {
+          "metric": "Cost example from the report: a US one-shirt order brings in $23.10 plus $4.01 shipping; Gelato about $9.59 base plus $4.99 shipping plus $0.40 holiday surcharge; payment fees about $1.09; about $11 profit per order.",
+          "value": "",
+          "source_url": null
+        },
+        {
+          "metric": "Hebrew angle: funny-shirt shops already exist in Israel (ההוא עם החולצות lists 376 funny shirts at ₪49). No search turned up an Israeli Instagram meme page selling its own shirts (quick check).",
+          "value": "",
+          "source_url": "https://www.h-i-h.co.il/product-category/funny-shirts/"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Low, estimate: a free or low-cost print-on-demand account and a store plan, plus samples. No supplier quote yet.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "SE"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Celebrity likenesses: the model store sells rock-star parody shirts, which can lead to takedowns.",
+        "Offensive content: many of its designs use slurs or sexual jokes, risking platform strikes and payment-provider trouble.",
+        "Uncredited reposts of other people's memes are a copyright risk.",
+        "Shipping from Israel: print-on-demand shipping cost and delivery time to and from Israel not confirmed; Gelato lists no print site in Israel.",
+        "Sales are unproven: no public sales or review numbers, and building a 416K following takes time."
+      ],
+      "how_to_launch": [
+        "Pick one humor niche, for example Israeli everyday life, reserve duty or tech work. The page and the shirts should share the same jokes.",
+        "Batch-make designs with Claude and Gemini: 20 to 50 ideas a week, keep the best 5 to 10, original designs only.",
+        "Set up print on demand: connect Gelato, Printify or an Israeli printer to a Shopify or Etsy store, and order one sample.",
+        "Grow the meme page: post daily; test short funny videos with a shirt reveal. Instagram Shops and product tagging are not available to accounts in Israel, so use the bio link.",
+        "Choose the market: English memes reach the US and Europe; Hebrew designs target Israel, where funny-shirt shops already sell at ₪49 to ₪89."
+      ]
+    },
+    {
+      "id": "squishies-israel",
+      "title": "Squishy toys in Israel (squeeze toys)",
+      "one_line_pitch": "Soft squeeze toys Israeli kids collect; for a new seller, a narrow angle like birthday parties or collector boxes.",
+      "why_its_hot": "Israeli squishy market estimated at about ₪80 million in the past year (retail executive, Globes, 15 Oct 2026)",
+      "category": "physical product",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 7,
+      "rank_change": null,
+      "status": "new",
+      "first_seen": "2026-12-10",
+      "hero_image_url": "images/squishies-osher-ad-store.jpg",
+      "image_credit": "Osher Ad store and shelves of its squishy sets at ₪19.90. Photo: Yossi Aloni / Flash 90, via ice.co.il, 12 Nov 2026.",
+      "extra_images": [
+        "images/squishies-osher-ad-pack.jpg"
+      ],
+      "source_links": [
+        {
+          "label": "Globes: the trend driving Israeli kids is already a multi-million industry (Hebrew)",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001559439"
+        },
+        {
+          "label": "ice: Osher Ad squishy set at ₪19.90 snapped up within hours (Hebrew)",
+          "url": "https://www.ice.co.il/consumerism/news/article/1137340"
+        },
+        {
+          "label": "ynet: Osher Ad sold Bamba and Sano squishies, sold out in a day (Hebrew)",
+          "url": "https://www.ynet.co.il/economy/article/rku11dsxcmx"
+        },
+        {
+          "label": "Israel Hayom: Squishies take over Israeli classrooms",
+          "url": "https://www.israelhayom.com/2026/09/22/squishies-take-over-israeli-classrooms/"
+        },
+        {
+          "label": "Rising Trends: Etsy trends 2027",
+          "url": "https://www.risingtrends.co/blog/etsy-trends"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Globes (15 Oct 2026): a senior retail executive estimates the Israeli squishy market at about ₪80 million in the past year, with more than 500 models. No official figure exists for the category.",
+          "value": "",
+          "source_url": "https://www.globes.co.il/news/article.aspx?did=1001559439"
+        },
+        {
+          "metric": "Globes: the Toys R Us Israel CEO says the chain sells hundreds of thousands of squishies, in some branches hundreds a day.",
+          "value": "",
+          "source_url": "https://www.globes.co.il/news/article.aspx?did=1001559439"
+        },
+        {
+          "metric": "ice (12 Nov 2026): Osher Ad's exclusive 5-piece squishy set at ₪19.90 was snapped up within hours in many branches.",
+          "value": "",
+          "source_url": "https://www.ice.co.il/consumerism/news/article/1137340"
+        },
+        {
+          "metric": "ynet (12 Nov 2026): Osher Ad says thousands of units were sold and all stock ran out on the first day of the launch.",
+          "value": "",
+          "source_url": "https://www.ynet.co.il/economy/article/rku11dsxcmx"
+        },
+        {
+          "metric": "ice, citing Circana: US squishy toy sales reached $297 million in the first half of 2026, four times the same period a year earlier, 58.6 million units.",
+          "value": "",
+          "source_url": "https://www.ice.co.il/consumerism/news/article/1137340"
+        },
+        {
+          "metric": "Rising Trends (data as of Nov 2026): 'squishies' 823,000 US monthly searches, up 1,932% in a year.",
+          "value": "",
+          "source_url": "https://www.risingtrends.co/blog/etsy-trends"
+        },
+        {
+          "metric": "Who: Shilat Fahima ('queen of the squishies', 170,000+ TikTok followers, shop in Beer-Sheva) and Karina Antzipolovsky ('Kiki', about 50,000 TikTok followers, mall stands, birthday parties).",
+          "value": "",
+          "source_url": "https://www.globes.co.il/news/article.aspx?did=1001559439"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Low, from reported examples: Kiki's first stock about ₪5,000; Shilat's first shipment about 2,000 units for about ₪10,000.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "IL",
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Crowded in Israel: two established influencer-importers, Toys R Us and supermarket chains.",
+        "Fad risk: Rising Trends notes collectible crazes end fast (Labubu searches fell 97% from their peak).",
+        "Safety and regulation: reports of burst squishies and emergency-room visits (Israel Hayom); an Economy Ministry warning in August 2026 after burns from squishies heated in a microwave; not advised for under-3s (IsraelValley). Import safety standards not researched.",
+        "IP: ynet reports some brand owners said the Osher Ad squishies used their brands without approval."
+      ],
+      "how_to_launch": [
+        "Pick a narrow angle: squishy birthday parties, collector or mystery boxes, or original designs, rather than plain resale.",
+        "Test a small batch: Kiki started with a few hundred units from two suppliers for about ₪5,000. Check safety labels before ordering.",
+        "Build on TikTok and Instagram: both Israeli leaders grew through unboxing and squeeze videos.",
+        "Add a physical touchpoint: mall stands and events drive sales for Kiki."
+      ]
+    },
+    {
       "id": "framed-album-decor-games",
       "title": "Framed 'album' decor for hit games",
       "one_line_pitch": "Frame a hit game's soundtrack album with vinyl as wall decor. Held back by game-art licensing.",
@@ -449,8 +644,8 @@
       "category": "physical product",
       "score": null,
       "score_breakdown": null,
-      "rank": 6,
-      "rank_change": null,
+      "rank": 8,
+      "rank_change": -2,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T21:17:00Z",
@@ -509,13 +704,13 @@
       "category": "physical product",
       "score": null,
       "score_breakdown": null,
-      "rank": 7,
-      "rank_change": null,
+      "rank": 9,
+      "rank_change": -2,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T21:17:00Z",
-      "hero_image_url": null,
-      "image_credit": null,
+      "hero_image_url": "images/bag-charms-peppermint-pal.jpg",
+      "image_credit": "Peppermint Pal plush bag charm on a red tote. Photo courtesy of Park Market, via Señora Era.",
       "extra_images": [],
       "source_links": [
         {
@@ -558,8 +753,8 @@
       "category": "AI",
       "score": null,
       "score_breakdown": null,
-      "rank": 8,
-      "rank_change": null,
+      "rank": 10,
+      "rank_change": -2,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T21:17:00Z",
@@ -603,13 +798,13 @@
       "category": "content",
       "score": null,
       "score_breakdown": null,
-      "rank": 9,
-      "rank_change": null,
+      "rank": 11,
+      "rank_change": -2,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T21:17:00Z",
-      "hero_image_url": null,
-      "image_credit": null,
+      "hero_image_url": "images/hebrew-kids-books-magical-book.jpg",
+      "image_credit": "Share image from magical-book.com, one of the Israeli competitors.",
       "extra_images": [],
       "source_links": [],
       "demand_evidence": [
@@ -645,8 +840,8 @@
       "category": "physical product",
       "score": null,
       "score_breakdown": null,
-      "rank": 10,
-      "rank_change": null,
+      "rank": 12,
+      "rank_change": -2,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T21:17:00Z",
@@ -685,8 +880,8 @@
       "category": "local",
       "score": null,
       "score_breakdown": null,
-      "rank": 11,
-      "rank_change": null,
+      "rank": 13,
+      "rank_change": -2,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T21:17:00Z",
@@ -747,8 +942,8 @@
       "category": "physical product",
       "score": null,
       "score_breakdown": null,
-      "rank": 12,
-      "rank_change": null,
+      "rank": 14,
+      "rank_change": -2,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T21:17:00Z",
@@ -802,8 +997,8 @@
       "category": "physical product",
       "score": null,
       "score_breakdown": null,
-      "rank": 13,
-      "rank_change": null,
+      "rank": 15,
+      "rank_change": -2,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T21:17:00Z",
