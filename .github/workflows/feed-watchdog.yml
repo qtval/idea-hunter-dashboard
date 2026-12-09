@@ -1,0 +1,25 @@
+# Fails when the bot has gone quiet: no new scan in ideas.json for more than 13 hours
+# (two missed 6-hour scans plus a margin). A failed run shows up red in the Actions tab.
+name: Feed watchdog
+
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  freshness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Get the latest feed
+        run: |
+          git init -q .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git fetch -q --depth 1 origin "${GITHUB_REF_NAME}"
+          git checkout -q FETCH_HEAD
+      - name: Check the feed is fresh and valid
+        run: python3 validate_ideas.py ideas.json --max-age-hours 13

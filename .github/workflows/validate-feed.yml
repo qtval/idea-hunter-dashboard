@@ -1,0 +1,30 @@
+# Checks every ideas.json the bot (or anyone) pushes. A red X on the commit means the feed is broken.
+name: Validate feed
+
+on:
+  push:
+    paths:
+      - 'ideas.json'
+      - 'images/**'
+      - 'validate_ideas.py'
+      - '.github/workflows/validate-feed.yml'
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # Plain git instead of a checkout action: nothing to keep up to date.
+      - name: Get the repository
+        run: |
+          git init -q .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git fetch -q --depth 1 origin "${GITHUB_SHA}"
+          git checkout -q FETCH_HEAD
+      - name: Validate ideas.json
+        run: python3 validate_ideas.py ideas.json

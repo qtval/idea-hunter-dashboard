@@ -1,9 +1,18 @@
 <html lang="en" data-theme="dark"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0b0e">
+  <script>
+    /* Apply the saved theme before first paint, so a light-theme user never sees a dark flash. */
+    try {
+      if (JSON.parse(localStorage.getItem('idea_hunter_theme_v1') || 'null') === 'light') {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    } catch (e) {}
+  </script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Crect width=%2724%27 height=%2724%27 rx=%276%27 fill=%27%236366f1%27/%3E%3Ccircle cx=%2712%27 cy=%2712%27 r=%273%27 fill=%27white%27/%3E%3C/svg%3E">
   <title>Idea Hunter — Automated Business Opportunity Radar</title>
-  <meta name="description" content="Mobile-first business idea radar updated every 6 hours by AI research bots.">
+  <meta name="description" content="Business idea radar: a bot scans for proven ideas every 6 hours, this page ranks them and keeps your shortlist.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
@@ -1286,9 +1295,10 @@
       align-items: center;
       gap: 10px;
       max-width: calc(100vw - 24px);
-      transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+      transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 220ms;
+      visibility: hidden; /* truly gone when empty, not just pushed below the screen */
     }
-    .compare-dock.visible { transform: translate(-50%, 0); }
+    .compare-dock.visible { transform: translate(-50%, 0); visibility: visible; transition-delay: 0s; }
 
     .compare-chips {
       display: flex;
@@ -1502,6 +1512,165 @@
     }
     /* Show the top of tall screenshot images (tables, posts) instead of the middle */
     .media-box img { object-position: top center; }
+
+    /* ===== v2: verdicts, inbox, compact layout, feed health ===== */
+    .verdict {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      border: 1px solid transparent;
+    }
+    .verdict-go { background: var(--green-soft); color: var(--green); border-color: color-mix(in srgb, var(--green) 35%, transparent); }
+    .verdict-maybe { background: var(--amber-soft); color: var(--amber); border-color: color-mix(in srgb, var(--amber) 35%, transparent); }
+    .verdict-skip { background: var(--red-soft); color: var(--red); border-color: color-mix(in srgb, var(--red) 30%, transparent); }
+
+    .verdict-box {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      font-size: 13px;
+      line-height: 1.45;
+    }
+    .verdict-box .verdict { margin-top: 1px; flex-shrink: 0; }
+    .verdict-box.v-go { background: var(--green-soft); border-color: color-mix(in srgb, var(--green) 35%, transparent); }
+    .verdict-box.v-maybe { background: var(--amber-soft); border-color: color-mix(in srgb, var(--amber) 35%, transparent); }
+    .verdict-box.v-skip { background: var(--red-soft); border-color: color-mix(in srgb, var(--red) 30%, transparent); }
+
+    /* "New for you" marker */
+    .unseen-dot {
+      display: none;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-hover);
+      margin-right: 7px;
+      vertical-align: middle;
+      position: relative;
+      top: -1px;
+    }
+    .is-unseen .unseen-dot { display: inline-block; }
+    .is-rejected { opacity: 0.55; }
+
+    /* KPI strip: clickable and compact on phones */
+    button.kpi-card {
+      font: inherit;
+      color: inherit;
+      text-align: left;
+      cursor: pointer;
+      transition: border-color 140ms ease, background 140ms ease;
+    }
+    button.kpi-card:hover { border-color: var(--border-strong); background: var(--surface-hover); }
+    button.kpi-card.active { border-color: var(--accent-border); background: var(--accent-soft); }
+    .kpi-verdicts { display: flex; flex-wrap: wrap; gap: 6px; margin: 3px 0 1px; }
+    .kpi-verdicts .verdict { cursor: pointer; font: inherit; font-size: 12px; font-weight: 700; padding: 3px 9px; text-transform: none; }
+    .kpi-verdicts .verdict.active { box-shadow: 0 0 0 2px var(--accent-border); }
+    @media (max-width: 767px) {
+      main { padding-top: 12px; }
+      .kpi-grid { gap: 8px; margin-bottom: 14px; }
+      .kpi-card { padding: 10px 12px; gap: 2px; }
+      .kpi-value { font-size: 20px; }
+      .kpi-sub { font-size: 11px; }
+      .toolbar { gap: 10px; margin-bottom: 18px; }
+      .hero-section, .top5-section { margin-bottom: 22px; }
+    }
+
+    /* Hero image wrapper. It used a fixed height:100%, which left a screen-high blank gap on phones. */
+    .hero-media-wrap { position: relative; }
+    @media (min-width: 960px) { .hero-media-wrap { height: 100%; } }
+
+    /* Cards */
+    .card-media { position: relative; }
+    .card-hot {
+      margin: 0;
+      padding-left: 8px;
+      border-left: 2px solid var(--accent-border);
+      font-size: 12px;
+      line-height: 1.4;
+      color: var(--text);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .card-foot-info { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+    .cost-label {
+      display: -webkit-box;
+      -webkit-line-clamp: 1;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .card-evidence { font-size: 11px; color: var(--text-muted); white-space: nowrap; }
+    .card-mine { font-size: 11px; font-weight: 600; text-transform: capitalize; }
+    .hero-metrics { grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); }
+    .hero-metrics .metric-cell-val { font-size: 13px; line-height: 1.4; }
+
+    /* Phones: ideas become compact rows, so more of them fit on one screen */
+    @media (max-width: 639px) {
+      .ideas-grid { gap: 10px; }
+      .idea-card { flex-direction: row; }
+      .idea-card .card-media { flex: 0 0 92px; width: 92px; }
+      .idea-card .card-media .media-box { position: absolute; inset: 0; aspect-ratio: auto; height: 100%; }
+      .idea-card .card-media .hero-overlay-badges { top: 6px !important; left: 6px !important; }
+      .idea-card .card-media .hero-overlay-badges .badge { display: none; }
+      .idea-card .rank-pill { padding: 2px 7px; font-size: 11px; }
+      .idea-card .card-body { padding: 10px 12px; gap: 6px; min-width: 0; }
+      .idea-card .card-title { font-size: 14px; }
+      .idea-card .card-pitch { display: none; }
+      .idea-card .card-footer { padding-top: 6px; border-top: none; }
+      .idea-card .cat-chip { font-size: 10px; padding: 1px 6px; }
+      .hero-media { aspect-ratio: 2 / 1; }
+      .hero-body { padding: 16px; gap: 12px; }
+      .hero-card .verdict-box, .hero-card .hero-metrics { display: none; }
+      .hero-pitch { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+      .idea-card .cost-label { display: none; }
+      #detail-header-meta .cat-chip { display: none; }
+    }
+
+    /* Detail panel */
+    .panel-nav { display: flex; align-items: center; gap: 2px; margin-left: auto; flex-shrink: 0; }
+    .panel-nav .icon-btn, .panel-header > .icon-btn { width: 38px; height: 38px; }
+    .panel-nav .icon-btn:disabled { opacity: 0.35; cursor: default; }
+    #detail-pos { font-size: 12px; color: var(--text-muted); min-width: 46px; text-align: center; font-variant-numeric: tabular-nums; }
+    #detail-header-meta { flex-wrap: wrap; }
+    .detail-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .detail-actions .mini-btn { min-height: 34px; padding: 6px 10px; }
+    .take-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+    .take-item { font-size: 13px; line-height: 1.5; }
+    .take-label {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent-hover);
+      margin-bottom: 2px;
+    }
+    .evidence-item { align-items: flex-start; }
+    .missing-note { margin-top: 10px; font-size: 12px; color: var(--text-muted); }
+    .fact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); font-size: 12px; }
+
+    /* Feed health */
+    .health-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 13px; }
+    .health-item { display: flex; gap: 8px; line-height: 1.45; color: var(--text-secondary); }
+    .health-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; margin-top: 6px; background: var(--text-muted); }
+    .health-item.warn .health-dot { background: var(--amber); }
+    .health-item.ok .health-dot { background: var(--green); }
+    .health-meta { font-size: 12px; color: var(--text-muted); margin: 0 0 10px; line-height: 1.6; }
+
+    .link-btn { background: none; border: none; padding: 4px 2px; font: inherit; color: var(--accent-hover); cursor: pointer; }
+    .link-btn:hover { text-decoration: underline; }
+    .hidden-note { margin-top: 16px; text-align: center; font-size: 13px; color: var(--text-muted); }
+    .state-sim[hidden] { display: none; }
   </style>
 </head>
 <body>
@@ -1552,9 +1721,9 @@
   <footer>
     <div class="container footer-inner">
       <div>
-        <strong style="color: var(--text);">Idea Hunter</strong> · Zero-backend static radar · Bot refreshes <code style="color:var(--text-secondary)">ideas.json</code> every 6h · Press <kbd style="padding:1px 5px;border:1px solid var(--border);border-radius:4px">/</kbd> to search, <kbd style="padding:1px 5px;border:1px solid var(--border);border-radius:4px">j</kbd>/<kbd style="padding:1px 5px;border:1px solid var(--border);border-radius:4px">k</kbd> to navigate
+        <strong style="color: var(--text);">Idea Hunter</strong> · Bot refreshes <code style="color:var(--text-secondary)">ideas.json</code> every 6h · This page re-checks it every 5 minutes · Press <kbd style="padding:1px 5px;border:1px solid var(--border);border-radius:4px">/</kbd> to search, <kbd style="padding:1px 5px;border:1px solid var(--border);border-radius:4px">j</kbd>/<kbd style="padding:1px 5px;border:1px solid var(--border);border-radius:4px">k</kbd> to navigate
       </div>
-      <div class="state-sim" aria-label="Preview UI states">
+      <div class="state-sim" id="state-sim" aria-label="Preview UI states" hidden="">
         <span>Preview state:</span>
         <button class="sim-btn active" data-sim="live">Live</button>
         <button class="sim-btn" data-sim="stale">Stale (&gt;12h)</button>
@@ -1571,6 +1740,15 @@
     <div class="sheet-handle" aria-hidden="true"></div>
     <div class="panel-header">
       <div style="display:flex;align-items:center;gap:8px;min-width:0;" id="detail-header-meta"></div>
+      <div class="panel-nav">
+        <button class="icon-btn" id="detail-prev" aria-label="Previous idea" title="Previous idea (←)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"></path></svg>
+        </button>
+        <span id="detail-pos" aria-live="polite"></span>
+        <button class="icon-btn" id="detail-next" aria-label="Next idea" title="Next idea (→)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg>
+        </button>
+      </div>
       <button class="icon-btn" id="detail-close" aria-label="Close detail panel">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"></path></svg>
       </button>
@@ -1602,16 +1780,21 @@
   <div class="modal-wrap" id="tools-modal" role="dialog" aria-modal="true" aria-labelledby="tools-modal-title">
     <div class="modal-card narrow">
       <div class="panel-header">
-        <h3 id="tools-modal-title" style="margin:0;font-size:16px;">Tools &amp; Keyboard Shortcuts</h3>
+        <h3 id="tools-modal-title" style="margin:0;font-size:16px;">Feed health, sync &amp; shortcuts</h3>
         <button class="icon-btn" id="tools-close" aria-label="Close tools">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"></path></svg>
         </button>
       </div>
       <div class="modal-body" style="display:flex;flex-direction:column;gap:16px;">
         <div class="detail-block">
-          <h4>Shortlist Sync (LocalStorage Backup)</h4>
-          <p style="margin:0 0 10px;font-size:13px;color:var(--text-secondary);">Your Saved / Exploring / Rejected tags live safely in this browser and are never overwritten by bot updates.</p>
+          <h4>Feed health</h4>
+          <div id="health-slot"></div>
+        </div>
+        <div class="detail-block">
+          <h4>Shortlist sync</h4>
+          <p style="margin:0 0 10px;font-size:13px;color:var(--text-secondary);">Your Saved / Exploring / Rejected marks live in this browser only and are never overwritten by bot updates. To move them to another device, copy the sync link and open it there.</p>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn-primary" id="btn-copy-sync">Copy sync link</button>
             <button class="btn-secondary" id="btn-export-status">Export Shortlist JSON</button>
             <label class="btn-secondary" style="cursor:pointer;">
               Import Shortlist
@@ -1634,6 +1817,8 @@
             <kbd style="padding:2px 7px;border:1px solid var(--border);border-radius:5px;text-align:center;">j / k</kbd><span>Move focus to next / previous idea</span>
             <kbd style="padding:2px 7px;border:1px solid var(--border);border-radius:5px;text-align:center;">Enter</kbd><span>Open focused idea detail panel</span>
             <kbd style="padding:2px 7px;border:1px solid var(--border);border-radius:5px;text-align:center;">s</kbd><span>Toggle Saved on focused or open idea</span>
+            <kbd style="padding:2px 7px;border:1px solid var(--border);border-radius:5px;text-align:center;">x</kbd><span>Toggle Rejected on focused or open idea</span>
+            <kbd style="padding:2px 7px;border:1px solid var(--border);border-radius:5px;text-align:center;">← / →</kbd><span>Previous / next idea while the detail panel is open</span>
             <kbd style="padding:2px 7px;border:1px solid var(--border);border-radius:5px;text-align:center;">c</kbd><span>Toggle Compare on focused or open idea</span>
             <kbd style="padding:2px 7px;border:1px solid var(--border);border-radius:5px;text-align:center;">Esc</kbd><span>Close sheet / modal or clear search</span>
           </div>
@@ -1648,8 +1833,6 @@
     <button id="toast-undo" hidden="">Undo</button>
   </div>
 
-  <!-- Optional inline fallback (empty in production; populated in single-file preview build) -->
-  
 
   <script>
     (() => {
@@ -1657,7 +1840,20 @@
 
       const STORAGE_STATUS_KEY = 'idea_hunter_my_status_v1';
       const STORAGE_THEME_KEY = 'idea_hunter_theme_v1';
+      const STORAGE_SEEN_KEY = 'idea_hunter_seen_v1';
       const STALE_HOURS = 12;
+      const SCAN_INTERVAL_HOURS = 6;        // how often the bot is expected to publish
+      const POLL_MS = 5 * 60 * 1000;        // background re-check of ideas.json while the tab is visible
+      const MIN_REFETCH_MS = 60 * 1000;     // never re-check more often than this
+      const urlParams = new URLSearchParams(location.search);
+      const DEBUG = urlParams.has('debug') || urlParams.has('state');
+      const MY_STATUSES = ['saved', 'exploring', 'rejected'];
+      const VERDICTS = ['go', 'maybe', 'skip'];
+      const VERDICT_LABEL = { go: 'Go', maybe: 'Maybe', skip: 'Skip' };
+      const CATEGORY_ORDER = ['AI', 'physical product', 'digital', 'service', 'local', 'content'];
+      const CATEGORY_LABEL = { 'AI': 'AI', 'physical product': 'Physical', 'digital': 'Digital', 'service': 'Service', 'local': 'Local', 'content': 'Content' };
+      const mqNarrow = window.matchMedia('(max-width: 639px)');
+      const mqTouch = window.matchMedia('(hover: none)');
 
       const state = {
         mode: 'loading', // loading | ready | empty | error
@@ -1672,8 +1868,18 @@
         cost: 'all', // all | under1k | 1k-10k | 10k+
         difficulty: 'all', // all | easy | medium | hard
         statusFilter: 'all', // all | new | rising | stable | fading
-        sort: 'score', // score | newest | cheapest | rising
+        sort: 'score', // score (falls back to bot rank) | verdict | evidence | newest | cheapest | rising
+        verdict: 'all', // all | go | maybe | skip
+        unseenOnly: false,
+        showRejected: false,
         myStatus: {},
+        seen: {}, // idea ids the user has already opened or triaged
+        health: [], // feed quality notes, see computeHealth()
+        feedText: '', // raw text of the last feed, to detect changes cheaply
+        customFeed: false, // true after loading a local ideas.json from the tools menu
+        lastFetchAt: 0,
+        fetchFailed: false,
+        lastList: [], // ids in the order currently shown, for prev/next in the detail panel
         compareIds: [],
         openIdeaId: null,
         activeGalleryIdx: 0,
@@ -1736,6 +1942,181 @@
         return (a.rank ?? 999) - (b.rank ?? 999);
       }
 
+      /* ---- Feed enrichment: verdict, "Idea Hunter's take", evidence counts ----
+         The bot may write `verdict`, `verdict_reason` and `take: [{label, text}]` directly.
+         Older feeds put them in how_to_launch as "Idea Hunter's take: <Label>: <text>"; both work. */
+      const TAKE_PREFIX = /^Idea Hunter['’]s take:\s*/i;
+
+      function normVerdict(v) {
+        const s = String(v || '').trim().toLowerCase();
+        return VERDICTS.includes(s) ? s : null;
+      }
+
+      function splitLabel(text, maxLabel = 40) {
+        const m = String(text).match(/^([^:]{1,60}):\s+([\s\S]+)$/);
+        if (m && m[1].length <= maxLabel) return { label: m[1].trim(), text: m[2].trim() };
+        return { label: '', text: String(text) };
+      }
+
+      function enrichIdea(idea) {
+        const take = [];
+        const steps = [];
+        if (Array.isArray(idea.take)) {
+          idea.take.forEach(t => {
+            if (t && t.text) take.push({ label: String(t.label || ''), text: String(t.text) });
+          });
+        }
+        (Array.isArray(idea.how_to_launch) ? idea.how_to_launch : []).forEach(raw => {
+          const s = String(raw ?? '').trim();
+          if (!s) return;
+          if (TAKE_PREFIX.test(s)) {
+            const t = splitLabel(s.replace(TAKE_PREFIX, ''));
+            t.text = t.text.charAt(0).toUpperCase() + t.text.slice(1);
+            take.push(t);
+          }
+          else steps.push(s);
+        });
+
+        let verdict = normVerdict(idea.verdict);
+        let verdictText = idea.verdict_reason ? String(idea.verdict_reason) : '';
+        const vi = take.findIndex(t => /^verdict$/i.test(t.label));
+        if (vi >= 0) {
+          const vt = take[vi].text;
+          if (!verdict) verdict = normVerdict((vt.match(/^(go|maybe|skip)\b/i) || [])[1]);
+          if (!verdictText) verdictText = vt.replace(/^(go|maybe|skip)\.\s+/i, '');
+          take.splice(vi, 1);
+        }
+
+        const evidence = Array.isArray(idea.demand_evidence) ? idea.demand_evidence.filter(Boolean) : [];
+        idea._verdict = verdict;
+        idea._verdictText = verdictText;
+        idea._take = take;
+        idea._steps = steps;
+        idea._evTotal = evidence.length;
+        idea._evLinked = evidence.filter(e => e.source_url).length;
+        idea._search = [
+          idea.title, idea.one_line_pitch, idea.category, idea.why_its_hot, idea.startup_cost_note, verdict, verdictText,
+          (idea.countries_seen || []).join(' '), (idea.risks || []).join(' '),
+          evidence.map(e => `${e.metric || ''} ${e.value || ''}`).join(' '),
+          take.map(t => `${t.label} ${t.text}`).join(' '), steps.join(' '),
+          (idea.source_links || []).map(s => (s && s.label) || '').join(' ')
+        ].join(' ').toLowerCase();
+        return idea;
+      }
+
+      function renderVerdictBadge(idea) {
+        if (!idea._verdict) return '';
+        return `<span class="verdict verdict-${idea._verdict}" title="Bot verdict">${VERDICT_LABEL[idea._verdict]}</span>`;
+      }
+
+      function renderVerdictBox(idea) {
+        if (!idea._verdict && !idea._verdictText) return '';
+        return `
+          <div class="verdict-box ${idea._verdict ? 'v-' + idea._verdict : ''}">
+            ${renderVerdictBadge(idea) || '<span class="verdict">Verdict</span>'}
+            <span>${esc(idea._verdictText || 'No reason given.')}</span>
+          </div>`;
+      }
+
+      function evidenceLabel(idea) {
+        if (!idea._evTotal) return 'No evidence listed';
+        return `${idea._evTotal} signal${idea._evTotal === 1 ? '' : 's'} · ${idea._evLinked} sourced`;
+      }
+
+      /* ---- Inbox: an idea is "new for you" until you open it or give it a status ---- */
+      function isUnseen(idea) {
+        return !state.seen[idea.id] && getMyStatus(idea.id) === 'new';
+      }
+
+      function markSeen(ids) {
+        let changed = false;
+        ids.forEach(id => {
+          if (!state.seen[id]) { state.seen[id] = 1; changed = true; }
+        });
+        if (changed) safeSetStorage(STORAGE_SEEN_KEY, state.seen);
+        return changed;
+      }
+
+      /* ---- Feed health: things worth knowing about the bot's last scan ---- */
+      function computeHealth(feed, ideas) {
+        const out = [];
+        const add = (level, msg) => out.push({ level, msg });
+        const names = list => list.slice(0, 3).map(i => `#${i.rank ?? '?'} ${i.title}`).join('; ') + (list.length > 3 ? `; +${list.length - 3} more` : '');
+        const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
+
+        const gen = Date.parse(feed.generated_at || '');
+        const prev = Date.parse(feed.previous_scan_at || '');
+        if (Number.isNaN(gen)) add('warn', 'generated_at is missing or not a date, so freshness is estimated from the ideas’ own timestamps.');
+        else if (gen - Date.now() > 10 * 60000) add('warn', 'generated_at is in the future. Check the bot’s clock.');
+        if (!Number.isNaN(gen) && !Number.isNaN(prev) && prev > gen) add('warn', 'previous_scan_at is later than generated_at, so the scan order looks wrong.');
+
+        if (!ideas.length) return out;
+
+        const noSource = ideas.filter(i => !(i.source_links || []).some(s => s && s.url) && !i._evLinked);
+        if (noSource.length) add('warn', `${plural(noSource.length, 'idea')} with no source link at all: ${names(noSource)}`);
+        const unlinked = ideas.filter(i => i._evTotal && !i._evLinked && !noSource.includes(i));
+        if (unlinked.length) add('info', `${plural(unlinked.length, 'idea')} with demand evidence that links to no source: ${names(unlinked)}`);
+
+        const newMoved = ideas.filter(i => i.status === 'new' && hasNum(i.rank_change) && Number(i.rank_change) !== 0);
+        if (newMoved.length) add('warn', `${plural(newMoved.length, 'idea')} marked "new" but also showing a rank change.`);
+
+        const rankSeen = new Set();
+        const dupRank = ideas.filter(i => { const dup = rankSeen.has(i.rank); rankSeen.add(i.rank); return dup; });
+        if (dupRank.length) add('warn', `Duplicate ranks: ${names(dupRank)}`);
+
+        const unscored = ideas.filter(i => !hasNum(i.score)).length;
+        if (unscored === ideas.length) add('info', 'No idea is scored yet (score, margin, difficulty and Israel fit are empty), so the order is the bot’s rank only.');
+        else if (unscored) add('info', `${unscored} of ${ideas.length} ideas have no score.`);
+
+        const noVerdict = ideas.filter(i => !i._verdict);
+        if (noVerdict.length) add('info', `${plural(noVerdict.length, 'idea')} without a Go / Maybe / Skip verdict: ${names(noVerdict)}`);
+        return out;
+      }
+
+      function fmtDuration(hours) {
+        if (hours < 1) return `${Math.max(1, Math.round(hours * 60))}m`;
+        if (hours < 48) {
+          const h = Math.floor(hours);
+          const m = Math.round((hours - h) * 60);
+          return m && h < 12 ? `${h}h ${m}m` : `${h}h`;
+        }
+        return `${Math.round(hours / 24)}d`;
+      }
+
+      // "Next scan in ~3h 20m" / "Next scan overdue by 2h", from the last scan time and the 6h cycle
+      function nextScanLabel(updatedIso) {
+        const ts = Date.parse(updatedIso || '');
+        if (Number.isNaN(ts)) return '';
+        const hoursLeft = (ts + SCAN_INTERVAL_HOURS * 3600000 - Date.now()) / 3600000;
+        return hoursLeft >= 0 ? `Next scan in ~${fmtDuration(hoursLeft)}` : `Next scan overdue by ${fmtDuration(-hoursLeft)}`;
+      }
+
+      function fmtLocalTime(iso) {
+        const ts = Date.parse(iso || '');
+        if (Number.isNaN(ts)) return '—';
+        try {
+          return new Date(ts).toLocaleString(undefined, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+        } catch { return new Date(ts).toISOString(); }
+      }
+
+      async function copyText(text, okMsg) {
+        try {
+          await navigator.clipboard.writeText(text);
+          showToast(okMsg);
+        } catch {
+          // Older browsers / non-secure contexts
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.cssText = 'position:fixed;opacity:0;top:0;left:0;';
+          document.body.appendChild(ta);
+          ta.select();
+          let ok = false;
+          try { ok = document.execCommand('copy'); } catch { /* ignore */ }
+          ta.remove();
+          showToast(ok ? okMsg : 'Could not copy. Your browser blocked clipboard access.');
+        }
+      }
+
       function getHoursSince(isoStr) {
         if (!isoStr) return 0;
         const ts = Date.parse(isoStr);
@@ -1778,6 +2159,7 @@
           state.myStatus[id] = nextStatus;
         }
         safeSetStorage(STORAGE_STATUS_KEY, state.myStatus);
+        markSeen([id]);
         if (showUndo) {
           const idea = state.ideas.find(i => i.id === id);
           const label = nextStatus === 'new' ? 'Cleared status' : `Marked ${nextStatus}`;
@@ -1792,6 +2174,11 @@
       function toggleSavedQuick(id) {
         const cur = getMyStatus(id);
         setMyStatus(id, cur === 'saved' ? 'new' : 'saved');
+      }
+
+      function toggleRejectedQuick(id) {
+        const cur = getMyStatus(id);
+        setMyStatus(id, cur === 'rejected' ? 'new' : 'rejected');
       }
 
       function toggleCompare(id) {
@@ -1822,15 +2209,15 @@
       }
 
       function initTheme() {
-        const saved = safeGetStorage(STORAGE_THEME_KEY, 'dark');
-        applyTheme(saved === 'light' ? 'light' : 'dark');
+        applyTheme(safeGetStorage(STORAGE_THEME_KEY, 'dark') === 'light' ? 'light' : 'dark', false);
       }
 
-      function applyTheme(theme) {
+      function applyTheme(theme, persist = true) {
         document.documentElement.setAttribute('data-theme', theme);
         $('#icon-sun').hidden = theme === 'light';
         $('#icon-moon').hidden = theme === 'dark';
-        safeSetStorage(STORAGE_THEME_KEY, theme);
+        document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'light' ? '#f6f7f9' : '#0a0b0e');
+        if (persist) safeSetStorage(STORAGE_THEME_KEY, theme);
       }
 
       /* SVG Helpers */
@@ -1838,6 +2225,7 @@
         const r = (size - 8) / 2;
         const c = 2 * Math.PI * r;
         const hasScore = hasNum(score);
+        if (!hasScore) return '';
         const pct = hasScore ? Math.max(0, Math.min(100, Number(score))) : 0;
         const offset = c * (1 - pct / 100);
         const stroke = pct >= 85 ? 'var(--green)' : pct >= 70 ? 'var(--accent)' : 'var(--amber)';
@@ -1906,6 +2294,26 @@
         return `<span class="rank-delta flat" title="No rank change">—</span>`;
       }
 
+      // Movement since the last scan, for ideas that are not new
+      function renderMovement(idea) {
+        if (idea.status === 'new' || !hasNum(idea.rank_change)) return '';
+        return renderRankDelta(idea);
+      }
+
+      function renderScorePill(idea) {
+        if (!hasNum(idea.score)) return '';
+        const s = Number(idea.score);
+        return `<span class="score-pill ${s >= 85 ? 'high' : s >= 70 ? 'mid' : ''}">${s}</span>`;
+      }
+
+      function cardStateClasses(idea, flatIndex) {
+        return [
+          state.focusedIndex === flatIndex ? 'kb-focused' : '',
+          isUnseen(idea) ? 'is-unseen' : '',
+          getMyStatus(idea.id) === 'rejected' ? 'is-rejected' : ''
+        ].join(' ');
+      }
+
       function renderStatusBadge(status) {
         const s = String(status || 'stable').toLowerCase();
         const cls = s === 'new' ? 'badge-new' : s === 'rising' ? 'badge-rising' : s === 'fading' ? 'badge-fading' : 'badge-stable';
@@ -1921,13 +2329,13 @@
         return html + '</span>';
       }
 
-      function renderImageHtml(url, alt, className) {
+      function renderImageHtml(url, alt, className, eager = false) {
         const safeUrl = esc(url || '');
         const safeAlt = esc(alt || 'Business idea preview');
         return `
           <div class="media-box ${className}">
             ${safeUrl
-              ? `<img src="${safeUrl}" alt="${safeAlt}" loading="lazy" decoding="async" data-fallback-alt="${safeAlt}" />`
+              ? `<img src="${safeUrl}" alt="${safeAlt}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" data-fallback-alt="${safeAlt}" />`
               : `<div class="media-fallback"><span>No preview image</span></div>`}
           </div>`;
       }
@@ -1962,35 +2370,42 @@
           state.category !== 'all' ||
           state.cost !== 'all' ||
           state.difficulty !== 'all' ||
-          state.statusFilter !== 'all'
+          state.statusFilter !== 'all' ||
+          state.verdict !== 'all' ||
+          state.unseenOnly
         );
       }
 
       function getFilteredIdeas() {
         const q = state.search.trim().toLowerCase();
+        const terms = q ? q.split(/\s+/) : [];
         let list = state.ideas.filter(idea => {
+          const st = getMyStatus(idea.id);
           if (state.view === 'shortlist') {
-            const st = getMyStatus(idea.id);
             if (state.shortlistFilter === 'all') {
               if (st === 'new') return false;
             } else if (st !== state.shortlistFilter) {
               return false;
             }
+          } else if (st === 'rejected' && !state.showRejected) {
+            return false; // rejected ideas leave the main list; they stay under My shortlist > Rejected
           }
-          if (q) {
-            const hay = `${idea.title} ${idea.one_line_pitch} ${idea.category} ${(idea.countries_seen || []).join(' ')} ${idea.why_its_hot || ''}`.toLowerCase();
-            if (!hay.includes(q)) return false;
-          }
+          if (terms.length && !terms.every(t => idea._search.includes(t))) return false;
           if (state.category !== 'all' && idea.category !== state.category) return false;
           if (state.statusFilter !== 'all' && idea.status !== state.statusFilter) return false;
+          if (state.verdict !== 'all' && idea._verdict !== state.verdict) return false;
+          if (state.unseenOnly && !isUnseen(idea)) return false;
           if (state.cost !== 'all') {
-            const min = idea.startup_cost_usd?.min ?? 0;
+            // Ideas with no numeric cost never match a cost filter (they used to count as $0)
+            const min = idea.startup_cost_usd?.min;
+            if (!hasNum(min)) return false;
             if (state.cost === 'under1k' && min >= 1000) return false;
             if (state.cost === '1k-10k' && (min < 1000 || min > 10000)) return false;
             if (state.cost === '10k+' && min <= 10000) return false;
           }
           if (state.difficulty !== 'all') {
-            const d = Number(idea.difficulty) || 3;
+            if (!hasNum(idea.difficulty)) return false;
+            const d = Number(idea.difficulty);
             if (state.difficulty === 'easy' && d > 2) return false;
             if (state.difficulty === 'medium' && d !== 3) return false;
             if (state.difficulty === 'hard' && d < 4) return false;
@@ -1999,12 +2414,18 @@
         });
 
         list = [...list];
+        const verdictOrder = { go: 0, maybe: 1, skip: 2 };
         if (state.sort === 'score') {
           list.sort(cmpScore);
+        } else if (state.sort === 'verdict') {
+          list.sort((a, b) => ((verdictOrder[a._verdict] ?? 3) - (verdictOrder[b._verdict] ?? 3)) || cmpScore(a, b));
+        } else if (state.sort === 'evidence') {
+          list.sort((a, b) => (b._evLinked - a._evLinked) || (b._evTotal - a._evTotal) || cmpScore(a, b));
         } else if (state.sort === 'newest') {
-          list.sort((a, b) => Date.parse(b.first_seen || 0) - Date.parse(a.first_seen || 0));
+          list.sort((a, b) => (Date.parse(b.first_seen || 0) || 0) - (Date.parse(a.first_seen || 0) || 0) || cmpScore(a, b));
         } else if (state.sort === 'cheapest') {
-          list.sort((a, b) => (a.startup_cost_usd?.min ?? 0) - (b.startup_cost_usd?.min ?? 0));
+          const cost = i => hasNum(i.startup_cost_usd?.min) ? Number(i.startup_cost_usd.min) : Infinity;
+          list.sort((a, b) => (cost(a) - cost(b)) || cmpScore(a, b));
         } else if (state.sort === 'rising') {
           const val = i => (i.status === 'new' ? 99 : (i.rank_change ?? -99));
           list.sort((a, b) => val(b) - val(a) || cmpScore(a, b));
@@ -2044,15 +2465,16 @@
 
         const hrs = getHoursSince(updatedIso);
         const isStale = hrs > STALE_HOURS;
-        txt.textContent = `Updated ${fmtRelativeTime(hrs)}`;
-        dot.classList.toggle('stale', isStale);
+        txt.textContent = `Updated ${fmtRelativeTime(hrs)}${state.fetchFailed ? ' \u00b7 offline' : ''}`;
+        $('#header-freshness').title = `${nextScanLabel(updatedIso)} \u00b7 scanned ${fmtLocalTime(updatedIso)}`;
+        dot.classList.toggle('stale', isStale || state.fetchFailed);
         staleTag.hidden = !isStale;
         staleTag.textContent = 'Stale';
 
         if (isStale && !state.staleDismissed) {
           bannerSlot.innerHTML = `
             <div class="stale-banner" role="status">
-              <div><strong>Feed is stale</strong> — Last bot scan was ${esc(fmtRelativeTime(hrs))} (expected every 6 hours). Check your bot workflow logs.</div>
+              <div><strong>Feed is stale</strong> — Last bot scan was ${esc(fmtRelativeTime(hrs))} (expected every ${SCAN_INTERVAL_HOURS} hours). The bot may have stopped; check where it runs.</div>
               <button class="mini-btn" id="btn-dismiss-stale" aria-label="Dismiss stale warning">Dismiss</button>
             </div>`;
           $('#btn-dismiss-stale')?.addEventListener('click', () => {
@@ -2083,39 +2505,90 @@
         }
 
         const total = state.ideas.length;
-        const newCount = state.ideas.filter(i => i.status === 'new').length;
+        const unseen = state.ideas.filter(isUnseen).length;
         const scored = state.ideas.filter(i => hasNum(i.score));
         const topScore = scored.length ? Math.max(...scored.map(i => Number(i.score))) : null;
+        const verdictCounts = { go: 0, maybe: 0, skip: 0 };
+        state.ideas.forEach(i => { if (i._verdict) verdictCounts[i._verdict] += 1; });
+        const hasVerdicts = VERDICTS.some(v => verdictCounts[v]);
+        const warnCount = state.health.filter(h => h.level === 'warn').length;
+        const noteCount = state.health.length - warnCount;
         const updatedIso = getEffectiveUpdatedIso();
         const hrs = getHoursSince(updatedIso);
         const isStale = updatedIso && hrs > STALE_HOURS;
+        const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
 
         slot.innerHTML = `
           <div class="kpi-grid">
+            <button class="kpi-card ${state.unseenOnly ? 'active' : ''}" data-kpi="unseen" title="Show only ideas you have not opened yet">
+              <div class="kpi-label">New for you</div>
+              <div class="kpi-value" style="color:var(--accent-hover)">${unseen}</div>
+              <div class="kpi-sub">of ${total} tracked</div>
+            </button>
+            ${hasVerdicts ? `
             <div class="kpi-card">
-              <div class="kpi-label">Ideas tracked</div>
-              <div class="kpi-value">${total}</div>
-              <div class="kpi-sub">Active bot radar</div>
-            </div>
-            <div class="kpi-card">
-              <div class="kpi-label">New since last scan</div>
-              <div class="kpi-value" style="color:var(--accent-hover)">+${newCount}</div>
-              <div class="kpi-sub">6-hour discovery cycle</div>
-            </div>
+              <div class="kpi-label">Bot verdicts</div>
+              <div class="kpi-verdicts">
+                ${VERDICTS.filter(v => verdictCounts[v]).map(v => `
+                  <button class="verdict verdict-${v} ${state.verdict === v ? 'active' : ''}" data-kpi-verdict="${v}" aria-pressed="${state.verdict === v}">${verdictCounts[v]} ${VERDICT_LABEL[v]}</button>`).join('')}
+              </div>
+              <div class="kpi-sub">Tap one to filter</div>
+            </div>` : `
             <div class="kpi-card">
               <div class="kpi-label">Top score</div>
-              <div class="kpi-value">${topScore === null ? '—' : topScore}${topScore === null ? '' : '<span style="font-size:14px;color:var(--text-muted);font-weight:500">/100</span>'}</div>
-              <div class="kpi-sub">${topScore === null ? 'Not scored yet' : esc((scored.find(i => Number(i.score) === topScore) || {}).category || '—')}</div>
-            </div>
-            <div class="kpi-card">
+              <div class="kpi-value">${topScore === null ? '\u2014' : topScore}${topScore === null ? '' : '<span style="font-size:14px;color:var(--text-muted);font-weight:500">/100</span>'}</div>
+              <div class="kpi-sub">${topScore === null ? 'Not scored yet' : esc((scored.find(i => Number(i.score) === topScore) || {}).category || '\u2014')}</div>
+            </div>`}
+            <button class="kpi-card" data-kpi="health" title="Open feed health details">
+              <div class="kpi-label">Feed health</div>
+              <div class="kpi-value" style="font-size:20px;margin-top:2px;color:${warnCount ? 'var(--amber)' : 'var(--green)'}">${warnCount ? plural(warnCount, 'warning') : 'OK'}</div>
+              <div class="kpi-sub">${noteCount ? plural(noteCount, 'note') + ' \u00b7 tap for details' : (warnCount ? 'Tap for details' : 'All checks passed')}</div>
+            </button>
+            <button class="kpi-card" data-kpi="refresh" title="Check for a newer scan now">
               <div class="kpi-label">
-                <span>Last updated</span>
+                <span>Last scan</span>
                 ${isStale ? '<span class="stale-tag">Stale</span>' : ''}
               </div>
-              <div class="kpi-value" style="font-size:20px;margin-top:2px;">${updatedIso ? esc(fmtRelativeTime(hrs)) : '—'}</div>
-              <div class="kpi-sub">${isStale ? 'Overdue (&gt;12h)' : 'Fresh scan'}</div>
-            </div>
+              <div class="kpi-value" style="font-size:20px;margin-top:2px;">${updatedIso ? esc(fmtRelativeTime(hrs)) : '\u2014'}</div>
+              <div class="kpi-sub">${state.fetchFailed ? 'Can\u2019t reach the feed \u00b7 showing last copy' : esc(nextScanLabel(updatedIso) || 'Tap to re-check')}</div>
+            </button>
           </div>`;
+
+        $('[data-kpi="unseen"]', slot)?.addEventListener('click', () => {
+          state.unseenOnly = !state.unseenOnly;
+          state.view = 'all';
+          state.focusedIndex = -1;
+          renderAll();
+        });
+        $$('[data-kpi-verdict]', slot).forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.verdict = state.verdict === btn.dataset.kpiVerdict ? 'all' : btn.dataset.kpiVerdict;
+            state.focusedIndex = -1;
+            renderAll();
+          });
+        });
+        $('[data-kpi="health"]', slot)?.addEventListener('click', () => openModal('tools-modal'));
+        $('[data-kpi="refresh"]', slot)?.addEventListener('click', () => refreshFeed({ manual: true }));
+      }
+
+      function renderHealth() {
+        const slot = $('#health-slot');
+        if (!slot) return;
+        if (!state.feed) {
+          slot.innerHTML = '<p class="health-meta">No feed loaded.</p>';
+          return;
+        }
+        const updatedIso = getEffectiveUpdatedIso();
+        const items = state.health.length ? state.health : [{ level: 'ok', msg: 'All checks passed.' }];
+        slot.innerHTML = `
+          <p class="health-meta">
+            Last scan: <strong style="color:var(--text)">${esc(fmtLocalTime(updatedIso))}</strong> (${esc(fmtRelativeTime(getHoursSince(updatedIso)))})
+            \u00b7 ${esc(nextScanLabel(updatedIso) || 'next scan unknown')}<br>
+            ${state.ideas.length} ideas${state.feed.scan_id ? ' \u00b7 scan ' + esc(state.feed.scan_id) : ''}${state.feed.bot_version ? ' \u00b7 ' + esc(state.feed.bot_version) : ''}${state.customFeed ? ' \u00b7 local file (auto-refresh paused)' : ''}
+          </p>
+          <ul class="health-list">
+            ${items.map(h => `<li class="health-item ${esc(h.level)}"><span class="health-dot"></span><span>${esc(h.msg)}</span></li>`).join('')}
+          </ul>`;
       }
 
       function renderToolbar() {
@@ -2124,23 +2597,28 @@
           slot.innerHTML = '';
           return;
         }
-        const categories = ['all', 'AI', 'physical product', 'digital', 'service', 'local', 'content'];
-        const catLabels = {
-          'all': 'All categories',
-          'AI': 'AI',
-          'physical product': 'Physical',
-          'digital': 'Digital',
-          'service': 'Service',
-          'local': 'Local',
-          'content': 'Content'
-        };
 
-        const activePills = [];
-        if (state.search.trim()) activePills.push({ key: 'search', label: `Search: "${state.search.trim()}"` });
-        if (state.category !== 'all') activePills.push({ key: 'category', label: `Category: ${catLabels[state.category]}` });
-        if (state.cost !== 'all') activePills.push({ key: 'cost', label: `Cost: ${state.cost}` });
-        if (state.difficulty !== 'all') activePills.push({ key: 'difficulty', label: `Difficulty: ${state.difficulty}` });
-        if (state.statusFilter !== 'all') activePills.push({ key: 'statusFilter', label: `Status: ${state.statusFilter}` });
+        // Only offer controls the current feed can actually answer
+        const catCounts = {};
+        state.ideas.forEach(i => { catCounts[i.category] = (catCounts[i.category] || 0) + 1; });
+        const categories = ['all', ...CATEGORY_ORDER.filter(c => catCounts[c]), ...Object.keys(catCounts).filter(c => !CATEGORY_ORDER.includes(c))];
+        const catLabel = c => c === 'all' ? 'All' : (CATEGORY_LABEL[c] || c);
+        const verdictCounts = { go: 0, maybe: 0, skip: 0 };
+        state.ideas.forEach(i => { if (i._verdict) verdictCounts[i._verdict] += 1; });
+        const verdictsPresent = VERDICTS.filter(v => verdictCounts[v]);
+        const unseen = state.ideas.filter(isUnseen).length;
+        const hasScores = state.ideas.some(i => hasNum(i.score));
+        const hasCost = state.ideas.some(i => hasNum(i.startup_cost_usd?.min));
+        const hasDiff = state.ideas.some(i => hasNum(i.difficulty));
+        const statuses = [...new Set(state.ideas.map(i => i.status).filter(Boolean))];
+        const hasMovement = state.ideas.some(i => i.status !== 'new' && hasNum(i.rank_change));
+
+        if (!hasCost) { state.cost = 'all'; if (state.sort === 'cheapest') state.sort = 'score'; }
+        if (!hasDiff) state.difficulty = 'all';
+        if (statuses.length < 2) state.statusFilter = 'all';
+        if (!hasMovement && state.sort === 'rising') state.sort = 'score';
+        if (!verdictsPresent.length) { state.verdict = 'all'; if (state.sort === 'verdict') state.sort = 'score'; }
+        if (state.category !== 'all' && !catCounts[state.category]) state.category = 'all';
 
         const shortlistSub = state.view === 'shortlist' ? `
           <div class="shortlist-tabs" role="group" aria-label="Shortlist status filter">
@@ -2158,57 +2636,59 @@
             }).join('')}
           </div>` : '';
 
+        const opt = (val, label) => `<option value="${val}" ${state.sort === val ? 'selected' : ''}>Sort: ${label}</option>`;
+
         slot.innerHTML = `
           ${shortlistSub}
           <div class="toolbar">
             <div class="toolbar-row">
               <div class="search-wrap">
                 <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-                <input type="search" id="search-input" class="search-input" placeholder="Search ideas, niches, countries…" value="${esc(state.search)}" aria-label="Search ideas" />
+                <input type="search" id="search-input" class="search-input" placeholder="Search ideas, evidence, risks\u2026" value="${esc(state.search)}" aria-label="Search ideas" />
                 <span class="kbd-hint" id="search-kbd" ${state.search ? 'hidden' : ''}>/</span>
-                <button class="search-clear ${state.search ? 'visible' : ''}" id="search-clear" aria-label="Clear search">×</button>
+                <button class="search-clear ${state.search ? 'visible' : ''}" id="search-clear" aria-label="Clear search">\u00d7</button>
               </div>
               <select id="sort-select" class="sort-select" aria-label="Sort ideas">
-                <option value="score" ${state.sort === 'score' ? 'selected' : ''}>Sort: Top score</option>
-                <option value="newest" ${state.sort === 'newest' ? 'selected' : ''}>Sort: Newest</option>
-                <option value="cheapest" ${state.sort === 'cheapest' ? 'selected' : ''}>Sort: Cheapest</option>
-                <option value="rising" ${state.sort === 'rising' ? 'selected' : ''}>Sort: Rising fastest</option>
+                ${opt('score', hasScores ? 'Top score' : 'Bot rank')}
+                ${verdictsPresent.length ? opt('verdict', 'Verdict (Go first)') : ''}
+                ${opt('evidence', 'Most sourced evidence')}
+                ${opt('newest', 'Newest')}
+                ${hasCost ? opt('cheapest', 'Cheapest') : ''}
+                ${hasMovement ? opt('rising', 'Rising fastest') : ''}
               </select>
             </div>
 
             <div class="filter-scroll" role="group" aria-label="Filter ideas">
+              ${(unseen || state.unseenOnly) ? `<button class="chip ${state.unseenOnly ? 'active' : ''}" data-toggle-unseen aria-pressed="${state.unseenOnly}">New for you (${unseen})</button>` : ''}
+              ${verdictsPresent.map(v => `
+                <button class="chip ${state.verdict === v ? 'active' : ''}" data-verdict="${v}" aria-pressed="${state.verdict === v}">${VERDICT_LABEL[v]} (${verdictCounts[v]})</button>`).join('')}
+              ${(unseen || state.unseenOnly || verdictsPresent.length) ? '<span class="filter-divider" aria-hidden="true"></span>' : ''}
               ${categories.map(c => `
-                <button class="chip ${state.category === c ? 'active' : ''}" data-cat="${esc(c)}">${esc(catLabels[c])}</button>
+                <button class="chip ${state.category === c ? 'active' : ''}" data-cat="${esc(c)}">${esc(catLabel(c))}${c === 'all' ? '' : ` (${catCounts[c]})`}</button>
               `).join('')}
-              <span class="filter-divider" aria-hidden="true"></span>
+              ${(hasCost || hasDiff || statuses.length > 1) ? '<span class="filter-divider" aria-hidden="true"></span>' : ''}
+              ${hasCost ? `
               <select id="filter-cost" class="filter-select-chip ${state.cost !== 'all' ? 'active' : ''}" aria-label="Filter by startup cost">
                 <option value="all" ${state.cost === 'all' ? 'selected' : ''}>Cost: Any</option>
                 <option value="under1k" ${state.cost === 'under1k' ? 'selected' : ''}>Cost: &lt; $1k</option>
-                <option value="1k-10k" ${state.cost === '1k-10k' ? 'selected' : ''}>Cost: $1k–$10k</option>
+                <option value="1k-10k" ${state.cost === '1k-10k' ? 'selected' : ''}>Cost: $1k\u2013$10k</option>
                 <option value="10k+" ${state.cost === '10k+' ? 'selected' : ''}>Cost: $10k+</option>
-              </select>
+              </select>` : ''}
+              ${hasDiff ? `
               <select id="filter-diff" class="filter-select-chip ${state.difficulty !== 'all' ? 'active' : ''}" aria-label="Filter by difficulty">
                 <option value="all" ${state.difficulty === 'all' ? 'selected' : ''}>Difficulty: Any</option>
-                <option value="easy" ${state.difficulty === 'easy' ? 'selected' : ''}>Easy (1–2)</option>
+                <option value="easy" ${state.difficulty === 'easy' ? 'selected' : ''}>Easy (1\u20132)</option>
                 <option value="medium" ${state.difficulty === 'medium' ? 'selected' : ''}>Medium (3)</option>
-                <option value="hard" ${state.difficulty === 'hard' ? 'selected' : ''}>Hard (4–5)</option>
-              </select>
+                <option value="hard" ${state.difficulty === 'hard' ? 'selected' : ''}>Hard (4\u20135)</option>
+              </select>` : ''}
+              ${statuses.length > 1 ? `
               <select id="filter-status" class="filter-select-chip ${state.statusFilter !== 'all' ? 'active' : ''}" aria-label="Filter by trend status">
-                <option value="all" ${state.statusFilter === 'all' ? 'selected' : ''}>Status: Any</option>
-                <option value="new" ${state.statusFilter === 'new' ? 'selected' : ''}>New</option>
-                <option value="rising" ${state.statusFilter === 'rising' ? 'selected' : ''}>Rising</option>
-                <option value="stable" ${state.statusFilter === 'stable' ? 'selected' : ''}>Stable</option>
-                <option value="fading" ${state.statusFilter === 'fading' ? 'selected' : ''}>Fading</option>
-              </select>
+                <option value="all" ${state.statusFilter === 'all' ? 'selected' : ''}>Trend: Any</option>
+                ${statuses.map(s => `<option value="${esc(s)}" ${state.statusFilter === s ? 'selected' : ''}>${esc(s[0].toUpperCase() + s.slice(1))}</option>`).join('')}
+              </select>` : ''}
             </div>
 
-            <div class="active-filters-bar ${activePills.length ? 'visible' : ''}" aria-live="polite">
-              <span style="color:var(--text-muted);font-weight:500;">Active:</span>
-              ${activePills.map(p => `
-                <span class="active-pill">${esc(p.label)} <button data-remove-filter="${p.key}" aria-label="Remove ${esc(p.label)}">×</button></span>
-              `).join('')}
-              <button class="clear-filters-btn" id="btn-clear-filters">Clear all</button>
-            </div>
+            <div class="active-filters-bar" id="active-bar" aria-live="polite"></div>
           </div>`;
 
         const searchInput = $('#search-input');
@@ -2218,7 +2698,7 @@
           $('#search-kbd').hidden = Boolean(state.search);
           $('#search-clear').classList.toggle('visible', Boolean(state.search));
           renderContent();
-          renderActiveFiltersOnly();
+          renderActiveBar();
         });
         $('#search-clear')?.addEventListener('click', () => {
           state.search = '';
@@ -2231,41 +2711,57 @@
         $('#filter-status')?.addEventListener('change', e => { state.statusFilter = e.target.value; renderAll(); });
 
         $$('[data-cat]', slot).forEach(btn => {
-          btn.addEventListener('click', () => { state.category = btn.dataset.cat; renderAll(); });
+          btn.addEventListener('click', () => { state.category = btn.dataset.cat; state.focusedIndex = -1; renderAll(); });
+        });
+        $$('[data-verdict]', slot).forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.verdict = state.verdict === btn.dataset.verdict ? 'all' : btn.dataset.verdict;
+            state.focusedIndex = -1;
+            renderAll();
+          });
+        });
+        $('[data-toggle-unseen]', slot)?.addEventListener('click', () => {
+          state.unseenOnly = !state.unseenOnly;
+          state.focusedIndex = -1;
+          renderAll();
         });
         $$('[data-shortlist-filter]', slot).forEach(btn => {
           btn.addEventListener('click', () => { state.shortlistFilter = btn.dataset.shortlistFilter; renderAll(); });
         });
-        $$('[data-remove-filter]', slot).forEach(btn => {
+        renderActiveBar();
+      }
+
+      // The "Active:" pill row. Rendered on its own so typing in the search box never loses focus.
+      function renderActiveBar() {
+        const bar = $('#active-bar');
+        if (!bar) return;
+        const pills = [];
+        const q = state.search.trim();
+        if (q) pills.push({ key: 'search', label: `Search: "${q}"` });
+        if (state.unseenOnly) pills.push({ key: 'unseenOnly', label: 'New for you' });
+        if (state.verdict !== 'all') pills.push({ key: 'verdict', label: `Verdict: ${VERDICT_LABEL[state.verdict]}` });
+        if (state.category !== 'all') pills.push({ key: 'category', label: `Category: ${CATEGORY_LABEL[state.category] || state.category}` });
+        if (state.cost !== 'all') pills.push({ key: 'cost', label: `Cost: ${state.cost}` });
+        if (state.difficulty !== 'all') pills.push({ key: 'difficulty', label: `Difficulty: ${state.difficulty}` });
+        if (state.statusFilter !== 'all') pills.push({ key: 'statusFilter', label: `Trend: ${state.statusFilter}` });
+
+        bar.classList.toggle('visible', pills.length > 0);
+        bar.innerHTML = pills.length ? `
+          <span style="color:var(--text-muted);font-weight:500;">Active:</span>
+          ${pills.map(p => `
+            <span class="active-pill">${esc(p.label)} <button data-remove-filter="${p.key}" aria-label="Remove ${esc(p.label)}">\u00d7</button></span>
+          `).join('')}
+          <button class="clear-filters-btn" id="btn-clear-filters">Clear all</button>` : '';
+        $$('[data-remove-filter]', bar).forEach(btn => {
           btn.addEventListener('click', () => {
             const k = btn.dataset.removeFilter;
             if (k === 'search') state.search = '';
+            else if (k === 'unseenOnly') state.unseenOnly = false;
             else state[k] = 'all';
             renderAll();
           });
         });
-        $('#btn-clear-filters')?.addEventListener('click', clearAllFilters);
-      }
-
-      function renderActiveFiltersOnly() {
-        const bar = $('.active-filters-bar');
-        if (!bar) return;
-        if (!hasActiveFilters()) {
-          bar.classList.remove('visible');
-        } else {
-          // Re-render toolbar lightly only when needed; keep search focus intact
-          const q = state.search.trim();
-          const hasOnlySearch = q && state.category === 'all' && state.cost === 'all' && state.difficulty === 'all' && state.statusFilter === 'all';
-          if (hasOnlySearch) {
-            bar.classList.add('visible');
-            bar.innerHTML = `
-              <span style="color:var(--text-muted);font-weight:500;">Active:</span>
-              <span class="active-pill">Search: "${esc(q)}" <button id="inline-rm-search" aria-label="Remove search">×</button></span>
-              <button class="clear-filters-btn" id="inline-clear-all">Clear all</button>`;
-            $('#inline-rm-search')?.addEventListener('click', () => { state.search = ''; renderAll(); });
-            $('#inline-clear-all')?.addEventListener('click', clearAllFilters);
-          }
-        }
+        $('#btn-clear-filters', bar)?.addEventListener('click', clearAllFilters);
       }
 
       function clearAllFilters() {
@@ -2274,6 +2770,8 @@
         state.cost = 'all';
         state.difficulty = 'all';
         state.statusFilter = 'all';
+        state.verdict = 'all';
+        state.unseenOnly = false;
         state.focusedIndex = -1;
         renderAll();
       }
@@ -2281,19 +2779,28 @@
       function renderHero(idea, flatIndex) {
         const saved = getMyStatus(idea.id) === 'saved';
         const compared = state.compareIds.includes(idea.id);
+        const hasScores = state.ideas.some(i => hasNum(i.score));
+        const cost = costLabel(idea);
+        const metrics = [
+          cost !== '\u2014' ? ['Startup cost', esc(cost)] : null,
+          ['Evidence', esc(evidenceLabel(idea))],
+          hasNum(idea.est_margin_pct) ? ['Est. margin', `<span style="color:var(--green)">${fmtPct(idea.est_margin_pct)}</span>`] : null,
+          hasNum(idea.launch_from_israel_fit) ? ['Israel fit', fmtOf5(idea.launch_from_israel_fit)] : null,
+          idea.time_to_launch ? ['Time to launch', esc(idea.time_to_launch)] : null
+        ].filter(Boolean);
         return `
           <section class="hero-section" aria-label="Top ranked opportunity">
             <div class="section-head">
-              <h2 class="section-title">Top Opportunity <span class="badge badge-new">#1 Today</span></h2>
-              <span class="section-sub">Highest composite signal</span>
+              <h2 class="section-title">Top Opportunity</h2>
+              <span class="section-sub">${hasScores ? 'Highest score' : 'Ranked first by the bot'}</span>
             </div>
-            <article class="hero-card ${state.focusedIndex === flatIndex ? 'kb-focused' : ''}" data-idea-id="${esc(idea.id)}" data-flat-idx="${flatIndex}" tabindex="0">
-              <div style="position:relative;height:100%;">
+            <article class="hero-card ${cardStateClasses(idea, flatIndex)}" data-idea-id="${esc(idea.id)}" data-flat-idx="${flatIndex}" tabindex="0">
+              <div class="hero-media-wrap">
                 <div class="hero-overlay-badges">
                   <span class="rank-pill">#${fmtN(idea.rank)}</span>
-                  ${renderStatusBadge(idea.status)}
+                  ${(idea.status === 'rising' || idea.status === 'fading') ? renderStatusBadge(idea.status) : ''}
                 </div>
-                ${renderImageHtml(idea.hero_image_url, idea.title, 'hero-media')}
+                ${renderImageHtml(idea.hero_image_url, idea.title, 'hero-media', true)}
               </div>
               <div class="hero-body">
                 <div>
@@ -2301,9 +2808,10 @@
                     <div>
                       <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
                         <span class="cat-chip">${esc(idea.category)}</span>
-                        ${renderRankDelta(idea)}
+                        ${renderVerdictBadge(idea)}
+                        ${renderMovement(idea)}
                       </div>
-                      <h3 class="hero-title">${esc(idea.title)}</h3>
+                      <h3 class="hero-title"><span class="unseen-dot" title="New for you"></span>${esc(idea.title)}</h3>
                     </div>
                     ${renderScoreRing(idea.score, 58)}
                   </div>
@@ -2311,29 +2819,23 @@
                 </div>
 
                 ${idea.why_its_hot ? `<div class="why-hot"><strong>Why it's hot:</strong> ${esc(idea.why_its_hot)}</div>` : ''}
+                ${idea._verdictText ? renderVerdictBox(idea) : ''}
 
                 <div class="hero-metrics">
+                  ${metrics.map(([label, val]) => `
                   <div>
-                    <div class="metric-cell-label">Startup cost</div>
-                    <div class="metric-cell-val">${esc(costLabel(idea))}</div>
-                  </div>
-                  <div>
-                    <div class="metric-cell-label">Est. margin</div>
-                    <div class="metric-cell-val" style="color:var(--green)">${fmtPct(idea.est_margin_pct)}</div>
-                  </div>
-                  <div>
-                    <div class="metric-cell-label">Israel fit</div>
-                    <div class="metric-cell-val">${fmtOf5(idea.launch_from_israel_fit)}</div>
-                  </div>
+                    <div class="metric-cell-label">${label}</div>
+                    <div class="metric-cell-val">${val}</div>
+                  </div>`).join('')}
                 </div>
 
                 <div class="hero-actions">
-                  <button class="btn-primary" data-action="open" data-id="${esc(idea.id)}">Inspect deep dive</button>
+                  <button class="btn-primary" data-action="open" data-id="${esc(idea.id)}">Open details</button>
                   <button class="btn-secondary ${saved ? 'saved' : ''}" data-action="save" data-id="${esc(idea.id)}" aria-pressed="${saved}">
-                    ${saved ? '★ Saved' : '☆ Save'}
+                    ${saved ? '\u2605 Saved' : '\u2606 Save'}
                   </button>
                   <button class="btn-secondary ${compared ? 'active' : ''}" data-action="compare" data-id="${esc(idea.id)}" aria-pressed="${compared}">
-                    ${compared ? '✓ Comparing' : '+ Compare'}
+                    ${compared ? '\u2713 Comparing' : '+ Compare'}
                   </button>
                 </div>
               </div>
@@ -2344,12 +2846,13 @@
       function renderSpotlightCard(idea, flatIndex) {
         const saved = getMyStatus(idea.id) === 'saved';
         const compared = state.compareIds.includes(idea.id);
+        const cost = costLabel(idea);
         return `
-          <article class="top5-card ${state.focusedIndex === flatIndex ? 'kb-focused' : ''}" data-idea-id="${esc(idea.id)}" data-flat-idx="${flatIndex}" tabindex="0">
-            <div style="position:relative;">
+          <article class="top5-card ${cardStateClasses(idea, flatIndex)}" data-idea-id="${esc(idea.id)}" data-flat-idx="${flatIndex}" tabindex="0">
+            <div class="card-media">
               <div class="hero-overlay-badges" style="top:10px;left:10px;">
                 <span class="rank-pill">#${fmtN(idea.rank)}</span>
-                ${(idea.status === 'new' || idea.status === 'rising') ? renderStatusBadge(idea.status) : ''}
+                ${(idea.status === 'rising' || idea.status === 'fading') ? renderStatusBadge(idea.status) : ''}
               </div>
               ${renderImageHtml(idea.hero_image_url, idea.title, 'top5-media')}
             </div>
@@ -2357,17 +2860,22 @@
               <div class="card-meta-top">
                 <span class="cat-chip">${esc(idea.category)}</span>
                 <div style="display:flex;align-items:center;gap:6px;">
-                  ${renderRankDelta(idea)}
-                  <span class="score-pill ${idea.score >= 85 ? 'high' : 'mid'}">${fmtN(idea.score)}</span>
+                  ${renderMovement(idea)}
+                  ${renderScorePill(idea)}
+                  ${renderVerdictBadge(idea)}
                 </div>
               </div>
-              <h3 class="card-title">${esc(idea.title)}</h3>
+              <h3 class="card-title"><span class="unseen-dot" title="New for you"></span>${esc(idea.title)}</h3>
               <p class="card-pitch">${esc(idea.one_line_pitch)}</p>
+              ${idea.why_its_hot ? `<p class="card-hot">${esc(idea.why_its_hot)}</p>` : ''}
               <div class="card-footer">
-                <span class="cost-label">${esc(costLabel(idea))}</span>
+                <div class="card-foot-info">
+                  ${cost !== '\u2014' ? `<span class="cost-label" title="${esc(cost)}">${esc(cost)}</span>` : ''}
+                  <span class="card-evidence">${esc(evidenceLabel(idea))}</span>
+                </div>
                 <div class="card-quick-actions">
-                  <button class="mini-btn ${saved ? 'saved' : ''}" data-action="save" data-id="${esc(idea.id)}" aria-label="${saved ? 'Remove from saved' : 'Save idea'}" aria-pressed="${saved}">${saved ? '★' : '☆'}</button>
-                  <button class="mini-btn ${compared ? 'active' : ''}" data-action="compare" data-id="${esc(idea.id)}" aria-label="Compare idea" aria-pressed="${compared}">${compared ? '✓' : '⇄'}</button>
+                  <button class="mini-btn ${saved ? 'saved' : ''}" data-action="save" data-id="${esc(idea.id)}" aria-label="${saved ? 'Remove from saved' : 'Save idea'}" aria-pressed="${saved}">${saved ? '\u2605' : '\u2606'}</button>
+                  <button class="mini-btn ${compared ? 'active' : ''}" data-action="compare" data-id="${esc(idea.id)}" aria-label="Compare idea" aria-pressed="${compared}">${compared ? '\u2713' : '\u21c4'}</button>
                 </div>
               </div>
             </div>
@@ -2378,12 +2886,14 @@
         const mySt = getMyStatus(idea.id);
         const saved = mySt === 'saved';
         const compared = state.compareIds.includes(idea.id);
+        const cost = costLabel(idea);
+        const myColor = mySt === 'saved' ? 'var(--green)' : mySt === 'rejected' ? 'var(--red)' : 'var(--accent-hover)';
         return `
-          <article class="idea-card ${state.focusedIndex === flatIndex ? 'kb-focused' : ''}" data-idea-id="${esc(idea.id)}" data-flat-idx="${flatIndex}" tabindex="0">
-            <div style="position:relative;">
+          <article class="idea-card ${cardStateClasses(idea, flatIndex)}" data-idea-id="${esc(idea.id)}" data-flat-idx="${flatIndex}" tabindex="0">
+            <div class="card-media">
               <div class="hero-overlay-badges" style="top:10px;left:10px;">
                 <span class="rank-pill">#${fmtN(idea.rank)}</span>
-                ${(idea.status === 'new' || idea.status === 'rising') ? renderStatusBadge(idea.status) : ''}
+                ${(idea.status === 'rising' || idea.status === 'fading') ? renderStatusBadge(idea.status) : ''}
               </div>
               ${renderImageHtml(idea.hero_image_url, idea.title, 'card-thumb')}
             </div>
@@ -2391,20 +2901,22 @@
               <div class="card-meta-top">
                 <span class="cat-chip">${esc(idea.category)}</span>
                 <div style="display:flex;align-items:center;gap:6px;">
-                  ${renderRankDelta(idea)}
-                  <span class="score-pill ${idea.score >= 85 ? 'high' : idea.score >= 70 ? 'mid' : ''}">${fmtN(idea.score)}</span>
+                  ${renderMovement(idea)}
+                  ${renderScorePill(idea)}
+                  ${renderVerdictBadge(idea)}
                 </div>
               </div>
-              <h3 class="card-title">${esc(idea.title)}</h3>
+              <h3 class="card-title"><span class="unseen-dot" title="New for you"></span>${esc(idea.title)}</h3>
               <p class="card-pitch">${esc(idea.one_line_pitch)}</p>
+              ${idea.why_its_hot ? `<p class="card-hot">${esc(idea.why_its_hot)}</p>` : ''}
               <div class="card-footer">
-                <div style="display:flex;flex-direction:column;gap:2px;">
-                  <span class="cost-label">${esc(costLabel(idea))}</span>
-                  ${mySt !== 'new' ? `<span style="font-size:11px;font-weight:600;color:${mySt === 'saved' ? 'var(--green)' : mySt === 'rejected' ? 'var(--red)' : 'var(--accent-hover)'};text-transform:capitalize;">${esc(mySt)}</span>` : ''}
+                <div class="card-foot-info">
+                  ${cost !== '\u2014' ? `<span class="cost-label" title="${esc(cost)}">${esc(cost)}</span>` : ''}
+                  <span class="card-evidence">${esc(evidenceLabel(idea))}${mySt !== 'new' ? ` \u00b7 <span class="card-mine" style="color:${myColor}">${esc(mySt)}</span>` : ''}</span>
                 </div>
                 <div class="card-quick-actions">
-                  <button class="mini-btn ${saved ? 'saved' : ''}" data-action="save" data-id="${esc(idea.id)}" aria-label="${saved ? 'Unsave' : 'Save'}" aria-pressed="${saved}">${saved ? '★' : '☆'}</button>
-                  <button class="mini-btn ${compared ? 'active' : ''}" data-action="compare" data-id="${esc(idea.id)}" aria-label="Toggle compare" aria-pressed="${compared}">${compared ? '✓' : '⇄'}</button>
+                  <button class="mini-btn ${saved ? 'saved' : ''}" data-action="save" data-id="${esc(idea.id)}" aria-label="${saved ? 'Unsave' : 'Save'}" aria-pressed="${saved}">${saved ? '\u2605' : '\u2606'}</button>
+                  <button class="mini-btn ${compared ? 'active' : ''}" data-action="compare" data-id="${esc(idea.id)}" aria-label="Toggle compare" aria-pressed="${compared}">${compared ? '\u2713' : '\u21c4'}</button>
                 </div>
               </div>
             </div>
@@ -2445,7 +2957,7 @@
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--red)" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg>
               </div>
               <h3>Couldn't load ideas.json</h3>
-              <p>${esc(state.errorMessage || 'Network error or malformed JSON returned by the bot feed.')}</p>
+              <p>${esc(state.errorMessage || 'Network error or malformed JSON returned by the bot feed.')} This page retries on its own every 5 minutes.</p>
               <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:6px;">
                 <button class="btn-primary" id="btn-retry-feed">Retry fetch</button>
                 <button class="btn-secondary" id="btn-open-tools-err">Load local JSON</button>
@@ -2467,7 +2979,7 @@
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
               </div>
               <h3>No ideas in the feed yet</h3>
-              <p>Your AI research bot hasn't published any opportunities to <code>ideas.json</code> yet. Check back after the next 6-hour scan.</p>
+              <p>The bot hasn't published any ideas to <code>ideas.json</code> yet. This page re-checks every 5 minutes.</p>
               <button class="btn-secondary" id="btn-refresh-empty">Refresh feed</button>
             </div>`;
           $('#btn-refresh-empty')?.addEventListener('click', () => {
@@ -2479,6 +2991,30 @@
         }
 
         const filtered = getFilteredIdeas();
+        state.lastList = filtered.map(i => i.id);
+        const hiddenRejected = state.view === 'all'
+          ? state.ideas.filter(i => getMyStatus(i.id) === 'rejected').length
+          : 0;
+        const hiddenNote = hiddenRejected ? `
+          <div class="hidden-note">
+            ${state.showRejected
+              ? `Showing ${hiddenRejected} idea${hiddenRejected === 1 ? '' : 's'} you rejected.`
+              : `${hiddenRejected} idea${hiddenRejected === 1 ? '' : 's'} you rejected ${hiddenRejected === 1 ? 'is' : 'are'} hidden.`}
+            <button class="link-btn" id="btn-toggle-rejected">${state.showRejected ? 'Hide' : 'Show'}</button>
+          </div>` : '';
+        const bindHiddenNote = () => {
+          $('#btn-toggle-rejected')?.addEventListener('click', () => {
+            state.showRejected = !state.showRejected;
+            renderAll();
+          });
+          $('#btn-mark-seen')?.addEventListener('click', () => {
+            markSeen(state.ideas.map(i => i.id));
+            state.unseenOnly = false;
+            renderAll();
+            showToast('All ideas marked as seen.');
+          });
+        };
+        const gestureHint = mqTouch.matches ? 'Swipe right to save, left to reject' : 'j / k to move \u00b7 s save \u00b7 x reject';
 
         if (filtered.length === 0) {
           const isShortlist = state.view === 'shortlist';
@@ -2492,7 +3028,9 @@
                 ? 'Tap ☆ on any idea card (or swipe right on mobile) to save or start exploring opportunities.'
                 : 'Try broadening your search or clearing one of the active filter chips.'}</p>
               <button class="btn-primary" id="btn-empty-cta">${isShortlist ? 'Browse all ideas' : 'Reset all filters'}</button>
-            </div>`;
+            </div>
+            ${hiddenNote}`;
+          bindHiddenNote();
           $('#btn-empty-cta')?.addEventListener('click', () => {
             if (isShortlist) {
               state.view = 'all';
@@ -2508,44 +3046,52 @@
 
         if (showStructuredFeed) {
           const hero = filtered[0];
-          const topRow = filtered.slice(1, 5);
-          const rest = filtered.slice(5);
+          // Phones get one scannable list under the hero instead of a sideways carousel
+          const topRow = mqNarrow.matches ? [] : filtered.slice(1, 5);
+          const rest = filtered.slice(1 + topRow.length);
 
           slot.innerHTML = `
             ${renderHero(hero, 0)}
+            ${topRow.length ? `
             <section class="top5-section" aria-label="Top 5 opportunities">
               <div class="section-head">
                 <h2 class="section-title">Top 5 Radar</h2>
-                <span class="section-sub">Ranks #2–#5 · Swipe on mobile</span>
+                <span class="section-sub">Next four by rank</span>
               </div>
               <div class="top5-track">
                 ${topRow.map((idea, idx) => renderSpotlightCard(idea, idx + 1)).join('')}
               </div>
-            </section>
+            </section>` : ''}
             <section aria-label="All other tracked ideas">
               <div class="section-head">
-                <h2 class="section-title">All Tracked Ideas <span class="section-sub">(${rest.length} more)</span></h2>
-                <span class="section-sub">Swipe card right to save, left to reject</span>
+                <h2 class="section-title">${topRow.length ? 'All Tracked Ideas' : 'More Ideas'} <span class="section-sub">(${rest.length} more)</span></h2>
+                <span class="section-sub">${gestureHint}</span>
               </div>
               <div class="ideas-grid">
-                ${rest.map((idea, idx) => renderCompactCard(idea, idx + 5)).join('')}
+                ${rest.map((idea, idx) => renderCompactCard(idea, idx + 1 + topRow.length)).join('')}
               </div>
-            </section>`;
+            </section>
+            ${hiddenNote}`;
         } else {
+          const sortNames = { score: 'rank', verdict: 'verdict', evidence: 'sourced evidence', newest: 'newest', cheapest: 'cost', rising: 'movement' };
           const heading = state.view === 'shortlist'
             ? `My Shortlist (${filtered.length})`
-            : `Matching Ideas (${filtered.length})`;
+            : state.unseenOnly && !state.search.trim() ? `New for you (${filtered.length})`
+            : hasActiveFilters() ? `Matching Ideas (${filtered.length})`
+            : `All Ideas (${filtered.length})`;
           slot.innerHTML = `
             <section aria-label="${esc(heading)}">
               <div class="section-head">
                 <h2 class="section-title">${esc(heading)}</h2>
-                <span class="section-sub">Sorted by ${esc(state.sort)}</span>
+                <span class="section-sub">${state.unseenOnly ? '<button class="link-btn" id="btn-mark-seen">Mark all as seen</button>' : `Sorted by ${esc(sortNames[state.sort] || state.sort)}`}</span>
               </div>
               <div class="ideas-grid">
                 ${filtered.map((idea, idx) => renderCompactCard(idea, idx)).join('')}
               </div>
-            </section>`;
+            </section>
+            ${hiddenNote}`;
         }
+        bindHiddenNote();
 
         attachImageHandlers(slot);
         attachCardInteractions(slot);
@@ -2612,28 +3158,114 @@
       }
 
       /* Detail Sheet */
-      function openDetail(id) {
+      function hashParam(name) {
+        const m = location.hash.match(new RegExp('[#&]' + name + '=([^&]*)'));
+        if (!m) return null;
+        try { return decodeURIComponent(m[1]); } catch { return null; }
+      }
+
+      function ideaUrl(id) {
+        return `${location.origin}${location.pathname}#idea=${encodeURIComponent(id)}`;
+      }
+
+      // Opening an idea puts #idea=<id> in the address bar: shareable, and the phone back button closes the sheet.
+      function openDetail(id, { push = true } = {}) {
+        const wasOpen = Boolean(state.openIdeaId);
         state.openIdeaId = id;
         state.activeGalleryIdx = 0;
         const panel = $('#detail-panel');
         panel.hidden = false;
         renderDetailPanel();
+        $('#detail-body').scrollTop = 0;
         requestAnimationFrame(() => {
           $('#detail-backdrop').classList.add('open');
           panel.classList.add('open');
         });
         document.body.style.overflow = 'hidden';
+
+        try {
+          const hash = '#idea=' + encodeURIComponent(id);
+          if (push && !wasOpen) history.pushState({ ideaPanel: true }, '', hash);
+          else history.replaceState(history.state, '', hash);
+        } catch { /* history is unavailable in some sandboxes */ }
+
+        if (markSeen([id])) {
+          $$('[data-idea-id]').forEach(card => {
+            if (card.dataset.ideaId === id) card.classList.remove('is-unseen');
+          });
+          renderKpis();
+        }
       }
 
+      let closingViaHistory = false;
       function closeDetail() {
+        if (!state.openIdeaId) return;
+        if (history.state && history.state.ideaPanel && !closingViaHistory) {
+          // Let the browser pop our history entry; the popstate handler closes the sheet.
+          closingViaHistory = true;
+          history.back();
+          setTimeout(() => {
+            if (closingViaHistory) { closingViaHistory = false; closeDetailUI(); }
+          }, 400);
+          return;
+        }
+        closeDetailUI();
+        if (hashParam('idea')) {
+          try { history.replaceState(history.state, '', location.pathname + location.search); } catch { /* ignore */ }
+        }
+      }
+
+      function closeDetailUI() {
         const panel = $('#detail-panel');
         $('#detail-backdrop').classList.remove('open');
         panel.classList.remove('open');
         state.openIdeaId = null;
-        document.body.style.overflow = '';
+        if (!$('.modal-wrap.open')) document.body.style.overflow = '';
         setTimeout(() => {
           if (!state.openIdeaId) panel.hidden = true;
         }, 260);
+        // Lists can be out of date after triage inside the sheet (e.g. the unseen filter)
+        if (state.unseenOnly) renderContent();
+      }
+
+      // Order used by the previous / next buttons: what is on screen, else the whole feed by rank
+      function detailOrder() {
+        if (state.lastList.includes(state.openIdeaId)) return state.lastList;
+        return [...state.ideas].sort(cmpScore).map(i => i.id);
+      }
+
+      function stepDetail(delta) {
+        if (!state.openIdeaId) return;
+        const order = detailOrder();
+        const next = order[order.indexOf(state.openIdeaId) + delta];
+        if (next) openDetail(next);
+      }
+
+      // Plain-text brief of one idea, ready to paste into Claude for a pressure test
+      function ideaBrief(idea) {
+        const lines = [];
+        const list = (title, items) => {
+          if (!items.length) return;
+          lines.push('', `${title}:`);
+          items.forEach(x => lines.push(`- ${x}`));
+        };
+        lines.push('Pressure-test this business idea for a solo founder launching cheaply from Israel. Check real demand, competition, startup cost, margins and risks (especially IP and licensing), then say whether to pursue it.', '');
+        lines.push(`Idea: ${idea.title}`);
+        lines.push(`Pitch: ${idea.one_line_pitch || ''}`);
+        lines.push(`Category: ${idea.category || ''} | Bot rank: #${idea.rank ?? '?'}${hasNum(idea.score) ? ' | Score: ' + idea.score + '/100' : ''}`);
+        if (idea._verdict || idea._verdictText) lines.push(`Bot verdict: ${[VERDICT_LABEL[idea._verdict], idea._verdictText].filter(Boolean).join(' - ')}`);
+        if (idea.why_its_hot) lines.push(`Why it's hot: ${idea.why_its_hot}`);
+        const cost = costLabel(idea);
+        if (cost !== '\u2014') lines.push(`Startup cost: ${cost}`);
+        if (hasNum(idea.est_margin_pct)) lines.push(`Estimated margin: ${idea.est_margin_pct}%`);
+        if (idea.time_to_launch) lines.push(`Time to launch: ${idea.time_to_launch}`);
+        list('Demand evidence', (idea.demand_evidence || []).filter(Boolean).map(e => `${e.metric || ''}${e.value ? ' (' + e.value + ')' : ''}${e.source_url ? ' ' + e.source_url : ' [no source link]'}`));
+        list('Risks', (idea.risks || []).map(String));
+        list("Idea Hunter's take", idea._take.map(t => `${t.label ? t.label + ': ' : ''}${t.text}`));
+        list('Launch steps', idea._steps);
+        list('Sources', (idea.source_links || []).filter(s => s && s.url).map(s => `${s.label || 'Source'}: ${s.url}`));
+        lines.push('', `Dashboard: ${ideaUrl(idea.id)}`);
+        return lines.join('\n');
       }
 
       function renderDetailPanel() {
@@ -2647,31 +3279,62 @@
 
         $('#detail-header-meta').innerHTML = `
           <span class="rank-pill">#${fmtN(idea.rank)}</span>
-          ${renderStatusBadge(idea.status)}
-          ${renderRankDelta(idea)}
+          ${renderVerdictBadge(idea)}
+          ${idea.status ? renderStatusBadge(idea.status) : ''}
+          ${renderMovement(idea)}
           <span class="cat-chip">${esc(idea.category)}</span>`;
 
-        const trend = idea.trend_data || [];
-        const trendStart = trend.length ? trend[0].value : 0; // trend may be empty
-        const trendEnd = trend.length ? trend[trend.length - 1].value : 0;
+        const order = detailOrder();
+        const pos = order.indexOf(idea.id);
+        $('#detail-pos').textContent = pos >= 0 ? `${pos + 1} / ${order.length}` : '';
+        $('#detail-prev').disabled = pos <= 0;
+        $('#detail-next').disabled = pos < 0 || pos >= order.length - 1;
+
+        const trend = Array.isArray(idea.trend_data) ? idea.trend_data : [];
+        const hasTrend = trend.length >= 2;
+        const trendStart = hasTrend ? Number(trend[0].value) || 0 : 0;
+        const trendEnd = hasTrend ? Number(trend[trend.length - 1].value) || 0 : 0;
         const trendDelta = trendEnd - trendStart;
 
         const costMaxScale = 75000;
         const costBarPct = Math.min(100, Math.max(6, Math.round(((idea.startup_cost_usd?.max || 0) / costMaxScale) * 100)));
         const marginPct = Math.min(100, Math.max(0, Number(idea.est_margin_pct) || 0));
+        const cost = costLabel(idea);
+        const hasCostRange = hasNum(idea.startup_cost_usd?.max);
+        const facts = [
+          idea.time_to_launch ? `<div><div style="color:var(--text-muted);margin-bottom:4px;">Time to launch</div><strong style="font-size:13px;">${esc(idea.time_to_launch)}</strong></div>` : '',
+          hasNum(idea.difficulty) ? `<div><div style="color:var(--text-muted);margin-bottom:4px;">Difficulty (${fmtOf5(idea.difficulty)})</div>${renderMeterDots(idea.difficulty, 5, false)}</div>` : '',
+          hasNum(idea.launch_from_israel_fit) ? `<div><div style="color:var(--text-muted);margin-bottom:4px;">Israel fit (${fmtOf5(idea.launch_from_israel_fit)})</div>${renderMeterDots(idea.launch_from_israel_fit, 5, true)}</div>` : ''
+        ].filter(Boolean);
+        const missing = [
+          cost === '\u2014' ? 'startup cost' : '',
+          hasNum(idea.est_margin_pct) ? '' : 'margin',
+          idea.time_to_launch ? '' : 'time to launch',
+          hasNum(idea.difficulty) ? '' : 'difficulty',
+          hasNum(idea.launch_from_israel_fit) ? '' : 'Israel fit',
+          hasNum(idea.score) ? '' : 'score'
+        ].filter(Boolean);
+        const hasEconomics = cost !== '\u2014' || hasNum(idea.est_margin_pct) || facts.length;
+        const evidence = (idea.demand_evidence || []).filter(Boolean);
+        const sources = (idea.source_links || []).filter(s => s && s.url);
+        const countries = idea.countries_seen || [];
+        const stepHtml = step => {
+          const p = splitLabel(step);
+          return p.label ? `<strong>${esc(p.label)}:</strong> ${esc(p.text)}` : esc(p.text);
+        };
 
         $('#detail-body').innerHTML = `
-          <div>
-            ${renderImageHtml(activeImg, idea.title, 'gallery-main')}
+          ${activeImg ? `<div>
+            ${renderImageHtml(activeImg, idea.title, 'gallery-main', true)}
             ${idea.image_credit ? `<div style="font-size:11px;color:var(--text-muted);margin-top:6px;">${esc(idea.image_credit)}</div>` : ''}
             ${images.length > 1 ? `
               <div class="gallery-thumbs" role="group" aria-label="Idea gallery">
                 ${images.map((src, i) => `
                   <button class="gallery-thumb ${i === state.activeGalleryIdx ? 'active' : ''}" data-gal-idx="${i}" aria-label="View image ${i + 1}">
-                    <img src="${esc(src)}" alt="${esc(idea.title)} view ${i + 1}" />
+                    <img src="${esc(src)}" alt="${esc(idea.title)} view ${i + 1}" loading="lazy" />
                   </button>`).join('')}
               </div>` : ''}
-          </div>
+          </div>` : ''}
 
           <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
             <div>
@@ -2681,80 +3344,45 @@
             ${renderScoreRing(idea.score, 58)}
           </div>
 
+          ${renderVerdictBox(idea)}
           ${idea.why_its_hot ? `<div class="why-hot"><strong>Why it's hot:</strong> ${esc(idea.why_its_hot)}</div>` : ''}
 
           <div>
-            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
-              <span style="font-size:12px;font-weight:600;color:var(--text-secondary);text-transform:uppercase;letter-spacing:0.04em;">My status</span>
-              <button class="mini-btn ${compared ? 'active' : ''}" id="detail-compare-btn">${compared ? '✓ In compare' : '+ Add to compare'}</button>
-            </div>
+            <div style="font-size:12px;font-weight:600;color:var(--text-secondary);text-transform:uppercase;letter-spacing:0.04em;margin-bottom:8px;">My status</div>
             <div class="status-segment" role="group" aria-label="Set idea status">
               ${['new', 'saved', 'exploring', 'rejected'].map(st => `
-                <button class="status-seg-btn ${mySt === st ? 'active' : ''}" data-st="${st}">${st[0].toUpperCase() + st.slice(1)}</button>
+                <button class="status-seg-btn ${mySt === st ? 'active' : ''}" data-st="${st}">${st === 'new' ? 'None' : st[0].toUpperCase() + st.slice(1)}</button>
               `).join('')}
             </div>
-          </div>
-
-          <div class="detail-block">
-            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-              <h4 style="margin:0;">Demand Trend</h4>
-              <span style="font-size:12px;font-weight:600;color:${trendDelta >= 0 ? 'var(--green)' : 'var(--red)'};">
-                ${trend.length >= 2 ? `${trendDelta >= 0 ? '+' : ''}${trendDelta} pts (${trendStart} → ${trendEnd})` : ''}
-              </span>
-            </div>
-            ${renderSparkline(trend, 460, 68, 'dtl')}
-          </div>
-
-          <div class="detail-block">
-            <h4>Economics &amp; Launch Fit</h4>
-            <div class="bar-row">
-              <div class="bar-head"><span>Startup cost</span><strong style="text-align:right;max-width:70%;font-weight:600;">${esc(costLabel(idea))}</strong></div>
-              ${idea.startup_cost_note && hasNum(idea.startup_cost_usd?.max) ? `<div style="font-size:12px;color:var(--text-muted);margin-bottom:6px;">${esc(idea.startup_cost_note)}</div>` : ''}
-              ${hasNum(idea.startup_cost_usd?.max) ? `<div class="bar-track"><div class="bar-fill" style="width:${costBarPct}%"></div></div>` : ''}
-            </div>
-            <div class="bar-row">
-              <div class="bar-head"><span>Estimated margin</span><strong style="color:var(--green)">${fmtPct(idea.est_margin_pct)}</strong></div>
-              ${hasNum(idea.est_margin_pct) ? `<div class="bar-track"><div class="bar-fill margin" style="width:${marginPct}%"></div></div>` : ''}
-            </div>
-            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px;padding-top:12px;border-top:1px solid var(--border);font-size:12px;">
-              <div>
-                <div style="color:var(--text-muted);margin-bottom:4px;">Time to launch</div>
-                <strong style="font-size:13px;">${esc(idea.time_to_launch || '—')}</strong>
-              </div>
-              <div>
-                <div style="color:var(--text-muted);margin-bottom:4px;">Difficulty (${fmtOf5(idea.difficulty)})</div>
-                ${renderMeterDots(idea.difficulty, 5, false)}
-              </div>
-              <div>
-                <div style="color:var(--text-muted);margin-bottom:4px;">Israel fit (${fmtOf5(idea.launch_from_israel_fit)})</div>
-                ${renderMeterDots(idea.launch_from_israel_fit, 5, true)}
-              </div>
+            <div class="detail-actions" style="margin-top:10px;">
+              <button class="mini-btn" id="detail-copy-brief" title="Copy a full brief of this idea to paste into Claude">Copy brief for Claude</button>
+              <button class="mini-btn" id="detail-copy-link">Copy link</button>
+              <button class="mini-btn ${compared ? 'active' : ''}" id="detail-compare-btn">${compared ? '\u2713 In compare' : '+ Compare'}</button>
             </div>
           </div>
 
-          ${(idea.demand_evidence || []).length ? `<div class="detail-block">
-            <h4>Demand Evidence</h4>
+          ${idea._take.length ? `<div class="detail-block">
+            <h4>Idea Hunter's take</h4>
+            <ul class="take-list">
+              ${idea._take.map(t => `
+                <li class="take-item">${t.label ? `<span class="take-label">${esc(t.label)}</span>` : ''}${esc(t.text)}</li>`).join('')}
+            </ul>
+          </div>` : ''}
+
+          ${evidence.length ? `<div class="detail-block">
+            <h4>Demand evidence \u00b7 ${esc(evidenceLabel(idea))}</h4>
             <ul class="evidence-list">
-              ${(idea.demand_evidence || []).map(ev => `
+              ${evidence.map(ev => `
                 <li class="evidence-item">
                   <div>
                     <div style="font-weight:500;">${esc(ev.metric)}</div>
-                    ${ev.source_url ? `<a href="${esc(ev.source_url)}" target="_blank" rel="noopener noreferrer" style="font-size:12px;">View source ↗</a>` : ''}
+                    ${ev.source_url
+                      ? `<a href="${esc(ev.source_url)}" target="_blank" rel="noopener noreferrer" style="font-size:12px;">View source \u2197</a>`
+                      : '<span style="font-size:12px;color:var(--text-muted);">No source link</span>'}
                   </div>
                   ${ev.value ? `<strong style="white-space:nowrap;font-variant-numeric:tabular-nums;">${esc(ev.value)}</strong>` : ''}
                 </li>`).join('')}
             </ul>
-          </div>` : ''}
-
-          ${(idea.how_to_launch || []).length ? `<div class="detail-block">
-            <h4>How to Launch</h4>
-            <ol class="steps-list">
-              ${(idea.how_to_launch || []).map((step, i) => `
-                <li class="step-item">
-                  <span class="step-num">${i + 1}</span>
-                  <span>${esc(step)}</span>
-                </li>`).join('')}
-            </ol>
           </div>` : ''}
 
           ${(idea.risks || []).length ? `<div class="detail-block">
@@ -2766,19 +3394,58 @@
             </ul>
           </div>` : ''}
 
+          ${idea._steps.length ? `<div class="detail-block">
+            <h4>How to launch</h4>
+            <ol class="steps-list">
+              ${idea._steps.map((step, i) => `
+                <li class="step-item">
+                  <span class="step-num">${i + 1}</span>
+                  <span>${stepHtml(step)}</span>
+                </li>`).join('')}
+            </ol>
+          </div>` : ''}
+
           <div class="detail-block">
-            <h4>Countries Seen &amp; Sources</h4>
-            <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">
-              ${(idea.countries_seen || []).map(c => `<span class="cat-chip">${esc(c)}</span>`).join('')}
+            <h4>Economics &amp; launch fit</h4>
+            ${cost !== '\u2014' ? `
+            <div class="bar-row">
+              <div class="bar-head" style="align-items:flex-start;gap:12px;"><span style="flex-shrink:0;">Startup cost</span><strong style="text-align:right;font-weight:600;">${esc(cost)}</strong></div>
+              ${idea.startup_cost_note && hasCostRange ? `<div style="font-size:12px;color:var(--text-muted);margin-bottom:6px;">${esc(idea.startup_cost_note)}</div>` : ''}
+              ${hasCostRange ? `<div class="bar-track"><div class="bar-fill" style="width:${costBarPct}%"></div></div>` : ''}
+            </div>` : ''}
+            ${hasNum(idea.est_margin_pct) ? `
+            <div class="bar-row">
+              <div class="bar-head"><span>Estimated margin</span><strong style="color:var(--green)">${fmtPct(idea.est_margin_pct)}</strong></div>
+              <div class="bar-track"><div class="bar-fill margin" style="width:${marginPct}%"></div></div>
+            </div>` : ''}
+            ${facts.length ? `<div class="fact-grid" ${cost === '\u2014' && !hasNum(idea.est_margin_pct) ? 'style="margin-top:0;padding-top:0;border-top:none;"' : ''}>${facts.join('')}</div>` : ''}
+            ${missing.length ? `<div class="missing-note" ${hasEconomics ? '' : 'style="margin-top:0;"'}>Not estimated by the bot yet: ${esc(missing.join(', '))}.</div>` : ''}
+          </div>
+
+          ${hasTrend ? `<div class="detail-block">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+              <h4 style="margin:0;">Demand trend</h4>
+              <span style="font-size:12px;font-weight:600;color:${trendDelta >= 0 ? 'var(--green)' : 'var(--red)'};">
+                ${trendDelta >= 0 ? '+' : ''}${trendDelta} pts (${trendStart} \u2192 ${trendEnd})
+              </span>
             </div>
-            <div style="display:flex;flex-wrap:wrap;gap:8px;">
-              ${(idea.source_links || []).map(s => `
-                <a class="chip" href="${esc(s.url || '#')}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
-                  ${esc(s.label)} ↗
+            ${renderSparkline(trend, 460, 68, 'dtl')}
+          </div>` : ''}
+
+          <div class="detail-block">
+            <h4>Sources</h4>
+            ${countries.length ? `<div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;align-items:center;">
+              <span style="font-size:12px;color:var(--text-muted);">Seen in</span>
+              ${countries.map(c => `<span class="cat-chip">${esc(c)}</span>`).join('')}
+            </div>` : ''}
+            ${sources.length ? `<div style="display:flex;flex-wrap:wrap;gap:8px;">
+              ${sources.map(s => `
+                <a class="chip" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+                  ${esc(s.label || s.url)} \u2197
                 </a>`).join('')}
-            </div>
+            </div>` : '<div style="font-size:13px;color:var(--amber);">The bot gave no source link for this idea. Treat the numbers as unverified.</div>'}
             <div style="margin-top:12px;font-size:11px;color:var(--text-muted);">
-              First seen ${esc((idea.first_seen || '—').slice(0, 10))} · Last updated ${esc((idea.last_updated || '—').slice(0, 10))}
+              First seen ${esc((idea.first_seen || '\u2014').slice(0, 10))}${idea.last_updated ? ' \u00b7 Last updated ' + esc(String(idea.last_updated).slice(0, 10)) : ''}
             </div>
           </div>`;
 
@@ -2793,6 +3460,8 @@
           btn.addEventListener('click', () => setMyStatus(idea.id, btn.dataset.st));
         });
         $('#detail-compare-btn')?.addEventListener('click', () => toggleCompare(idea.id));
+        $('#detail-copy-brief')?.addEventListener('click', () => copyText(ideaBrief(idea), 'Brief copied. Paste it into Claude.'));
+        $('#detail-copy-link')?.addEventListener('click', () => copyText(ideaUrl(idea.id), 'Link copied.'));
       }
 
       /* Compare Dock & Modal */
@@ -2823,6 +3492,10 @@
       function renderCompareModal() {
         const selected = state.compareIds.map(id => state.ideas.find(i => i.id === id)).filter(Boolean);
         if (selected.length < 2) return;
+        // A row is only shown when at least one of the compared ideas has something in it
+        const row = (label, cell, has) => selected.some(has)
+          ? `<tr><th>${label}</th>${selected.map(i => `<td>${has(i) ? cell(i) : '<span style="color:var(--text-muted)">\u2014</span>'}</td>`).join('')}</tr>`
+          : '';
         $('#compare-body').innerHTML = `
           <table class="compare-table">
             <thead>
@@ -2830,22 +3503,25 @@
                 <th>Attribute</th>
                 ${selected.map(i => `
                   <td style="font-weight:600;">
-                    <div style="font-size:15px;margin-bottom:4px;">#${i.rank} ${esc(i.title)}</div>
-                    <span class="cat-chip">${esc(i.category)}</span> ${renderStatusBadge(i.status)}
+                    <div style="font-size:15px;margin-bottom:4px;">#${fmtN(i.rank)} ${esc(i.title)}</div>
+                    <span class="cat-chip">${esc(i.category)}</span>
                   </td>`).join('')}
               </tr>
             </thead>
             <tbody>
-              <tr><th>Score</th>${selected.map(i => `<td><strong style="font-size:18px;color:var(--green)">${hasNum(i.score) ? i.score + '/100' : '—'}</strong> ${renderRankDelta(i)}</td>`).join('')}</tr>
-              <tr><th>8-Week Trend</th>${selected.map(i => `<td>${renderSparkline(i.trend_data, 180, 44, 'cmp')}</td>`).join('')}</tr>
-              <tr><th>Startup Cost</th>${selected.map(i => `<td><strong>${esc(costLabel(i))}</strong></td>`).join('')}</tr>
-              <tr><th>Est. Margin</th>${selected.map(i => `<td><strong style="color:var(--green)">${fmtPct(i.est_margin_pct)}</strong></td>`).join('')}</tr>
-              <tr><th>Time to Launch</th>${selected.map(i => `<td>${esc(i.time_to_launch || '—')}</td>`).join('')}</tr>
-              <tr><th>Difficulty</th>${selected.map(i => `<td>${renderMeterDots(i.difficulty, 5)} (${fmtOf5(i.difficulty)})</td>`).join('')}</tr>
-              <tr><th>Israel Fit</th>${selected.map(i => `<td>${renderMeterDots(i.launch_from_israel_fit, 5, true)} (${fmtOf5(i.launch_from_israel_fit)})</td>`).join('')}</tr>
-              <tr><th>Countries Seen</th>${selected.map(i => `<td>${esc((i.countries_seen || []).join(', '))}</td>`).join('')}</tr>
-              <tr><th>Top Risk</th>${selected.map(i => `<td style="color:var(--text-secondary)">${esc((i.risks || [])[0] || '—')}</td>`).join('')}</tr>
-              <tr><th>My Status</th>${selected.map(i => `<td style="text-transform:capitalize;font-weight:600;">${esc(getMyStatus(i.id))}</td>`).join('')}</tr>
+              ${row('Verdict', i => `${renderVerdictBadge(i)}<div style="margin-top:6px;color:var(--text-secondary)">${esc(i._verdictText)}</div>`, i => Boolean(i._verdict || i._verdictText))}
+              ${row('Score', i => `<strong style="font-size:18px;color:var(--green)">${i.score}/100</strong>`, i => hasNum(i.score))}
+              ${row("Why it's hot", i => esc(i.why_its_hot), i => Boolean(i.why_its_hot))}
+              ${row('Evidence', i => esc(evidenceLabel(i)), () => true)}
+              ${row('Trend', i => renderSparkline(i.trend_data, 180, 44, 'cmp'), i => (i.trend_data || []).length >= 2)}
+              ${row('Startup Cost', i => `<strong>${esc(costLabel(i))}</strong>`, i => costLabel(i) !== '\u2014')}
+              ${row('Est. Margin', i => `<strong style="color:var(--green)">${fmtPct(i.est_margin_pct)}</strong>`, i => hasNum(i.est_margin_pct))}
+              ${row('Time to Launch', i => esc(i.time_to_launch), i => Boolean(i.time_to_launch))}
+              ${row('Difficulty', i => `${renderMeterDots(i.difficulty, 5)} (${fmtOf5(i.difficulty)})`, i => hasNum(i.difficulty))}
+              ${row('Israel Fit', i => `${renderMeterDots(i.launch_from_israel_fit, 5, true)} (${fmtOf5(i.launch_from_israel_fit)})`, i => hasNum(i.launch_from_israel_fit))}
+              ${row('Countries Seen', i => esc((i.countries_seen || []).join(', ')), i => (i.countries_seen || []).length > 0)}
+              ${row('Risks', i => `<span style="color:var(--text-secondary)">${esc((i.risks || [])[0])}${(i.risks || []).length > 1 ? ` <span style="color:var(--text-muted)">(+${i.risks.length - 1} more)</span>` : ''}</span>`, i => (i.risks || []).length > 0)}
+              ${row('My Status', i => `<span style="text-transform:capitalize;font-weight:600;">${esc(getMyStatus(i.id) === 'new' ? 'none' : getMyStatus(i.id))}</span>`, () => true)}
             </tbody>
           </table>`;
       }
@@ -2870,6 +3546,7 @@
         renderToolbar();
         renderContent();
         renderCompareDock();
+        renderHealth();
       }
 
       /* Data Loading */
@@ -2877,9 +3554,101 @@
         if (!data || !Array.isArray(data.ideas)) {
           throw new Error('Invalid ideas.json format: missing top-level "ideas" array.');
         }
+        const ideas = data.ideas
+          .filter(i => i && typeof i === 'object' && i.id !== null && i.id !== undefined && i.title)
+          .map(i => enrichIdea({ ...i, id: String(i.id) }));
         state.feed = data;
-        state.ideas = data.ideas;
-        state.mode = state.ideas.length === 0 ? 'empty' : 'ready';
+        state.ideas = ideas;
+        state.health = computeHealth(data, ideas);
+        const dropped = data.ideas.length - ideas.length;
+        if (dropped) state.health.unshift({ level: 'warn', msg: `${dropped} entr${dropped === 1 ? 'y' : 'ies'} skipped because id or title is missing.` });
+        state.mode = ideas.length === 0 ? 'empty' : 'ready';
+      }
+
+      async function fetchFeedText() {
+        // "no-cache" revalidates with the server (cheap 304 when nothing changed) instead of re-downloading
+        const res = await fetch('./ideas.json', { cache: 'no-cache' });
+        if (!res.ok) throw new Error(`HTTP ${res.status} while fetching ideas.json`);
+        return res.text();
+      }
+
+      function parseFeedText(text) {
+        try {
+          return JSON.parse(text);
+        } catch (err) {
+          throw new Error(`ideas.json is not valid JSON (${err.message}).`);
+        }
+      }
+
+      // Re-render everything without stealing focus from the search box
+      function renderAllKeepFocus() {
+        const active = document.activeElement;
+        const hadSearch = active && active.id === 'search-input';
+        const caret = hadSearch ? active.selectionStart : null;
+        renderAll();
+        if (hadSearch) {
+          const input = $('#search-input');
+          input?.focus();
+          try { input?.setSelectionRange(caret, caret); } catch { /* ignore */ }
+        }
+      }
+
+      /* Background refresh: picks up a new scan without reloading the page.
+         Runs every POLL_MS while the tab is visible, when the tab comes back, and when you tap "Last scan". */
+      let refreshing = false;
+      async function refreshFeed({ manual = false } = {}) {
+        if (refreshing || state.mode === 'loading') return;
+        if (state.simMode !== 'live') return;
+        if (state.customFeed) {
+          if (manual) showToast('Showing a local file. Reload the page to go back to the live feed.');
+          return;
+        }
+        refreshing = true;
+        try {
+          const text = await fetchFeedText();
+          state.lastFetchAt = Date.now();
+          const wasFailed = state.fetchFailed;
+          state.fetchFailed = false;
+          if (text === state.feedText && state.mode !== 'error') {
+            if (manual) showToast('Feed is up to date.');
+            if (wasFailed || manual) { renderHeaderFreshness(); renderKpis(); }
+            return;
+          }
+          const parsed = parseFeedText(text);
+          const prevIds = new Set(state.ideas.map(i => i.id));
+          const hadIdeas = prevIds.size > 0;
+          const openBefore = state.openIdeaId ? JSON.stringify(state.ideas.find(i => i.id === state.openIdeaId) || null) : null;
+          normalizeFeed(parsed);
+          state.feedText = text;
+          state.errorMessage = '';
+          const added = state.ideas.filter(i => !prevIds.has(i.id)).length;
+          renderAllKeepFocus();
+          if (state.openIdeaId) {
+            const openNow = state.ideas.find(i => i.id === state.openIdeaId);
+            if (!openNow) closeDetail();
+            else if (JSON.stringify(openNow) !== openBefore) renderDetailPanel();
+          }
+          showToast(hadIdeas && added ? `New scan: ${added} new idea${added === 1 ? '' : 's'}.` : 'Feed updated with the latest scan.');
+        } catch (err) {
+          state.lastFetchAt = Date.now();
+          state.fetchFailed = true;
+          if (manual) showToast('Could not refresh: ' + (err.message || 'network error'));
+          if (state.mode !== 'error') { renderHeaderFreshness(); renderKpis(); }
+        } finally {
+          refreshing = false;
+        }
+      }
+
+      // Open the idea named in the address bar (#idea=<id>), if it exists
+      function openIdeaFromHash() {
+        const id = hashParam('idea');
+        if (!id) return;
+        if (state.ideas.some(i => i.id === id)) {
+          if (state.openIdeaId !== id) openDetail(id, { push: false });
+        } else if (state.mode === 'ready') {
+          showToast('That idea is no longer in the feed.');
+          try { history.replaceState(history.state, '', location.pathname + location.search); } catch { /* ignore */ }
+        }
       }
 
       async function loadFeed() {
@@ -2888,7 +3657,7 @@
         renderAll();
 
         // Check URL param for state testing (?state=stale|loading|empty|error)
-        const urlState = new URLSearchParams(location.search).get('state');
+        const urlState = urlParams.get('state');
         if (urlState && ['stale', 'loading', 'empty', 'error'].includes(urlState) && state.simMode === 'live') {
           state.simMode = urlState;
           updateSimButtons();
@@ -2904,32 +3673,74 @@
         if (state.simMode === 'empty') {
           state.feed = { generated_at: new Date().toISOString(), ideas: [] };
           state.ideas = [];
+          state.health = [];
           state.mode = 'empty';
           renderAll();
           return;
         }
 
         try {
-          const res = await fetch('./ideas.json', { cache: 'no-store' });
-          if (!res.ok) throw new Error(`HTTP ${res.status} while fetching ideas.json`);
-          const json = await res.json();
-          normalizeFeed(json);
+          const text = await fetchFeedText();
+          normalizeFeed(parseFeedText(text));
+          state.feedText = text;
+          state.customFeed = false;
+          state.fetchFailed = false;
         } catch (err) {
-          const fallbackEl = $('#embedded-ideas-fallback');
-          const rawFallback = fallbackEl ? fallbackEl.textContent.trim() : '';
-          if (rawFallback) {
-            try {
-              normalizeFeed(JSON.parse(rawFallback));
-            } catch (parseErr) {
-              state.mode = 'error';
-              state.errorMessage = parseErr.message;
-            }
-          } else {
-            state.mode = 'error';
-            state.errorMessage = err.message || 'Could not fetch ./ideas.json.';
-          }
+          state.mode = 'error';
+          state.errorMessage = err.message || 'Could not fetch ./ideas.json.';
         }
+        state.lastFetchAt = Date.now();
         renderAll();
+        openIdeaFromHash();
+      }
+
+      /* ---- Shortlist portability: export file, import file, and a sync link ---- */
+      function cleanStatusMap(obj) {
+        const out = {};
+        if (!obj || typeof obj !== 'object' || Array.isArray(obj)) return out;
+        Object.keys(obj).forEach(k => {
+          if (k.length <= 200 && MY_STATUSES.includes(obj[k])) out[k] = obj[k];
+        });
+        return out;
+      }
+
+      // Accepts the old export (a plain {id: status} map) and the new {status, seen} shape. Returns marks imported.
+      function importShortlist(parsed) {
+        if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) throw new Error('not a shortlist file');
+        const isNew = parsed.status && typeof parsed.status === 'object';
+        const statuses = cleanStatusMap(isNew ? parsed.status : parsed);
+        const seen = isNew && Array.isArray(parsed.seen) ? parsed.seen.filter(x => typeof x === 'string' && x.length <= 200) : [];
+        state.myStatus = { ...state.myStatus, ...statuses };
+        safeSetStorage(STORAGE_STATUS_KEY, state.myStatus);
+        markSeen([...seen, ...Object.keys(statuses)]);
+        return Object.keys(statuses).length;
+      }
+
+      function shortlistPayload() {
+        return { v: 1, status: state.myStatus, seen: Object.keys(state.seen) };
+      }
+
+      function encodeSync(obj) {
+        const bytes = new TextEncoder().encode(JSON.stringify(obj));
+        let bin = '';
+        bytes.forEach(b => { bin += String.fromCharCode(b); });
+        return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+      }
+
+      function decodeSync(str) {
+        const bin = atob(str.replace(/-/g, '+').replace(/_/g, '/'));
+        const bytes = Uint8Array.from(bin, c => c.charCodeAt(0));
+        return JSON.parse(new TextDecoder().decode(bytes));
+      }
+
+      // A sync link carries the shortlist in the URL fragment (#sync=...), which never leaves the browser
+      function consumeSyncHash() {
+        const raw = hashParam('sync');
+        if (!raw) return null;
+        let count = null;
+        try { count = importShortlist(decodeSync(raw)); } catch { count = -1; }
+        try { history.replaceState(history.state, '', location.pathname + location.search); } catch { /* ignore */ }
+        return count;
       }
 
       function updateSimButtons() {
@@ -2948,6 +3759,37 @@
         $('#tools-close').addEventListener('click', closeModals);
         $('#detail-close').addEventListener('click', closeDetail);
         $('#detail-backdrop').addEventListener('click', closeDetail);
+        $('#detail-prev').addEventListener('click', () => stepDetail(-1));
+        $('#detail-next').addEventListener('click', () => stepDetail(1));
+        window.addEventListener('popstate', () => {
+          closingViaHistory = false;
+          const id = hashParam('idea');
+          if (id && state.ideas.some(i => i.id === id)) {
+            if (state.openIdeaId !== id) openDetail(id, { push: false });
+          } else if (state.openIdeaId) {
+            closeDetailUI();
+          }
+        });
+        mqNarrow.addEventListener?.('change', () => { if (state.mode === 'ready') renderContent(); });
+
+        // Keep the feed fresh without a manual reload
+        setInterval(() => {
+          if (document.visibilityState !== 'visible') return;
+          if (state.mode === 'ready' || state.mode === 'empty') { renderHeaderFreshness(); renderKpis(); }
+          if (Date.now() - state.lastFetchAt >= POLL_MS) refreshFeed();
+        }, 60 * 1000);
+        document.addEventListener('visibilitychange', () => {
+          if (document.visibilityState === 'visible' && Date.now() - state.lastFetchAt >= MIN_REFETCH_MS) refreshFeed();
+        });
+        window.addEventListener('online', () => refreshFeed());
+        window.addEventListener('storage', e => {
+          // Another tab changed the shortlist: stay in step with it
+          if (e.key === STORAGE_STATUS_KEY || e.key === STORAGE_SEEN_KEY) {
+            state.myStatus = cleanStatusMap(safeGetStorage(STORAGE_STATUS_KEY, {}));
+            state.seen = safeGetStorage(STORAGE_SEEN_KEY, {}) || {};
+            if (state.mode === 'ready') renderAllKeepFocus();
+          }
+        });
         $('#btn-open-compare').addEventListener('click', () => { renderCompareModal(); openModal('compare-modal'); });
         $('#btn-clear-compare').addEventListener('click', () => { state.compareIds = []; renderAll(); });
         $('#compare-close').addEventListener('click', closeModals);
@@ -2975,7 +3817,7 @@
 
         // Shortlist export/import & custom feed loader
         $('#btn-export-status').addEventListener('click', () => {
-          const blob = new Blob([JSON.stringify(state.myStatus, null, 2)], { type: 'application/json' });
+          const blob = new Blob([JSON.stringify(shortlistPayload(), null, 2)], { type: 'application/json' });
           const a = document.createElement('a');
           a.href = URL.createObjectURL(blob);
           a.download = 'idea-hunter-shortlist.json';
@@ -2989,19 +3831,20 @@
           const reader = new FileReader();
           reader.onload = () => {
             try {
-              const parsed = JSON.parse(String(reader.result));
-              if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
-                state.myStatus = { ...state.myStatus, ...parsed };
-                safeSetStorage(STORAGE_STATUS_KEY, state.myStatus);
-                closeModals();
-                renderAll();
-                showToast('Shortlist imported.');
-              }
+              const count = importShortlist(JSON.parse(String(reader.result)));
+              closeModals();
+              renderAll();
+              showToast(`Shortlist imported: ${count} mark${count === 1 ? '' : 's'}.`);
             } catch {
-              showToast('Invalid JSON file.');
+              showToast('That file is not a shortlist export.');
             }
+            e.target.value = '';
           };
           reader.readAsText(file);
+        });
+        $('#btn-copy-sync').addEventListener('click', () => {
+          const url = `${location.origin}${location.pathname}#sync=${encodeSync(shortlistPayload())}`;
+          copyText(url, 'Sync link copied. Open it on your other device.');
         });
         $('#input-load-feed').addEventListener('change', e => {
           const file = e.target.files?.[0];
@@ -3013,6 +3856,8 @@
               state.simMode = 'live';
               updateSimButtons();
               normalizeFeed(parsed);
+              state.customFeed = true; // pause auto-refresh so the live feed does not replace the file being tested
+              state.feedText = '';
               closeModals();
               renderAll();
               showToast(`Loaded ${state.ideas.length} ideas from ${file.name}`);
@@ -3069,21 +3914,34 @@
             if (card) openDetail(card.dataset.ideaId);
             return;
           }
-          if (e.key === 's' || e.key === 'c') {
+          if (e.metaKey || e.ctrlKey || e.altKey) return;
+          if (state.openIdeaId && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) {
+            e.preventDefault();
+            stepDetail(e.key === 'ArrowRight' ? 1 : -1);
+            return;
+          }
+          if (e.key === 's' || e.key === 'c' || e.key === 'x') {
             const targetId = state.openIdeaId || $(`[data-flat-idx="${state.focusedIndex}"]`)?.dataset.ideaId;
             if (!targetId) return;
             e.preventDefault();
             if (e.key === 's') toggleSavedQuick(targetId);
+            else if (e.key === 'x') toggleRejectedQuick(targetId);
             else toggleCompare(targetId);
           }
         });
       }
 
       /* Init */
-      state.myStatus = safeGetStorage(STORAGE_STATUS_KEY, {});
+      state.myStatus = cleanStatusMap(safeGetStorage(STORAGE_STATUS_KEY, {}));
+      state.seen = safeGetStorage(STORAGE_SEEN_KEY, {}) || {};
+      $('#state-sim').hidden = !DEBUG;
+      const syncedCount = consumeSyncHash();
       initTheme();
       bindGlobalEvents();
-      loadFeed();
+      loadFeed().then(() => {
+        if (syncedCount === -1) showToast('That sync link is damaged. Copy it again from the other device.');
+        else if (syncedCount !== null) showToast(`Shortlist synced: ${syncedCount} mark${syncedCount === 1 ? '' : 's'} imported.`);
+      });
     })();
   </script>
 
