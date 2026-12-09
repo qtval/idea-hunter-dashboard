@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-09T22:26:23Z",
-  "previous_scan_at": "2026-12-09T22:45:00Z",
-  "scan_id": "scan_20261210_shared_peekly",
+  "generated_at": "2026-12-09T23:54:44Z",
+  "previous_scan_at": "2026-12-09T22:26:23Z",
+  "scan_id": "scan_20261209_2354_claude",
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
@@ -520,6 +520,267 @@
       ]
     },
     {
+      "id": "trade-specific-ai-prep-app",
+      "title": "AI helper app for one trade (the tattoo-stencil model)",
+      "one_line_pitch": "A small subscription app that does one preparation job for one trade, such as turning a photo into a tattoo stencil.",
+      "why_its_hot": "Stencil AI: $56,489 in the last 30 days, 11 months after it was founded (TrustMRR, verified through RevenueCat)",
+      "category": "AI",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 6,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Verified revenue for a young, narrow app, but it needs coding, Apple rejects copycats, and without a real trade niche it is just another AI wrapper.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: pick a trade where the professional is paid per job and one preparation step eats 15 minutes or more of every job."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: find the trade through Israeli salon and studio WhatsApp groups, then launch in English. Hebrew alone is too small a market."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "List five trades with a repetitive photo-to-template step (nail art, brow mapping, cake stencils, embroidery patterns, tile layouts). Valentin watches three professionals do the step and asks what they would pay to skip it."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: make the output something the professional sends the client. A 'here is how it will look' preview that goes out over WhatsApp before the appointment means every use shows the app to a new person. Or sell it to the supply shop instead of the artist: one nail or tattoo supplier offers it to all its customers under its own name."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-09T23:54:44Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "TrustMRR: Stencil AI, revenue verified through RevenueCat",
+          "url": "https://trustmrr.com/startup/stencil-ai"
+        },
+        {
+          "label": "Apple: Developer Program fee",
+          "url": "https://developer.apple.com/programs/whats-included/"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Stencil AI (photo to print-ready tattoo stencil; Slovenia; founded January 2026): $56,489 revenue in the last 30 days and $528,218 in total, verified through a RevenueCat API key (TrustMRR, updated 9 Dec 2026)",
+          "value": "",
+          "source_url": "https://trustmrr.com/startup/stencil-ai"
+        },
+        {
+          "metric": "Same listing: $48,541 monthly recurring revenue from 1,755 active subscriptions; about 5,000 users, for tattoo artists and apprentices, in 16+ languages. Team size is not stated",
+          "value": "",
+          "source_url": "https://trustmrr.com/startup/stencil-ai"
+        },
+        {
+          "metric": "Apple Developer Program costs $99 a year (Apple)",
+          "value": "",
+          "source_url": "https://developer.apple.com/programs/whats-included/"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "$99 a year for the Apple Developer Program (Apple). Image-AI running costs and the Google Play fee are not quoted here.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "SI"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: use your own name, icon and interface; Apple rejects copycat apps (see the guideline numbers on idea 'proven-niche-app-clone-solo'). Users may upload other artists' designs.",
+        "Israel: the app stores handle billing, so Stripe is not needed. Payout and tax set-up for an Israeli developer were not checked.",
+        "Each image costs money to process; the cost per use is not quoted.",
+        "One success story does not prove the next trade will pay; clones of Stencil AI itself are likely."
+      ],
+      "how_to_launch": [
+        "Pick the trade this week: list five trades with a repetitive photo-to-template step and rank them by how often the step happens.",
+        "Watch the work: Valentin sits with three professionals and times the step.",
+        "Build one function: photo in, usable template out, nothing else.",
+        "Charge from day one: a store subscription with a short free trial; measure trial-to-paid."
+      ]
+    },
+    {
+      "id": "sponsored-bakery-bags",
+      "title": "Ad-funded bakery bags",
+      "one_line_pitch": "Sell a local business the advertising on paper bags that neighbourhood bakeries hand out for free.",
+      "why_its_hot": "PremiaPão (Brazil): 51 home-based units, R$17,000 average monthly revenue (the franchisor's own figures)",
+      "category": "local",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 7,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Cheap, home-based, and no Israeli provider turned up, but every number is the franchisor's own and the job is pure advertising sales.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: sell one neighbourhood to one advertiser per month, exclusively: an estate agent, a dentist or an internet provider."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: Friday challah bags. It is the busiest bakery day and the bag sits on the table all weekend."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Get print quotes for 5,000 and 20,000 one-colour paper bags from two Israeli printers, then ask one advertiser whether they would prepay for a month. Valentin makes the contacts."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: make the bag worth keeping: a children's puzzle or a local-history line beside the advert, and a QR code that opens the advertiser's WhatsApp, answered by the Hebrew agent from idea no. 2. Then offer the same free sponsored packaging to pizzerias and pharmacies."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-09T23:54:44Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Portal do Franchising: PremiaPão listing (data supplied by the franchisor)",
+          "url": "https://franquias.portaldofranchising.com.br/franquia-premiapao-publicidade-e-propaganda/"
+        },
+        {
+          "label": "Portal do Franchising: PremiaPão franchisee story (franchisor content)",
+          "url": "https://www.portaldofranchising.com.br/historias-do-franchising/franqueado-fatura-39-mil-na-1-campanha-com-a-premiapao/"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "PremiaPão, a home-based microfranchise selling advertising on bread bags: 51 units, investment R$9,900-25,000, average monthly revenue R$17,000, payback 2-6 months. All supplied by the franchisor (updated 18 Nov 2026); the franchise association says it does not verify them",
+          "value": "",
+          "source_url": "https://franquias.portaldofranchising.com.br/franquia-premiapao-publicidade-e-propaganda/"
+        },
+        {
+          "metric": "One franchisee billed R$39,000 on a first campaign: 100,000 bags for a single advertiser, a local internet company (franchisor-supplied story, 28 Aug 2025)",
+          "value": "",
+          "source_url": "https://www.portaldofranchising.com.br/historias-do-franchising/franqueado-fatura-39-mil-na-1-campanha-com-a-premiapao/"
+        },
+        {
+          "metric": "Two separate research agents surfaced this model in the 10 Dec 2026 scan. Hebrew searches during the 10 Dec 2026 scan found no Israeli provider of this. That is a search result, not proof that none exists",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Brazilian franchise investment R$9,900-25,000 (franchisor figure). Israeli printing cost per bag is not quoted.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "BR"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: do not use the PremiaPão name or materials. Print an advertiser's logo only with its written approval.",
+        "Israel: food-contact packaging rules, and what kosher-certified bakeries will accept as advertising, were not checked.",
+        "Chain bakeries control their own packaging; this works only with independents.",
+        "All demand figures are promotional, and the work is selling advertising week after week."
+      ],
+      "how_to_launch": [
+        "Get two print quotes this week: 5,000 and 20,000 one-colour paper bags.",
+        "Line up three bakeries in one neighbourhood: they get the bags free. Valentin makes the contacts.",
+        "Sell the first advertiser before printing: one month, prepaid.",
+        "Measure: QR scans and WhatsApp messages the advertiser receives."
+      ]
+    },
+    {
+      "id": "personalised-story-gift-page",
+      "title": "Personalised 'our story' gift web page",
+      "one_line_pitch": "A one-page website a customer builds for a partner or parent, with photos, a timeline and a letter, sold as a digital gift.",
+      "why_its_hot": "Your Love Page: $2,416 monthly recurring revenue 13 months after it was founded (TrustMRR, verified through Stripe)",
+      "category": "digital",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 8,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Verified revenue and nothing to ship, but the sums are small, growth depends on Google ranking and English competitors already exist.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: sell one occasion at a time. An anniversary page, a proposal page, a page for a parent turning 70; each is its own search term."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: Hebrew right-to-left pages for Tu B'Av, army discharge day and reserve-duty homecomings. Whether a Hebrew product already exists was not checked."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Build three pages by hand for friends with a no-code site builder, and ask each what they would have paid."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: make it the back of idea no. 1. Every music-memory plaque or magnet carries a code that opens the couple's page, so the physical gift sells the digital one and the page can grow every anniversary. Add a family version for a grandparent's birthday where each grandchild adds a photo and a voice note."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-09T23:54:44Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "TrustMRR: Your Love Page, revenue verified through Stripe",
+          "url": "https://trustmrr.com/startup/your-love-page"
+        },
+        {
+          "label": "Hacker News: side projects making $500 a month, 2026 thread",
+          "url": "https://news.ycombinator.com/item?id=49417766"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Your Love Page (UK, founded November 2025): $2,416 monthly recurring revenue from 251 active subscriptions and $10,235 in total, verified through a Stripe API key; priced at 9.99 one-time or 6.99 as a subscription (TrustMRR, updated 9 Dec 2026)",
+          "value": "",
+          "source_url": "https://trustmrr.com/startup/your-love-page"
+        },
+        {
+          "metric": "The founder wrote on Hacker News, about three months earlier, that it made about $800 a month and 'exploded with Google Search' a couple of months after launch (self-reported)",
+          "value": "",
+          "source_url": "https://news.ycombinator.com/item?id=49417766"
+        },
+        {
+          "metric": "Reddit could not be read at all during the 10 Dec 2026 scan, so no Reddit thread stands behind this idea",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. A domain, hosting and a payment provider; not priced.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "GB"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: no copyrighted songs, film clips or characters on the pages; customers will try to add them.",
+        "Israel: needs a payment provider that serves Israeli businesses (Stripe is unconfirmed), and it stores personal photos, so privacy-law duties apply; neither was checked.",
+        "Depends on search ranking, which can vanish.",
+        "English-language competitors exist (seen in search results only, not examined)."
+      ],
+      "how_to_launch": [
+        "Build three pages by hand this week: for friends, with a no-code builder.",
+        "Pick one occasion and one language: write the landing page for that search term.",
+        "Sort out payment: confirm a provider that pays out to an Israeli business.",
+        "Measure: visits from search, and the share of visitors who pay."
+      ]
+    },
+    {
       "id": "gacha-capsule-corner-israel",
       "title": "Gacha capsule corner in Israel",
       "one_line_pitch": "Capsule-toy machines in a café, mall or kiosk, stocked with authorised-import or original local-designer figures.",
@@ -528,7 +789,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 6,
+      "rank": 9,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -632,7 +893,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 7,
+      "rank": 10,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -726,7 +987,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 8,
+      "rank": 11,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -824,7 +1085,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 9,
+      "rank": 12,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-10",
@@ -932,7 +1193,7 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 10,
+      "rank": 13,
       "rank_change": null,
       "status": "new",
       "first_seen": "2026-12-10",
@@ -1060,7 +1321,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 11,
+      "rank": 14,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -1143,7 +1404,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 12,
+      "rank": 15,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -1217,6 +1478,254 @@
       ]
     },
     {
+      "id": "oven-deep-clean-service",
+      "title": "Specialist oven deep-cleaning at home",
+      "one_line_pitch": "A mobile service that deep-cleans ovens and extractor hoods in the customer's home, booked by WhatsApp.",
+      "why_its_hot": "Ovenu (UK): over 100 franchisees and an average order just over £100 (franchisor page)",
+      "category": "local",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 16,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Proven in the UK since 1994 and no specialist turned up in a Hebrew search, but it is physical work that sells your own hours.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: sell building days. One post in a building WhatsApp group, five ovens on one staircase in a day, no travel between jobs."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: the pre-Passover clean is a deadline many households already have. Open a booking list six weeks ahead."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Clean three ovens for friends or family, time each one, photograph before and after, and ask what they would have paid."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: sell it as a gift and as a contract. 'Pesach-ready kitchen' vouchers that adult children buy for their parents, and a between-guests plan for short-term rental hosts. The before-and-after videos are the marketing; that format already does well as short video."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-09T23:54:44Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Ovenu: franchise page (company claims)",
+          "url": "https://www.ovenu.co.uk/oven-cleaning-franchise"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Ovenu (UK, since 1994): over 100 current franchisees, average order 'just over £100', franchise package £12,400 + VAT (page modified 19 Nov 2026)",
+          "value": "",
+          "source_url": "https://www.ovenu.co.uk/oven-cleaning-franchise"
+        },
+        {
+          "metric": "Ovenu's profit illustrations run from £34,960 at 10 jobs a week to £64,800 at 15. They are the company's own illustrations and the page does not state the assumptions",
+          "value": "",
+          "source_url": "https://www.ovenu.co.uk/oven-cleaning-franchise"
+        },
+        {
+          "metric": "Only do-it-yourself guides and general cleaning firms appeared. Hebrew searches during the 10 Dec 2026 scan found no Israeli provider of this. That is a search result, not proof that none exists",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "UK franchise package £12,400 + VAT (Ovenu). The cost of doing it independently in Israel (equipment, insurance, transport) is not quoted.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "GB"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: do not use Ovenu's name or its process claims.",
+        "Israel: business licence, insurance for work inside homes and rules on cleaning chemicals were not checked.",
+        "Liability for damaged appliances.",
+        "Physical, hours-bound work with a strong seasonal peak."
+      ],
+      "how_to_launch": [
+        "Clean three ovens this week: timed, with before-and-after photos.",
+        "Set one fixed price per oven: after checking what general cleaners charge.",
+        "Post the photos in one neighbourhood group: Valentin posts and answers himself.",
+        "Open a pre-Passover list in February: measure how many book and how many rebook."
+      ]
+    },
+    {
+      "id": "kids-secondhand-stand-market",
+      "title": "Kids' second-hand market with rented stands",
+      "one_line_pitch": "Parents rent a tagged stand for a weekend and the organiser sells their children's clothes and toys for them.",
+      "why_its_hot": "Børneloppen (Denmark): over DKK 1.2 billion of used children's goods sold in about 10 years (company press release)",
+      "category": "local",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 17,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "A proven chain model in Denmark, but the shop version needs a lease; only a pop-up is cheap, and free Facebook and Yad2 listings compete.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: sell convenience to the seller: 'drop off a bag, get a bank transfer'. The buyer side takes care of itself."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: run it on the Friday morning before each change of season and before the school year, in a community centre or school yard."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Ask one community centre for a hall on one Friday, then try to pre-sell 20 stands by WhatsApp in one neighbourhood. If 20 do not sell, stop."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: make it a fundraiser. A kindergarten or school parents' committee takes a cut and does the marketing for you. Add a 'swap credit': sellers who take their earnings as credit get 20% more to spend at the next market, so the goods and the families keep coming back."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-09T23:54:44Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Børneloppen: 10-year press release (via Ritzau)",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15193551/borneloppen-fylder-10-ar-30-millioner-varer-har-faet-nyt-liv?publisherId=13563143"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Børneloppen (Denmark; individuals rent a stand and the shop sells children's goods for them): 16 Danish stores plus franchise stores in Belgium and Iceland, over 30 million items sold and more than DKK 1.2 billion bought since the first store about 10 years ago (company press release, 30 Sep 2026)",
+          "value": "",
+          "source_url": "https://via.ritzau.dk/pressemeddelelse/15193551/borneloppen-fylder-10-ar-30-millioner-varer-har-faet-nyt-liv?publisherId=13563143"
+        },
+        {
+          "metric": "Same release: the company app has passed 105,000 downloads and is used in about one in three store transactions",
+          "value": "",
+          "source_url": "https://via.ritzau.dk/pressemeddelelse/15193551/borneloppen-fylder-10-ar-30-millioner-varer-har-faet-nyt-liv?publisherId=13563143"
+        },
+        {
+          "metric": "Hebrew searches during the 10 Dec 2026 scan found no Israeli provider of this. That is a search result, not proof that none exists. A shelf-rental shop was reportedly tried in Jaffa in 2015 (reported by the scan, not checked at the source)",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. Børneloppen publishes no franchise figure. A pop-up needs hall rent, tags and a way to take payment; not priced.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "DK"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: do not use the Børneloppen name or copy its app.",
+        "Israel: venue rules, a licence for a recurring market and how VAT applies to selling on behalf of others were not checked.",
+        "Theft, unsold goods and disputes over prices.",
+        "Competes with free listings on Facebook groups and Yad2."
+      ],
+      "how_to_launch": [
+        "Ask for one hall this week: a community centre or school, one Friday morning.",
+        "Pre-sell 20 stands: by WhatsApp in one neighbourhood, paid up front.",
+        "Tag everything: one code per seller and a simple spreadsheet.",
+        "Measure: share of goods sold and how many sellers book the next one."
+      ]
+    },
+    {
+      "id": "decorate-your-own-craft-bar",
+      "title": "Decorate-your-own craft bar for events",
+      "one_line_pitch": "A portable table of pens, charms and parts where guests build their own item, rented out to events and cafés.",
+      "why_its_hot": "Seoul: build-your-own pens at about 3,000 won each sold out popular parts in January 2026 (Hankyung)",
+      "category": "local",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 18,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Cheap parts and a documented craze in Korea, but crazes last months and Israeli demand is untested.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: sell the activity per guest to whoever runs the event. Do not sell parts."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: name and Hebrew-letter parts for bat mitzvahs and hen parties. Untested."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Order a small assortment of plain parts, run the table free at one family event, time it, and see what guests choose and photograph."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: a 'craft corner in a box' for cafés: a small stand, a month's parts and a new theme every month (pens, then keychains, then phone charms). The café gets a reason for customers to stay and film; you restock. It also pairs with the capsule-machine idea: capsules that hold the parts."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-09T23:54:44Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Hankyung: pen decorating at Dongdaemun market (Korean)",
+          "url": "https://www.hankyung.com/article/2026011650007"
+        },
+        {
+          "label": "Dailian: jelly-shoe decorating, Zigzag data (Korean)",
+          "url": "https://www.dailian.co.kr/news/view/1678636"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Hankyung (Korean, 18 Jan 2026): at Dongdaemun market pen bodies cost 600-1,000 won and parts from 300 won, about 3,000 won per finished pen; some items sold out and shops posted restock notices. Buyers were mainly women in their twenties. No sales figures are given",
+          "value": "",
+          "source_url": "https://www.hankyung.com/article/2026011650007"
+        },
+        {
+          "metric": "Dailian (Korean, 18 Aug 2026), data from the shopping app Zigzag for July 2026 against July 2025: jelly-shoe searches up 341% and sales value up 77%; decorative-part searches up 75% and sales value up 10%",
+          "value": "",
+          "source_url": "https://www.dailian.co.kr/news/view/1678636"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. Wholesale parts and a folding display; not priced.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "KR"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: character-shaped parts are usually unlicensed copies. Buy plain shapes, letters and original designs only.",
+        "Israel: import rules and the toy-safety standard for small parts, if children use them, were not checked.",
+        "Fad risk: the Korean trend moved from pens to shoes within months.",
+        "Hours-bound unless the box version works."
+      ],
+      "how_to_launch": [
+        "Order a small parts assortment this week: plain shapes and letters only.",
+        "Run one free table: at a family event; time it and count items made.",
+        "Set a per-guest price: from the parts used and the time taken.",
+        "Offer two trial evenings: one event planner and one café. Valentin makes the contacts."
+      ]
+    },
+    {
       "id": "ai-search-visibility-audits",
       "title": "AI-search visibility audits for small businesses",
       "one_line_pitch": "A fixed-price report showing a small business how AI assistants describe and recommend it, and what to fix.",
@@ -1225,7 +1734,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 13,
+      "rank": 19,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -1317,7 +1826,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 14,
+      "rank": 20,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -1400,6 +1909,175 @@
       ]
     },
     {
+      "id": "puffy-sticker-swap-albums",
+      "title": "Puffy 3D stickers and swap albums in original designs",
+      "one_line_pitch": "Glossy puffy stickers and swap albums in original designs, for children who collect and trade them.",
+      "why_its_hot": "Japan: one puffy sticker line has shipped 15 million sheets (Advertimes, February 2026)",
+      "category": "physical product",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 21,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "A large, documented craze in Japan with no sign of it in Israel yet, but the originals are a brand and original designs need a manufacturer and a minimum order.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: sell the album and the swapping, not single sheets. The collection is what brings a child back."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: Hebrew letters, Israeli snacks and street cats: original, local, and impossible to import from a marketplace."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Design three sheets, mock them up, and take pre-orders in one school parents WhatsApp group before asking a manufacturer for a quote."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: monthly 'drops': an envelope with a few sheets and one rare sticker, or stickers inside capsule-machine capsules. Sell a class swap-day kit to after-school programmes. And market it to the mothers who swapped stationery in the 1990s; they are the ones paying."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-09T23:54:44Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Advertimes: Bonbon Drop Sticker shipments (Japanese)",
+          "url": "https://www.advertimes.com/20260225/article534540/"
+        },
+        {
+          "label": "Nippon.com: sticker mania survey",
+          "url": "https://www.nippon.com/en/japan-data/h02721/"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Advertimes (Japanese, 25 Feb 2026): the Bonbon Drop Sticker line has shipped 15 million sheets in total. The article does not say over what period",
+          "value": "",
+          "source_url": "https://www.advertimes.com/20260225/article534540/"
+        },
+        {
+          "metric": "Nippon.com (23 Mar 2026), Nifty Kids survey of 2,484 children, Dec 2025 to Jan 2026: 77.5% of elementary pupils said they were 'hooked' on collecting stickers; shops limit purchases and knockoffs are circulating",
+          "value": "",
+          "source_url": "https://www.nippon.com/en/japan-data/h02721/"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. Needs a manufacturer price and minimum order for puffy stickers in original designs.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "JP"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: 'Bonbon Drop' is a brand and many sheets carry licensed characters. Sell original designs only and do not import knockoffs.",
+        "Israel: the toy-safety standard and import rules for children's products were not checked.",
+        "Fad risk, and no evidence yet that the craze has reached Israeli children.",
+        "A manufacturer minimum order means money up front."
+      ],
+      "how_to_launch": [
+        "Design three sheets this week: original characters, Hebrew letters, no brands.",
+        "Take pre-orders: mock-ups in one parents group. Valentin posts himself.",
+        "Get two manufacturer quotes: price and minimum order for puffy epoxy stickers.",
+        "Order only if pre-orders cover the minimum."
+      ]
+    },
+    {
+      "id": "fortune-reading-app-local-languages",
+      "title": "AI coffee-cup and fortune reading app in Hebrew, Arabic and Russian",
+      "one_line_pitch": "An entertainment app that \"reads\" a photo of a coffee cup or a card spread, in languages the big apps serve poorly.",
+      "why_its_hot": "One anonymous app in this category: $107,682 in the last 30 days (TrustMRR, verified through RevenueCat)",
+      "category": "AI",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 22,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "The category earns verified money, but app stores treat it as crowded, the genre has a scam reputation and the Hebrew market is small.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: pay per reading, clearly labelled as entertainment. No subscription that people forget to cancel."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: coffee-cup reading is a familiar custom here in Hebrew, Arabic and Russian-speaking homes alike; one app in three languages. The size of that audience was not measured."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Make ten readings by hand for friends from photos of their cups, send each as a short voice note, and see who forwards it."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: 'Savta's finjan': the reading arrives as a short video in a grandmother's voice, made to be forwarded on WhatsApp. Add a party mode that reads every cup at a hen night. The shareable video is the product and the advert."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-09T23:54:44Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "TrustMRR: 'Project A', revenue verified through RevenueCat",
+          "url": "https://trustmrr.com/startup/project-a"
+        },
+        {
+          "label": "Apple: Developer Program fee",
+          "url": "https://developer.apple.com/programs/whats-included/"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "TrustMRR listing 'Project A' (tarot, astrology and coffee-cup readings; founder anonymous): $107,682 in the last 30 days and $9,728,816 in total, verified through a RevenueCat API key; $67,510 monthly recurring revenue from 8,029 subscriptions; advertising income not included (updated 9 Dec 2026)",
+          "value": "",
+          "source_url": "https://trustmrr.com/startup/project-a"
+        },
+        {
+          "metric": "The same listing claims more than 50 million downloads; that is the seller's own claim, not verified",
+          "value": "",
+          "source_url": "https://trustmrr.com/startup/project-a"
+        },
+        {
+          "metric": "No Hebrew-first app of this kind appeared, only global tarot apps translated into Hebrew. Hebrew searches during the 10 Dec 2026 scan found no Israeli provider of this. That is a search result, not proof that none exists",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "$99 a year for the Apple Developer Program (Apple). Image-AI running costs are not quoted.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: modern tarot decks are copyrighted artwork; use original or public-domain art. Do not copy another app's name or screens.",
+        "App review: the scan reported that Apple's guidelines name fortune telling as a saturated category; check the guideline text before building.",
+        "Reputation and care: it must be plainly entertainment, with no health, money or relationship advice, and no pressure on vulnerable users.",
+        "Israel: a small market, and consumer rules for app subscriptions were not checked."
+      ],
+      "how_to_launch": [
+        "Test by hand this week: ten readings sent as voice notes; count the forwards.",
+        "Read the store rules: the fortune-telling and copycat sections, before writing code.",
+        "Build one reading type: coffee cup only, three languages.",
+        "Charge per reading: measure how many buy a second one."
+      ]
+    },
+    {
       "id": "framed-album-decor-games",
       "title": "Framed 'album' decor for hit games",
       "one_line_pitch": "Frame a hit game's soundtrack album with vinyl as wall decor. Held back by game-art licensing.",
@@ -1408,7 +2086,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 15,
+      "rank": 23,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -1476,7 +2154,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 16,
+      "rank": 24,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -1533,7 +2211,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 17,
+      "rank": 25,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -1586,7 +2264,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 18,
+      "rank": 26,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -1636,7 +2314,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 19,
+      "rank": 27,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -1684,7 +2362,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 20,
+      "rank": 28,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -1753,7 +2431,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 21,
+      "rank": 29,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -1815,7 +2493,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 22,
+      "rank": 30,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -1883,7 +2561,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 23,
+      "rank": 31,
       "rank_change": null,
       "status": "new",
       "verdict": "skip",
@@ -1959,7 +2637,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 24,
+      "rank": 32,
       "rank_change": null,
       "status": "new",
       "verdict": "skip",
