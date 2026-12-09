@@ -23,6 +23,7 @@ Add an idea only if all four are true. Otherwise say why it failed and do not ad
 * **Never invent a number.** Unknown means `null`. An estimate is written as an estimate, with who made it.
 * **Every number has a source.** Each `demand_evidence` item carries its `source_url`. If a figure is second-hand or could not be checked at the source, the text says so.
 * **`id` is forever.** Lowercase words joined by hyphens (`hebrew-ai-whatsapp-agents`). Never rename one and never reuse one: the Saved / Exploring / Rejected marks in Valentin's browser are tied to it.
+* **Say who found it.** Every idea carries `found_by`: `claude`, `grok` or `valentin`. Set it once, when the idea is added, and never change it afterwards. Claude sets `claude` on ideas it finds, the Grok bot sets `grok`, and an idea Valentin shared is `valentin` whoever writes the card. The dashboard shows it as a chip on every card and as a filter. If an existing idea has no `found_by`, fill it from the author of the commit that first added its id (`git fetch --depth=200 origin main`, then `git log --reverse --format=%an -S'"id": "<id>"' -- ideas.json | head -1`): `Claude` means `claude`, anything else means `grok`.
 * **Do not remove or rewrite other ideas** unless asked. To retire an idea, set its verdict to `skip` and say why.
 * **Leave the scan fields alone** when adding by hand: `generated_at`, `previous_scan_at`, `scan_id` and `bot_version` belong to the bot's scan. Set the idea's own `first_seen` and `last_updated` instead.
 * **Start from the newest `main`.** The bot rewrites `ideas.json` every 6 hours; an old copy would erase its last scan.
@@ -37,11 +38,12 @@ Required: `id`, `title`, `one_line_pitch`, `category`, `status`, `rank`.
 | `one_line_pitch` | One sentence, about 15 words: what it is and who buys it. |
 | `why_its_hot` | The single best demand number, with the source's name in brackets. |
 | `category` | One of `AI`, `physical product`, `digital`, `service`, `local`, `content`. |
+| `found_by` | `claude`, `grok` or `valentin`: who found the idea. Set once and never changed. |
 | `status` | `new` for a new idea, with `rank_change: null`. |
 | `rank` | Where it belongs against the others. Renumber the rest so ranks stay 1 to N with no repeats. |
 | `verdict` | `go`, `maybe` or `skip`. Go needs linked evidence of real sales or demand, low cost and no open IP problem. |
 | `verdict_reason` | One sentence: the main reason for and the main reason against. |
-| `take` | Short opinion blocks: `Sharper angle`, `Israel twist`, `Cheap test this week`. Marked as opinion, not fact. |
+| `take` | Short opinion blocks: `Sharper angle`, `Israel twist`, `Cheap test this week`, `Imaginative upgrade`. Marked as opinion, not fact. The imaginative upgrade is an inventive twist on the idea (a different buyer, a personalised or recurring version, a bundle with another idea here) that still avoids other people's brands and says what is untested. |
 | `demand_evidence` | At least two items, at least one with a link. One fact per item. |
 | `source_links` | At least one `{label, url}`. |
 | `risks` | At least two. Always cover IP or licensing, and anything specific to Israel (payments, shipping, import rules, regulation). Write "not checked" where you did not check. |
@@ -62,6 +64,7 @@ Required: `id`, `title`, `one_line_pitch`, `category`, `status`, `rank`.
   "one_line_pitch": "One sentence on what it is and who buys it.",
   "why_its_hot": "Best single demand number (source name)",
   "category": "digital",
+  "found_by": "claude",
   "score": null,
   "score_breakdown": null,
   "rank": 17,
@@ -72,7 +75,8 @@ Required: `id`, `title`, `one_line_pitch`, `category`, `status`, `rank`.
   "take": [
     { "label": "Sharper angle", "text": "Opinion: the narrower version that could win." },
     { "label": "Israel twist", "text": "Opinion: what changes when launching from Israel." },
-    { "label": "Cheap test this week", "text": "The smallest test that would prove or kill it." }
+    { "label": "Cheap test this week", "text": "The smallest test that would prove or kill it." },
+    { "label": "Imaginative upgrade", "text": "Opinion: an inventive twist that could make it stand out, and what is untested." }
   ],
   "first_seen": "2026-12-10",
   "last_updated": "2026-12-10T09:00:00Z",

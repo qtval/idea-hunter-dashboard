@@ -39,6 +39,7 @@ Rules that keep the dashboard honest:
 * `generated_at` is the time of this scan, `previous_scan_at` the one before. `previous_scan_at` must be earlier.
 * `id` is a stable slug and is never reused. The user's Saved / Exploring / Rejected marks and "new for you" state are keyed by it.
 * `status: "new"` goes with `rank_change: null` (or 0). A rank change belongs to `rising`, `stable` or `fading`.
+* Every idea says who found it in `found_by` (`claude`, `grok` or `valentin`). Keep the value an idea already has; the validator warns when it is missing.
 * Every idea needs at least one source link. Every `demand_evidence` item should carry its `source_url`.
 * Leave unknown numbers `null`. Never estimate a score, margin or cost to fill the field.
 
@@ -55,6 +56,7 @@ Per idea (all optional except id / title / one_line_pitch / category / status / 
 | one_line_pitch | string | about 15 words |
 | why_its_hot | string/null | one line with the best demand number; shown on every card |
 | category | enum | `AI`, `physical product`, `digital`, `service`, `local`, `content` |
+| **found_by** | enum/null | *(1.2)* `claude`, `grok` or `valentin`: who found the idea. Shown as a chip on every card and as a filter; set once and never changed |
 | score | number 0-100 / null | when no idea has one, the dashboard orders by `rank` and hides score widgets |
 | score_breakdown | object/null | not displayed |
 | rank | integer | 1 = top card |
@@ -96,7 +98,7 @@ The bot never overwrites these. To move them to another device, open the ⋯ men
 
 ## Using the dashboard
 
-* Tap a verdict count, "New for you", or a category chip to filter. Search covers titles, evidence, risks and the take.
+* Tap a verdict count, "New for you", a "found by" chip (Claude, Grok bot, Valentin) or a category chip to filter. Search covers titles, evidence, risks and the take.
 * Rejecting an idea removes it from the main list; it stays under My shortlist > Rejected.
 * Each idea has its own link (`#idea=<id>`). On a phone the back button closes the detail sheet.
 * **Copy brief for Claude** in the detail view copies the whole idea as text, ready to paste for a pressure test.

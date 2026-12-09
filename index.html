@@ -602,6 +602,26 @@
       white-space: nowrap;
     }
 
+    /* Who found the idea (feed field `found_by`): Claude, the Grok bot or Valentin */
+    .chip-group { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; min-width: 0; }
+    .src-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .src-chip::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: currentColor; flex: none; }
+    .src-claude::before { background: #d97757; }
+    .src-grok::before { background: #38bdf8; }
+    .src-valentin::before { background: var(--accent); }
+
     /* Image container with blur-up & fallback */
     .media-box {
       position: relative;
@@ -1628,6 +1648,7 @@
       .idea-card .card-pitch { display: none; }
       .idea-card .card-footer { padding-top: 6px; border-top: none; }
       .idea-card .cat-chip { font-size: 10px; padding: 1px 6px; }
+      .idea-card .src-chip { font-size: 10px; padding: 1px 6px; }
       .hero-media { aspect-ratio: 2 / 1; }
       .hero-body { padding: 16px; gap: 12px; }
       .hero-card .verdict-box, .hero-card .hero-metrics { display: none; }
@@ -1870,6 +1891,7 @@
         statusFilter: 'all', // all | new | rising | stable | fading
         sort: 'score', // score (falls back to bot rank) | verdict | evidence | newest | cheapest | rising
         verdict: 'all', // all | go | maybe | skip
+        foundBy: 'all', // all | claude | grok | valentin
         unseenOnly: false,
         showRejected: false,
         myStatus: {},
@@ -1994,6 +2016,7 @@
         idea._steps = steps;
         idea._evTotal = evidence.length;
         idea._evLinked = evidence.filter(e => e.source_url).length;
+        idea._foundBy = foundByKey(idea);
         idea._search = [
           idea.title, idea.one_line_pitch, idea.category, idea.why_its_hot, idea.startup_cost_note, verdict, verdictText,
           (idea.countries_seen || []).join(' '), (idea.risks || []).join(' '),
@@ -2002,6 +2025,18 @@
           (idea.source_links || []).map(s => (s && s.label) || '').join(' ')
         ].join(' ').toLowerCase();
         return idea;
+      }
+
+      /* ---- Who found the idea. The feed's `found_by` is "claude", "grok" or "valentin"; anything else shows no chip. */
+      const FOUND_BY = { claude: 'Claude', grok: 'Grok bot', valentin: 'Valentin' };
+      const FOUND_BY_ORDER = ['claude', 'grok', 'valentin'];
+      function foundByKey(idea) {
+        const s = String((idea && idea.found_by) || '').trim().toLowerCase();
+        return FOUND_BY_ORDER.includes(s) ? s : null;
+      }
+      function renderSourceChip(idea) {
+        const k = foundByKey(idea);
+        return k ? `<span class="src-chip src-${k}" title="Found by ${FOUND_BY[k]}">${FOUND_BY[k]}</span>` : '';
       }
 
       function renderVerdictBadge(idea) {
@@ -2372,6 +2407,7 @@
           state.difficulty !== 'all' ||
           state.statusFilter !== 'all' ||
           state.verdict !== 'all' ||
+          state.foundBy !== 'all' ||
           state.unseenOnly
         );
       }
@@ -2394,6 +2430,7 @@
           if (state.category !== 'all' && idea.category !== state.category) return false;
           if (state.statusFilter !== 'all' && idea.status !== state.statusFilter) return false;
           if (state.verdict !== 'all' && idea._verdict !== state.verdict) return false;
+          if (state.foundBy !== 'all' && idea._foundBy !== state.foundBy) return false;
           if (state.unseenOnly && !isUnseen(idea)) return false;
           if (state.cost !== 'all') {
             // Ideas with no numeric cost never match a cost filter (they used to count as $0)
@@ -2606,6 +2643,9 @@
         const verdictCounts = { go: 0, maybe: 0, skip: 0 };
         state.ideas.forEach(i => { if (i._verdict) verdictCounts[i._verdict] += 1; });
         const verdictsPresent = VERDICTS.filter(v => verdictCounts[v]);
+        const foundCounts = {};
+        state.ideas.forEach(i => { if (i._foundBy) foundCounts[i._foundBy] = (foundCounts[i._foundBy] || 0) + 1; });
+        const foundersPresent = FOUND_BY_ORDER.filter(k => foundCounts[k]);
         const unseen = state.ideas.filter(isUnseen).length;
         const hasScores = state.ideas.some(i => hasNum(i.score));
         const hasCost = state.ideas.some(i => hasNum(i.startup_cost_usd?.min));
@@ -2619,6 +2659,7 @@
         if (!hasMovement && state.sort === 'rising') state.sort = 'score';
         if (!verdictsPresent.length) { state.verdict = 'all'; if (state.sort === 'verdict') state.sort = 'score'; }
         if (state.category !== 'all' && !catCounts[state.category]) state.category = 'all';
+        if (state.foundBy !== 'all' && !foundCounts[state.foundBy]) state.foundBy = 'all';
 
         const shortlistSub = state.view === 'shortlist' ? `
           <div class="shortlist-tabs" role="group" aria-label="Shortlist status filter">
@@ -2662,7 +2703,9 @@
               ${(unseen || state.unseenOnly) ? `<button class="chip ${state.unseenOnly ? 'active' : ''}" data-toggle-unseen aria-pressed="${state.unseenOnly}">New for you (${unseen})</button>` : ''}
               ${verdictsPresent.map(v => `
                 <button class="chip ${state.verdict === v ? 'active' : ''}" data-verdict="${v}" aria-pressed="${state.verdict === v}">${VERDICT_LABEL[v]} (${verdictCounts[v]})</button>`).join('')}
-              ${(unseen || state.unseenOnly || verdictsPresent.length) ? '<span class="filter-divider" aria-hidden="true"></span>' : ''}
+              ${foundersPresent.length > 1 ? '<span class="filter-divider" aria-hidden="true"></span>' + foundersPresent.map(k => `
+                <button class="chip ${state.foundBy === k ? 'active' : ''}" data-found-by="${k}" aria-pressed="${state.foundBy === k}" title="Ideas found by ${FOUND_BY[k]}">${FOUND_BY[k]} (${foundCounts[k]})</button>`).join('') : ''}
+              ${(unseen || state.unseenOnly || verdictsPresent.length || foundersPresent.length > 1) ? '<span class="filter-divider" aria-hidden="true"></span>' : ''}
               ${categories.map(c => `
                 <button class="chip ${state.category === c ? 'active' : ''}" data-cat="${esc(c)}">${esc(catLabel(c))}${c === 'all' ? '' : ` (${catCounts[c]})`}</button>
               `).join('')}
@@ -2720,6 +2763,13 @@
             renderAll();
           });
         });
+        $$('[data-found-by]', slot).forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.foundBy = state.foundBy === btn.dataset.foundBy ? 'all' : btn.dataset.foundBy;
+            state.focusedIndex = -1;
+            renderAll();
+          });
+        });
         $('[data-toggle-unseen]', slot)?.addEventListener('click', () => {
           state.unseenOnly = !state.unseenOnly;
           state.focusedIndex = -1;
@@ -2740,6 +2790,7 @@
         if (q) pills.push({ key: 'search', label: `Search: "${q}"` });
         if (state.unseenOnly) pills.push({ key: 'unseenOnly', label: 'New for you' });
         if (state.verdict !== 'all') pills.push({ key: 'verdict', label: `Verdict: ${VERDICT_LABEL[state.verdict]}` });
+        if (state.foundBy !== 'all') pills.push({ key: 'foundBy', label: `Found by: ${FOUND_BY[state.foundBy] || state.foundBy}` });
         if (state.category !== 'all') pills.push({ key: 'category', label: `Category: ${CATEGORY_LABEL[state.category] || state.category}` });
         if (state.cost !== 'all') pills.push({ key: 'cost', label: `Cost: ${state.cost}` });
         if (state.difficulty !== 'all') pills.push({ key: 'difficulty', label: `Difficulty: ${state.difficulty}` });
@@ -2771,6 +2822,7 @@
         state.difficulty = 'all';
         state.statusFilter = 'all';
         state.verdict = 'all';
+        state.foundBy = 'all';
         state.unseenOnly = false;
         state.focusedIndex = -1;
         renderAll();
@@ -2808,6 +2860,7 @@
                     <div>
                       <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
                         <span class="cat-chip">${esc(idea.category)}</span>
+                        ${renderSourceChip(idea)}
                         ${renderVerdictBadge(idea)}
                         ${renderMovement(idea)}
                       </div>
@@ -2858,7 +2911,7 @@
             </div>
             <div class="top5-body">
               <div class="card-meta-top">
-                <span class="cat-chip">${esc(idea.category)}</span>
+                <span class="chip-group"><span class="cat-chip">${esc(idea.category)}</span>${renderSourceChip(idea)}</span>
                 <div style="display:flex;align-items:center;gap:6px;">
                   ${renderMovement(idea)}
                   ${renderScorePill(idea)}
@@ -2899,7 +2952,7 @@
             </div>
             <div class="card-body">
               <div class="card-meta-top">
-                <span class="cat-chip">${esc(idea.category)}</span>
+                <span class="chip-group"><span class="cat-chip">${esc(idea.category)}</span>${renderSourceChip(idea)}</span>
                 <div style="display:flex;align-items:center;gap:6px;">
                   ${renderMovement(idea)}
                   ${renderScorePill(idea)}
@@ -3253,6 +3306,7 @@
         lines.push(`Idea: ${idea.title}`);
         lines.push(`Pitch: ${idea.one_line_pitch || ''}`);
         lines.push(`Category: ${idea.category || ''} | Bot rank: #${idea.rank ?? '?'}${hasNum(idea.score) ? ' | Score: ' + idea.score + '/100' : ''}`);
+        if (idea._foundBy) lines.push(`Found by: ${FOUND_BY[idea._foundBy]}`);
         if (idea._verdict || idea._verdictText) lines.push(`Bot verdict: ${[VERDICT_LABEL[idea._verdict], idea._verdictText].filter(Boolean).join(' - ')}`);
         if (idea.why_its_hot) lines.push(`Why it's hot: ${idea.why_its_hot}`);
         const cost = costLabel(idea);
@@ -3282,7 +3336,8 @@
           ${renderVerdictBadge(idea)}
           ${idea.status ? renderStatusBadge(idea.status) : ''}
           ${renderMovement(idea)}
-          <span class="cat-chip">${esc(idea.category)}</span>`;
+          <span class="cat-chip">${esc(idea.category)}</span>
+          ${renderSourceChip(idea)}`;
 
         const order = detailOrder();
         const pos = order.indexOf(idea.id);
@@ -3505,6 +3560,7 @@
                   <td style="font-weight:600;">
                     <div style="font-size:15px;margin-bottom:4px;">#${fmtN(i.rank)} ${esc(i.title)}</div>
                     <span class="cat-chip">${esc(i.category)}</span>
+                    ${renderSourceChip(i)}
                   </td>`).join('')}
               </tr>
             </thead>

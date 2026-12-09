@@ -19,6 +19,7 @@ from datetime import datetime, timezone
 CATEGORIES = ('AI', 'physical product', 'digital', 'service', 'local', 'content')
 STATUSES = ('new', 'rising', 'stable', 'fading')
 VERDICTS = ('go', 'maybe', 'skip')
+FOUND_BY = ('claude', 'grok', 'valentin')
 REQUIRED = ('id', 'title', 'one_line_pitch', 'category', 'status', 'rank')
 LIST_FIELDS = ('extra_images', 'source_links', 'demand_evidence', 'trend_data',
                'countries_seen', 'risks', 'how_to_launch')
@@ -153,6 +154,9 @@ def validate(data, base_dir, max_age_hours=None, now=None):
         # ---- optional verdict / take fields
         if idea.get('verdict') not in (None, '') and str(idea.get('verdict')).strip().lower() not in VERDICTS:
             errors.append(f'{who} verdict must be one of {", ".join(VERDICTS)} or null')
+        found_by = idea.get('found_by')
+        if found_by not in (None, '') and str(found_by).strip().lower() not in FOUND_BY:
+            errors.append(f'{who} found_by must be one of {", ".join(FOUND_BY)} or null')
         take = idea.get('take')
         if take is not None and not (isinstance(take, list) and all(isinstance(t, dict) and t.get('text') for t in take)):
             errors.append(f'{who} take must be an array of {{label, text}}')
@@ -173,6 +177,8 @@ def validate(data, base_dir, max_age_hours=None, now=None):
             warnings.append(f'{who} has no Go / Maybe / Skip verdict')
         if not evidence:
             warnings.append(f'{who} has no demand evidence')
+        if found_by in (None, ''):
+            warnings.append(f'{who} has no found_by (claude, grok or valentin)')
 
         # ---- local images must exist; big ones slow the page on a phone
         images = [idea.get('hero_image_url')] + [x for x in (idea.get('extra_images') or []) if isinstance(idea.get('extra_images'), list)]
