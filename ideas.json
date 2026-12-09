@@ -17,7 +17,7 @@
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
-      "last_updated": "2026-12-09T21:17:00Z",
+      "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/music-gifts-crop.png",
       "image_credit": "Screenshot of eMarketInsight, Etsy rising phrases, data through 6 Dec 2026. Rows 12 and 25 are the music items.",
       "extra_images": [],
@@ -37,6 +37,14 @@
         {
           "label": "eMarketInsight: Trending on Etsy this week",
           "url": "https://emarketinsight.com/reports/trending-on-etsy"
+        },
+        {
+          "label": "Etsy Community: Trend Edit Fall/Winter 2026",
+          "url": "https://community.etsy.com/forum/etsy-success-300/topic/etsy-insights-etsy-trend-edit-fallwinter-26-190171/"
+        },
+        {
+          "label": "Alura: Etsy requires duty-paid shipping to the US",
+          "url": "https://www.alura.io/news/us-orders-ddp-required"
         }
       ],
       "demand_evidence": [
@@ -64,6 +72,11 @@
           "metric": "Price points seen: $17.98 on Amazon, $12.90 sale price on Etsy (search snippets)",
           "value": "",
           "source_url": null
+        },
+        {
+          "metric": "Etsy Trend Edit Fall/Winter 2026 (Etsy staff post, data as of 14 Sep 2026): searches for personalized friend gifts up 1,400% year over year; pet-gifting searches doubled",
+          "value": "",
+          "source_url": "https://community.etsy.com/forum/etsy-success-300/topic/etsy-insights-etsy-trend-edit-fallwinter-26-190171/"
         }
       ],
       "trend_data": [],
@@ -77,13 +90,15 @@
       "risks": [
         "Spotify's code and brand, and album art, belong to others. Customer-supplied art and a Spotify code can still draw takedowns.",
         "Crowded: 5,000+ items in the plaque search alone.",
-        "Gift-driven: demand peaks around holidays and Valentine's Day."
+        "Gift-driven: demand peaks around holidays and Valentine's Day.",
+        "Etsy has required duty-paid (DDP) shipping for orders sent to the US from outside the US since 9 Jul 2026 (Alura, checked 10 Dec 2026). Print and ship inside the US, or price the duty in."
       ],
       "how_to_launch": [
         "Idea Hunter's take: Sharper angle (opinion): make 'audio guest book' the product. The buyer records a short voice note, like a partner's message or a grandparent singing, that plays when the plaque or magnet is scanned, alongside the customer's song. It also leans less on Spotify's code and album art; check what scannable audio the chosen supplier can actually link to.",
         "Idea Hunter's take: Israel twist (opinion): sell an Israeli-made version locally (an Israeli laser or print shop plus local pickup) for anniversaries and weddings, with Hebrew dedication text. Etsy stays the route to US buyers.",
         "Idea Hunter's take: Cheap test this week: 3 Etsy listings (plaque, photo-music magnet, set) plus 3 short Reels with a funny 'gift reaction' ending, using Valentin's funny-video skill. Count views, favourites and messages; order samples only after the first order or a strong signal.",
         "Idea Hunter's take: Claude/Gemini: Claude writes Etsy titles, tags and descriptions and turns each customer's song link and photo into a mockup brief; Gemini helps draft the Reel scripts.",
+        "Idea Hunter's take: Imaginative upgrade (opinion): make the artwork the customer's own sound. Print the soundwave of their own recording (a first-dance clip, a child's laugh, a late parent's voicemail) instead of a streaming code, and link the scan to a page they can keep adding to each anniversary. It removes the Spotify and album-art problem and gives a reason to sell a yearly 'add a memory' refill.",
         "Idea Hunter's take: Verdict: Go. Strongest tracked Etsy demand on the list and low cost, as long as the designs avoid Spotify branding and copied album art.",
         "Confirm Etsy works from Israel: Israel is on Etsy's list of countries eligible for Etsy Payments.",
         "Pick two products: a Spotify-code plaque and a photo-music magnet. Get quotes from a print-on-demand catalogue and one Israeli laser or print shop.",
@@ -104,7 +119,7 @@
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
-      "last_updated": "2026-12-09T21:17:00Z",
+      "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/ai-agents-connectop.png",
       "image_credit": "Screenshot of connectop.co.il, 9 Dec 2026. A competitor, shown to illustrate the offer and pricing.",
       "extra_images": [],
@@ -124,6 +139,18 @@
         {
           "label": "Digitalix: WhatsApp bot guide, Meta pricing change",
           "url": "https://www.digitalix.co.il/bot-whatsapp-laasaqim-2026/"
+        },
+        {
+          "label": "JNS: CBS survey on AI adoption by Israeli firms",
+          "url": "https://www.jns.org/news/israel-news/israel-sees-sharp-rise-in-workplace-ai-use-across-sectors"
+        },
+        {
+          "label": "Times of Israel blog: Israeli WhatsApp bot market map (written by a vendor)",
+          "url": "https://blogs.timesofisrael.com/israels-whatsapp-bot-market-mapped/"
+        },
+        {
+          "label": "Shibolet: first Amendment 13 privacy fine",
+          "url": "https://www.shibolet.com/?p=26776"
         }
       ],
       "demand_evidence": [
@@ -156,6 +183,21 @@
           "metric": "Meta changed WhatsApp pricing on 1 Oct 2026: each business number gets 1,000 free service messages a month (Digitalix)",
           "value": "",
           "source_url": "https://www.digitalix.co.il/bot-whatsapp-laasaqim-2026/"
+        },
+        {
+          "metric": "Israel CBS Business Tendency Survey (firms with 10+ employees, surveyed March 2026): nearly 4 in 10 expect to adopt AI within six months, up from about 1 in 4 a year earlier; non-adopters citing lack of knowledge rose from about 8% to 16% (JNS, 6 Jun 2026)",
+          "value": "",
+          "source_url": "https://www.jns.org/news/israel-news/israel-sees-sharp-rise-in-workplace-ai-use-across-sectors"
+        },
+        {
+          "metric": "Market map by a vendor (Achiya Cohen, who sells these bots; Times of Israel blog, 30 Jul 2026): custom builds ₪3,500-12,000 one-time; SmartRise lists an AI bot at ₪97 a month plus ₪1,500 setup. Names ten providers, so the field is wider than the four on this card",
+          "value": "",
+          "source_url": "https://blogs.timesofisrael.com/israels-whatsapp-bot-market-mapped/"
+        },
+        {
+          "metric": "Two separate research agents in the 10 Dec 2026 multi-agent scan ranked this idea first or second for local fit. That is agreement between researchers, not a demand number",
+          "value": "",
+          "source_url": null
         }
       ],
       "trend_data": [],
@@ -173,13 +215,15 @@
         "Meta changes WhatsApp message pricing and rules; the last change was 1 Oct 2026.",
         "Israeli privacy-law duties for customer chats were not researched here.",
         "Retainer work means ongoing support and fixing wrong AI answers.",
-        "Stripe does not support Israel-based businesses, per getpaidatlas; invoice locally."
+        "Stripe does not support Israel-based businesses, per getpaidatlas; invoice locally.",
+        "Privacy law: enforcement of Amendment 13 has started. The first fine was ₪256,000 on 21 Jul 2026, against the health fund Meuhedet for reporting a security incident late (Shibolet). What the law requires of a small bot provider handling customer chats was not checked."
       ],
       "how_to_launch": [
         "Idea Hunter's take: Sharper angle (opinion): sell a result, not a bot. For one vertical, package it as 'we answer every missed WhatsApp and call and book it', and offer a free pilot month that you renew only if it books appointments. The card already suggests clinics, salons or contractors.",
         "Idea Hunter's take: Israel twist (opinion): add a small Hebrew AI website with the same WhatsApp agent built in. This folds in the X-scan watchlist note about an AI website service for local businesses, and gives the pitch two parts instead of one.",
         "Idea Hunter's take: Cheap test this week: build one Hebrew demo agent on a test number, record a 2-minute screen video of a booking, and line up 3 local businesses for a pilot. Valentin makes any contact himself.",
         "Idea Hunter's take: Claude/Gemini: Claude Code on his PC builds the demo flow and the Hebrew prompts; Gemini helps write the Hebrew pitch and a one-page offer priced inside the market ranges on this card.",
+        "Idea Hunter's take: Imaginative upgrade (opinion): lead with a free 'missed messages report'. For one week, count how many WhatsApp messages and calls a business got after hours and how long each waited, then show the owner the number. The agent sells itself on that report. Add a public demo number anyone can message to 'book a fake haircut', which also makes a funny short video.",
         "Idea Hunter's take: Verdict: Maybe. The best local-fit idea with recurring income, but at least four Israeli providers already publish prices, so it only works with a narrow vertical.",
         "Pick one vertical: for example clinics, salons or contractors. A narrow offer beats the generic bots above.",
         "Build a Hebrew demo: a workflow tool, an AI model and a WhatsApp Business API provider, as STSICONIC describes its own build.",
@@ -200,7 +244,7 @@
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
-      "last_updated": "2026-12-09T21:17:00Z",
+      "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/coloring-blanket.jpg",
       "image_credit": "Product photo from PrintKK's own listing page (placeholder logo, so a supplier mockup shot), printkk.com.",
       "extra_images": [],
@@ -220,6 +264,10 @@
         {
           "label": "Rising Trends: print-on-demand trends 2027",
           "url": "https://www.risingtrends.co/blog/print-on-demand-trends"
+        },
+        {
+          "label": "Alura: Etsy requires duty-paid shipping to the US",
+          "url": "https://www.alura.io/news/us-orders-ddp-required"
         }
       ],
       "demand_evidence": [
@@ -268,18 +316,202 @@
         "Seasonal swings: searches peaked in June 2026 and were lower by September.",
         "Copycats: low difficulty invites new sellers.",
         "Cross-border costs: the US duty-free limit is suspended; the EU added a €3 duty in July and a €2 handling fee in November 2026; Printify adds $0.40 per US order through 17 Jan 2027.",
-        "Children's textile safety rules were not researched."
+        "Children's textile safety rules were not researched.",
+        "Etsy has required duty-paid (DDP) shipping for orders sent to the US from outside the US since 9 Jul 2026 (Alura, checked 10 Dec 2026). Print and ship inside the US, or price the duty in."
       ],
       "how_to_launch": [
         "Idea Hunter's take: Sharper angle (opinion): position it as a shared parent-and-child activity, not just a blanket. The PrintKK photo itself shows a parent and child colouring together. Add a matching printable colouring page as a free bonus.",
         "Idea Hunter's take: Israel twist (opinion): a Hebrew-alphabet (aleph-bet) colouring blanket, which the card already flags as something few competitors will have. Aim it at Israeli families and at Jewish families abroad; local demand for it was not measured.",
         "Idea Hunter's take: Cheap test this week: order one sample to check print quality and marker bleed, list one Etsy design, and post a short colouring time-lapse video.",
         "Idea Hunter's take: Claude/Gemini: Gemini's image generation can sketch original line-art designs, including Hebrew letters; Claude writes the Etsy listing and video captions.",
+        "Idea Hunter's take: Imaginative upgrade (opinion): the class blanket. Every child in a kindergarten group draws one square, the squares are joined into one colour-in blanket, and the parents buy it together as the end-of-year gift for the teacher. One sale reaches 30 families. Whether parents' committees would buy it is untested.",
         "Idea Hunter's take: Verdict: Maybe. Big search growth, but demand swings by season and the supplier's US shipping (from $20.16 for the first item) eats into the margin.",
         "Order one sample: from a US or EU print provider, to check print quality and marker bleed.",
         "Draw five original designs: family, kids, animals, and a Hebrew-letter set that few competitors will have.",
         "Open the Etsy listing: lead the title with the keyword 'coloring blanket' and add a short colouring video.",
         "Sell to the US and EU: use providers in the buyer's region to avoid customs duties from Israel."
+      ]
+    },
+    {
+      "id": "israel-made-judaica-jewellery",
+      "title": "Made-in-Israel Judaica and Hebrew-name jewellery",
+      "one_line_pitch": "Small Judaica pieces and Hebrew-name jewellery made in Israel, sold online to Jewish buyers abroad.",
+      "why_its_hot": "$8.7M tracked online Judaica revenue in 2025, average order $200-300 (Grips Intelligence)",
+      "category": "physical product",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 4,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "A real origin advantage and high order values, but US orders must ship duty-paid and the tracked category has slid since May.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: sell occasions, not objects. A bat mitzvah, a wedding and a new baby each come with a deadline and a gift budget."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: the origin is the product. Put a card in every box naming the workshop and the town; sellers abroad cannot copy that."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Mock up three designs, post them, and take pre-orders with a stated delivery date. Make to order; buy no stock."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: a 'year of blessings' gift. Grandparents buy once, and four small pieces arrive through the year (new year, Hanukkah, Purim, Passover) for a grandchild abroad. One sale becomes four shipments and a renewal next year."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-09T23:21:22Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Grips Intelligence: Judaica and religious gifts, tracked online revenue",
+          "url": "https://gripsintelligence.com/insights/industries/religious-ceremonial/judaica-and-religious-gifts"
+        },
+        {
+          "label": "Alura: Etsy requires duty-paid shipping to the US",
+          "url": "https://www.alura.io/news/us-orders-ddp-required"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Grips Intelligence: $8.7M tracked online revenue in 2025 across 15+ tracked retailers, described as up 20-50% on the year before; average order value $200-300 (Oct 2026)",
+          "value": "",
+          "source_url": "https://gripsintelligence.com/insights/industries/religious-ceremonial/judaica-and-religious-gifts"
+        },
+        {
+          "metric": "Grips Intelligence: indexed monthly revenue fell 21% from May to October (page dated Oct 2026). The page's product list includes non-Judaica items, so treat its data with caution",
+          "value": "",
+          "source_url": "https://gripsintelligence.com/insights/industries/religious-ceremonial/judaica-and-religious-gifts"
+        },
+        {
+          "metric": "Established Israeli jewellery shops already sell on Etsy. Reported by the 10 Dec 2026 scan; shop sales counts were not checked at the source",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote yet. Needs a workshop price per piece and a duty-paid courier price to the US.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US",
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: do not copy other designers' pieces or use brand names. Nothing else was checked.",
+        "US shipping from Israel: Etsy has required duty-paid (DDP) shipping for orders sent to the US from outside the US since 9 Jul 2026 (Alura, checked 10 Dec 2026). Print and ship inside the US, or price the duty in. The duty rate on Israeli jewellery was not checked.",
+        "Metal-content, hallmark and children's-jewellery rules in the US and EU were not checked.",
+        "Needs making skill or a workshop partner, and long-established Israeli shops already compete."
+      ],
+      "how_to_launch": [
+        "Get three quotes this week: from Israeli workshops (casting or laser engraving) for a small batch of one name-necklace design.",
+        "Price a duty-paid parcel: ask a courier what a 100 g jewellery parcel to the US costs with duties prepaid.",
+        "List five pieces: on Etsy and Instagram, each photographed in Israel with a short 'made here' story.",
+        "Measure for 30 days: favourites, messages and orders, before buying any stock."
+      ]
+    },
+    {
+      "id": "niche-shopify-app",
+      "title": "Niche Shopify app sold through the Shopify App Store",
+      "one_line_pitch": "A small paid app that does one narrow job for Shopify merchants, billed through Shopify.",
+      "why_its_hot": "0% revenue share on the first $1M of lifetime app revenue (Shopify developer docs)",
+      "category": "digital",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 5,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Entry is cheap and Shopify bills merchants for you, but revenue is concentrated: the youngest fifth of apps has a median of about $190 a month (Barn2 estimate).",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: let the reviews pick the product. Build the one thing merchants keep asking a mid-sized app for in its three-star reviews."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: stores that sell in Hebrew or ship from Israel are a niche global apps handle poorly (right-to-left storefronts, local shipping). How many such stores exist was not measured."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Describe the app on one page, post it in two Shopify merchant communities, and ask for 10 stores to join a waitlist before building."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: build the tool for the other ideas on this dashboard first: a 'song and photo to mockup' personaliser for print-on-demand gift shops. You are its first user, and every seller copying music-memory gifts becomes a customer instead of a competitor."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-09T23:21:22Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Shopify developer docs: revenue share",
+          "url": "https://shopify.dev/docs/apps/launch/distribution/revenue-share"
+        },
+        {
+          "label": "Barn2: Shopify app revenue analysis (modelled estimates)",
+          "url": "https://barn2.com/?p=712947"
+        },
+        {
+          "label": "Indie Hackers: Zigpoll, solo founder (self-reported)",
+          "url": "https://www.indiehackers.com/post/hitting-125k-mrr-as-a-solo-founder-by-doubling-down-on-the-right-segment-c4o2Tfs6mjdpip5yZhaO"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Shopify: $19 one-time registration fee; 0% revenue share on the first $1,000,000 of lifetime gross app revenue, 15% above that; 2.9% processing fee (checked 10 Dec 2026)",
+          "value": "",
+          "source_url": "https://shopify.dev/docs/apps/launch/distribution/revenue-share"
+        },
+        {
+          "metric": "Barn2 (19 Oct 2026, modelled estimates for 1,675 apps with pricing data): the top 83 apps take 72.2% of estimated revenue; half of the apps share 0.6%",
+          "value": "",
+          "source_url": "https://barn2.com/?p=712947"
+        },
+        {
+          "metric": "Barn2 estimate: median about $190 a month for the youngest fifth of apps and about $19,100 for the oldest fifth. The author says any single app's figure could be off by a factor of two",
+          "value": "",
+          "source_url": "https://barn2.com/?p=712947"
+        },
+        {
+          "metric": "Zigpoll (solo founder, self-reported, not verified): about $125K monthly recurring revenue, with around a third of signups from the Shopify App Store",
+          "value": "",
+          "source_url": "https://www.indiehackers.com/post/hitting-125k-mrr-as-a-solo-founder-by-doubling-down-on-the-right-segment-c4o2Tfs6mjdpip5yZhaO"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "$19 one-time Shopify registration fee (Shopify). Build time and hosting are not quoted.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: use your own name, icon and code; do not copy another app's listing or interface. App Store review rules were not checked.",
+        "Israel: how Shopify pays out to a developer based in Israel was not checked.",
+        "Platform dependency: Shopify can ship the feature itself or change the terms.",
+        "Most new apps earn very little (Barn2 estimates above)."
+      ],
+      "how_to_launch": [
+        "Find the gap this week: read the one-star and three-star reviews of 10 mid-sized apps in one category and list the complaints that repeat.",
+        "Check payouts: confirm how Shopify pays app developers based in Israel before writing code.",
+        "Build one feature: a single-job app on a free development store.",
+        "List it and measure: installs, trial-to-paid rate and uninstall reasons for 30 days before adding anything."
       ]
     },
     {
@@ -290,11 +522,11 @@
       "category": "local",
       "score": null,
       "score_breakdown": null,
-      "rank": 4,
+      "rank": 6,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
-      "last_updated": "2026-12-09T21:17:00Z",
+      "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/gacha-japan.jpg",
       "image_credit": "Capsule toy machines, Chiba, Dec 2021. Photo by Ka23 13, CC BY 4.0, via japanesebest.jp. Second image: gacha figure set listed at ₪49 on an Israeli store, shippuden.store (listing showed sold out).",
       "extra_images": [
@@ -377,6 +609,7 @@
         "Idea Hunter's take: Israel twist (opinion): original capsules themed on Israeli humour and everyday life, made with local illustrators, so there is no anime licensing. Whether Israeli buyers want that is untested.",
         "Idea Hunter's take: Cheap test this week: post 3 to 5 funny capsule-pull clips with mock capsules and a pre-order form; only order stock and a machine if pre-orders come in.",
         "Idea Hunter's take: Claude/Gemini: Gemini can generate capsule character concepts for the illustrator brief; Claude writes the pre-order page and Hebrew captions.",
+        "Idea Hunter's take: Imaginative upgrade (opinion): rent the machine instead of placing it. A capsule machine for bar and bat mitzvahs, weddings and company events, filled with capsules made for that event (guests' names, inside jokes, small prizes). The event pays up front, there is no site rent, and every event is filmed content.",
         "Idea Hunter's take: Verdict: Maybe. There is a real gap in Israel, but it needs money up front for stock and machines, and Japan's numbers don't prove Israeli demand.",
         "Test cheaply first: try one or two machines in a café or mall on a revenue share before buying a fleet.",
         "Start with original designs: local-artist capsules avoid licensing; add licensed anime capsules only from an authorised importer.",
@@ -392,11 +625,11 @@
       "category": "digital",
       "score": null,
       "score_breakdown": null,
-      "rank": 5,
+      "rank": 7,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
-      "last_updated": "2026-12-09T21:17:00Z",
+      "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/printable-elf-trend.png",
       "image_credit": "Screenshot of eMarketInsight, Etsy rising phrases, data through 6 Dec 2026.",
       "extra_images": [],
@@ -416,6 +649,10 @@
         {
           "label": "ModJewishPrintables (Etsy shop)",
           "url": "https://www.etsy.com/in-en/shop/ModJewishPrintables"
+        },
+        {
+          "label": "Digital Trends: Etsy sellers and AI-generated listings",
+          "url": "https://www.digitaltrends.com/computing/etsy-sellers-are-quitting-as-ai-slop-floods-the-handmade-marketplace/"
         }
       ],
       "demand_evidence": [
@@ -457,13 +694,15 @@
         "Brand names: 'Elf on the Shelf' is a brand; eMarketInsight advises against brand names in titles.",
         "Seasonal and low-priced; the window can pass before sales build.",
         "Heavy competition in printables.",
-        "Jewish-holiday buyers may be mostly outside Israel; the demand split was not measured."
+        "Jewish-holiday buyers may be mostly outside Israel; the demand split was not measured.",
+        "AI-made listings: individual Etsy sellers of illustrations and patterns report sales drops of 30% to 98% as AI-generated listings multiply (Digital Trends, 25 Sep 2026). Anecdotal, and the article does not name printables specifically."
       ],
       "how_to_launch": [
         "Idea Hunter's take: Sharper angle (opinion): build one reusable 'holiday activity kit' template (arrival letter, scene, countdown) and re-skin it for each holiday, so every new holiday is a quick refresh instead of a new product.",
         "Idea Hunter's take: Israel twist (opinion): Hanukkah is under way now, so the next targets are later holidays such as Purim. Check the 2027 dates of the holidays you pick, and list a few weeks before each.",
         "Idea Hunter's take: Cheap test this week: publish one Hebrew and English kit on Etsy plus one Pinterest or Reels clip. Cost is near zero.",
         "Idea Hunter's take: Claude/Gemini: Claude writes the Hebrew and English letter texts and Etsy tags; Gemini helps with illustrations.",
+        "Idea Hunter's take: Imaginative upgrade (opinion): make it personal and make it for a class. A kit that arrives with the child's name and photo already in the letter is harder to copy than a generic file, and a 'classroom licence' version for teachers and Jewish schools abroad sells one file for a whole class at a higher price.",
         "Idea Hunter's take: Verdict: Maybe. Near-zero cost, but very crowded and seasonal; treat it as a cheap side test, not the main bet.",
         "Pick the next holiday: seasonal searches start weeks before the date; list early.",
         "Design one kit in two languages: a letter, a scene and a countdown as one bundle.",
@@ -479,7 +718,7 @@
       "category": "content",
       "score": null,
       "score_breakdown": null,
-      "rank": 6,
+      "rank": 8,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -558,13 +797,15 @@
         "Idea Hunter's take: Israel twist (opinion): a Hebrew meme page about everyday Israeli life that sells its own shirts. No search found one yet (a quick check), though Hebrew funny-shirt shops already exist.",
         "Idea Hunter's take: Cheap test this week: post one funny video a day for 7 days on a new page, mock up 5 original designs, and put a pre-order link in the bio. Measure link clicks, not followers.",
         "Idea Hunter's take: Claude/Gemini: Claude batch-writes joke and caption ideas and shirt slogans; Gemini helps make the visual designs. Keep them original.",
+        "Idea Hunter's take: Imaginative upgrade (opinion): the comment becomes the shirt. Each week followers vote on the punchline, the funniest comment is printed (with the commenter's OK and a credit) and sold for 72 hours only. Limited drops create urgency without stock, and the audience writes the jokes.",
         "Idea Hunter's take: Verdict: Maybe. Fits Valentin's funny-video skill and costs little, but the model's sales are estimates and a big following takes time.",
         "Pick one humor niche, for example Israeli everyday life, reserve duty or tech work. The page and the shirts should share the same jokes.",
         "Batch-make designs with Claude and Gemini: 20 to 50 ideas a week, keep the best 5 to 10, original designs only.",
         "Set up print on demand: connect Gelato, Printify or an Israeli printer to a Shopify or Etsy store, and order one sample.",
         "Grow the meme page: post daily; test short funny videos with a shirt reveal. Instagram Shops and product tagging are not available to accounts in Israel, so use the bio link.",
         "Choose the market: English memes reach the US and Europe; Hebrew designs target Israel, where funny-shirt shops already sell at ₪49 to ₪89."
-      ]
+      ],
+      "last_updated": "2026-12-09T23:21:22Z"
     },
     {
       "id": "squishies-israel",
@@ -574,7 +815,7 @@
       "category": "physical product",
       "score": null,
       "score_breakdown": null,
-      "rank": 7,
+      "rank": 9,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-10",
@@ -664,12 +905,14 @@
         "Idea Hunter's take: Israel twist (opinion): collector boxes with original Israeli-themed characters instead of brand lookalikes, since brand-shaped squishies drew complaints from brand owners.",
         "Idea Hunter's take: Cheap test this week: post a funny squishy 'review' or squeeze video in Hebrew and open a birthday-party booking form on Instagram; buy stock only after bookings.",
         "Idea Hunter's take: Claude/Gemini: Claude writes the Hebrew party-package offer and video scripts; Gemini helps design original characters.",
+        "Idea Hunter's take: Imaginative upgrade (opinion): give the squishies a story. One original character a month with a name, an 'adoption certificate' and a short funny video series, plus a 'squishy hospital' clip format for burst ones. Kids collect the cast, not the foam, which is harder for a supermarket set to copy.",
         "Idea Hunter's take: Verdict: Maybe. Demand in Israel is proven, but it is crowded, can fade like a fad, and has toy-safety warnings.",
         "Pick a narrow angle: squishy birthday parties, collector or mystery boxes, or original designs, rather than plain resale.",
         "Test a small batch: Kiki started with a few hundred units from two suppliers for about ₪5,000. Check safety labels before ordering.",
         "Build on TikTok and Instagram: both Israeli leaders grew through unboxing and squeeze videos.",
         "Add a physical touchpoint: mall stands and events drive sales for Kiki."
-      ]
+      ],
+      "last_updated": "2026-12-09T23:21:22Z"
     },
     {
       "id": "proven-niche-app-clone-solo",
@@ -679,11 +922,11 @@
       "category": "digital",
       "score": null,
       "score_breakdown": null,
-      "rank": 8,
+      "rank": 10,
       "rank_change": null,
       "status": "new",
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-09T22:26:23Z",
+      "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/app-clone-peak-games-stats.png",
       "image_credit": "Image from @peekly_app's X post of 9 Dec 2026: Peekly's App Store estimates for Peak Games (Toon Blast, Match Factory!, Toy Blast). Peekly estimates, not company figures.",
       "extra_images": [
@@ -788,6 +1031,7 @@
         "Idea Hunter's take: Israel twist (opinion): a Hebrew version of a proven subscription utility. No verified Hebrew example with numbers was found, so this gap is unproven.",
         "Idea Hunter's take: Cheap test this week: pick 3 candidate niches, check competitors and Google Trends, post 5 funny short videos about the problem, and see which gets saves and comments before writing code.",
         "Idea Hunter's take: Claude/Gemini: Claude Code builds the app prototype on his PC; Gemini helps research competitor apps and draft App Store listing text.",
+        "Idea Hunter's take: Imaginative upgrade (opinion): sell the subscription before the app exists. Build a one-page 'fake door' for the app for one tribe with its own language and jokes, run a daily funny series where the app is the punchline, and write code only after 50 people have joined a paid waitlist.",
         "Idea Hunter's take: Verdict: Maybe. Cheap to build, but 9 in 10 indie apps earn under $100 a month, and Apple rejects copycats.",
         "Pick a niche where similar apps already earn (check estimated revenue of 3 to 5 competitors).",
         "Check you can reach users before building: Google Trends plus creators on TikTok and Instagram.",
@@ -798,6 +1042,350 @@
       ]
     },
     {
+      "id": "anglo-olim-concierge",
+      "title": "English-language settling-in help for new immigrants",
+      "one_line_pitch": "A paid helper for English-speaking newcomers to Israel, for one narrow job such as bank or health-fund paperwork.",
+      "why_its_hot": "More than 1,100 North American immigrants arrived in August 2026 (Nefesh B'Nefesh, via Algemeiner)",
+      "category": "service",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 11,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Arrivals are at a record and people already pay for this, but it sells your own hours and needs fluent English and bureaucracy know-how.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: sell one fixed-price outcome ('bank account open in a week'), not open-ended help by the month."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: the first 90 days after landing are when people pay. Partner with one rental agent or mover who meets newcomers first."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Post one useful checklist in an English-language newcomers group and offer three free sessions. Count how many ask the price."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: stop selling hours. Turn your checklists into a WhatsApp 'landing buddy' that answers in English and hands off to you for paid tasks: idea no. 2 pointed at customers who cannot read Hebrew. Or sell relocation packs to tech employers hiring from abroad, who pay per hire."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-09T23:21:22Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Algemeiner: record North American immigration, August 2026",
+          "url": "https://algemeiner.com/2026/08/27/north-american-aliyah-reaches-record-high-august-thousands-choose-israel-despite-regional-uncertainty"
+        },
+        {
+          "label": "JNS: Belong, a paid concierge service for immigrants (2024)",
+          "url": "https://www.jns.org/israel-news/new-private-company-offers-concierge-service-to-olim"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Nefesh B'Nefesh via Algemeiner (27 Aug 2026): more than 1,100 North American immigrants in August 2026, more than 4,000 projected for the year, about 250 of them retirees",
+          "value": "",
+          "source_url": "https://algemeiner.com/2026/08/27/north-american-aliyah-reaches-record-high-august-thousands-choose-israel-despite-regional-uncertainty"
+        },
+        {
+          "metric": "Competitor price: Belong charged ₪1,000 (about $270) a month and had nine staff (JNS, 9 Apr 2024; may have changed)",
+          "value": "",
+          "source_url": "https://www.jns.org/israel-news/new-private-company-offers-concierge-service-to-olim"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. The cost is mainly time; insurance and business registration were not priced.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "IL",
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: none found. Do not use Nefesh B'Nefesh or ministry names and logos as an endorsement.",
+        "Licensing in Israel: legal, tax, medical and financial advice need a licence. Where accompaniment ends and advice begins was not checked with a lawyer.",
+        "Nefesh B'Nefesh helps immigrants for free.",
+        "Bound to your own hours, and you handle IDs and personal documents."
+      ],
+      "how_to_launch": [
+        "Pick one job this week: for example opening a bank account or choosing a health fund, and write the full checklist.",
+        "Do three for free: Valentin makes the contacts himself; ask each person what they would have paid.",
+        "Set one fixed price: per task, not per month.",
+        "Measure referrals: this market runs on word of mouth."
+      ]
+    },
+    {
+      "id": "laser-cut-tabletop-accessories",
+      "title": "Laser-cut tabletop gaming accessories",
+      "one_line_pitch": "Original dice trays, spell templates and game-night accessories made on a laser cutter for tabletop players.",
+      "why_its_hot": "Hexwood Forge: nearly $100,000 in 2024 with two founders (DollarSprout, self-reported)",
+      "category": "physical product",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 12,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "A two-person maker reports near six-figure sales, but it needs hands-on production and cheap items ship badly from Israel to the US.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: make things for the person who runs the game. They buy for the whole table and come back for every campaign."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: Hebrew-language spell templates and trackers for Israeli groups; nobody abroad will make them. The size of that market was not checked."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Design one dice tray, order five from an Israeli laser-cutting service, and take them to one game shop or game night for pre-orders."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: the campaign keepsake. When a group finishes a campaign, sell an engraved plaque with the characters' names, the dates and the best line anyone said. It is the music-memory plaque for gamers and uses only the customers' own words."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-09T23:21:22Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "DollarSprout: Hexwood Forge, tabletop accessories (self-reported)",
+          "url": "https://dollarsprout.com/how-two-gamers-built-a-140k-tabletop-accessories-brand/"
+        },
+        {
+          "label": "eRank: top Etsy keywords, September 2026",
+          "url": "https://help.erank.com/blog/top-keywords-on-etsy-september-2026/"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Hexwood Forge (two co-founders, laser engraver; self-reported): nearly $100,000 revenue in 2024 and $140,000 projected for 2025, sold on Etsy, at conventions and wholesale (DollarSprout, updated 1 Apr 2025)",
+          "value": "",
+          "source_url": "https://dollarsprout.com/how-two-gamers-built-a-140k-tabletop-accessories-brand/"
+        },
+        {
+          "metric": "eRank, Etsy US, September 2026: 'keycaps' was the no. 19 search, and 'dice' appeared in the top-200 click-through list at no. 114",
+          "value": "",
+          "source_url": "https://help.erank.com/blog/top-keywords-on-etsy-september-2026/"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No machine price quoted. Start by ordering from a laser-cutting service instead.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: Dungeons & Dragons, Magic and similar names, logos and characters are trademarks. Use generic terms and original art; many downloadable design files forbid commercial use.",
+        "US shipping from Israel: Etsy has required duty-paid (DDP) shipping for orders sent to the US from outside the US since 9 Jul 2026 (Alura, checked 10 Dec 2026). Print and ship inside the US, or price the duty in.",
+        "The number of tabletop players in Israel was not checked.",
+        "Hands-on production; the Hexwood figures are from interviews, not accounts."
+      ],
+      "how_to_launch": [
+        "Test without a machine this week: design one dice tray and order five from an Israeli laser-cutting service.",
+        "Show it at a table: take it to a local game shop or game night and ask what people would pay.",
+        "List on Etsy: work out the duty-paid US shipping price first.",
+        "Buy a machine only after 20 orders."
+      ]
+    },
+    {
+      "id": "ai-search-visibility-audits",
+      "title": "AI-search visibility audits for small businesses",
+      "one_line_pitch": "A fixed-price report showing a small business how AI assistants describe and recommend it, and what to fix.",
+      "why_its_hot": "76% of SMB marketers call AI citations extremely or very important; 14.7% feel very confident (EMARKETER and Semify)",
+      "category": "service",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 13,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Two surveys confirm demand, but the field is saturated, typical projects are $150-300 and results are hard to prove; worth it only with existing SEO skill.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: one trade in one city. 'Which dentist does ChatGPT recommend in Haifa?' is a pitch a dentist understands in ten seconds."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: run the audit in Hebrew, where assistants have less to draw on and small fixes may move results. Untested."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Ask three AI assistants the questions a customer would ask about five local businesses, record who gets recommended, and show the five owners."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: publish a monthly league table, 'the 10 Tel Aviv restaurants AI recommends most'. Businesses that are missing come to you, and the table is content. Use the audit as the door-opener for the Hebrew WhatsApp agent: the audit finds the customers, the agent answers them."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-09T23:21:22Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "EMARKETER and Semify: SMBs and AI search visibility",
+          "url": "https://www.emarketer.com/content/smbs-recognize-ai-search-visibility-critical-struggle-measure-impact"
+        },
+        {
+          "label": "Search Engine Journal: Fiverr survey of search freelancers",
+          "url": "https://www.searchenginejournal.com/fiverr-survey-search-freelancers-geo-demand/590403/"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "EMARKETER and Semify survey (26 Oct 2026): 76.0% of SMB marketers say appearing in AI-generated search answers is 'extremely or very important'; 14.7% feel 'very confident' optimising for it",
+          "value": "",
+          "source_url": "https://www.emarketer.com/content/smbs-recognize-ai-search-visibility-critical-struggle-measure-impact"
+        },
+        {
+          "metric": "Fiverr survey via Search Engine Journal (22 Sep 2026): 67% of surveyed search freelancers saw more GEO requests in the past year. Self-reported; Fiverr did not disclose the sample size",
+          "value": "",
+          "source_url": "https://www.searchenginejournal.com/fiverr-survey-search-freelancers-geo-demand/590403/"
+        },
+        {
+          "metric": "Fiverr marketplace data: GEO services grew 29% from November 2025 to April 2026",
+          "value": "",
+          "source_url": "https://www.searchenginejournal.com/fiverr-survey-search-freelancers-geo-demand/590403/"
+        },
+        {
+          "metric": "Price pressure (same survey): 61% report typical projects of $150-300, and 61% say clients expect lower prices because AI is involved",
+          "value": "",
+          "source_url": "https://www.searchenginejournal.com/fiverr-survey-search-freelancers-geo-demand/590403/"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. Mainly time plus AI subscriptions.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: none found. Running large numbers of automated queries against AI assistants may breach their terms; not checked.",
+        "Israel: Hebrew-language demand and local competitors were not checked. Invoice foreign clients directly; Stripe is not open to Israeli businesses per the note on idea no. 2.",
+        "Saturated and price-pressured (Fiverr survey above).",
+        "Hard to prove: the Fiverr survey itself does not test whether the work improves results."
+      ],
+      "how_to_launch": [
+        "Run five free audits this week: record what three AI assistants say about five local businesses.",
+        "Package it: a two-page report with a fix list and one fixed price.",
+        "Sell ten: to businesses that did not appear, with the screenshot as the pitch. Valentin makes the contacts himself.",
+        "Measure repeat demand: how many buy a second audit after 60 days."
+      ]
+    },
+    {
+      "id": "beginner-needlepoint-kits",
+      "title": "Beginner needlepoint kits",
+      "one_line_pitch": "Ready-to-stitch needlepoint kits with canvas, thread and instructions for first-time crafters.",
+      "why_its_hot": "Needlepoint searches up 251% year over year (Michaels 2026 Creativity Trend Report, via Better Homes & Gardens)",
+      "category": "physical product",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 14,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "A fast-growing craft with a $7,000-to-$4.4M example, but the winners now have staff, and kits are bulky to ship from Israel.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: sell the first finished piece, not the hobby: a small kit that a beginner completes in one weekend."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: Hebrew instructions and Israeli motifs for the local market, where imported kits come in English. Local demand was not checked."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Design one small pattern, assemble five kits from local craft-shop supplies, and offer them in one Hebrew crafting Facebook group."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: stitch your own photo. The customer sends a picture and gets a kit with a pattern made from it: their dog, their front door, their grandmother's kitchen. Or a home-blessing kit in Hebrew as a housewarming gift. Personal kits cannot be undercut by a marketplace copy."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-09T23:21:22Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Better Homes & Gardens via AOL: crafting trends 2026",
+          "url": "https://www.aol.com/lifestyle/8-biggest-crafting-trends-2026-194606392.html"
+        },
+        {
+          "label": "CNBC Make It via NBC Chicago: Penny Linn Designs",
+          "url": "https://www.nbcchicago.com/news/business/money-report/33-year-old-spent-7000-to-start-her-kitchen-table-side-hustle-now-her-business-brings-in-4-4-million-a-year/3685527"
+        },
+        {
+          "label": "Etsy Community: Trend Edit Fall/Winter 2026",
+          "url": "https://community.etsy.com/forum/etsy-success-300/topic/etsy-insights-etsy-trend-edit-fallwinter-26-190171/"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Michaels' 2026 Creativity Trend Report: needlepoint searches up 251% year over year (Better Homes & Gardens, 10 Mar 2026)",
+          "value": "",
+          "source_url": "https://www.aol.com/lifestyle/8-biggest-crafting-trends-2026-194606392.html"
+        },
+        {
+          "metric": "Penny Linn Designs: started with $7,000 in supplies, more than $4.4M in sales in 2024 at a 36% margin, per documents CNBC reviewed; now 10 full-time and 24 part-time staff (28 Feb 2025)",
+          "value": "",
+          "source_url": "https://www.nbcchicago.com/news/business/money-report/33-year-old-spent-7000-to-start-her-kitchen-table-side-hustle-now-her-business-brings-in-4-4-million-a-year/3685527"
+        },
+        {
+          "metric": "Etsy Trend Edit Fall/Winter 2026 (data as of 14 Sep 2026): searches for DIY activities up 8,500% and beginner sewing patterns up 125% year over year. Needlepoint is not named",
+          "value": "",
+          "source_url": "https://community.etsy.com/forum/etsy-success-300/topic/etsy-insights-etsy-trend-edit-fallwinter-26-190171/"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "One cited example, not a quote: Penny Linn's founder started with $7,000 in supplies (CNBC). A five-kit test costs far less; not priced.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: use original patterns. Do not stitch characters, logos or other designers' canvases.",
+        "US shipping from Israel: Etsy has required duty-paid (DDP) shipping for orders sent to the US from outside the US since 9 Jul 2026 (Alura, checked 10 Dec 2026). Print and ship inside the US, or price the duty in. Kits are bulkier than jewellery.",
+        "Toy-safety rules apply if the kit is sold for children; not checked.",
+        "Established sellers have teams and stock; a solo seller competes on a niche."
+      ],
+      "how_to_launch": [
+        "Make five kits this week: one small original pattern, supplies from a local craft shop.",
+        "Sell them locally first: one Hebrew crafting group or a market stall, no shipping problem.",
+        "Film one finished piece: a time-lapse from blank canvas to done.",
+        "Decide on export only after 20 local sales."
+      ]
+    },
+    {
       "id": "framed-album-decor-games",
       "title": "Framed 'album' decor for hit games",
       "one_line_pitch": "Frame a hit game's soundtrack album with vinyl as wall decor. Held back by game-art licensing.",
@@ -805,11 +1393,11 @@
       "category": "physical product",
       "score": null,
       "score_breakdown": null,
-      "rank": 9,
+      "rank": 15,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
-      "last_updated": "2026-12-09T21:17:00Z",
+      "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/gta6-album-variants.jpg",
       "image_credit": "Image from the @GTASeries X post of 18 Sep 2026 listing all 13 variants of GTA VI: The Album.",
       "extra_images": [],
@@ -860,6 +1448,7 @@
         "Idea Hunter's take: Israel twist (opinion): frames for Israeli music albums and army or reserve-unit memorabilia the customer owns. Demand for this was not measured.",
         "Idea Hunter's take: Cheap test this week: mock up 3 original frame designs, post them on Instagram and Etsy, and take pre-orders before buying frames.",
         "Idea Hunter's take: Claude/Gemini: Claude writes listing copy; Gemini makes lifestyle mockups clearly labelled as mockups.",
+        "Idea Hunter's take: Imaginative upgrade (opinion): frame the night, not the album. A frame built around the customer's own concert ticket, their record and a handwritten setlist or note, sold as an anniversary or 'first concert together' gift. Everything inside belongs to the customer, so there is no licence to ask for.",
         "Idea Hunter's take: Verdict: Skip the game-art version because of licensing; Maybe for a frame built around the customer's own records."
       ]
     },
@@ -871,11 +1460,11 @@
       "category": "physical product",
       "score": null,
       "score_breakdown": null,
-      "rank": 10,
+      "rank": 16,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
-      "last_updated": "2026-12-09T21:17:00Z",
+      "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/bag-charms-peppermint-pal.jpg",
       "image_credit": "Peppermint Pal plush bag charm on a red tote. Photo courtesy of Park Market, via Señora Era.",
       "extra_images": [],
@@ -915,6 +1504,7 @@
         "Idea Hunter's take: Israel twist (opinion): original charms with Israeli humour or Hebrew words; whether buyers want them is untested.",
         "Idea Hunter's take: Cheap test this week: post 5 original charm designs as images on Instagram or Etsy and take pre-orders; order the acrylic minimum (50 to 100 pieces) only if pre-orders cover it.",
         "Idea Hunter's take: Claude/Gemini: Gemini generates original charm concepts; Claude writes listing copy.",
+        "Idea Hunter's take: Imaginative upgrade (opinion): make the charm do something. A matching pair for best friends ties into Etsy's reported jump in personalized friend-gift searches, and a small NFC tag inside can open the owner's 'if found, message me' page. NFC cost and minimum orders are not quoted yet.",
         "Idea Hunter's take: Verdict: Maybe. Strong long-term search growth, but cheap competition and minimum orders."
       ]
     },
@@ -926,11 +1516,11 @@
       "category": "AI",
       "score": null,
       "score_breakdown": null,
-      "rank": 11,
+      "rank": 17,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
-      "last_updated": "2026-12-09T21:17:00Z",
+      "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": null,
       "image_credit": null,
       "extra_images": [],
@@ -966,6 +1556,7 @@
         "Idea Hunter's take: Israel twist (opinion): Hebrew custom songs for birthdays, weddings and bar or bat mitzvahs. Demand for Hebrew AI songs was not measured.",
         "Idea Hunter's take: Cheap test this week: make 2 or 3 sample songs for friends or family (with their OK), post them as funny or touching Reels, and offer the bundle on the music-gift listings.",
         "Idea Hunter's take: Claude/Gemini: Claude writes personalised Hebrew and English lyrics from a short customer questionnaire; an AI music tool turns them into the song.",
+        "Idea Hunter's take: Imaginative upgrade (opinion): the roast song. A funny song for a 40th or 50th birthday written from the family's own stories and WhatsApp jokes, delivered as a lyric video to play at the party. Humour is hard to automate well. The AI music tool's commercial-use terms still need checking.",
         "Idea Hunter's take: Verdict: Maybe. Best as an add-on to music-memory gifts; the standalone evidence is thin."
       ]
     },
@@ -977,11 +1568,11 @@
       "category": "content",
       "score": null,
       "score_breakdown": null,
-      "rank": 12,
+      "rank": 18,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
-      "last_updated": "2026-12-09T21:17:00Z",
+      "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/hebrew-kids-books-magical-book.jpg",
       "image_credit": "Share image from magical-book.com, one of the Israeli competitors.",
       "extra_images": [],
@@ -1014,6 +1605,7 @@
         "Idea Hunter's take: Israel twist: the local market is already served by Magical Book, Booqli, Zikit, Lumebook and lullaby.ink.",
         "Idea Hunter's take: Cheap test this week: not worth a dedicated test; at most, post one funny personalised-story clip and watch reactions.",
         "Idea Hunter's take: Claude/Gemini: Claude could write story templates, but that doesn't solve the crowding.",
+        "Idea Hunter's take: Imaginative upgrade (opinion): the one gap the crowded field may have missed: a bilingual Hebrew and English book for immigrant families, with a code that plays a grandparent abroad reading it in their own recorded voice. Still a Skip until someone checks whether the five local competitors already do it.",
         "Idea Hunter's take: Verdict: Skip. Crowded locally and no clear gap found."
       ]
     },
@@ -1025,11 +1617,11 @@
       "category": "physical product",
       "score": null,
       "score_breakdown": null,
-      "rank": 13,
+      "rank": 19,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
-      "last_updated": "2026-12-09T21:17:00Z",
+      "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": null,
       "image_credit": null,
       "extra_images": [],
@@ -1060,6 +1652,7 @@
         "Idea Hunter's take: Israel twist (opinion): custom canvas of Israeli places or family photos; not checked for local competition.",
         "Idea Hunter's take: Cheap test this week: list 2 or 3 print-on-demand canvas designs on Etsy using designs already made for the shirts.",
         "Idea Hunter's take: Claude/Gemini: Gemini adapts shirt designs to canvas layouts; Claude writes listings.",
+        "Idea Hunter's take: Imaginative upgrade (opinion): sell to teams, not individuals. An end-of-season canvas for a kids' sports team or dance class with every child's name, ordered once by the parents' group. One design, 15 to 30 buyers, and nobody else's brand involved.",
         "Idea Hunter's take: Verdict: Maybe, only as a cheap add-on to the meme-shirt brand; on its own the signal is weak."
       ]
     },
@@ -1071,11 +1664,11 @@
       "category": "local",
       "score": null,
       "score_breakdown": null,
-      "rank": 14,
+      "rank": 20,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
-      "last_updated": "2026-12-09T21:17:00Z",
+      "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/copper-bracelet-x-post.jpg",
       "image_credit": "Photo from @shellybrawlings on X, 8 Dec 2026, announcing the copper collection and a new base in Israel.",
       "extra_images": [],
@@ -1123,6 +1716,7 @@
         "Idea Hunter's take: Israel twist: already local, sold in Hebrew through X, Instagram and WhatsApp with pickup. Standing out needs a design or engraving angle; check whether engraved copper is common.",
         "Idea Hunter's take: Cheap test this week: a Hebrew pre-sale post with product photos and a short funny video; order a batch only if pre-orders come in.",
         "Idea Hunter's take: Claude/Gemini: Claude writes Hebrew post copy and offer text; Gemini helps with product-photo backgrounds.",
+        "Idea Hunter's take: Imaginative upgrade (opinion): engrave handwriting. The customer sends a photo of a note, a signature or a recipe line from a parent or grandparent, and it is engraved on the copper. It turns a commodity bracelet into something that cannot be bought from an importer. Check what a local engraver charges per piece.",
         "Idea Hunter's take: Verdict: Maybe. The signal is one seller's self-reported claim with low engagement.",
         "Order a 20 to 50 piece test batch.",
         "Post Hebrew photos and short videos.",
@@ -1138,11 +1732,11 @@
       "category": "physical product",
       "score": null,
       "score_breakdown": null,
-      "rank": 15,
+      "rank": 21,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
-      "last_updated": "2026-12-09T21:17:00Z",
+      "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/motel-keychain-x-post.jpg",
       "image_credit": "Photo from @roundthebend574 on X, 2 Dec 2026: the Sunnymede Neighborhood vintage motel keychain.",
       "extra_images": [],
@@ -1183,6 +1777,7 @@
         "Idea Hunter's take: Israel twist: retro motel-style keychains for Israeli neighborhoods and cities, such as Tel Aviv neighborhoods, Jerusalem quarters and Haifa. Whether Israelis buy neighborhood souvenirs was not checked.",
         "Idea Hunter's take: Cheap test this week: design 3 neighborhood keychains, post mockups with a funny 'which neighborhood are you?' video, and take pre-orders before ordering a batch.",
         "Idea Hunter's take: Claude/Gemini: Claude writes the short history line for each neighborhood's back side (check facts); Gemini helps with retro design styles.",
+        "Idea Hunter's take: Imaginative upgrade (opinion): the first-apartment keychain. Street name and the year they moved in, sold one at a time as a housewarming gift and in bulk to estate agents as a handover gift for buyers and renters. The bulk buyer is the real business; whether agents would pay is untested.",
         "Idea Hunter's take: Verdict: Maybe. Charming and cheap, but the demand signal is one small seller.",
         "Israeli version: keychains for Israeli cities and neighborhoods, as souvenirs and nostalgic gifts.",
         "Design 3 to 5 neighborhood designs.",
@@ -1198,11 +1793,11 @@
       "category": "physical product",
       "score": null,
       "score_breakdown": null,
-      "rank": 16,
+      "rank": 22,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
-      "last_updated": "2026-12-09T21:17:00Z",
+      "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/fundelivered-x-post.jpg",
       "image_credit": "Image from @CultFinance_ on X, 9 Dec 2026, about Fundelivered's lost-parcel mystery boxes.",
       "extra_images": [],
@@ -1253,7 +1848,158 @@
         "Idea Hunter's take: Israel twist: no liquidation or returns supplier that works in Israel was researched.",
         "Idea Hunter's take: Cheap test this week: none recommended until legality and supply are checked.",
         "Idea Hunter's take: Claude/Gemini: Claude could research the legal and supply questions if Valentin wants.",
+        "Idea Hunter's take: Imaginative upgrade (opinion): keep the unboxing, drop the parcels. A surprise box of overstock from small Israeli makers, taken on consignment, so there is no warehouse of strangers' post and no legal question. Still a Skip until three makers agree to supply.",
         "Idea Hunter's take: Verdict: Skip. Needs capital and a warehouse, and the legality of reselling other people's parcels is not checked."
+      ]
+    },
+    {
+      "id": "tiktok-shop-dropshipping-israel",
+      "title": "TikTok Shop dropshipping from Israel",
+      "one_line_pitch": "Sell trending products to US buyers through TikTok Shop while based in Israel.",
+      "why_its_hot": "Israel is not among the 19 TikTok Shop seller markets listed by PhotonPay",
+      "category": "physical product",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 23,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "skip",
+      "verdict_reason": "Widely promoted as a side hustle, but an Israel-based seller cannot open a US shop without a US company, tax number and bank account.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: use TikTok for attention only, and send buyers to a shop you can actually open from Israel (Etsy or your own site)."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: none that fixes the entity problem. Opening a US company for this is serious cost and paperwork for a test."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "None recommended."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: sell to the sellers instead. Funny short product videos made to order for existing TikTok Shop merchants use the same skill with none of the entity or stock problems. Demand for that service was not researched."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-09T23:21:22Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "PhotonPay: TikTok Shop available countries and seller requirements",
+          "url": "https://www.photonpay.com/hk/blog/article/tiktok-shop-available-countries"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "PhotonPay lists 19 countries where TikTok Shop is open to sellers; Israel is not on the list. For the US it lists 'US-registered entity + EIN' and says non-US bank accounts are rejected (page first published 2024, updated for 2026)",
+          "value": "",
+          "source_url": "https://www.photonpay.com/hk/blog/article/tiktok-shop-available-countries"
+        },
+        {
+          "metric": "Concentration: the top 1% of sellers were reported to take 60% of US sales (GeekSeller). Reported by the 10 Dec 2026 scan and not checked at the source",
+          "value": "",
+          "source_url": "https://www.geekseller.com/blog/tiktok-shop-trends-2026-the-products-driving-millions-in-sales/"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Not priced. Would include forming and running a US company.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Israel: no seller access without a US-registered entity, EIN and US bank account (PhotonPay).",
+        "IP: trending products are often branded or patented; dropshipped copies draw takedowns.",
+        "Sales are concentrated in a few large sellers (second-hand figure above)."
+      ],
+      "how_to_launch": [
+        "Do not launch: revisit only if TikTok Shop opens to Israel-based sellers.",
+        "If it opens: check the entity, tax and bank rules at TikTok Seller Center, not on a blog.",
+        "Until then: use TikTok as a traffic source for the Etsy ideas on this list."
+      ]
+    },
+    {
+      "id": "faceless-ai-youtube-channels",
+      "title": "Faceless AI-generated YouTube channels",
+      "one_line_pitch": "Mass-produce AI-made videos on anonymous channels and earn from ads.",
+      "why_its_hot": "YouTube terminated 16 such channels with about 35 million subscribers in January 2026 (The Next Web)",
+      "category": "content",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 24,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "skip",
+      "verdict_reason": "Heavily promoted online, but YouTube removes whole channels under its inauthentic-content rules and no verified earnings were found.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: the opposite of faceless. A channel with a real person and original jokes is what the rules protect."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: Hebrew funny shorts made by a person, used to sell the products on this dashboard rather than to earn ad money."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "None recommended for the faceless model."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: use AI behind the camera, not instead of it: script ideas, subtitles in three languages and thumbnails, with Valentin on screen. One video a day becomes the marketing engine for whichever idea gets picked."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-09T23:21:22Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "The Next Web: YouTube removes AI-generated channels",
+          "url": "https://thenextweb.com/news/youtube-ai-slop-crackdown-faceless-creators-collateral-damage"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "The Next Web (15 Jun 2026): in January 2026 YouTube terminated 16 channels with about 35 million subscribers combined under its 'inauthentic content' rules, which replaced the older repetitious-content rules",
+          "value": "",
+          "source_url": "https://thenextweb.com/news/youtube-ai-slop-crackdown-faceless-creators-collateral-damage"
+        },
+        {
+          "metric": "The 10 Dec 2026 scan found no verified earnings for this model, only promotional claims",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Not priced.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Platform rules: a termination removes the whole channel and its income at once.",
+        "IP: AI-made videos often reuse other people's footage, voices or music.",
+        "Israel: nothing specific checked."
+      ],
+      "how_to_launch": [
+        "Do not launch the faceless version.",
+        "Use video as marketing instead: one original short a day for the idea Valentin picks.",
+        "Measure link clicks and orders, not views."
       ]
     }
   ]
