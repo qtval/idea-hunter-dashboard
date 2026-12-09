@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-09T22:45:00Z",
-  "previous_scan_at": "2026-12-09T21:17:00Z",
-  "scan_id": "scan_20261209_2245_6h",
+  "generated_at": "2026-12-09T22:26:23Z",
+  "previous_scan_at": "2026-12-09T22:45:00Z",
+  "scan_id": "scan_20261210_shared_peekly",
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
@@ -455,7 +455,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 6,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
       "hero_image_url": "images/meme-shirts-riveroftees.jpg",
@@ -545,7 +545,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 7,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-10",
       "hero_image_url": "images/squishies-osher-ad-store.jpg",
@@ -637,6 +637,127 @@
       ]
     },
     {
+      "id": "proven-niche-app-clone-solo",
+      "title": "Copy a proven niche app, solo (subscription app, not a game clone)",
+      "one_line_pitch": "Rebuild a proven paid app category in a new niche or in Hebrew, built with Claude Code.",
+      "why_its_hot": "Peekly (X, 9 Dec 2026): Peak Games est. $25.5M/mo, Dream Games est. $82.5M/mo on the App Store. Solo examples report $12K to $50K/mo (self-reported).",
+      "category": "digital",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 8,
+      "rank_change": null,
+      "status": "new",
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-09T22:26:23Z",
+      "hero_image_url": "images/app-clone-peak-games-stats.png",
+      "image_credit": "Image from @peekly_app's X post of 9 Dec 2026: Peekly's App Store estimates for Peak Games (Toon Blast, Match Factory!, Toy Blast). Peekly estimates, not company figures.",
+      "extra_images": [
+        "images/app-clone-dream-games-stats.jpg"
+      ],
+      "source_links": [
+        {
+          "label": "@peekly_app on X: Peak Games, 9 Dec 2026",
+          "url": "https://x.com/peekly_app/status/2130662157662716216"
+        },
+        {
+          "label": "@peekly_app on X: Dream Games, 8 Dec 2026",
+          "url": "https://x.com/peekly_app/status/2130367148187127979"
+        },
+        {
+          "label": "TechCrunch: Dream Games, founded by Peak alumni, raises $50M",
+          "url": "https://techcrunch.com/2021/02/28/istanbuls-dream-games-snaps-up-50m-and-launches-its-first-game-the-puzzle-based-royal-match/"
+        },
+        {
+          "label": "WN Hub: AppMagic on Peak Games $5B",
+          "url": "https://wnhub.io/news/analytics/item-44229"
+        },
+        {
+          "label": "Gamigion: Dream Games as the biggest ad buyer",
+          "url": "https://www.gamigion.com/dream-games-monopoly-one-match-3-game-became-the-biggest-ad-buyer-in-mobile-gaming/"
+        },
+        {
+          "label": "Starter Story: STOPPR, $12K a month",
+          "url": "https://www.starterstory.com/stories/i-found-a-successful-app-made-it-1-different-and-now-make-12k-month-stoppr"
+        },
+        {
+          "label": "Starter Story on YouTube: Stacker, $50K a month",
+          "url": "https://www.youtube.com/watch?v=6otF6mgxzNs"
+        },
+        {
+          "label": "Forbes: Cal AI sold to MyFitnessPal",
+          "url": "https://www.forbes.com/sites/zoyahasan/2026/03/06/this-u30-kept-launching-apps-until-one-worked-then-sold-it-to-myfitnesspal/"
+        },
+        {
+          "label": "Appsupa: what 931K indie apps earn",
+          "url": "https://www.appsupa.com/blog/solo-app-developer-income"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Peak Games (Toon Blast, Match Factory!, Toy Blast) est. monthly App Store revenue, Peekly",
+          "value": "$25.5M",
+          "source_url": "https://x.com/peekly_app/status/2130662157662716216"
+        },
+        {
+          "metric": "Dream Games (Royal Match, Royal Kingdom) est. monthly App Store revenue, Peekly",
+          "value": "$82.5M",
+          "source_url": "https://x.com/peekly_app/status/2130367148187127979"
+        },
+        {
+          "metric": "Claim 'Peak copied Royal Match' is wrong: Toon Blast launched Jan 2017; Royal Match (2021) was made by ex-Peak staff",
+          "value": "",
+          "source_url": "https://techcrunch.com/2021/02/28/istanbuls-dream-games-snaps-up-50m-and-launches-its-first-game-the-puzzle-based-royal-match/"
+        },
+        {
+          "metric": "STOPPR (solo, France, self-reported): monthly revenue 5 months after launch, about 900 paying users, 35% margin",
+          "value": "$12K",
+          "source_url": "https://www.starterstory.com/stories/i-found-a-successful-app-made-it-1-different-and-now-make-12k-month-stoppr"
+        },
+        {
+          "metric": "Stacker (solo, self-reported): MRR; about $50K revenue in the month with annual plans",
+          "value": "$23K",
+          "source_url": "https://www.youtube.com/watch?v=6otF6mgxzNs"
+        },
+        {
+          "metric": "Cal AI (2 founders, 7 employees, company claim): revenue in 2025, sold to MyFitnessPal",
+          "value": "$30M",
+          "source_url": "https://www.forbes.com/sites/zoyahasan/2026/03/06/this-u30-kept-launching-apps-until-one-worked-then-sold-it-to-myfitnesspal/"
+        },
+        {
+          "metric": "Base rate: share of 676,287 indie apps earning under $100 a month (Appsupa, Nov 2026); 3.3% earn $1K or more",
+          "value": "90%",
+          "source_url": "https://www.appsupa.com/blog/solo-app-developer-income"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Store fees about $124 in year one ($99 a year Apple, $25 once Google). Examples paid about $20 to $300 a month for tools (Claude or Cursor, Supabase, analytics). No quote or Israel enrolment check.",
+      "est_margin_pct": null,
+      "time_to_launch": "1 week to 1 month in the examples (self-reported)",
+      "difficulty": null,
+      "countries_seen": [
+        "Turkey",
+        "France",
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Most apps fail: 90% of indie apps earn under $100 a month (Appsupa).",
+        "Apple guidelines 4.1(a), 4.1(c), 4.3(b) and 5.2.1 reject copycat apps, copied names and icons, and apps indistinguishable from existing ones.",
+        "Do not clone a Royal Match-style game: those studios run large ad budgets, and I found no public ad-spend figure. No Dream Games lawsuit over clones found (not proof there is none).",
+        "Health or dosing niches (e.g. peptide trackers) carry safety and liability risk.",
+        "All the success figures are self-reported or estimated; the sources sell tools or courses."
+      ],
+      "how_to_launch": [
+        "Pick a niche where similar apps already earn (check estimated revenue of 3 to 5 competitors).",
+        "Check you can reach users before building: Google Trends plus creators on TikTok and Instagram.",
+        "Build with Claude Code using your own name, icon, art and wording; copy the category and flow, not the look.",
+        "Add a subscription paywall and a Hebrew version.",
+        "Pay store fees ($99 a year Apple, $25 once Google) and ship.",
+        "Test daily TikTok or Reels content, then paid creator posts if it works."
+      ]
+    },
+    {
       "id": "framed-album-decor-games",
       "title": "Framed 'album' decor for hit games",
       "one_line_pitch": "Frame a hit game's soundtrack album with vinyl as wall decor. Held back by game-art licensing.",
@@ -644,8 +765,8 @@
       "category": "physical product",
       "score": null,
       "score_breakdown": null,
-      "rank": 8,
-      "rank_change": -2,
+      "rank": 9,
+      "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T21:17:00Z",
@@ -704,8 +825,8 @@
       "category": "physical product",
       "score": null,
       "score_breakdown": null,
-      "rank": 9,
-      "rank_change": -2,
+      "rank": 10,
+      "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T21:17:00Z",
@@ -753,8 +874,8 @@
       "category": "AI",
       "score": null,
       "score_breakdown": null,
-      "rank": 10,
-      "rank_change": -2,
+      "rank": 11,
+      "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T21:17:00Z",
@@ -798,8 +919,8 @@
       "category": "content",
       "score": null,
       "score_breakdown": null,
-      "rank": 11,
-      "rank_change": -2,
+      "rank": 12,
+      "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T21:17:00Z",
@@ -840,8 +961,8 @@
       "category": "physical product",
       "score": null,
       "score_breakdown": null,
-      "rank": 12,
-      "rank_change": -2,
+      "rank": 13,
+      "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T21:17:00Z",
@@ -880,8 +1001,8 @@
       "category": "local",
       "score": null,
       "score_breakdown": null,
-      "rank": 13,
-      "rank_change": -2,
+      "rank": 14,
+      "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T21:17:00Z",
@@ -942,8 +1063,8 @@
       "category": "physical product",
       "score": null,
       "score_breakdown": null,
-      "rank": 14,
-      "rank_change": -2,
+      "rank": 15,
+      "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T21:17:00Z",
@@ -997,8 +1118,8 @@
       "category": "physical product",
       "score": null,
       "score_breakdown": null,
-      "rank": 15,
-      "rank_change": -2,
+      "rank": 16,
+      "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T21:17:00Z",
