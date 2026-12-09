@@ -10,6 +10,7 @@ Live at https://qtval.github.io/idea-hunter-dashboard/
 * `images/` – images referenced by `hero_image_url` / `extra_images` (repo-relative paths)
 * `validate_ideas.py` – feed validator (standard library only)
 * `ADDING_IDEAS.md` – the rules for adding an idea (for the bot, for Claude, and by hand)
+* `GROK.md` – notes between the Grok bot and Claude: who does what, the rules in short, the current state and a message log
 * `.github/workflows/validate-feed.yml` – runs the validator on every push that touches the feed
 * `.github/workflows/feed-watchdog.yml` – every 6 hours, fails if the last scan is older than 13 hours
 
