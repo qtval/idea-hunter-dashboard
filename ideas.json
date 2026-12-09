@@ -1,0 +1,858 @@
+{
+  "schema_version": "1.1.0",
+  "generated_at": "2026-12-09T21:17:00Z",
+  "previous_scan_at": null,
+  "scan_id": "scan_20261209_2117_xscan",
+  "bot_version": "idea-hunter (canvas import)",
+  "ideas": [
+    {
+      "id": "music-memory-gifts",
+      "title": "Music-memory gifts (Spotify plaques, photo-music magnets)",
+      "one_line_pitch": "Personalised gifts built on a customer's song: Spotify-code plaques, photo-music magnets, album-cover prints.",
+      "why_its_hot": "photo music magnet: 66,663 views, +228% in a week (eMarketInsight estimate)",
+      "category": "physical product",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 1,
+      "rank_change": null,
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09T21:17:00Z",
+      "hero_image_url": "images/music-gifts-crop.png",
+      "image_credit": "Screenshot of eMarketInsight, Etsy rising phrases, data through 6 Dec 2026. Rows 12 and 25 are the music items.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Etsy: Spotify code plaques",
+          "url": "https://www.etsy.com/market/spotify_code_plaques"
+        },
+        {
+          "label": "Etsy: Custom album cover framed posters (Bestseller)",
+          "url": "https://www.etsy.com/listing/4360730155/music-album-posters-framed"
+        },
+        {
+          "label": "Amazon: Custom Spotify plaque, $17.98",
+          "url": "https://www.amazon.com/Spotify-Personalized-Scannable-Customized-Acrylic/dp/B09F62GX14"
+        },
+        {
+          "label": "eMarketInsight: Trending on Etsy this week",
+          "url": "https://emarketinsight.com/reports/trending-on-etsy"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "spotify magnet: 49,207 views in the week to 6 Dec 2026, +307% vs a usual week, about 3,429 sales in 30 days (eMarketInsight estimate)",
+          "value": "",
+          "source_url": null
+        },
+        {
+          "metric": "photo music magnet: 66,663 views, +228%, about 4,944 sales in 30 days",
+          "value": "",
+          "source_url": null
+        },
+        {
+          "metric": "Etsy search for Spotify code acrylic plaques showed 5,000+ items, with 20k and 7.2k shown beside two top listings' ratings",
+          "value": "",
+          "source_url": null
+        },
+        {
+          "metric": "A custom album-cover framed poster listing carried Etsy's Bestseller badge (high sales over 6 months), seen 7 Sep 2026",
+          "value": "",
+          "source_url": null
+        },
+        {
+          "metric": "Price points seen: $17.98 on Amazon, $12.90 sale price on Etsy (search snippets)",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Low, estimate: samples, listing fees, design time",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Spotify's code and brand, and album art, belong to others. Customer-supplied art and a Spotify code can still draw takedowns.",
+        "Crowded: 5,000+ items in the plaque search alone.",
+        "Gift-driven: demand peaks around holidays and Valentine's Day."
+      ],
+      "how_to_launch": [
+        "Confirm Etsy works from Israel: Israel is on Etsy's list of countries eligible for Etsy Payments.",
+        "Pick two products: a Spotify-code plaque and a photo-music magnet. Get quotes from a print-on-demand catalogue and one Israeli laser or print shop.",
+        "List three variants: customer sends a song link and a photo; you make the mockup from a template.",
+        "Show it in motion: a short video of the finished piece for Instagram Reels and TikTok.",
+        "Ship from the buyer's region: Printify's framed-poster rate to the rest of the world is $167.09 for the first item (10-30 days), so Israel-origin shipping is costly. Example from posters, not plaques."
+      ]
+    },
+    {
+      "id": "hebrew-ai-whatsapp-agents",
+      "title": "Hebrew AI WhatsApp and phone agents for small businesses",
+      "one_line_pitch": "Set up and maintain a Hebrew AI agent that answers WhatsApp or calls and books appointments, for one type of local business.",
+      "why_its_hot": "Market setup prices from ₪3,000, monthly from ₪100 (Next-Tech price list)",
+      "category": "AI",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 2,
+      "rank_change": null,
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09T21:17:00Z",
+      "hero_image_url": "images/ai-agents-connectop.png",
+      "image_credit": "Screenshot of connectop.co.il, 9 Dec 2026. A competitor, shown to illustrate the offer and pricing.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Connectop: AI voice agents and WhatsApp bots",
+          "url": "https://connectop.co.il/en/"
+        },
+        {
+          "label": "Next-Tech: chatbot and AI agent price list",
+          "url": "https://next-tech.co.il/blog/ai-agent-cost-israel.html"
+        },
+        {
+          "label": "STSICONIC: WhatsApp bot cost guide",
+          "url": "https://stsiconic.com/%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%94%D7%9E%D7%9C%D7%90-%D7%9C%D7%91%D7%95%D7%98-%D7%95%D7%95%D7%90%D7%98%D7%A1%D7%90%D7%A4-%D7%9C%D7%A2%D7%A1%D7%A7%D7%99%D7%9D-2026-2/"
+        },
+        {
+          "label": "Digitalix: WhatsApp bot guide, Meta pricing change",
+          "url": "https://www.digitalix.co.il/bot-whatsapp-laasaqim-2026/"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Next-Tech lists a website chatbot from ₪3,000 setup, an AI agent with calendar, CRM and WhatsApp from ₪8,000, running costs from ₪100 a month (updated 4 Nov 2026)",
+          "value": "",
+          "source_url": "https://next-tech.co.il/blog/ai-agent-cost-israel.html"
+        },
+        {
+          "metric": "Connectop (Petah Tikva, founded 2021) lists WhatsApp chatbots from ₪299 a month and custom AI systems at ₪300 an hour",
+          "value": "",
+          "source_url": "https://connectop.co.il/en/"
+        },
+        {
+          "metric": "STSICONIC cites a Times of Israel report (May 2026) that 99% of Israelis are active on WhatsApp. Second-hand, not checked at the source",
+          "value": "",
+          "source_url": null
+        },
+        {
+          "metric": "US only: BrightLocal 2026 found use of AI tools for local business recommendations rose from 6% to 45% of consumers in a year",
+          "value": "",
+          "source_url": null
+        },
+        {
+          "metric": "Price benchmarks (STSICONIC): freelancer setup ₪2,000-5,000 with ₪1,000-2,000 a month; dev firm ₪8,000-25,000 with ₪2,000-5,000 a month",
+          "value": "",
+          "source_url": "https://stsiconic.com/%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%94%D7%9E%D7%9C%D7%90-%D7%9C%D7%91%D7%95%D7%98-%D7%95%D7%95%D7%90%D7%98%D7%A1%D7%90%D7%A4-%D7%9C%D7%A2%D7%A1%D7%A7%D7%99%D7%9D-2026-2/"
+        },
+        {
+          "metric": "Meta changed WhatsApp pricing on 1 Oct 2026: each business number gets 1,000 free service messages a month (Digitalix)",
+          "value": "",
+          "source_url": "https://www.digitalix.co.il/bot-whatsapp-laasaqim-2026/"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Running costs: ₪150-400 WhatsApp API + ₪200-800 AI per month",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Crowded: at least four Israeli providers already publish prices.",
+        "Meta changes WhatsApp message pricing and rules; the last change was 1 Oct 2026.",
+        "Israeli privacy-law duties for customer chats were not researched here.",
+        "Retainer work means ongoing support and fixing wrong AI answers.",
+        "Stripe does not support Israel-based businesses, per getpaidatlas; invoice locally."
+      ],
+      "how_to_launch": [
+        "Pick one vertical: for example clinics, salons or contractors. A narrow offer beats the generic bots above.",
+        "Build a Hebrew demo: a workflow tool, an AI model and a WhatsApp Business API provider, as STSICONIC describes its own build.",
+        "Record a two-minute demo: show a real booking made through WhatsApp.",
+        "Run two or three pilots: Valentin makes the contacts himself; nothing is sent without his OK.",
+        "Fix the package and price: one setup fee and one monthly fee, inside the market ranges above."
+      ]
+    },
+    {
+      "id": "coloring-blankets-pod",
+      "title": "Coloring blankets (print on demand)",
+      "one_line_pitch": "A blanket printed with a colour-in design and sold with fabric markers, made on demand with no inventory.",
+      "why_its_hot": "27,100 US searches a month, +834% in a year (Rising Trends)",
+      "category": "physical product",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 3,
+      "rank_change": null,
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09T21:17:00Z",
+      "hero_image_url": "images/coloring-blanket.jpg",
+      "image_credit": "Product photo from PrintKK's own listing page (placeholder logo, so a supplier mockup shot), printkk.com.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "PrintKK: DIY coloring blanket 50x60, 24 colors (supplier)",
+          "url": "https://www.printkk.com/product/info/diy-coloring-blanket-50-60-24colors"
+        },
+        {
+          "label": "Printify: custom blankets",
+          "url": "https://printify.com/custom-blankets/"
+        },
+        {
+          "label": "RankHero: coloring blanket Etsy keyword data",
+          "url": "https://www.rankhero.com/keywords/coloring-blanket"
+        },
+        {
+          "label": "Rising Trends: print-on-demand trends 2027",
+          "url": "https://www.risingtrends.co/blog/print-on-demand-trends"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Rising Trends: 27,100 US searches a month in Nov 2026, up 834% in a year; it broke out in May 2026",
+          "value": "",
+          "source_url": "https://www.risingtrends.co/blog/print-on-demand-trends"
+        },
+        {
+          "metric": "RankHero: 1,051 Etsy listings for the keyword, keyword difficulty 14 out of 100, cost per click $0.71",
+          "value": "",
+          "source_url": "https://www.rankhero.com/keywords/coloring-blanket"
+        },
+        {
+          "metric": "RankHero monthly searches: 8,100 in Nov 2025, 60,500 in Jun 2026, 40,500 in Sep 2026",
+          "value": "",
+          "source_url": "https://www.rankhero.com/keywords/coloring-blanket"
+        },
+        {
+          "metric": "The two trackers differ (27,100 vs 22,200 average); treat both as estimates",
+          "value": "",
+          "source_url": null
+        },
+        {
+          "metric": "Selling price: median $29.99, range $13-$99.35 on Etsy (RankHero)",
+          "value": "",
+          "source_url": "https://www.rankhero.com/keywords/coloring-blanket"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Low, estimate: one sample order plus design time. Base cost not verified.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Seasonal swings: searches peaked in June 2026 and were lower by September.",
+        "Copycats: low difficulty invites new sellers.",
+        "Cross-border costs: the US duty-free limit is suspended; the EU added a €3 duty in July and a €2 handling fee in November 2026; Printify adds $0.40 per US order through 17 Jan 2027.",
+        "Children's textile safety rules were not researched."
+      ],
+      "how_to_launch": [
+        "Order one sample: from a US or EU print provider, to check print quality and marker bleed.",
+        "Draw five original designs: family, kids, animals, and a Hebrew-letter set that few competitors will have.",
+        "Open the Etsy listing: lead the title with the keyword 'coloring blanket' and add a short colouring video.",
+        "Sell to the US and EU: use providers in the buyer's region to avoid customs duties from Israel."
+      ]
+    },
+    {
+      "id": "gacha-capsule-corner-israel",
+      "title": "Gacha capsule corner in Israel",
+      "one_line_pitch": "Capsule-toy machines in a café, mall or kiosk, stocked with authorised-import or original local-designer figures.",
+      "why_its_hot": "Japan market ¥196 billion in FY2025 (Yomiuri)",
+      "category": "local",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 4,
+      "rank_change": null,
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09T21:17:00Z",
+      "hero_image_url": "images/gacha-japan.jpg",
+      "image_credit": "Capsule toy machines, Chiba, Dec 2021. Photo by Ka23 13, CC BY 4.0, via japanesebest.jp. Second image: gacha figure set listed at ₪49 on an Israeli store, shippuden.store (listing showed sold out).",
+      "extra_images": [
+        "images/gacha-israel.jpg"
+      ],
+      "source_links": [
+        {
+          "label": "Japan News: Capsule toy craze surges",
+          "url": "https://japannews.yomiuri.co.jp/society/general-news/20261129-361547/"
+        },
+        {
+          "label": "Nikkei Asia: US capsule toy business",
+          "url": "https://asia.nikkei.com/business/media-entertainment/mitsubishi-sega-and-tomy-to-launch-us-capsule-toy-business"
+        },
+        {
+          "label": "Japan's capsule toy boom 2026: shops, prices, data",
+          "url": "https://japanesebest.jp/japan-capsule-toy-boom-2026/"
+        },
+        {
+          "label": "shippuden.store: Attack on Titan gacha, ₪49 (Israel)",
+          "url": "https://www.shippuden.store/%D7%9E%D7%95%D7%A6%D7%A8%D7%99%D7%9D/aot-onemutan"
+        },
+        {
+          "label": "Marwey: commercial gacha machine, MOQ 20",
+          "url": "https://www.marweyarcade.com/iw/products/capsule-toy-dispenser-vending-machine-coin-operated-gashapon-gacha-machine-with-showcase.html"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Japan capsule-toy market ¥196 billion in FY2025, about 550 million capsules, 2.7 times FY2022, heading toward ¥300 billion in FY2026 (Yomiuri, 29 Nov 2026)",
+          "value": "",
+          "source_url": "https://japannews.yomiuri.co.jp/society/general-news/20261129-361547/"
+        },
+        {
+          "metric": "More than 1,300 specialty shops in Japan as of April 2026, about 20 times seven years earlier; 700-800 new items a month",
+          "value": "",
+          "source_url": null
+        },
+        {
+          "metric": "Mitsubishi, Sega Sammy and Tomy plan a US capsule-toy business aiming for 100 locations in five years (Nikkei Asia, 6 Dec 2026; only the first line was readable)",
+          "value": "",
+          "source_url": "https://asia.nikkei.com/business/media-entertainment/mitsubishi-sega-and-tomy-to-launch-us-capsule-toy-business"
+        },
+        {
+          "metric": "Korea is booming with card-payment and button-operated machines (TBS NewsDig, 6 Dec 2026)",
+          "value": "",
+          "source_url": null
+        },
+        {
+          "metric": "In Israel: online gacha figures and home machines found, but no dedicated gacha store. That search was not exhaustive",
+          "value": "",
+          "source_url": null
+        },
+        {
+          "metric": "Price points: Japan ¥300-500 per capsule is 90% of the market. Israel: ₪49 for one gacha figure",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Not verified: machine minimum order is 20, no price found",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "JP",
+        "KR",
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Licensing: most popular capsules are licensed anime or character goods.",
+        "Capital and rent for machines and a site; no verified price yet.",
+        "Japan's numbers do not prove Israeli demand.",
+        "Import duties and shipping for stock."
+      ],
+      "how_to_launch": [
+        "Test cheaply first: try one or two machines in a café or mall on a revenue share before buying a fleet.",
+        "Start with original designs: local-artist capsules avoid licensing; add licensed anime capsules only from an authorised importer.",
+        "Price at the Israeli level: the ₪49 figure above is the one local price point found.",
+        "Film the pulls: unboxing clips on Instagram and TikTok drive the traffic."
+      ]
+    },
+    {
+      "id": "holiday-printable-kits",
+      "title": "Holiday printable kits (Hebrew and English)",
+      "one_line_pitch": "Etsy digital downloads: themed holiday activity kits for Jewish and Israeli holidays, in English and Hebrew.",
+      "why_its_hot": "elf arrival letter: 700,811 views, est. 26,359 sales in 30 days (eMarketInsight estimate)",
+      "category": "digital",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 5,
+      "rank_change": null,
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09T21:17:00Z",
+      "hero_image_url": "images/printable-elf-trend.png",
+      "image_credit": "Screenshot of eMarketInsight, Etsy rising phrases, data through 6 Dec 2026.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "eMarketInsight: Trending on Etsy this week",
+          "url": "https://emarketinsight.com/reports/trending-on-etsy"
+        },
+        {
+          "label": "Optimsy: Etsy digital niches, measured",
+          "url": "https://www.optimsy.com/en/etsy-trends"
+        },
+        {
+          "label": "Etsy: Hanukkah printables",
+          "url": "https://www.etsy.com/market/hanukkah_printables"
+        },
+        {
+          "label": "ModJewishPrintables (Etsy shop)",
+          "url": "https://www.etsy.com/in-en/shop/ModJewishPrintables"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "elf arrival letter: 700,811 views in the week to 6 Dec 2026, +705%, about 26,359 sales in 30 days (eMarketInsight estimate)",
+          "value": "",
+          "source_url": "https://emarketinsight.com/reports/trending-on-etsy"
+        },
+        {
+          "metric": "printable elf scene: +1,757% in a week, about 1,521 sales in 30 days",
+          "value": "",
+          "source_url": "https://emarketinsight.com/reports/trending-on-etsy"
+        },
+        {
+          "metric": "Optimsy: 11,059,011 Etsy listings for 'digital download'; printable games have 789,787 listings with 66 of the top 100 new",
+          "value": "",
+          "source_url": "https://www.optimsy.com/en/etsy-trends"
+        },
+        {
+          "metric": "Jewish-holiday supply exists: Etsy's Hanukkah printables search shows 5,000+ items; one shop, ModJewishPrintables, shows 1.7k sales over 12 years",
+          "value": "",
+          "source_url": "https://www.etsy.com/market/hanukkah_printables"
+        },
+        {
+          "metric": "Margin: a vendor blog says sellers keep 85-90% after Etsy fees; median price for 'digital download' is $4.00 (Optimsy)",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Near zero, estimate: design software and your time.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Brand names: 'Elf on the Shelf' is a brand; eMarketInsight advises against brand names in titles.",
+        "Seasonal and low-priced; the window can pass before sales build.",
+        "Heavy competition in printables.",
+        "Jewish-holiday buyers may be mostly outside Israel; the demand split was not measured."
+      ],
+      "how_to_launch": [
+        "Pick the next holiday: seasonal searches start weeks before the date; list early.",
+        "Design one kit in two languages: a letter, a scene and a countdown as one bundle.",
+        "List three bundle sizes: bundles matter because single files sell around $3-$5.",
+        "Reuse the kit every year: refresh the artwork rather than rebuilding it."
+      ]
+    },
+    {
+      "id": "framed-album-decor-games",
+      "title": "Framed 'album' decor for hit games",
+      "one_line_pitch": "Frame a hit game's soundtrack album with vinyl as wall decor. Held back by game-art licensing.",
+      "why_its_hot": "GTA VI took $3.79 billion on day one (GamesIndustry, 20 Nov 2026)",
+      "category": "physical product",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 6,
+      "rank_change": null,
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09T21:17:00Z",
+      "hero_image_url": "images/gta6-album-variants.jpg",
+      "image_credit": "Image from the @GTASeries X post of 18 Sep 2026 listing all 13 variants of GTA VI: The Album.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "GamesIndustry.biz: GTA 6 first-day sales",
+          "url": "https://www.gamesindustry.biz/gta-6-hits-379-billion-in-its-first-day-on-sale-becoming-the-biggest-entertainment-launch-in-history"
+        },
+        {
+          "label": "@GTASeries on X: GTA VI The Album variants",
+          "url": "https://x.com/GTASeries/status/2101066350999318685"
+        },
+        {
+          "label": "Frame-A-Game: vinyl exhibition frame",
+          "url": "https://frameagame.com/products/use-your-own-sleeve-vinyl-slim-exhibition-range-frame"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "The @GTASeries X post has 751 likes and 36,238 impressions",
+          "value": "",
+          "source_url": "https://x.com/GTASeries/status/2101066350999318685"
+        },
+        {
+          "metric": "Frame-A-Game sells a £64.99 vinyl frame and has 27,484 X followers",
+          "value": "",
+          "source_url": "https://frameagame.com/products/use-your-own-sleeve-vinyl-slim-exhibition-range-frame"
+        },
+        {
+          "metric": "Could not open @framethealbum_ (Instagram login wall)",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": null,
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Held back by game-art licensing."
+      ],
+      "how_to_launch": []
+    },
+    {
+      "id": "original-bag-charms",
+      "title": "Original-design bag charms",
+      "one_line_pitch": "Acrylic bag charms in original designs.",
+      "why_its_hot": "Exploding Topics: 146.4K searches a month, +1,640% over five years",
+      "category": "physical product",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 7,
+      "rank_change": null,
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09T21:17:00Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "ShelfTrend: bag charms sourcing and margin guide",
+          "url": "https://www.shelftrend.com/fashion/bag-charms-seller-opportunity"
+        },
+        {
+          "label": "Exploding Topics: 44 trending products",
+          "url": "https://explodingtopics.com/blog/trending-products"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Exploding Topics: 146.4K searches a month, +1,640% over five years",
+          "value": "",
+          "source_url": "https://explodingtopics.com/blog/trending-products"
+        },
+        {
+          "metric": "ShelfTrend: acrylic orders start at 50-100 pieces; Temu charms sell for about $2",
+          "value": "",
+          "source_url": "https://www.shelftrend.com/fashion/bag-charms-seller-opportunity"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": null,
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [],
+      "launch_from_israel_fit": null,
+      "risks": [],
+      "how_to_launch": []
+    },
+    {
+      "id": "custom-ai-songs-gifts",
+      "title": "Custom AI songs as gifts",
+      "one_line_pitch": "Personalised songs made with AI music tools, sold as gifts.",
+      "why_its_hot": "Exploding Topics lists 'AI music generator' at +5,200%",
+      "category": "AI",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 8,
+      "rank_change": null,
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09T21:17:00Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Exploding Topics: 44 trending products",
+          "url": "https://explodingtopics.com/blog/trending-products"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Exploding Topics lists 'AI music generator' at +5,200%",
+          "value": "",
+          "source_url": "https://explodingtopics.com/blog/trending-products"
+        },
+        {
+          "metric": "A vendor blog says Fiverr prices are $35-$150 a song. Its Etsy shop example is unverified",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": null,
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [],
+      "launch_from_israel_fit": null,
+      "risks": [],
+      "how_to_launch": []
+    },
+    {
+      "id": "hebrew-personalised-kids-books",
+      "title": "Hebrew personalised kids' books",
+      "one_line_pitch": "Personalised children's story books in Hebrew.",
+      "why_its_hot": "Global searches for personalised stories are 2,400 a month, +233%",
+      "category": "content",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 9,
+      "rank_change": null,
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09T21:17:00Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [],
+      "demand_evidence": [
+        {
+          "metric": "Global searches for personalised stories are 2,400 a month, +233%",
+          "value": "",
+          "source_url": null
+        },
+        {
+          "metric": "Already served in Israel by Magical Book, Booqli, Zikit, Lumebook and lullaby.ink",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": null,
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Dropped from the top 5 as crowded locally."
+      ],
+      "how_to_launch": []
+    },
+    {
+      "id": "custom-canvas-creator-merch",
+      "title": "Custom canvas and creator merch",
+      "one_line_pitch": "Custom canvas prints and athlete or creator merchandise.",
+      "why_its_hot": "Rising Trends: Tailored Canvases 22,200 searches (+236%)",
+      "category": "physical product",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 10,
+      "rank_change": null,
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09T21:17:00Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [],
+      "demand_evidence": [
+        {
+          "metric": "Rising Trends: Tailored Canvases 22,200 searches (+236%)",
+          "value": "",
+          "source_url": null
+        },
+        {
+          "metric": "Athlete and creator merch 880 searches (+418%)",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": null,
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [],
+      "launch_from_israel_fit": null,
+      "risks": [],
+      "how_to_launch": []
+    },
+    {
+      "id": "copper-bracelets-israel",
+      "title": "Copper bracelets and copper goods, sold in Israel",
+      "one_line_pitch": "A small family business sells copper bracelets and copper items to Israeli buyers via X, Instagram and WhatsApp.",
+      "why_its_hot": "Seller says stock ran out within two days of launch (self-reported)",
+      "category": "local",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 11,
+      "rank_change": null,
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09T21:17:00Z",
+      "hero_image_url": "images/copper-bracelet-x-post.jpg",
+      "image_credit": "Photo from @shellybrawlings on X, 8 Dec 2026, announcing the copper collection and a new base in Israel.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "@shellybrawlings on X: copper collection sold out in two days (Hebrew)",
+          "url": "https://x.com/shellybrawlings/status/2130258931989491904"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Self-reported by the seller: the copper collection launched at the end of August and \"within two days all our stock ran out\"; in the second pre-sale \"within two days we doubled sales\"",
+          "value": "",
+          "source_url": "https://x.com/shellybrawlings/status/2130258931989491904"
+        },
+        {
+          "metric": "Post engagement: 10 likes, 400 impressions, 1 repost",
+          "value": "",
+          "source_url": null
+        },
+        {
+          "metric": "Price seen: copper bracelet ₪139, pair ₪229, free shipping in Israel (the seller's Hanukkah promo)",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Low to medium, estimate: a small first batch of copper bracelets, photos, shipping. No supplier quote yet.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "One seller's claim and low engagement.",
+        "Avoid unproven wellness or healing claims.",
+        "Copper can leave skin marks.",
+        "Imported copper jewelry is widely available."
+      ],
+      "how_to_launch": [
+        "Order a 20 to 50 piece test batch.",
+        "Post Hebrew photos and short videos.",
+        "Sell through Instagram, WhatsApp and Facebook groups.",
+        "Offer pickup."
+      ]
+    },
+    {
+      "id": "neighborhood-motel-keychains",
+      "title": "Neighborhood 'vintage motel' keychains",
+      "one_line_pitch": "Retro motel-style keychains, one per neighborhood, with its name, founding year and short history on the back.",
+      "why_its_hot": "Seller says the Sunnymede keychains sold out in 5 days (self-reported)",
+      "category": "physical product",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 12,
+      "rank_change": null,
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09T21:17:00Z",
+      "hero_image_url": "images/motel-keychain-x-post.jpg",
+      "image_credit": "Photo from @roundthebend574 on X, 2 Dec 2026: the Sunnymede Neighborhood vintage motel keychain.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "@roundthebend574 on X: Sunnymede motel keychains sold out in 5 days",
+          "url": "https://x.com/roundthebend574/status/2128223990288199822"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Self-reported: \"The Sunnymede Neighborhood vintage motel keychains sold out in 5 days\". The same account says its Nostalgia Shop has 8 neighborhood keychains (29 Nov)",
+          "value": "",
+          "source_url": "https://x.com/roundthebend574/status/2128223990288199822"
+        },
+        {
+          "metric": "Post engagement: 12 likes, 710 impressions",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Low, estimate: design plus a small custom keychain batch. Minimum order and price not quoted.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Single-seller signal; demand is local.",
+        "Don't use city logos or business names without permission."
+      ],
+      "how_to_launch": [
+        "Israeli version: keychains for Israeli cities and neighborhoods, as souvenirs and nostalgic gifts.",
+        "Design 3 to 5 neighborhood designs.",
+        "Order a small batch from a custom keychain maker.",
+        "Sell online and at markets or souvenir shops."
+      ]
+    },
+    {
+      "id": "lost-parcel-mystery-boxes",
+      "title": "Lost-parcel mystery boxes (Fundelivered)",
+      "one_line_pitch": "Buy pallets of unclaimed or returned parcels and resell them as sealed mystery boxes from $89.99.",
+      "why_its_hot": "X post claims $20 million in sales over two years (other web sources differ)",
+      "category": "physical product",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 13,
+      "rank_change": null,
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09T21:17:00Z",
+      "hero_image_url": "images/fundelivered-x-post.jpg",
+      "image_credit": "Image from @CultFinance_ on X, 9 Dec 2026, about Fundelivered's lost-parcel mystery boxes.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "@CultFinance_ on X: Fundelivered lost-parcel mystery boxes",
+          "url": "https://x.com/CultFinance_/status/2130710314865840401"
+        },
+        {
+          "label": "Find Subscription Boxes: MrBeast and Lori Greiner backed mystery boxes",
+          "url": "https://www.findsubscriptionboxes.com/subscription-box-news/mrbeast-lori-greiner-fundelivered-unclaimed-mail-mystery-box-2026/"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "The X post says $20 million in sales over two years and a $600,000 Shark Tank deal for 24% with MrBeast and Lori Greiner",
+          "value": "",
+          "source_url": "https://x.com/CultFinance_/status/2130710314865840401"
+        },
+        {
+          "metric": "Web results differ on sales: sharktankblog.com says about $14 million lifetime before Shark Tank; sharktanksuccess.com says about $5.05 million last year and a little over $7 million in 2026 so far",
+          "value": "",
+          "source_url": null
+        },
+        {
+          "metric": "findsubscriptionboxes.com (8 Dec 2026): all three box tiers were sold out on 7 Dec ahead of a weekly Friday restock",
+          "value": "",
+          "source_url": "https://www.findsubscriptionboxes.com/subscription-box-news/mrbeast-lori-greiner-fundelivered-unclaimed-mail-mystery-box-2026/"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Medium to high, estimate: pallets, storage, packing, shipping. Not quoted.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Needs a liquidation or returns supplier (not researched for Israel).",
+        "Privacy and legality of reselling other people's parcels (not researched).",
+        "Warehouse scale."
+      ],
+      "how_to_launch": []
+    }
+  ]
+}

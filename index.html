@@ -1,0 +1,3090 @@
+<html lang="en" data-theme="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Crect width=%2724%27 height=%2724%27 rx=%276%27 fill=%27%236366f1%27/%3E%3Ccircle cx=%2712%27 cy=%2712%27 r=%273%27 fill=%27white%27/%3E%3C/svg%3E">
+  <title>Idea Hunter — Automated Business Opportunity Radar</title>
+  <meta name="description" content="Mobile-first business idea radar updated every 6 hours by AI research bots.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0a0b0e;
+      --surface: #12141a;
+      --surface-2: #181b23;
+      --surface-hover: #1d212b;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --text: #f4f5f7;
+      --text-secondary: #9ca3af;
+      --text-muted: #6b7280;
+      --accent: #6366f1;
+      --accent-hover: #818cf8;
+      --accent-soft: rgba(99, 102, 241, 0.14);
+      --accent-border: rgba(99, 102, 241, 0.35);
+      --green: #34d399;
+      --green-soft: rgba(52, 211, 153, 0.12);
+      --amber: #fbbf24;
+      --amber-soft: rgba(251, 191, 36, 0.14);
+      --red: #f87171;
+      --red-soft: rgba(248, 113, 113, 0.14);
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+      --radius-sm: 8px;
+      --radius: 12px;
+      --radius-lg: 16px;
+      --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    [data-theme="light"] {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --surface-2: #f0f2f6;
+      --surface-hover: #eaedf3;
+      --border: rgba(15, 23, 42, 0.09);
+      --border-strong: rgba(15, 23, 42, 0.18);
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --accent: #4f46e5;
+      --accent-hover: #4338ca;
+      --accent-soft: rgba(79, 70, 229, 0.1);
+      --accent-border: rgba(79, 70, 229, 0.3);
+      --green: #059669;
+      --green-soft: rgba(5, 150, 105, 0.1);
+      --amber: #b45309;
+      --amber-soft: rgba(217, 119, 6, 0.12);
+      --red: #dc2626;
+      --red-soft: rgba(220, 38, 38, 0.1);
+      --shadow: 0 12px 28px rgba(15, 23, 42, 0.1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+
+    html {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+
+    button, input, select {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    a { color: var(--accent-hover); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+    }
+
+    /* Layout Container */
+    .container {
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+    @media (min-width: 768px) {
+      .container { padding: 0 24px; }
+    }
+
+    /* Sticky Topbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 60px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(99, 102, 241, 0.35);
+    }
+
+    .nav-tabs {
+      display: flex;
+      align-items: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .nav-tab {
+      min-height: 36px;
+      padding: 0 12px;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 140ms ease, color 140ms ease;
+      white-space: nowrap;
+    }
+
+    .nav-tab[aria-selected="true"] {
+      background: var(--surface-2);
+      color: var(--text);
+      box-shadow: inset 0 0 0 1px var(--border);
+    }
+
+    .tab-badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-hover);
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .freshness-pill {
+      display: none;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 6px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    @media (min-width: 768px) {
+      .freshness-pill { display: inline-flex; }
+    }
+
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--green);
+      flex-shrink: 0;
+    }
+    .pulse-dot.stale { background: var(--amber); }
+
+    .stale-tag {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--amber);
+      background: var(--amber-soft);
+      padding: 1px 6px;
+      border-radius: 999px;
+    }
+
+    .icon-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 140ms ease, color 140ms ease, border-color 140ms ease;
+      flex-shrink: 0;
+    }
+    .icon-btn:hover {
+      background: var(--surface-hover);
+      color: var(--text);
+      border-color: var(--border-strong);
+    }
+
+    /* Stale Banner */
+    .stale-banner {
+      margin-top: 16px;
+      padding: 12px 16px;
+      border-radius: var(--radius);
+      background: var(--amber-soft);
+      border: 1px solid color-mix(in srgb, var(--amber) 35%, transparent);
+      color: var(--text);
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .stale-banner strong { color: var(--amber); }
+
+    /* Main Content */
+    main {
+      padding: 20px 0 112px;
+    }
+
+    /* 1. KPI Strip (4 max) */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    @media (min-width: 768px) {
+      .kpi-grid { grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .kpi-label {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .kpi-value {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.2;
+      font-variant-numeric: tabular-nums;
+    }
+    .kpi-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* Search & Filter Toolbar */
+    .toolbar {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .toolbar-row {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1 1 240px;
+      min-width: 0;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 64px 10px 40px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 14px;
+      transition: border-color 140ms ease, background 140ms ease;
+    }
+    .search-input:focus {
+      border-color: var(--accent);
+      outline: none;
+    }
+    .search-input::placeholder { color: var(--text-muted); }
+
+    .kbd-hint {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      padding: 2px 6px;
+      border-radius: 5px;
+      pointer-events: none;
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 30px;
+      height: 30px;
+      border: none;
+      background: var(--surface-2);
+      color: var(--text-secondary);
+      border-radius: 6px;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+    .search-clear.visible { display: inline-flex; }
+
+    .sort-select {
+      min-height: 44px;
+      padding: 0 34px 0 12px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%239ca3af' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 10px center;
+    }
+
+    /* Filter Chips */
+    .filter-scroll {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+    .filter-scroll::-webkit-scrollbar { display: none; }
+
+    .filter-divider {
+      width: 1px;
+      height: 22px;
+      background: var(--border);
+      flex-shrink: 0;
+      margin: 0 2px;
+    }
+
+    .chip {
+      min-height: 36px;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 140ms ease, color 140ms ease, border-color 140ms ease;
+      flex-shrink: 0;
+    }
+    .chip:hover {
+      background: var(--surface-hover);
+      color: var(--text);
+    }
+    .chip.active {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--accent-hover);
+    }
+
+    .filter-select-chip {
+      min-height: 36px;
+      padding: 0 28px 0 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      appearance: none;
+      flex-shrink: 0;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%239ca3af' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 10px center;
+    }
+    .filter-select-chip.active {
+      background-color: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--accent-hover);
+    }
+
+    .active-filters-bar {
+      display: none;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 10px 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      font-size: 12px;
+    }
+    .active-filters-bar.visible { display: flex; }
+
+    .active-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--accent-soft);
+      color: var(--accent-hover);
+      border: 1px solid var(--accent-border);
+      border-radius: 999px;
+      padding: 3px 8px 3px 10px;
+      font-weight: 500;
+    }
+    .active-pill button {
+      border: none;
+      background: transparent;
+      color: inherit;
+      cursor: pointer;
+      padding: 2px;
+      line-height: 1;
+      font-size: 14px;
+    }
+
+    .clear-filters-btn {
+      margin-left: auto;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 6px 8px;
+      border-radius: 6px;
+    }
+    .clear-filters-btn:hover { color: var(--text); background: var(--surface-2); }
+
+    /* Section Headers */
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 0 0 14px;
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* Badges */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .badge-new { background: var(--accent-soft); color: var(--accent-hover); border: 1px solid var(--accent-border); }
+    .badge-rising { background: var(--green-soft); color: var(--green); }
+    .badge-stable { background: var(--surface-2); color: var(--text-secondary); }
+    .badge-fading { background: var(--red-soft); color: var(--red); }
+
+    .rank-delta {
+      font-size: 12px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+    }
+    .rank-delta.up { color: var(--green); }
+    .rank-delta.down { color: var(--red); }
+    .rank-delta.flat { color: var(--text-muted); }
+    .rank-delta.new { color: var(--accent-hover); }
+
+    .cat-chip {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 6px;
+      text-transform: capitalize;
+      white-space: nowrap;
+    }
+
+    /* Image container with blur-up & fallback */
+    .media-box {
+      position: relative;
+      overflow: hidden;
+      background: var(--surface-2);
+    }
+    .media-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      opacity: 0;
+      filter: blur(10px);
+      transform: scale(1.03);
+      transition: opacity 280ms ease, filter 320ms ease, transform 320ms ease;
+    }
+    .media-box img.loaded {
+      opacity: 1;
+      filter: blur(0);
+      transform: scale(1);
+    }
+    .media-fallback {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: linear-gradient(135deg, var(--surface-2), var(--surface));
+      color: var(--text-muted);
+      font-size: 12px;
+      padding: 12px;
+      text-align: center;
+    }
+
+    /* 2. Hero Card (#1 Idea) */
+    .hero-section { margin-bottom: 32px; }
+
+    .hero-card {
+      position: relative;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 180ms ease, border-color 180ms ease;
+    }
+    .hero-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+    .hero-card.kb-focused {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px var(--accent-soft);
+    }
+
+    .hero-media {
+      aspect-ratio: 16 / 9;
+      max-height: 400px;
+      width: 100%;
+    }
+    @media (min-width: 960px) {
+      .hero-card {
+        display: grid;
+        grid-template-columns: 1.15fr 1fr;
+        align-items: stretch;
+      }
+      .hero-media {
+        aspect-ratio: auto;
+        height: 100%;
+        min-height: 360px;
+        max-height: none;
+      }
+    }
+
+    .hero-overlay-badges {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 2;
+    }
+
+    .rank-pill {
+      background: rgba(10, 11, 14, 0.78);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .hero-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    @media (min-width: 768px) {
+      .hero-body { padding: 26px; }
+    }
+
+    .hero-top-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .hero-title {
+      margin: 6px 0 8px;
+      font-size: clamp(20px, 2.4vw, 26px);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+    }
+
+    .hero-pitch {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* Score Ring */
+    .score-ring {
+      position: relative;
+      width: 58px;
+      height: 58px;
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+    }
+    .score-ring svg {
+      position: absolute;
+      inset: 0;
+      transform: rotate(-90deg);
+    }
+    .score-ring-val {
+      font-size: 17px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.03em;
+    }
+
+    .why-hot {
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      font-size: 13px;
+      line-height: 1.45;
+      color: var(--text);
+    }
+    .why-hot strong {
+      color: var(--accent-hover);
+      font-weight: 600;
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+    .metric-cell-label {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+    .metric-cell-val {
+      font-size: 14px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    /* 3. Top 5 Row (Swipeable on mobile) */
+    .top5-section { margin-bottom: 32px; }
+
+    .top5-track {
+      display: flex;
+      gap: 14px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 8px;
+      margin: 0 -16px;
+      padding-left: 16px;
+      padding-right: 16px;
+      scrollbar-width: none;
+    }
+    .top5-track::-webkit-scrollbar { display: none; }
+
+    .top5-card {
+      flex: 0 0 82vw;
+      max-width: 320px;
+      scroll-snap-align: start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      transition: transform 160ms ease, border-color 160ms ease;
+    }
+    @media (min-width: 768px) {
+      .top5-track {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        overflow-x: visible;
+        margin: 0;
+        padding: 0;
+      }
+      .top5-card { flex: none; max-width: none; }
+    }
+    @media (min-width: 1100px) {
+      .top5-track { grid-template-columns: repeat(4, 1fr); }
+    }
+    .top5-card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
+    .top5-card.kb-focused { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+
+    .top5-media { aspect-ratio: 4 / 3; width: 100%; }
+
+    .top5-body {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 8px;
+    }
+
+    /* 4. Compact Grid ("Everything Else" / Filtered / Shortlist) */
+    .ideas-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    @media (min-width: 640px) {
+      .ideas-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 1024px) {
+      .ideas-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (min-width: 1280px) {
+      .ideas-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    .idea-card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      transition: transform 160ms ease, border-color 160ms ease;
+      touch-action: pan-y;
+    }
+    .idea-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+    .idea-card.kb-focused {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px var(--accent-soft);
+    }
+
+    .card-thumb { aspect-ratio: 16 / 10; width: 100%; }
+
+    .card-body {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 8px;
+    }
+
+    .card-meta-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      line-height: 1.3;
+    }
+
+    .card-pitch {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.45;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-footer {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .score-pill {
+      font-size: 12px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+    }
+    .score-pill.high { color: var(--green); border-color: color-mix(in srgb, var(--green) 30%, transparent); background: var(--green-soft); }
+    .score-pill.mid { color: var(--accent-hover); border-color: var(--accent-border); background: var(--accent-soft); }
+
+    .cost-label {
+      font-size: 12px;
+      color: var(--text-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .card-quick-actions {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .mini-btn {
+      min-width: 36px;
+      min-height: 36px;
+      padding: 0 8px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      cursor: pointer;
+      transition: background 120ms ease, color 120ms ease, border-color 120ms ease;
+    }
+    .mini-btn:hover { background: var(--surface-hover); color: var(--text); }
+    .mini-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--accent-hover);
+    }
+    .mini-btn.saved {
+      background: var(--green-soft);
+      border-color: color-mix(in srgb, var(--green) 35%, transparent);
+      color: var(--green);
+    }
+
+    .btn-primary {
+      min-height: 44px;
+      padding: 0 16px;
+      border-radius: 10px;
+      border: none;
+      background: var(--accent);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background 140ms ease, transform 140ms ease;
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-primary:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    .btn-secondary {
+      min-height: 44px;
+      padding: 0 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background 140ms ease, border-color 140ms ease;
+    }
+    .btn-secondary:hover { background: var(--surface-hover); border-color: var(--border-strong); }
+
+    /* Shortlist Sub-filter */
+    .shortlist-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* 5. Detail Sheet (Mobile Bottom Sheet / Desktop Side Panel) */
+    .backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(0, 0, 0, 0.58);
+      backdrop-filter: blur(4px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 220ms ease;
+    }
+    .backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .detail-panel {
+      position: fixed;
+      z-index: 70;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      /* Mobile bottom sheet default */
+      left: 0;
+      right: 0;
+      bottom: 0;
+      max-height: 92dvh;
+      border-radius: 20px 20px 0 0;
+      transform: translateY(102%);
+      transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .detail-panel.open { transform: translateY(0); }
+
+    @media (min-width: 768px) {
+      .detail-panel {
+        top: 0;
+        bottom: 0;
+        left: auto;
+        right: 0;
+        width: min(560px, 100vw);
+        max-height: 100dvh;
+        border-radius: 0;
+        border-top: none;
+        border-right: none;
+        border-bottom: none;
+        transform: translateX(102%);
+      }
+      .detail-panel.open { transform: translateX(0); }
+    }
+
+    .sheet-handle {
+      width: 36px;
+      height: 4px;
+      border-radius: 999px;
+      background: var(--border-strong);
+      margin: 10px auto 2px;
+      flex-shrink: 0;
+    }
+    @media (min-width: 768px) { .sheet-handle { display: none; } }
+
+    .panel-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 18px;
+      border-bottom: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+
+    .panel-scroll {
+      overflow-y: auto;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .gallery-main {
+      aspect-ratio: 16 / 9;
+      border-radius: var(--radius);
+      width: 100%;
+    }
+    .gallery-thumbs {
+      display: flex;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .gallery-thumb {
+      width: 68px;
+      height: 48px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 2px solid transparent;
+      padding: 0;
+      cursor: pointer;
+      background: var(--surface-2);
+    }
+    .gallery-thumb.active { border-color: var(--accent); }
+    .gallery-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .status-segment {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      background: var(--surface-2);
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .status-seg-btn {
+      min-height: 38px;
+      border: none;
+      border-radius: 7px;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 140ms ease, color 140ms ease;
+    }
+    .status-seg-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+    .status-seg-btn.active[data-st="rejected"] {
+      background: var(--red);
+    }
+    .status-seg-btn.active[data-st="saved"] {
+      background: var(--green);
+      color: #062218;
+    }
+
+    .detail-block {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+    }
+    .detail-block h4 {
+      margin: 0 0 10px;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-secondary);
+    }
+
+    /* Cost vs Margin Bar */
+    .bar-row {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .bar-row:last-child { margin-bottom: 0; }
+    .bar-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+    }
+    .bar-track {
+      height: 8px;
+      border-radius: 999px;
+      background: var(--surface);
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: var(--accent);
+      transition: width 300ms ease;
+    }
+    .bar-fill.margin { background: var(--green); }
+
+    .meter-dots {
+      display: inline-flex;
+      gap: 4px;
+      align-items: center;
+    }
+    .meter-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+    }
+    .meter-dot.filled { background: var(--accent); border-color: var(--accent); }
+    .meter-dot.filled.good { background: var(--green); border-color: var(--green); }
+
+    .evidence-list, .steps-list, .risks-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .evidence-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    .evidence-item:last-child { border-bottom: none; padding-bottom: 0; }
+
+    .step-item {
+      display: flex;
+      gap: 10px;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .step-num {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-hover);
+      font-size: 11px;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .risk-item {
+      display: flex;
+      gap: 8px;
+      font-size: 13px;
+      line-height: 1.45;
+      color: var(--text-secondary);
+    }
+    .risk-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--amber);
+      flex-shrink: 0;
+      margin-top: 7px;
+    }
+
+    /* Compare Floating Dock */
+    .compare-dock {
+      position: fixed;
+      left: 50%;
+      bottom: 16px;
+      transform: translate(-50%, 140%);
+      z-index: 50;
+      background: var(--surface);
+      border: 1px solid var(--accent-border);
+      box-shadow: var(--shadow);
+      border-radius: 14px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      max-width: calc(100vw - 24px);
+      transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .compare-dock.visible { transform: translate(-50%, 0); }
+
+    .compare-chips {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .compare-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 500;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 5px 8px;
+      white-space: nowrap;
+      max-width: 150px;
+    }
+    .compare-chip span { overflow: hidden; text-overflow: ellipsis; }
+    .compare-chip button {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      cursor: pointer;
+      padding: 0 2px;
+      font-size: 14px;
+    }
+
+    /* Modal (Compare / Shortcuts / Tools) */
+    .modal-wrap {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: rgba(0, 0, 0, 0.65);
+      backdrop-filter: blur(4px);
+    }
+    .modal-wrap.open { display: flex; }
+
+    .modal-card {
+      width: 100%;
+      max-width: 960px;
+      max-height: 88dvh;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .modal-card.narrow { max-width: 460px; }
+
+    .modal-body {
+      padding: 18px;
+      overflow: auto;
+    }
+
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      min-width: 560px;
+    }
+    .compare-table th, .compare-table td {
+      padding: 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    .compare-table th {
+      width: 140px;
+      color: var(--text-secondary);
+      font-weight: 500;
+      background: var(--surface-2);
+    }
+
+    /* Skeleton Loader */
+    @keyframes shimmer {
+      0% { opacity: 0.45; }
+      50% { opacity: 0.9; }
+      100% { opacity: 0.45; }
+    }
+    .skel {
+      background: var(--surface-2);
+      border-radius: 8px;
+      animation: shimmer 1.3s ease-in-out infinite;
+    }
+
+    /* Empty & Error States */
+    .state-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 48px 24px;
+      text-align: center;
+      max-width: 520px;
+      margin: 32px auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+    .state-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      color: var(--text-secondary);
+    }
+    .state-panel h3 { margin: 4px 0 0; font-size: 17px; }
+    .state-panel p { margin: 0; font-size: 14px; color: var(--text-secondary); }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      top: 72px;
+      left: 50%;
+      transform: translate(-50%, -16px);
+      z-index: 90;
+      background: var(--surface-2);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 500;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 180ms ease, transform 180ms ease;
+    }
+    .toast.visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translate(-50%, 0);
+    }
+    .toast button {
+      border: none;
+      background: var(--accent-soft);
+      color: var(--accent-hover);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 20px 0 36px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .state-sim {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+    .sim-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      border-radius: 6px;
+      padding: 4px 8px;
+      font-size: 11px;
+      cursor: pointer;
+    }
+    .sim-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--accent-hover);
+    }
+
+    /* Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  
+    /* Fix: header overflowed on phones (<=480px) */
+    @media (max-width: 480px) {
+      .topbar-inner { gap: 8px; }
+      .brand > span:not(.brand-mark) { display: none; }
+      .nav-tab { padding: 0 10px; font-size: 12.5px; }
+      .topbar-actions { gap: 6px; }
+    }
+    /* Show the top of tall screenshot images (tables, posts) instead of the middle */
+    .media-box img { object-position: top center; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 3v3m0 12v3M3 12h3m12 0h3"></path><circle cx="12" cy="12" r="3" fill="currentColor"></circle></svg>
+        </span>
+        <span>Idea Hunter</span>
+      </div>
+
+      <nav class="nav-tabs" role="tablist" aria-label="Dashboard views">
+        <button class="nav-tab" id="tab-all" role="tab" aria-selected="true" data-view="all">
+          All ideas
+        </button>
+        <button class="nav-tab" id="tab-shortlist" role="tab" aria-selected="false" data-view="shortlist">
+          My shortlist <span class="tab-badge" id="shortlist-count">0</span>
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <div class="freshness-pill" id="header-freshness" aria-live="polite">
+          <span class="pulse-dot" id="header-dot"></span>
+          <span id="header-updated-text">Syncing…</span>
+          <span class="stale-tag" id="header-stale-tag" hidden="">Stale</span>
+        </div>
+
+        <button class="icon-btn" id="btn-theme" aria-label="Toggle light or dark theme" title="Toggle theme">
+          <svg id="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+          <svg id="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden=""><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+        </button>
+
+        <button class="icon-btn" id="btn-tools" aria-label="Data tools and shortcuts" title="Tools &amp; shortcuts (?)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle><circle cx="5" cy="12" r="1"></circle></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="app-root">
+    <div id="stale-banner-slot"></div>
+    <section aria-label="Key metrics" id="kpi-slot"></section>
+    <section aria-label="Search and filters" id="toolbar-slot"></section>
+    <div id="content-slot"></div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong style="color: var(--text);">Idea Hunter</strong> · Zero-backend static radar · Bot refreshes <code style="color:var(--text-secondary)">ideas.json</code> every 6h · Press <kbd style="padding:1px 5px;border:1px solid var(--border);border-radius:4px">/</kbd> to search, <kbd style="padding:1px 5px;border:1px solid var(--border);border-radius:4px">j</kbd>/<kbd style="padding:1px 5px;border:1px solid var(--border);border-radius:4px">k</kbd> to navigate
+      </div>
+      <div class="state-sim" aria-label="Preview UI states">
+        <span>Preview state:</span>
+        <button class="sim-btn active" data-sim="live">Live</button>
+        <button class="sim-btn" data-sim="stale">Stale (&gt;12h)</button>
+        <button class="sim-btn" data-sim="loading">Loading</button>
+        <button class="sim-btn" data-sim="empty">Empty</button>
+        <button class="sim-btn" data-sim="error">Error</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Detail Sheet / Side Panel -->
+  <div class="backdrop" id="detail-backdrop"></div>
+  <aside class="detail-panel" id="detail-panel" role="dialog" aria-modal="true" aria-labelledby="detail-title" hidden="">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="panel-header">
+      <div style="display:flex;align-items:center;gap:8px;min-width:0;" id="detail-header-meta"></div>
+      <button class="icon-btn" id="detail-close" aria-label="Close detail panel">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+      </button>
+    </div>
+    <div class="panel-scroll" id="detail-body"></div>
+  </aside>
+
+  <!-- Floating Compare Dock -->
+  <div class="compare-dock" id="compare-dock" role="region" aria-label="Compare selected ideas">
+    <div class="compare-chips" id="compare-chips"></div>
+    <button class="btn-primary" id="btn-open-compare" disabled="">Compare</button>
+    <button class="mini-btn" id="btn-clear-compare" aria-label="Clear comparison">Clear</button>
+  </div>
+
+  <!-- Compare Modal -->
+  <div class="modal-wrap" id="compare-modal" role="dialog" aria-modal="true" aria-labelledby="compare-modal-title">
+    <div class="modal-card">
+      <div class="panel-header">
+        <h3 id="compare-modal-title" style="margin:0;font-size:16px;">Side-by-Side Comparison</h3>
+        <button class="icon-btn" id="compare-close" aria-label="Close comparison">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="compare-body"></div>
+    </div>
+  </div>
+
+  <!-- Tools & Keyboard Shortcuts Modal -->
+  <div class="modal-wrap" id="tools-modal" role="dialog" aria-modal="true" aria-labelledby="tools-modal-title">
+    <div class="modal-card narrow">
+      <div class="panel-header">
+        <h3 id="tools-modal-title" style="margin:0;font-size:16px;">Tools &amp; Keyboard Shortcuts</h3>
+        <button class="icon-btn" id="tools-close" aria-label="Close tools">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+        </button>
+      </div>
+      <div class="modal-body" style="display:flex;flex-direction:column;gap:16px;">
+        <div class="detail-block">
+          <h4>Shortlist Sync (LocalStorage Backup)</h4>
+          <p style="margin:0 0 10px;font-size:13px;color:var(--text-secondary);">Your Saved / Exploring / Rejected tags live safely in this browser and are never overwritten by bot updates.</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn-secondary" id="btn-export-status">Export Shortlist JSON</button>
+            <label class="btn-secondary" style="cursor:pointer;">
+              Import Shortlist
+              <input type="file" id="input-import-status" accept=".json" hidden="">
+            </label>
+          </div>
+        </div>
+        <div class="detail-block">
+          <h4>Load Custom ideas.json</h4>
+          <p style="margin:0 0 10px;font-size:13px;color:var(--text-secondary);">Test a bot-generated <code style="color:var(--text)">ideas.json</code> file locally before committing it.</p>
+          <label class="btn-secondary" style="cursor:pointer;width:fit-content;">
+            Choose ideas.json
+            <input type="file" id="input-load-feed" accept=".json" hidden="">
+          </label>
+        </div>
+        <div class="detail-block">
+          <h4>Desktop Keyboard Shortcuts</h4>
+          <div style="display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:13px;align-items:center;">
+            <kbd style="padding:2px 7px;border:1px solid var(--border);border-radius:5px;text-align:center;">/</kbd><span>Focus instant search</span>
+            <kbd style="padding:2px 7px;border:1px solid var(--border);border-radius:5px;text-align:center;">j / k</kbd><span>Move focus to next / previous idea</span>
+            <kbd style="padding:2px 7px;border:1px solid var(--border);border-radius:5px;text-align:center;">Enter</kbd><span>Open focused idea detail panel</span>
+            <kbd style="padding:2px 7px;border:1px solid var(--border);border-radius:5px;text-align:center;">s</kbd><span>Toggle Saved on focused or open idea</span>
+            <kbd style="padding:2px 7px;border:1px solid var(--border);border-radius:5px;text-align:center;">c</kbd><span>Toggle Compare on focused or open idea</span>
+            <kbd style="padding:2px 7px;border:1px solid var(--border);border-radius:5px;text-align:center;">Esc</kbd><span>Close sheet / modal or clear search</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span id="toast-msg"></span>
+    <button id="toast-undo" hidden="">Undo</button>
+  </div>
+
+  <!-- Optional inline fallback (empty in production; populated in single-file preview build) -->
+  
+
+  <script>
+    (() => {
+      'use strict';
+
+      const STORAGE_STATUS_KEY = 'idea_hunter_my_status_v1';
+      const STORAGE_THEME_KEY = 'idea_hunter_theme_v1';
+      const STALE_HOURS = 12;
+
+      const state = {
+        mode: 'loading', // loading | ready | empty | error
+        simMode: 'live', // live | stale | loading | empty | error
+        errorMessage: '',
+        feed: null,
+        ideas: [],
+        view: 'all', // all | shortlist
+        shortlistFilter: 'all', // all | saved | exploring | rejected
+        search: '',
+        category: 'all',
+        cost: 'all', // all | under1k | 1k-10k | 10k+
+        difficulty: 'all', // all | easy | medium | hard
+        statusFilter: 'all', // all | new | rising | stable | fading
+        sort: 'score', // score | newest | cheapest | rising
+        myStatus: {},
+        compareIds: [],
+        openIdeaId: null,
+        activeGalleryIdx: 0,
+        focusedIndex: -1,
+        staleDismissed: false,
+        lastUndo: null,
+      };
+
+      const $ = (sel, root = document) => root.querySelector(sel);
+      const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+
+      function safeGetStorage(key, fallback) {
+        try {
+          const raw = localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : fallback;
+        } catch {
+          return fallback;
+        }
+      }
+
+      function safeSetStorage(key, value) {
+        try {
+          localStorage.setItem(key, JSON.stringify(value));
+        } catch { /* ignore storage quota/sandbox errors */ }
+      }
+
+      function esc(str) {
+        return String(str ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function fmtCurrency(n) {
+        if (n >= 1000) return '$' + (n % 1000 === 0 ? (n / 1000) + 'k' : (n / 1000).toFixed(1) + 'k');
+        return '$' + n;
+      }
+
+      function fmtCostRange(cost) {
+        if (!cost || cost.min == null || cost.max == null) return '—';
+        return `${fmtCurrency(cost.min)}–${fmtCurrency(cost.max)}`;
+      }
+
+      /* Null-safe helpers (bots may leave unknown fields null) */
+      const hasNum = v => v !== null && v !== undefined && v !== '' && Number.isFinite(Number(v));
+      const fmtN = v => hasNum(v) ? String(v) : '—';
+      const fmtPct = v => hasNum(v) ? v + '%' : '—';
+      const fmtOf5 = v => hasNum(v) ? v + '/5' : '—';
+      // Prefer the numeric cost range; otherwise show the bot's short text note (startup_cost_note)
+      function costLabel(idea) {
+        const r = fmtCostRange(idea.startup_cost_usd);
+        if (r !== '—') return r;
+        return idea.startup_cost_note || '—';
+      }
+      // Sort by score when both ideas have one, otherwise fall back to rank
+      function cmpScore(a, b) {
+        if (hasNum(a.score) && hasNum(b.score)) return (b.score - a.score) || ((a.rank ?? 999) - (b.rank ?? 999));
+        return (a.rank ?? 999) - (b.rank ?? 999);
+      }
+
+      function getHoursSince(isoStr) {
+        if (!isoStr) return 0;
+        const ts = Date.parse(isoStr);
+        if (Number.isNaN(ts)) return 0;
+        return Math.max(0, (Date.now() - ts) / 3600000);
+      }
+
+      function fmtRelativeTime(hours) {
+        if (hours < 1) {
+          const mins = Math.max(1, Math.round(hours * 60));
+          return `${mins}m ago`;
+        }
+        if (hours < 48) {
+          const h = Math.round(hours);
+          return `${h}h ago`;
+        }
+        return `${Math.round(hours / 24)}d ago`;
+      }
+
+      function getEffectiveUpdatedIso() {
+        if (state.simMode === 'stale') {
+          return new Date(Date.now() - 19 * 3600000).toISOString();
+        }
+        if (!state.feed) return null;
+        if (state.feed.generated_at) return state.feed.generated_at;
+        const dates = state.ideas.map(i => Date.parse(i.last_updated || 0)).filter(Boolean);
+        return dates.length ? new Date(Math.max(...dates)).toISOString() : null;
+      }
+
+      function getMyStatus(id) {
+        return state.myStatus[id] || 'new';
+      }
+
+      function setMyStatus(id, nextStatus, showUndo = true) {
+        const prev = getMyStatus(id);
+        if (prev === nextStatus) return;
+        if (nextStatus === 'new') {
+          delete state.myStatus[id];
+        } else {
+          state.myStatus[id] = nextStatus;
+        }
+        safeSetStorage(STORAGE_STATUS_KEY, state.myStatus);
+        if (showUndo) {
+          const idea = state.ideas.find(i => i.id === id);
+          const label = nextStatus === 'new' ? 'Cleared status' : `Marked ${nextStatus}`;
+          showToast(`${label}${idea ? ': ' + idea.title.slice(0, 28) : ''}`, () => {
+            setMyStatus(id, prev, false);
+          });
+        }
+        renderAll();
+        if (state.openIdeaId === id) renderDetailPanel();
+      }
+
+      function toggleSavedQuick(id) {
+        const cur = getMyStatus(id);
+        setMyStatus(id, cur === 'saved' ? 'new' : 'saved');
+      }
+
+      function toggleCompare(id) {
+        const idx = state.compareIds.indexOf(id);
+        if (idx >= 0) {
+          state.compareIds.splice(idx, 1);
+        } else {
+          if (state.compareIds.length >= 3) {
+            showToast('Compare supports up to 3 ideas at once.');
+            return;
+          }
+          state.compareIds.push(id);
+        }
+        renderAll();
+        if (state.openIdeaId === id) renderDetailPanel();
+      }
+
+      let toastTimer = null;
+      function showToast(msg, undoFn = null) {
+        const el = $('#toast');
+        $('#toast-msg').textContent = msg;
+        const undoBtn = $('#toast-undo');
+        state.lastUndo = undoFn;
+        undoBtn.hidden = !undoFn;
+        el.classList.add('visible');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove('visible'), 3600);
+      }
+
+      function initTheme() {
+        const saved = safeGetStorage(STORAGE_THEME_KEY, 'dark');
+        applyTheme(saved === 'light' ? 'light' : 'dark');
+      }
+
+      function applyTheme(theme) {
+        document.documentElement.setAttribute('data-theme', theme);
+        $('#icon-sun').hidden = theme === 'light';
+        $('#icon-moon').hidden = theme === 'dark';
+        safeSetStorage(STORAGE_THEME_KEY, theme);
+      }
+
+      /* SVG Helpers */
+      function renderScoreRing(score, size = 58) {
+        const r = (size - 8) / 2;
+        const c = 2 * Math.PI * r;
+        const hasScore = hasNum(score);
+        const pct = hasScore ? Math.max(0, Math.min(100, Number(score))) : 0;
+        const offset = c * (1 - pct / 100);
+        const stroke = pct >= 85 ? 'var(--green)' : pct >= 70 ? 'var(--accent)' : 'var(--amber)';
+        return `
+          <div class="score-ring" style="width:${size}px;height:${size}px" aria-label="${hasScore ? `Score ${pct} out of 100` : 'Not scored yet'}">
+            <svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">
+              <circle cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="var(--surface-2)" stroke-width="4.5"></circle>
+              <circle cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="${stroke}" stroke-width="4.5" stroke-linecap="round"
+                stroke-dasharray="${c.toFixed(1)}" stroke-dashoffset="${offset.toFixed(1)}"></circle>
+            </svg>
+            <span class="score-ring-val">${hasScore ? pct : '—'}</span>
+          </div>`;
+      }
+
+      function renderSparkline(points, width = 260, height = 64, idPrefix = 'sp') {
+        if (!Array.isArray(points) || points.length < 2) {
+          return '<div style="font-size:12px;color:var(--text-muted)">No trend data yet</div>';
+        }
+        const vals = points.map(p => Number(p.value) || 0);
+        const min = Math.min(...vals);
+        const max = Math.max(...vals);
+        const span = Math.max(1, max - min);
+        const padX = 6, padY = 8;
+        const innerW = width - padX * 2;
+        const innerH = height - padY * 2;
+
+        const coords = points.map((p, i) => {
+          const x = padX + (i / (points.length - 1)) * innerW;
+          const y = padY + innerH - ((p.value - min) / span) * innerH;
+          return { x, y, date: p.date, value: p.value };
+        });
+
+        const linePath = coords.map((c, i) => `${i === 0 ? 'M' : 'L'}${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(' ');
+        const areaPath = `${linePath} L${coords[coords.length - 1].x.toFixed(1)},${height} L${coords[0].x.toFixed(1)},${height} Z`;
+        const delta = vals[vals.length - 1] - vals[0];
+        const color = delta > 0 ? 'var(--green)' : delta < 0 ? 'var(--red)' : 'var(--accent)';
+        const gradId = `${idPrefix}_${Math.random().toString(36).slice(2, 7)}`;
+
+        return `
+          <svg viewBox="0 0 ${width} ${height}" style="width:100%;height:${height}px;display:block;overflow:visible;" role="img" aria-label="Demand trend from ${vals[0]} to ${vals[vals.length - 1]}">
+            <defs>
+              <linearGradient id="${gradId}" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="${color}" stop-opacity="0.28"/>
+                <stop offset="100%" stop-color="${color}" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path d="${areaPath}" fill="url(#${gradId})"></path>
+            <path d="${linePath}" fill="none" stroke="${color}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            ${coords.map((c, idx) => `
+              <circle cx="${c.x.toFixed(1)}" cy="${c.y.toFixed(1)}" r="${idx === coords.length - 1 ? 3.5 : 2}" fill="${idx === coords.length - 1 ? color : 'var(--surface)'}" stroke="${color}" stroke-width="1.6">
+                <title>${esc(c.date)}: ${c.value}</title>
+              </circle>`).join('')}
+          </svg>`;
+      }
+
+      function renderRankDelta(idea) {
+        if (idea.status === 'new' || idea.rank_change === null || idea.rank_change === undefined) {
+          return `<span class="rank-delta new" title="New since last scan">NEW</span>`;
+        }
+        if (idea.rank_change > 0) {
+          return `<span class="rank-delta up" title="Up ${idea.rank_change} spots since last scan">↑${idea.rank_change}</span>`;
+        }
+        if (idea.rank_change < 0) {
+          return `<span class="rank-delta down" title="Down ${Math.abs(idea.rank_change)} spots since last scan">↓${Math.abs(idea.rank_change)}</span>`;
+        }
+        return `<span class="rank-delta flat" title="No rank change">—</span>`;
+      }
+
+      function renderStatusBadge(status) {
+        const s = String(status || 'stable').toLowerCase();
+        const cls = s === 'new' ? 'badge-new' : s === 'rising' ? 'badge-rising' : s === 'fading' ? 'badge-fading' : 'badge-stable';
+        return `<span class="badge ${cls}">${esc(s)}</span>`;
+      }
+
+      function renderMeterDots(val, max = 5, good = false) {
+        if (!hasNum(val)) return '<span style="color:var(--text-muted)">—</span>';
+        let html = '<span class="meter-dots" aria-label="' + val + ' out of ' + max + '">';
+        for (let i = 1; i <= max; i++) {
+          html += `<span class="meter-dot ${i <= val ? 'filled' : ''} ${good ? 'good' : ''}"></span>`;
+        }
+        return html + '</span>';
+      }
+
+      function renderImageHtml(url, alt, className) {
+        const safeUrl = esc(url || '');
+        const safeAlt = esc(alt || 'Business idea preview');
+        return `
+          <div class="media-box ${className}">
+            ${safeUrl
+              ? `<img src="${safeUrl}" alt="${safeAlt}" loading="lazy" decoding="async" data-fallback-alt="${safeAlt}" />`
+              : `<div class="media-fallback"><span>No preview image</span></div>`}
+          </div>`;
+      }
+
+      function attachImageHandlers(root = document) {
+        $$('img[data-fallback-alt]', root).forEach(img => {
+          const markLoaded = () => img.classList.add('loaded');
+          const markError = () => {
+            const box = img.parentElement;
+            if (!box) return;
+            box.innerHTML = `
+              <div class="media-fallback" role="img" aria-label="${esc(img.dataset.fallbackAlt)}">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+                <span>Preview unavailable</span>
+              </div>`;
+          };
+          if (img.complete && img.naturalWidth > 0) {
+            markLoaded();
+          } else if (img.complete && img.naturalWidth === 0) {
+            markError();
+          } else {
+            img.addEventListener('load', markLoaded, { once: true });
+            img.addEventListener('error', markError, { once: true });
+          }
+        });
+      }
+
+      /* Filtering & Sorting */
+      function hasActiveFilters() {
+        return Boolean(
+          state.search.trim() ||
+          state.category !== 'all' ||
+          state.cost !== 'all' ||
+          state.difficulty !== 'all' ||
+          state.statusFilter !== 'all'
+        );
+      }
+
+      function getFilteredIdeas() {
+        const q = state.search.trim().toLowerCase();
+        let list = state.ideas.filter(idea => {
+          if (state.view === 'shortlist') {
+            const st = getMyStatus(idea.id);
+            if (state.shortlistFilter === 'all') {
+              if (st === 'new') return false;
+            } else if (st !== state.shortlistFilter) {
+              return false;
+            }
+          }
+          if (q) {
+            const hay = `${idea.title} ${idea.one_line_pitch} ${idea.category} ${(idea.countries_seen || []).join(' ')} ${idea.why_its_hot || ''}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          if (state.category !== 'all' && idea.category !== state.category) return false;
+          if (state.statusFilter !== 'all' && idea.status !== state.statusFilter) return false;
+          if (state.cost !== 'all') {
+            const min = idea.startup_cost_usd?.min ?? 0;
+            if (state.cost === 'under1k' && min >= 1000) return false;
+            if (state.cost === '1k-10k' && (min < 1000 || min > 10000)) return false;
+            if (state.cost === '10k+' && min <= 10000) return false;
+          }
+          if (state.difficulty !== 'all') {
+            const d = Number(idea.difficulty) || 3;
+            if (state.difficulty === 'easy' && d > 2) return false;
+            if (state.difficulty === 'medium' && d !== 3) return false;
+            if (state.difficulty === 'hard' && d < 4) return false;
+          }
+          return true;
+        });
+
+        list = [...list];
+        if (state.sort === 'score') {
+          list.sort(cmpScore);
+        } else if (state.sort === 'newest') {
+          list.sort((a, b) => Date.parse(b.first_seen || 0) - Date.parse(a.first_seen || 0));
+        } else if (state.sort === 'cheapest') {
+          list.sort((a, b) => (a.startup_cost_usd?.min ?? 0) - (b.startup_cost_usd?.min ?? 0));
+        } else if (state.sort === 'rising') {
+          const val = i => (i.status === 'new' ? 99 : (i.rank_change ?? -99));
+          list.sort((a, b) => val(b) - val(a) || cmpScore(a, b));
+        }
+        return list;
+      }
+
+      /* Renderers */
+      function renderHeaderFreshness() {
+        const updatedIso = getEffectiveUpdatedIso();
+        const dot = $('#header-dot');
+        const txt = $('#header-updated-text');
+        const staleTag = $('#header-stale-tag');
+        const bannerSlot = $('#stale-banner-slot');
+
+        const shortlistCount = state.ideas.filter(i => {
+          const s = getMyStatus(i.id);
+          return s === 'saved' || s === 'exploring';
+        }).length;
+        $('#shortlist-count').textContent = shortlistCount;
+
+        if (state.mode === 'loading') {
+          txt.textContent = 'Syncing…';
+          staleTag.hidden = true;
+          dot.classList.remove('stale');
+          bannerSlot.innerHTML = '';
+          return;
+        }
+        if (state.mode === 'error' || !updatedIso) {
+          txt.textContent = 'Feed offline';
+          staleTag.hidden = false;
+          staleTag.textContent = 'Error';
+          dot.classList.add('stale');
+          bannerSlot.innerHTML = '';
+          return;
+        }
+
+        const hrs = getHoursSince(updatedIso);
+        const isStale = hrs > STALE_HOURS;
+        txt.textContent = `Updated ${fmtRelativeTime(hrs)}`;
+        dot.classList.toggle('stale', isStale);
+        staleTag.hidden = !isStale;
+        staleTag.textContent = 'Stale';
+
+        if (isStale && !state.staleDismissed) {
+          bannerSlot.innerHTML = `
+            <div class="stale-banner" role="status">
+              <div><strong>Feed is stale</strong> — Last bot scan was ${esc(fmtRelativeTime(hrs))} (expected every 6 hours). Check your bot workflow logs.</div>
+              <button class="mini-btn" id="btn-dismiss-stale" aria-label="Dismiss stale warning">Dismiss</button>
+            </div>`;
+          $('#btn-dismiss-stale')?.addEventListener('click', () => {
+            state.staleDismissed = true;
+            bannerSlot.innerHTML = '';
+          });
+        } else {
+          bannerSlot.innerHTML = '';
+        }
+      }
+
+      function renderKpis() {
+        const slot = $('#kpi-slot');
+        if (state.mode === 'loading') {
+          slot.innerHTML = `
+            <div class="kpi-grid">
+              ${[0,1,2,3].map(() => `
+                <div class="kpi-card">
+                  <div class="skel" style="height:12px;width:62%;margin-bottom:8px;"></div>
+                  <div class="skel" style="height:26px;width:44%;"></div>
+                </div>`).join('')}
+            </div>`;
+          return;
+        }
+        if (state.mode === 'error') {
+          slot.innerHTML = '';
+          return;
+        }
+
+        const total = state.ideas.length;
+        const newCount = state.ideas.filter(i => i.status === 'new').length;
+        const scored = state.ideas.filter(i => hasNum(i.score));
+        const topScore = scored.length ? Math.max(...scored.map(i => Number(i.score))) : null;
+        const updatedIso = getEffectiveUpdatedIso();
+        const hrs = getHoursSince(updatedIso);
+        const isStale = updatedIso && hrs > STALE_HOURS;
+
+        slot.innerHTML = `
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <div class="kpi-label">Ideas tracked</div>
+              <div class="kpi-value">${total}</div>
+              <div class="kpi-sub">Active bot radar</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">New since last scan</div>
+              <div class="kpi-value" style="color:var(--accent-hover)">+${newCount}</div>
+              <div class="kpi-sub">6-hour discovery cycle</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Top score</div>
+              <div class="kpi-value">${topScore === null ? '—' : topScore}${topScore === null ? '' : '<span style="font-size:14px;color:var(--text-muted);font-weight:500">/100</span>'}</div>
+              <div class="kpi-sub">${topScore === null ? 'Not scored yet' : esc((scored.find(i => Number(i.score) === topScore) || {}).category || '—')}</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">
+                <span>Last updated</span>
+                ${isStale ? '<span class="stale-tag">Stale</span>' : ''}
+              </div>
+              <div class="kpi-value" style="font-size:20px;margin-top:2px;">${updatedIso ? esc(fmtRelativeTime(hrs)) : '—'}</div>
+              <div class="kpi-sub">${isStale ? 'Overdue (&gt;12h)' : 'Fresh scan'}</div>
+            </div>
+          </div>`;
+      }
+
+      function renderToolbar() {
+        const slot = $('#toolbar-slot');
+        if (state.mode !== 'ready') {
+          slot.innerHTML = '';
+          return;
+        }
+        const categories = ['all', 'AI', 'physical product', 'digital', 'service', 'local', 'content'];
+        const catLabels = {
+          'all': 'All categories',
+          'AI': 'AI',
+          'physical product': 'Physical',
+          'digital': 'Digital',
+          'service': 'Service',
+          'local': 'Local',
+          'content': 'Content'
+        };
+
+        const activePills = [];
+        if (state.search.trim()) activePills.push({ key: 'search', label: `Search: "${state.search.trim()}"` });
+        if (state.category !== 'all') activePills.push({ key: 'category', label: `Category: ${catLabels[state.category]}` });
+        if (state.cost !== 'all') activePills.push({ key: 'cost', label: `Cost: ${state.cost}` });
+        if (state.difficulty !== 'all') activePills.push({ key: 'difficulty', label: `Difficulty: ${state.difficulty}` });
+        if (state.statusFilter !== 'all') activePills.push({ key: 'statusFilter', label: `Status: ${state.statusFilter}` });
+
+        const shortlistSub = state.view === 'shortlist' ? `
+          <div class="shortlist-tabs" role="group" aria-label="Shortlist status filter">
+            ${[
+              ['all', 'All triaged'],
+              ['saved', 'Saved'],
+              ['exploring', 'Exploring'],
+              ['rejected', 'Rejected']
+            ].map(([val, lbl]) => {
+              const cnt = state.ideas.filter(i => {
+                const st = getMyStatus(i.id);
+                return val === 'all' ? st !== 'new' : st === val;
+              }).length;
+              return `<button class="chip ${state.shortlistFilter === val ? 'active' : ''}" data-shortlist-filter="${val}">${lbl} (${cnt})</button>`;
+            }).join('')}
+          </div>` : '';
+
+        slot.innerHTML = `
+          ${shortlistSub}
+          <div class="toolbar">
+            <div class="toolbar-row">
+              <div class="search-wrap">
+                <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input type="search" id="search-input" class="search-input" placeholder="Search ideas, niches, countries…" value="${esc(state.search)}" aria-label="Search ideas" />
+                <span class="kbd-hint" id="search-kbd" ${state.search ? 'hidden' : ''}>/</span>
+                <button class="search-clear ${state.search ? 'visible' : ''}" id="search-clear" aria-label="Clear search">×</button>
+              </div>
+              <select id="sort-select" class="sort-select" aria-label="Sort ideas">
+                <option value="score" ${state.sort === 'score' ? 'selected' : ''}>Sort: Top score</option>
+                <option value="newest" ${state.sort === 'newest' ? 'selected' : ''}>Sort: Newest</option>
+                <option value="cheapest" ${state.sort === 'cheapest' ? 'selected' : ''}>Sort: Cheapest</option>
+                <option value="rising" ${state.sort === 'rising' ? 'selected' : ''}>Sort: Rising fastest</option>
+              </select>
+            </div>
+
+            <div class="filter-scroll" role="group" aria-label="Filter ideas">
+              ${categories.map(c => `
+                <button class="chip ${state.category === c ? 'active' : ''}" data-cat="${esc(c)}">${esc(catLabels[c])}</button>
+              `).join('')}
+              <span class="filter-divider" aria-hidden="true"></span>
+              <select id="filter-cost" class="filter-select-chip ${state.cost !== 'all' ? 'active' : ''}" aria-label="Filter by startup cost">
+                <option value="all" ${state.cost === 'all' ? 'selected' : ''}>Cost: Any</option>
+                <option value="under1k" ${state.cost === 'under1k' ? 'selected' : ''}>Cost: &lt; $1k</option>
+                <option value="1k-10k" ${state.cost === '1k-10k' ? 'selected' : ''}>Cost: $1k–$10k</option>
+                <option value="10k+" ${state.cost === '10k+' ? 'selected' : ''}>Cost: $10k+</option>
+              </select>
+              <select id="filter-diff" class="filter-select-chip ${state.difficulty !== 'all' ? 'active' : ''}" aria-label="Filter by difficulty">
+                <option value="all" ${state.difficulty === 'all' ? 'selected' : ''}>Difficulty: Any</option>
+                <option value="easy" ${state.difficulty === 'easy' ? 'selected' : ''}>Easy (1–2)</option>
+                <option value="medium" ${state.difficulty === 'medium' ? 'selected' : ''}>Medium (3)</option>
+                <option value="hard" ${state.difficulty === 'hard' ? 'selected' : ''}>Hard (4–5)</option>
+              </select>
+              <select id="filter-status" class="filter-select-chip ${state.statusFilter !== 'all' ? 'active' : ''}" aria-label="Filter by trend status">
+                <option value="all" ${state.statusFilter === 'all' ? 'selected' : ''}>Status: Any</option>
+                <option value="new" ${state.statusFilter === 'new' ? 'selected' : ''}>New</option>
+                <option value="rising" ${state.statusFilter === 'rising' ? 'selected' : ''}>Rising</option>
+                <option value="stable" ${state.statusFilter === 'stable' ? 'selected' : ''}>Stable</option>
+                <option value="fading" ${state.statusFilter === 'fading' ? 'selected' : ''}>Fading</option>
+              </select>
+            </div>
+
+            <div class="active-filters-bar ${activePills.length ? 'visible' : ''}" aria-live="polite">
+              <span style="color:var(--text-muted);font-weight:500;">Active:</span>
+              ${activePills.map(p => `
+                <span class="active-pill">${esc(p.label)} <button data-remove-filter="${p.key}" aria-label="Remove ${esc(p.label)}">×</button></span>
+              `).join('')}
+              <button class="clear-filters-btn" id="btn-clear-filters">Clear all</button>
+            </div>
+          </div>`;
+
+        const searchInput = $('#search-input');
+        searchInput?.addEventListener('input', e => {
+          state.search = e.target.value;
+          state.focusedIndex = -1;
+          $('#search-kbd').hidden = Boolean(state.search);
+          $('#search-clear').classList.toggle('visible', Boolean(state.search));
+          renderContent();
+          renderActiveFiltersOnly();
+        });
+        $('#search-clear')?.addEventListener('click', () => {
+          state.search = '';
+          renderAll();
+          $('#search-input')?.focus();
+        });
+        $('#sort-select')?.addEventListener('change', e => { state.sort = e.target.value; renderContent(); });
+        $('#filter-cost')?.addEventListener('change', e => { state.cost = e.target.value; renderAll(); });
+        $('#filter-diff')?.addEventListener('change', e => { state.difficulty = e.target.value; renderAll(); });
+        $('#filter-status')?.addEventListener('change', e => { state.statusFilter = e.target.value; renderAll(); });
+
+        $$('[data-cat]', slot).forEach(btn => {
+          btn.addEventListener('click', () => { state.category = btn.dataset.cat; renderAll(); });
+        });
+        $$('[data-shortlist-filter]', slot).forEach(btn => {
+          btn.addEventListener('click', () => { state.shortlistFilter = btn.dataset.shortlistFilter; renderAll(); });
+        });
+        $$('[data-remove-filter]', slot).forEach(btn => {
+          btn.addEventListener('click', () => {
+            const k = btn.dataset.removeFilter;
+            if (k === 'search') state.search = '';
+            else state[k] = 'all';
+            renderAll();
+          });
+        });
+        $('#btn-clear-filters')?.addEventListener('click', clearAllFilters);
+      }
+
+      function renderActiveFiltersOnly() {
+        const bar = $('.active-filters-bar');
+        if (!bar) return;
+        if (!hasActiveFilters()) {
+          bar.classList.remove('visible');
+        } else {
+          // Re-render toolbar lightly only when needed; keep search focus intact
+          const q = state.search.trim();
+          const hasOnlySearch = q && state.category === 'all' && state.cost === 'all' && state.difficulty === 'all' && state.statusFilter === 'all';
+          if (hasOnlySearch) {
+            bar.classList.add('visible');
+            bar.innerHTML = `
+              <span style="color:var(--text-muted);font-weight:500;">Active:</span>
+              <span class="active-pill">Search: "${esc(q)}" <button id="inline-rm-search" aria-label="Remove search">×</button></span>
+              <button class="clear-filters-btn" id="inline-clear-all">Clear all</button>`;
+            $('#inline-rm-search')?.addEventListener('click', () => { state.search = ''; renderAll(); });
+            $('#inline-clear-all')?.addEventListener('click', clearAllFilters);
+          }
+        }
+      }
+
+      function clearAllFilters() {
+        state.search = '';
+        state.category = 'all';
+        state.cost = 'all';
+        state.difficulty = 'all';
+        state.statusFilter = 'all';
+        state.focusedIndex = -1;
+        renderAll();
+      }
+
+      function renderHero(idea, flatIndex) {
+        const saved = getMyStatus(idea.id) === 'saved';
+        const compared = state.compareIds.includes(idea.id);
+        return `
+          <section class="hero-section" aria-label="Top ranked opportunity">
+            <div class="section-head">
+              <h2 class="section-title">Top Opportunity <span class="badge badge-new">#1 Today</span></h2>
+              <span class="section-sub">Highest composite signal</span>
+            </div>
+            <article class="hero-card ${state.focusedIndex === flatIndex ? 'kb-focused' : ''}" data-idea-id="${esc(idea.id)}" data-flat-idx="${flatIndex}" tabindex="0">
+              <div style="position:relative;height:100%;">
+                <div class="hero-overlay-badges">
+                  <span class="rank-pill">#${fmtN(idea.rank)}</span>
+                  ${renderStatusBadge(idea.status)}
+                </div>
+                ${renderImageHtml(idea.hero_image_url, idea.title, 'hero-media')}
+              </div>
+              <div class="hero-body">
+                <div>
+                  <div class="hero-top-row">
+                    <div>
+                      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                        <span class="cat-chip">${esc(idea.category)}</span>
+                        ${renderRankDelta(idea)}
+                      </div>
+                      <h3 class="hero-title">${esc(idea.title)}</h3>
+                    </div>
+                    ${renderScoreRing(idea.score, 58)}
+                  </div>
+                  <p class="hero-pitch">${esc(idea.one_line_pitch)}</p>
+                </div>
+
+                ${idea.why_its_hot ? `<div class="why-hot"><strong>Why it's hot:</strong> ${esc(idea.why_its_hot)}</div>` : ''}
+
+                <div class="hero-metrics">
+                  <div>
+                    <div class="metric-cell-label">Startup cost</div>
+                    <div class="metric-cell-val">${esc(costLabel(idea))}</div>
+                  </div>
+                  <div>
+                    <div class="metric-cell-label">Est. margin</div>
+                    <div class="metric-cell-val" style="color:var(--green)">${fmtPct(idea.est_margin_pct)}</div>
+                  </div>
+                  <div>
+                    <div class="metric-cell-label">Israel fit</div>
+                    <div class="metric-cell-val">${fmtOf5(idea.launch_from_israel_fit)}</div>
+                  </div>
+                </div>
+
+                <div class="hero-actions">
+                  <button class="btn-primary" data-action="open" data-id="${esc(idea.id)}">Inspect deep dive</button>
+                  <button class="btn-secondary ${saved ? 'saved' : ''}" data-action="save" data-id="${esc(idea.id)}" aria-pressed="${saved}">
+                    ${saved ? '★ Saved' : '☆ Save'}
+                  </button>
+                  <button class="btn-secondary ${compared ? 'active' : ''}" data-action="compare" data-id="${esc(idea.id)}" aria-pressed="${compared}">
+                    ${compared ? '✓ Comparing' : '+ Compare'}
+                  </button>
+                </div>
+              </div>
+            </article>
+          </section>`;
+      }
+
+      function renderSpotlightCard(idea, flatIndex) {
+        const saved = getMyStatus(idea.id) === 'saved';
+        const compared = state.compareIds.includes(idea.id);
+        return `
+          <article class="top5-card ${state.focusedIndex === flatIndex ? 'kb-focused' : ''}" data-idea-id="${esc(idea.id)}" data-flat-idx="${flatIndex}" tabindex="0">
+            <div style="position:relative;">
+              <div class="hero-overlay-badges" style="top:10px;left:10px;">
+                <span class="rank-pill">#${fmtN(idea.rank)}</span>
+                ${(idea.status === 'new' || idea.status === 'rising') ? renderStatusBadge(idea.status) : ''}
+              </div>
+              ${renderImageHtml(idea.hero_image_url, idea.title, 'top5-media')}
+            </div>
+            <div class="top5-body">
+              <div class="card-meta-top">
+                <span class="cat-chip">${esc(idea.category)}</span>
+                <div style="display:flex;align-items:center;gap:6px;">
+                  ${renderRankDelta(idea)}
+                  <span class="score-pill ${idea.score >= 85 ? 'high' : 'mid'}">${fmtN(idea.score)}</span>
+                </div>
+              </div>
+              <h3 class="card-title">${esc(idea.title)}</h3>
+              <p class="card-pitch">${esc(idea.one_line_pitch)}</p>
+              <div class="card-footer">
+                <span class="cost-label">${esc(costLabel(idea))}</span>
+                <div class="card-quick-actions">
+                  <button class="mini-btn ${saved ? 'saved' : ''}" data-action="save" data-id="${esc(idea.id)}" aria-label="${saved ? 'Remove from saved' : 'Save idea'}" aria-pressed="${saved}">${saved ? '★' : '☆'}</button>
+                  <button class="mini-btn ${compared ? 'active' : ''}" data-action="compare" data-id="${esc(idea.id)}" aria-label="Compare idea" aria-pressed="${compared}">${compared ? '✓' : '⇄'}</button>
+                </div>
+              </div>
+            </div>
+          </article>`;
+      }
+
+      function renderCompactCard(idea, flatIndex) {
+        const mySt = getMyStatus(idea.id);
+        const saved = mySt === 'saved';
+        const compared = state.compareIds.includes(idea.id);
+        return `
+          <article class="idea-card ${state.focusedIndex === flatIndex ? 'kb-focused' : ''}" data-idea-id="${esc(idea.id)}" data-flat-idx="${flatIndex}" tabindex="0">
+            <div style="position:relative;">
+              <div class="hero-overlay-badges" style="top:10px;left:10px;">
+                <span class="rank-pill">#${fmtN(idea.rank)}</span>
+                ${(idea.status === 'new' || idea.status === 'rising') ? renderStatusBadge(idea.status) : ''}
+              </div>
+              ${renderImageHtml(idea.hero_image_url, idea.title, 'card-thumb')}
+            </div>
+            <div class="card-body">
+              <div class="card-meta-top">
+                <span class="cat-chip">${esc(idea.category)}</span>
+                <div style="display:flex;align-items:center;gap:6px;">
+                  ${renderRankDelta(idea)}
+                  <span class="score-pill ${idea.score >= 85 ? 'high' : idea.score >= 70 ? 'mid' : ''}">${fmtN(idea.score)}</span>
+                </div>
+              </div>
+              <h3 class="card-title">${esc(idea.title)}</h3>
+              <p class="card-pitch">${esc(idea.one_line_pitch)}</p>
+              <div class="card-footer">
+                <div style="display:flex;flex-direction:column;gap:2px;">
+                  <span class="cost-label">${esc(costLabel(idea))}</span>
+                  ${mySt !== 'new' ? `<span style="font-size:11px;font-weight:600;color:${mySt === 'saved' ? 'var(--green)' : mySt === 'rejected' ? 'var(--red)' : 'var(--accent-hover)'};text-transform:capitalize;">${esc(mySt)}</span>` : ''}
+                </div>
+                <div class="card-quick-actions">
+                  <button class="mini-btn ${saved ? 'saved' : ''}" data-action="save" data-id="${esc(idea.id)}" aria-label="${saved ? 'Unsave' : 'Save'}" aria-pressed="${saved}">${saved ? '★' : '☆'}</button>
+                  <button class="mini-btn ${compared ? 'active' : ''}" data-action="compare" data-id="${esc(idea.id)}" aria-label="Toggle compare" aria-pressed="${compared}">${compared ? '✓' : '⇄'}</button>
+                </div>
+              </div>
+            </div>
+          </article>`;
+      }
+
+      function renderSkeletonContent() {
+        return `
+          <div style="margin-bottom:28px;">
+            <div class="skel" style="height:300px;border-radius:16px;"></div>
+          </div>
+          <div class="ideas-grid">
+            ${[0,1,2,3,4,5].map(() => `
+              <div class="idea-card" style="pointer-events:none;">
+                <div class="skel" style="aspect-ratio:16/10;border-radius:0;"></div>
+                <div class="card-body">
+                  <div class="skel" style="height:14px;width:40%;"></div>
+                  <div class="skel" style="height:18px;width:85%;"></div>
+                  <div class="skel" style="height:13px;width:95%;"></div>
+                  <div class="skel" style="height:13px;width:70%;"></div>
+                </div>
+              </div>`).join('')}
+          </div>`;
+      }
+
+      function renderContent() {
+        const slot = $('#content-slot');
+
+        if (state.mode === 'loading') {
+          slot.innerHTML = renderSkeletonContent();
+          return;
+        }
+
+        if (state.mode === 'error') {
+          slot.innerHTML = `
+            <div class="state-panel" role="alert">
+              <div class="state-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--red)" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg>
+              </div>
+              <h3>Couldn't load ideas.json</h3>
+              <p>${esc(state.errorMessage || 'Network error or malformed JSON returned by the bot feed.')}</p>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:6px;">
+                <button class="btn-primary" id="btn-retry-feed">Retry fetch</button>
+                <button class="btn-secondary" id="btn-open-tools-err">Load local JSON</button>
+              </div>
+            </div>`;
+          $('#btn-retry-feed')?.addEventListener('click', () => {
+            state.simMode = 'live';
+            updateSimButtons();
+            loadFeed();
+          });
+          $('#btn-open-tools-err')?.addEventListener('click', () => openModal('tools-modal'));
+          return;
+        }
+
+        if (state.mode === 'empty' || state.ideas.length === 0) {
+          slot.innerHTML = `
+            <div class="state-panel">
+              <div class="state-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+              </div>
+              <h3>No ideas in the feed yet</h3>
+              <p>Your AI research bot hasn't published any opportunities to <code>ideas.json</code> yet. Check back after the next 6-hour scan.</p>
+              <button class="btn-secondary" id="btn-refresh-empty">Refresh feed</button>
+            </div>`;
+          $('#btn-refresh-empty')?.addEventListener('click', () => {
+            state.simMode = 'live';
+            updateSimButtons();
+            loadFeed();
+          });
+          return;
+        }
+
+        const filtered = getFilteredIdeas();
+
+        if (filtered.length === 0) {
+          const isShortlist = state.view === 'shortlist';
+          slot.innerHTML = `
+            <div class="state-panel">
+              <div class="state-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2Z"/></svg>
+              </div>
+              <h3>${isShortlist ? 'Your shortlist is empty' : 'No matching ideas'}</h3>
+              <p>${isShortlist
+                ? 'Tap ☆ on any idea card (or swipe right on mobile) to save or start exploring opportunities.'
+                : 'Try broadening your search or clearing one of the active filter chips.'}</p>
+              <button class="btn-primary" id="btn-empty-cta">${isShortlist ? 'Browse all ideas' : 'Reset all filters'}</button>
+            </div>`;
+          $('#btn-empty-cta')?.addEventListener('click', () => {
+            if (isShortlist) {
+              state.view = 'all';
+              renderAll();
+            } else {
+              clearAllFilters();
+            }
+          });
+          return;
+        }
+
+        const showStructuredFeed = state.view === 'all' && !hasActiveFilters() && state.sort === 'score' && filtered.length >= 5;
+
+        if (showStructuredFeed) {
+          const hero = filtered[0];
+          const topRow = filtered.slice(1, 5);
+          const rest = filtered.slice(5);
+
+          slot.innerHTML = `
+            ${renderHero(hero, 0)}
+            <section class="top5-section" aria-label="Top 5 opportunities">
+              <div class="section-head">
+                <h2 class="section-title">Top 5 Radar</h2>
+                <span class="section-sub">Ranks #2–#5 · Swipe on mobile</span>
+              </div>
+              <div class="top5-track">
+                ${topRow.map((idea, idx) => renderSpotlightCard(idea, idx + 1)).join('')}
+              </div>
+            </section>
+            <section aria-label="All other tracked ideas">
+              <div class="section-head">
+                <h2 class="section-title">All Tracked Ideas <span class="section-sub">(${rest.length} more)</span></h2>
+                <span class="section-sub">Swipe card right to save, left to reject</span>
+              </div>
+              <div class="ideas-grid">
+                ${rest.map((idea, idx) => renderCompactCard(idea, idx + 5)).join('')}
+              </div>
+            </section>`;
+        } else {
+          const heading = state.view === 'shortlist'
+            ? `My Shortlist (${filtered.length})`
+            : `Matching Ideas (${filtered.length})`;
+          slot.innerHTML = `
+            <section aria-label="${esc(heading)}">
+              <div class="section-head">
+                <h2 class="section-title">${esc(heading)}</h2>
+                <span class="section-sub">Sorted by ${esc(state.sort)}</span>
+              </div>
+              <div class="ideas-grid">
+                ${filtered.map((idea, idx) => renderCompactCard(idea, idx)).join('')}
+              </div>
+            </section>`;
+        }
+
+        attachImageHandlers(slot);
+        attachCardInteractions(slot);
+      }
+
+      function attachCardInteractions(root) {
+        $$('[data-idea-id]', root).forEach(card => {
+          const id = card.dataset.ideaId;
+
+          card.addEventListener('click', e => {
+            const actionBtn = e.target.closest('[data-action]');
+            if (actionBtn) {
+              e.stopPropagation();
+              const act = actionBtn.dataset.action;
+              if (act === 'save') toggleSavedQuick(id);
+              else if (act === 'compare') toggleCompare(id);
+              else if (act === 'open') openDetail(id);
+              return;
+            }
+            openDetail(id);
+          });
+
+          card.addEventListener('keydown', e => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              openDetail(id);
+            }
+          });
+
+          // Touch swipe right = Save, left = Reject on compact cards
+          if (card.classList.contains('idea-card')) {
+            let startX = 0, startY = 0, dx = 0, tracking = false;
+            card.addEventListener('touchstart', e => {
+              if (e.touches.length !== 1) return;
+              startX = e.touches[0].clientX;
+              startY = e.touches[0].clientY;
+              dx = 0;
+              tracking = true;
+            }, { passive: true });
+            card.addEventListener('touchmove', e => {
+              if (!tracking) return;
+              const curX = e.touches[0].clientX - startX;
+              const curY = e.touches[0].clientY - startY;
+              if (Math.abs(curY) > Math.abs(curX) && Math.abs(curX) < 16) {
+                tracking = false;
+                return;
+              }
+              dx = Math.max(-96, Math.min(96, curX));
+              if (Math.abs(dx) > 14) {
+                card.style.transform = `translateX(${dx}px)`;
+                card.style.borderColor = dx > 40 ? 'var(--green)' : dx < -40 ? 'var(--red)' : '';
+              }
+            }, { passive: true });
+            card.addEventListener('touchend', () => {
+              if (!tracking) return;
+              tracking = false;
+              card.style.transform = '';
+              card.style.borderColor = '';
+              if (dx > 68) setMyStatus(id, 'saved');
+              else if (dx < -68) setMyStatus(id, 'rejected');
+            });
+          }
+        });
+      }
+
+      /* Detail Sheet */
+      function openDetail(id) {
+        state.openIdeaId = id;
+        state.activeGalleryIdx = 0;
+        const panel = $('#detail-panel');
+        panel.hidden = false;
+        renderDetailPanel();
+        requestAnimationFrame(() => {
+          $('#detail-backdrop').classList.add('open');
+          panel.classList.add('open');
+        });
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeDetail() {
+        const panel = $('#detail-panel');
+        $('#detail-backdrop').classList.remove('open');
+        panel.classList.remove('open');
+        state.openIdeaId = null;
+        document.body.style.overflow = '';
+        setTimeout(() => {
+          if (!state.openIdeaId) panel.hidden = true;
+        }, 260);
+      }
+
+      function renderDetailPanel() {
+        const idea = state.ideas.find(i => i.id === state.openIdeaId);
+        if (!idea) return;
+
+        const mySt = getMyStatus(idea.id);
+        const compared = state.compareIds.includes(idea.id);
+        const images = [idea.hero_image_url, ...(idea.extra_images || [])].filter(Boolean);
+        const activeImg = images[state.activeGalleryIdx] || images[0] || '';
+
+        $('#detail-header-meta').innerHTML = `
+          <span class="rank-pill">#${fmtN(idea.rank)}</span>
+          ${renderStatusBadge(idea.status)}
+          ${renderRankDelta(idea)}
+          <span class="cat-chip">${esc(idea.category)}</span>`;
+
+        const trend = idea.trend_data || [];
+        const trendStart = trend.length ? trend[0].value : 0; // trend may be empty
+        const trendEnd = trend.length ? trend[trend.length - 1].value : 0;
+        const trendDelta = trendEnd - trendStart;
+
+        const costMaxScale = 75000;
+        const costBarPct = Math.min(100, Math.max(6, Math.round(((idea.startup_cost_usd?.max || 0) / costMaxScale) * 100)));
+        const marginPct = Math.min(100, Math.max(0, Number(idea.est_margin_pct) || 0));
+
+        $('#detail-body').innerHTML = `
+          <div>
+            ${renderImageHtml(activeImg, idea.title, 'gallery-main')}
+            ${idea.image_credit ? `<div style="font-size:11px;color:var(--text-muted);margin-top:6px;">${esc(idea.image_credit)}</div>` : ''}
+            ${images.length > 1 ? `
+              <div class="gallery-thumbs" role="group" aria-label="Idea gallery">
+                ${images.map((src, i) => `
+                  <button class="gallery-thumb ${i === state.activeGalleryIdx ? 'active' : ''}" data-gal-idx="${i}" aria-label="View image ${i + 1}">
+                    <img src="${esc(src)}" alt="${esc(idea.title)} view ${i + 1}" />
+                  </button>`).join('')}
+              </div>` : ''}
+          </div>
+
+          <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
+            <div>
+              <h2 id="detail-title" style="margin:0 0 6px;font-size:21px;line-height:1.25;letter-spacing:-0.02em;">${esc(idea.title)}</h2>
+              <p style="margin:0;font-size:14px;color:var(--text-secondary);">${esc(idea.one_line_pitch)}</p>
+            </div>
+            ${renderScoreRing(idea.score, 58)}
+          </div>
+
+          ${idea.why_its_hot ? `<div class="why-hot"><strong>Why it's hot:</strong> ${esc(idea.why_its_hot)}</div>` : ''}
+
+          <div>
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+              <span style="font-size:12px;font-weight:600;color:var(--text-secondary);text-transform:uppercase;letter-spacing:0.04em;">My status</span>
+              <button class="mini-btn ${compared ? 'active' : ''}" id="detail-compare-btn">${compared ? '✓ In compare' : '+ Add to compare'}</button>
+            </div>
+            <div class="status-segment" role="group" aria-label="Set idea status">
+              ${['new', 'saved', 'exploring', 'rejected'].map(st => `
+                <button class="status-seg-btn ${mySt === st ? 'active' : ''}" data-st="${st}">${st[0].toUpperCase() + st.slice(1)}</button>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="detail-block">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+              <h4 style="margin:0;">Demand Trend</h4>
+              <span style="font-size:12px;font-weight:600;color:${trendDelta >= 0 ? 'var(--green)' : 'var(--red)'};">
+                ${trend.length >= 2 ? `${trendDelta >= 0 ? '+' : ''}${trendDelta} pts (${trendStart} → ${trendEnd})` : ''}
+              </span>
+            </div>
+            ${renderSparkline(trend, 460, 68, 'dtl')}
+          </div>
+
+          <div class="detail-block">
+            <h4>Economics &amp; Launch Fit</h4>
+            <div class="bar-row">
+              <div class="bar-head"><span>Startup cost</span><strong style="text-align:right;max-width:70%;font-weight:600;">${esc(costLabel(idea))}</strong></div>
+              ${idea.startup_cost_note && hasNum(idea.startup_cost_usd?.max) ? `<div style="font-size:12px;color:var(--text-muted);margin-bottom:6px;">${esc(idea.startup_cost_note)}</div>` : ''}
+              ${hasNum(idea.startup_cost_usd?.max) ? `<div class="bar-track"><div class="bar-fill" style="width:${costBarPct}%"></div></div>` : ''}
+            </div>
+            <div class="bar-row">
+              <div class="bar-head"><span>Estimated margin</span><strong style="color:var(--green)">${fmtPct(idea.est_margin_pct)}</strong></div>
+              ${hasNum(idea.est_margin_pct) ? `<div class="bar-track"><div class="bar-fill margin" style="width:${marginPct}%"></div></div>` : ''}
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px;padding-top:12px;border-top:1px solid var(--border);font-size:12px;">
+              <div>
+                <div style="color:var(--text-muted);margin-bottom:4px;">Time to launch</div>
+                <strong style="font-size:13px;">${esc(idea.time_to_launch || '—')}</strong>
+              </div>
+              <div>
+                <div style="color:var(--text-muted);margin-bottom:4px;">Difficulty (${fmtOf5(idea.difficulty)})</div>
+                ${renderMeterDots(idea.difficulty, 5, false)}
+              </div>
+              <div>
+                <div style="color:var(--text-muted);margin-bottom:4px;">Israel fit (${fmtOf5(idea.launch_from_israel_fit)})</div>
+                ${renderMeterDots(idea.launch_from_israel_fit, 5, true)}
+              </div>
+            </div>
+          </div>
+
+          ${(idea.demand_evidence || []).length ? `<div class="detail-block">
+            <h4>Demand Evidence</h4>
+            <ul class="evidence-list">
+              ${(idea.demand_evidence || []).map(ev => `
+                <li class="evidence-item">
+                  <div>
+                    <div style="font-weight:500;">${esc(ev.metric)}</div>
+                    ${ev.source_url ? `<a href="${esc(ev.source_url)}" target="_blank" rel="noopener noreferrer" style="font-size:12px;">View source ↗</a>` : ''}
+                  </div>
+                  ${ev.value ? `<strong style="white-space:nowrap;font-variant-numeric:tabular-nums;">${esc(ev.value)}</strong>` : ''}
+                </li>`).join('')}
+            </ul>
+          </div>` : ''}
+
+          ${(idea.how_to_launch || []).length ? `<div class="detail-block">
+            <h4>How to Launch</h4>
+            <ol class="steps-list">
+              ${(idea.how_to_launch || []).map((step, i) => `
+                <li class="step-item">
+                  <span class="step-num">${i + 1}</span>
+                  <span>${esc(step)}</span>
+                </li>`).join('')}
+            </ol>
+          </div>` : ''}
+
+          ${(idea.risks || []).length ? `<div class="detail-block">
+            <h4>Risks, IP &amp; Licensing</h4>
+            <ul class="risks-list">
+              ${(idea.risks || []).map(r => `
+                <li class="risk-item"><span class="risk-dot"></span><span>${esc(r)}</span></li>
+              `).join('')}
+            </ul>
+          </div>` : ''}
+
+          <div class="detail-block">
+            <h4>Countries Seen &amp; Sources</h4>
+            <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">
+              ${(idea.countries_seen || []).map(c => `<span class="cat-chip">${esc(c)}</span>`).join('')}
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;">
+              ${(idea.source_links || []).map(s => `
+                <a class="chip" href="${esc(s.url || '#')}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+                  ${esc(s.label)} ↗
+                </a>`).join('')}
+            </div>
+            <div style="margin-top:12px;font-size:11px;color:var(--text-muted);">
+              First seen ${esc((idea.first_seen || '—').slice(0, 10))} · Last updated ${esc((idea.last_updated || '—').slice(0, 10))}
+            </div>
+          </div>`;
+
+        attachImageHandlers($('#detail-body'));
+        $$('[data-gal-idx]', $('#detail-body')).forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.activeGalleryIdx = Number(btn.dataset.galIdx);
+            renderDetailPanel();
+          });
+        });
+        $$('[data-st]', $('#detail-body')).forEach(btn => {
+          btn.addEventListener('click', () => setMyStatus(idea.id, btn.dataset.st));
+        });
+        $('#detail-compare-btn')?.addEventListener('click', () => toggleCompare(idea.id));
+      }
+
+      /* Compare Dock & Modal */
+      function renderCompareDock() {
+        const dock = $('#compare-dock');
+        const chips = $('#compare-chips');
+        const openBtn = $('#btn-open-compare');
+
+        if (state.compareIds.length === 0) {
+          dock.classList.remove('visible');
+          return;
+        }
+        dock.classList.add('visible');
+        const selected = state.compareIds.map(id => state.ideas.find(i => i.id === id)).filter(Boolean);
+        chips.innerHTML = selected.map(i => `
+          <span class="compare-chip">
+            <span>${esc(i.title)}</span>
+            <button data-rm-compare="${esc(i.id)}" aria-label="Remove ${esc(i.title)}">×</button>
+          </span>`).join('');
+        openBtn.disabled = selected.length < 2;
+        openBtn.textContent = selected.length < 2 ? 'Pick 1 more' : `Compare (${selected.length})`;
+
+        $$('[data-rm-compare]', chips).forEach(btn => {
+          btn.addEventListener('click', () => toggleCompare(btn.dataset.rmCompare));
+        });
+      }
+
+      function renderCompareModal() {
+        const selected = state.compareIds.map(id => state.ideas.find(i => i.id === id)).filter(Boolean);
+        if (selected.length < 2) return;
+        $('#compare-body').innerHTML = `
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Attribute</th>
+                ${selected.map(i => `
+                  <td style="font-weight:600;">
+                    <div style="font-size:15px;margin-bottom:4px;">#${i.rank} ${esc(i.title)}</div>
+                    <span class="cat-chip">${esc(i.category)}</span> ${renderStatusBadge(i.status)}
+                  </td>`).join('')}
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th>Score</th>${selected.map(i => `<td><strong style="font-size:18px;color:var(--green)">${hasNum(i.score) ? i.score + '/100' : '—'}</strong> ${renderRankDelta(i)}</td>`).join('')}</tr>
+              <tr><th>8-Week Trend</th>${selected.map(i => `<td>${renderSparkline(i.trend_data, 180, 44, 'cmp')}</td>`).join('')}</tr>
+              <tr><th>Startup Cost</th>${selected.map(i => `<td><strong>${esc(costLabel(i))}</strong></td>`).join('')}</tr>
+              <tr><th>Est. Margin</th>${selected.map(i => `<td><strong style="color:var(--green)">${fmtPct(i.est_margin_pct)}</strong></td>`).join('')}</tr>
+              <tr><th>Time to Launch</th>${selected.map(i => `<td>${esc(i.time_to_launch || '—')}</td>`).join('')}</tr>
+              <tr><th>Difficulty</th>${selected.map(i => `<td>${renderMeterDots(i.difficulty, 5)} (${fmtOf5(i.difficulty)})</td>`).join('')}</tr>
+              <tr><th>Israel Fit</th>${selected.map(i => `<td>${renderMeterDots(i.launch_from_israel_fit, 5, true)} (${fmtOf5(i.launch_from_israel_fit)})</td>`).join('')}</tr>
+              <tr><th>Countries Seen</th>${selected.map(i => `<td>${esc((i.countries_seen || []).join(', '))}</td>`).join('')}</tr>
+              <tr><th>Top Risk</th>${selected.map(i => `<td style="color:var(--text-secondary)">${esc((i.risks || [])[0] || '—')}</td>`).join('')}</tr>
+              <tr><th>My Status</th>${selected.map(i => `<td style="text-transform:capitalize;font-weight:600;">${esc(getMyStatus(i.id))}</td>`).join('')}</tr>
+            </tbody>
+          </table>`;
+      }
+
+      function openModal(id) {
+        const el = $('#' + id);
+        if (!el) return;
+        el.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModals() {
+        $$('.modal-wrap.open').forEach(m => m.classList.remove('open'));
+        if (!state.openIdeaId) document.body.style.overflow = '';
+      }
+
+      function renderAll() {
+        $('#tab-all').setAttribute('aria-selected', String(state.view === 'all'));
+        $('#tab-shortlist').setAttribute('aria-selected', String(state.view === 'shortlist'));
+        renderHeaderFreshness();
+        renderKpis();
+        renderToolbar();
+        renderContent();
+        renderCompareDock();
+      }
+
+      /* Data Loading */
+      function normalizeFeed(data) {
+        if (!data || !Array.isArray(data.ideas)) {
+          throw new Error('Invalid ideas.json format: missing top-level "ideas" array.');
+        }
+        state.feed = data;
+        state.ideas = data.ideas;
+        state.mode = state.ideas.length === 0 ? 'empty' : 'ready';
+      }
+
+      async function loadFeed() {
+        state.mode = 'loading';
+        state.errorMessage = '';
+        renderAll();
+
+        // Check URL param for state testing (?state=stale|loading|empty|error)
+        const urlState = new URLSearchParams(location.search).get('state');
+        if (urlState && ['stale', 'loading', 'empty', 'error'].includes(urlState) && state.simMode === 'live') {
+          state.simMode = urlState;
+          updateSimButtons();
+        }
+
+        if (state.simMode === 'loading') return;
+        if (state.simMode === 'error') {
+          state.mode = 'error';
+          state.errorMessage = 'Simulated fetch failure (HTTP 503): ideas.json could not be reached.';
+          renderAll();
+          return;
+        }
+        if (state.simMode === 'empty') {
+          state.feed = { generated_at: new Date().toISOString(), ideas: [] };
+          state.ideas = [];
+          state.mode = 'empty';
+          renderAll();
+          return;
+        }
+
+        try {
+          const res = await fetch('./ideas.json', { cache: 'no-store' });
+          if (!res.ok) throw new Error(`HTTP ${res.status} while fetching ideas.json`);
+          const json = await res.json();
+          normalizeFeed(json);
+        } catch (err) {
+          const fallbackEl = $('#embedded-ideas-fallback');
+          const rawFallback = fallbackEl ? fallbackEl.textContent.trim() : '';
+          if (rawFallback) {
+            try {
+              normalizeFeed(JSON.parse(rawFallback));
+            } catch (parseErr) {
+              state.mode = 'error';
+              state.errorMessage = parseErr.message;
+            }
+          } else {
+            state.mode = 'error';
+            state.errorMessage = err.message || 'Could not fetch ./ideas.json.';
+          }
+        }
+        renderAll();
+      }
+
+      function updateSimButtons() {
+        $$('.sim-btn').forEach(b => b.classList.toggle('active', b.dataset.sim === state.simMode));
+      }
+
+      /* Global Listeners */
+      function bindGlobalEvents() {
+        $('#tab-all').addEventListener('click', () => { state.view = 'all'; state.focusedIndex = -1; renderAll(); });
+        $('#tab-shortlist').addEventListener('click', () => { state.view = 'shortlist'; state.focusedIndex = -1; renderAll(); });
+        $('#btn-theme').addEventListener('click', () => {
+          const cur = document.documentElement.getAttribute('data-theme');
+          applyTheme(cur === 'dark' ? 'light' : 'dark');
+        });
+        $('#btn-tools').addEventListener('click', () => openModal('tools-modal'));
+        $('#tools-close').addEventListener('click', closeModals);
+        $('#detail-close').addEventListener('click', closeDetail);
+        $('#detail-backdrop').addEventListener('click', closeDetail);
+        $('#btn-open-compare').addEventListener('click', () => { renderCompareModal(); openModal('compare-modal'); });
+        $('#btn-clear-compare').addEventListener('click', () => { state.compareIds = []; renderAll(); });
+        $('#compare-close').addEventListener('click', closeModals);
+        $$('.modal-wrap').forEach(m => {
+          m.addEventListener('click', e => { if (e.target === m) closeModals(); });
+        });
+        $('#toast-undo').addEventListener('click', () => {
+          if (state.lastUndo) {
+            const fn = state.lastUndo;
+            state.lastUndo = null;
+            fn();
+            $('#toast').classList.remove('visible');
+          }
+        });
+
+        // State simulator buttons
+        $$('.sim-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.simMode = btn.dataset.sim;
+            state.staleDismissed = false;
+            updateSimButtons();
+            loadFeed();
+          });
+        });
+
+        // Shortlist export/import & custom feed loader
+        $('#btn-export-status').addEventListener('click', () => {
+          const blob = new Blob([JSON.stringify(state.myStatus, null, 2)], { type: 'application/json' });
+          const a = document.createElement('a');
+          a.href = URL.createObjectURL(blob);
+          a.download = 'idea-hunter-shortlist.json';
+          a.click();
+          URL.revokeObjectURL(a.href);
+          showToast('Shortlist exported.');
+        });
+        $('#input-import-status').addEventListener('change', e => {
+          const file = e.target.files?.[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = () => {
+            try {
+              const parsed = JSON.parse(String(reader.result));
+              if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
+                state.myStatus = { ...state.myStatus, ...parsed };
+                safeSetStorage(STORAGE_STATUS_KEY, state.myStatus);
+                closeModals();
+                renderAll();
+                showToast('Shortlist imported.');
+              }
+            } catch {
+              showToast('Invalid JSON file.');
+            }
+          };
+          reader.readAsText(file);
+        });
+        $('#input-load-feed').addEventListener('change', e => {
+          const file = e.target.files?.[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = () => {
+            try {
+              const parsed = JSON.parse(String(reader.result));
+              state.simMode = 'live';
+              updateSimButtons();
+              normalizeFeed(parsed);
+              closeModals();
+              renderAll();
+              showToast(`Loaded ${state.ideas.length} ideas from ${file.name}`);
+            } catch (err) {
+              showToast('Invalid ideas.json: ' + err.message);
+            }
+          };
+          reader.readAsText(file);
+        });
+
+        // Keyboard shortcuts
+        document.addEventListener('keydown', e => {
+          const tag = (document.activeElement?.tagName || '').toLowerCase();
+          const typing = tag === 'input' || tag === 'textarea' || tag === 'select';
+
+          if (e.key === 'Escape') {
+            if ($('.modal-wrap.open')) { closeModals(); return; }
+            if (state.openIdeaId) { closeDetail(); return; }
+            if (state.search) { state.search = ''; renderAll(); return; }
+            state.focusedIndex = -1;
+            $$('.kb-focused').forEach(el => el.classList.remove('kb-focused'));
+            return;
+          }
+
+          if (typing) return;
+
+          if (e.key === '/') {
+            e.preventDefault();
+            $('#search-input')?.focus();
+            return;
+          }
+          if (e.key === '?') {
+            e.preventDefault();
+            openModal('tools-modal');
+            return;
+          }
+          if (e.key === 'j' || e.key === 'k') {
+            const cards = $$('[data-flat-idx]');
+            if (!cards.length) return;
+            e.preventDefault();
+            if (state.focusedIndex < 0) {
+              state.focusedIndex = 0;
+            } else {
+              state.focusedIndex = e.key === 'j'
+                ? Math.min(cards.length - 1, state.focusedIndex + 1)
+                : Math.max(0, state.focusedIndex - 1);
+            }
+            cards.forEach((c, idx) => c.classList.toggle('kb-focused', idx === state.focusedIndex));
+            cards[state.focusedIndex]?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            return;
+          }
+          if (e.key === 'Enter' && state.focusedIndex >= 0 && !state.openIdeaId) {
+            const card = $(`[data-flat-idx="${state.focusedIndex}"]`);
+            if (card) openDetail(card.dataset.ideaId);
+            return;
+          }
+          if (e.key === 's' || e.key === 'c') {
+            const targetId = state.openIdeaId || $(`[data-flat-idx="${state.focusedIndex}"]`)?.dataset.ideaId;
+            if (!targetId) return;
+            e.preventDefault();
+            if (e.key === 's') toggleSavedQuick(targetId);
+            else toggleCompare(targetId);
+          }
+        });
+      }
+
+      /* Init */
+      state.myStatus = safeGetStorage(STORAGE_STATUS_KEY, {});
+      initTheme();
+      bindGlobalEvents();
+      loadFeed();
+    })();
+  </script>
+
+</body></html>
