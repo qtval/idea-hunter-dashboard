@@ -1077,6 +1077,128 @@
       "last_updated": "2026-12-09T23:21:22Z"
     },
     {
+      "id": "ai-howto-reels-service",
+      "title": "AI step-by-step how-to reels for businesses and apps",
+      "one_line_pitch": "Short AI-made how-to reels that end in a call to action, made for small businesses and app makers.",
+      "why_its_hot": "An electrician's 'How to install a bathroom fan' AI reel shows 5.7M Instagram views in a screenshot attached to the X post (self-reported by the poster; Instagram not opened)",
+      "category": "service",
+      "found_by": "valentin",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 12,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "The format has real reach (5.7M, 4.3M and 1.4M-view reels on one account) and Valentin can make it with tools he already pays for, but Fiverr sellers start at $15 to $125, Israeli studios already list prices, and no revenue for the 'app call-to-action' model was verified.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: do not chase 'viral reels for apps'. Sell one narrow thing to one kind of local business that gets customers from how-to content (for example trades such as electricians or AC installers, or clinics), with the script checked by someone who does the job. The source account is an electrician using the reels to promote his own electrical company, which is a lead-generation use, not an app-install use. A fixed monthly pack of 4 reels is easier to sell than single videos."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: Hebrew voice-over and captions, sold to Israeli small businesses in shekels. Israeli studios already publish AI-video prices (about ₪800 to ₪5,000 per video, see the evidence), so the gap is not 'AI video exists' but a cheaper, faster, Hebrew-first monthly pack for very small businesses. Whether small Israeli businesses will pay for this was not checked."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Make 3 reels of 15 to 20 seconds on one topic Valentin actually knows, using his own photos for the start and end frames, and post them labelled as AI. Cost cap: one month of the cheapest video-tool plan (Higgsfield Starter lists at $19 a month) or a few dollars of API credit, only if Valentin approves it. After 7 days compare views, saves and messages against his normal funny videos. Then offer 3 local businesses one free reel each; Valentin makes every contact himself. If none says yes to a paid monthly pack, drop it."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: use the format as free marketing for the physical ideas on this dashboard instead of selling it: 15-second 'how to wrap a music-memory plaque' or 'how to throw a squishy birthday party' reels, with Valentin's own jokes and voice. Untested: whether how-to reels sell gifts, and whether his funny style survives the AI look."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10T00:01:30Z",
+      "hero_image_url": "images/ai-howto-reels-service-suneelbasi-ig-grid.jpg",
+      "image_credit": "Screenshot attached to @Deserclaude's X post of 8 Dec 2026: Instagram @suneelbasi, 'How to install a bathroom fan' (left) and his reels grid with view counts (5.7M, 4.3M, 1.4M). Image from X (pbs.twimg.com), retrieved 10 Dec 2026.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "X post by @Deserclaude (8 Dec 2026): 'new viral format', 260,378 views, 4,708 bookmarks when seen on 10 Dec 2026",
+          "url": "https://x.com/Deserclaude/status/2130424842985873538"
+        },
+        {
+          "label": "YouTube: Suneel Basi, 'How I Turn Job-Site Photos Into Viral AI Reels' (12 Nov 2026), the free method behind the reels",
+          "url": "https://youtu.be/v9apXv6Hl0Y"
+        },
+        {
+          "label": "Kling API pricing page: per-second units for Kling 4.0, 3.0 and others",
+          "url": "https://kling.ai/document-api/pricing/base/video"
+        },
+        {
+          "label": "Fiverr: 365 'AI claymation' services with starting prices",
+          "url": "https://www.fiverr.com/gigs/ai-claymation"
+        },
+        {
+          "label": "Video Guru (Israel): AI video price list in shekels",
+          "url": "https://www.vdo.guru/he/%D7%A1%D7%A8%D7%98%D7%95%D7%9F-ai-%D7%9E%D7%97%D7%99%D7%A8-%D7%9B%D7%9E%D7%94-%D7%A2%D7%95%D7%9C%D7%94-%D7%94%D7%A4%D7%A7%D7%AA-%D7%A1%D7%A8%D7%98%D7%95%D7%9F-ai/"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Screenshot attached to the X post shows @suneelbasi's reel 'How to install a bathroom fan' at 5.7M views, part 2 at 4.3M and 'How to install a motion light' at 1.4M. The count comes from the screenshot only; Instagram would not open (HTTP 429). The 5.7M video is that electrician's, not the post author's",
+          "value": "5.7M / 4.3M / 1.4M views",
+          "source_url": "https://x.com/Deserclaude/status/2130424842985873538"
+        },
+        {
+          "metric": "The X post itself (8 Dec 2026), seen 10 Dec 2026: 260,378 views, 2,780 likes, 117 reposts, 71 replies, 4,708 bookmarks. The author's income claims ('interior design apps → $1M', 'survival app → $1M') are self-reported; his bio says he scales apps and his free 'skill' sits behind a sign-up-style page",
+          "value": "260,378 views",
+          "source_url": "https://x.com/Deserclaude/status/2130424842985873538"
+        },
+        {
+          "metric": "Creator's own tutorial (YouTube, published 12 Nov 2026, 19:51): method is a start frame and an end frame per clip, chained, using Higgsfield with Kling 4.0 (Frames mode) and Nano Banana 2.1. Its description says one of his reels had 'nearly 300,000 views' at that date, so the millions were probably reached later; not reconciled",
+          "value": "19:51 tutorial",
+          "source_url": "https://youtu.be/v9apXv6Hl0Y"
+        },
+        {
+          "metric": "Fiverr category page for 'AI claymation' (10 Dec 2026): 365 services; starting prices visible on the page range from $15 to $125. One gig lists $50 for 30 seconds, $75 for 45 seconds, $100 for 60 seconds (1 review). Shows paid supply and price pressure",
+          "value": "365 gigs, from $15",
+          "source_url": "https://www.fiverr.com/gigs/ai-claymation"
+        },
+        {
+          "metric": "Israeli studios publish their own prices: Video Guru lists AI social video of 15 to 20 seconds from ₪1,290 and a pack of 4 videos from ₪4,900 (before VAT, 29 Sep 2026); DNA Media says an AI video usually costs ₪2,000 to ₪5,000; another Israeli animator lists animation from ₪800. These are list prices from the sellers, not sales",
+          "value": "₪800 to ₪5,000 per video",
+          "source_url": "https://www.vdo.guru/he/%D7%A1%D7%A8%D7%98%D7%95%D7%9F-ai-%D7%9E%D7%97%D7%99%D7%A8-%D7%9B%D7%9E%D7%94-%D7%A2%D7%95%D7%9C%D7%94-%D7%94%D7%A4%D7%A7%D7%AA-%D7%A1%D7%A8%D7%98%D7%95%D7%9F-ai/"
+        },
+        {
+          "metric": "Interior-design app claim, partly checked: Airbridge (third-party estimate, 19 Oct 2026, can be off by 30% or more) puts the iOS app 'AI Home Design' at about $969K a month and 322K downloads a month, with 111 active Meta ads, all video. No source was found for the 'survival app' $1M claim",
+          "value": "est. $969K/mo",
+          "source_url": "https://www.airbridge.io/en/app-revenue/ai-home-design"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": {
+        "min": 19,
+        "max": 59
+      },
+      "startup_cost_note": "Range is the list price of a monthly Higgsfield plan (Starter $19, Plus $59; Whizi, read 8 Nov 2026). Per-video cost at list prices for a 30-second reel, one pass and before retries or the start/end-frame images (not priced): Kling 4.0 at 1.0 unit per second and $0.157 a unit is about $4.71; Kling 3.0 at 0.6 unit per second and $0.14 a unit is about $2.52 (Kling pricing page; unit prices via aivideoapis.com, 9 Dec 2026). On Higgsfield a 5-second Kling 3.0 clip is 7.5 credits, about $0.11 to $0.53 depending on plan, so 30 seconds is about $0.67 to $3.18 (Aliteq, 9 Dec 2026). So the author's 'under $1.50 a video' holds only for about 15 to 20 seconds on a discounted plan with no retries.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US",
+        "CA",
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP or licensing: the look and format cannot be owned, but a specific creator's reels, job-site photos, characters (for example the clay characters of the Clayrified channel) and any music or brand logo can be claimed. Use only your own photos, original characters, licensed or platform-library music, and check each video tool's commercial-use terms (not checked).",
+        "Platform rules: TikTok, YouTube and Instagram expect a label on realistic AI video (third-party summaries, Nov to Dec 2026), and YouTube can demonetise channels whose videos look mass-produced from a template. Israel is on a third-party list of YouTube-monetised countries, but a third-party source says TikTok Creator Rewards is not open in Israel, so ad income should not be the plan.",
+        "Israel: payments and invoicing were not checked. Stripe's availability for Israeli merchants is unconfirmed (see GROK.md), and Fiverr or Upwork payout options were not checked. A local pilot can be invoiced directly.",
+        "Quality and liability: replies under the post call these tutorials 'useless', 'slop' and unsafe for real electrical work. A wrong how-to published in a client's name is a risk; have a person who does the job approve each script.",
+        "Evidence quality: the post author sells growth tooling and his free 'skill' is behind a gate page (dsrx.vercel.app, 'Paste the link to the post you came from'). It was not downloaded or run, and replies say its file links did not work. Do not install unreviewed code from it."
+      ],
+      "how_to_launch": [
+        "Learn the method: watch Suneel Basi's free 19:51 YouTube tutorial and write down the steps (start frame, end frame, chaining clips). Copy the method, not his reels or photos.",
+        "Make 3 test reels: one topic Valentin knows, his own photos, 15 to 20 seconds, labelled as AI, posted on his own account. Check the credit cost before each generation.",
+        "Measure for 7 days: views, saves, shares and messages, compared with his normal funny videos.",
+        "Pilot: offer one free reel to each of 3 local businesses; Valentin makes the contact himself. Hebrew voice-over and captions.",
+        "Price a monthly pack: anchor against ₪1,290 for one 15 to 20 second reel (Video Guru) and $50 for 30 seconds (Fiverr), and ask for payment before the second month.",
+        "Decide: if nobody pays for a pack after 3 offers, stop and keep the method for marketing his other ideas."
+      ]
+    },
+    {
       "id": "squishies-israel",
       "title": "Squishy toys in Israel (squeeze toys)",
       "one_line_pitch": "Soft squeeze toys Israeli kids collect; for a new seller, a narrow angle like birthday parties or collector boxes.",
@@ -1085,7 +1207,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 12,
+      "rank": 13,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-10",
@@ -1193,7 +1315,7 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 13,
+      "rank": 14,
       "rank_change": null,
       "status": "new",
       "first_seen": "2026-12-10",
@@ -1321,7 +1443,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 14,
+      "rank": 15,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -1404,7 +1526,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 15,
+      "rank": 16,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -1486,7 +1608,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 16,
+      "rank": 17,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -1569,7 +1691,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 17,
+      "rank": 18,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -1652,7 +1774,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 18,
+      "rank": 19,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -1734,7 +1856,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 19,
+      "rank": 20,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -1826,7 +1948,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 20,
+      "rank": 21,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -1917,7 +2039,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 21,
+      "rank": 22,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -1999,7 +2121,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 22,
+      "rank": 23,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2086,7 +2208,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 23,
+      "rank": 24,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -2154,7 +2276,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 24,
+      "rank": 25,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -2211,7 +2333,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 25,
+      "rank": 26,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -2264,7 +2386,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 26,
+      "rank": 27,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -2314,7 +2436,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 27,
+      "rank": 28,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -2362,7 +2484,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 28,
+      "rank": 29,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -2431,7 +2553,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 29,
+      "rank": 30,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -2493,7 +2615,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 30,
+      "rank": 31,
       "rank_change": -1,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -2561,7 +2683,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 31,
+      "rank": 32,
       "rank_change": null,
       "status": "new",
       "verdict": "skip",
@@ -2637,7 +2759,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 32,
+      "rank": 33,
       "rank_change": null,
       "status": "new",
       "verdict": "skip",
@@ -2661,7 +2783,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-09T23:21:22Z",
+      "last_updated": "2026-12-10T00:01:30Z",
       "hero_image_url": null,
       "image_credit": null,
       "extra_images": [],
@@ -2669,6 +2791,10 @@
         {
           "label": "The Next Web: YouTube removes AI-generated channels",
           "url": "https://thenextweb.com/news/youtube-ai-slop-crackdown-faceless-creators-collateral-damage"
+        },
+        {
+          "label": "YouTube: Clayrified (AI clay-style stories), channel description",
+          "url": "https://www.youtube.com/@Clayrified"
         }
       ],
       "demand_evidence": [
@@ -2681,6 +2807,11 @@
           "metric": "The 10 Dec 2026 scan found no verified earnings for this model, only promotional claims",
           "value": "",
           "source_url": null
+        },
+        {
+          "metric": "10 Dec 2026, related AI clay-style channel: the Clayrified YouTube channel describes itself as 190M+ views and 500K+ followers (its own description, read via search on 6 Dec 2026), and a 30 Oct 2026 X post by @theodorsan says it already sells shirts from its characters. One channel's own numbers; it earns from products, calendars and collabs, not only ad views, so the Skip verdict is unchanged",
+          "value": "",
+          "source_url": "https://www.youtube.com/@Clayrified"
         }
       ],
       "trend_data": [],
