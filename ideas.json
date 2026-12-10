@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-10T18:41:01Z",
-  "previous_scan_at": "2026-12-10T16:21:44Z",
-  "scan_id": "scan_20261210_1841_claude",
+  "generated_at": "2026-12-10T18:57:07Z",
+  "previous_scan_at": "2026-12-10T18:41:01Z",
+  "scan_id": "scan_20261210_1857_claude",
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
@@ -784,6 +784,103 @@
       ]
     },
     {
+      "id": "hebrew-podcast-clips-service",
+      "title": "Hebrew short clips and show notes for podcasters and experts",
+      "one_line_pitch": "A done-for-you service that turns one Hebrew podcast episode or talk into captioned short clips, chapters and notes.",
+      "why_its_hot": "A new open-source clipping tool reached 3,483 GitHub stars in three weeks, and its README says Hebrew has 'basic support only'",
+      "category": "service",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 8,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Paid clipping tools prove the demand and the open-source tools are weak in Hebrew, but Israeli demand and prices were not checked, and phone apps with Hebrew captions may be good enough for many buyers.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: sell per episode to people whose time is expensive (lawyers, doctors, coaches with a podcast or webinar), not to hobby podcasters. One recorded hour becomes a month of short videos."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: the gap is the language: correct right-to-left captions, Hebrew line breaks and names spelled right. Run an open Hebrew speech model on your own computer; the client never touches the tools."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Ask two Israeli podcasters you know (Valentin makes the contact) for one old episode each, make five captioned clips by hand, and ask what they would pay per episode."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: the 'explainer pack': each clip ends with the same branded question card, and the clips are posted as a numbered series, so a lawyer's one-hour talk becomes 'law in 60 seconds, part 1 to 12'. Bundle it with the AI how-to reels idea on this dashboard for clients who have no recordings yet. Untested: whether experts pay monthly or only once."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10T18:57:07Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "GitHub: NeonClipping, open-source clip maker (README notes on languages and licence)",
+          "url": "https://github.com/iamajmeena/neonclipping"
+        },
+        {
+          "label": "Castmagic: OpusClip prices (verified on OpusClip pages 20 Aug 2026)",
+          "url": "https://www.castmagic.io/blog/opus-clip-pricing"
+        },
+        {
+          "label": "Hugging Face: ivrit.ai Hebrew speech-to-text model (Apache-2.0)",
+          "url": "https://huggingface.co/ivrit-ai/whisper-large-v3-turbo-ct2"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "NeonClipping (open source, makes short clips from long videos): 3,483 GitHub stars, created 19 Nov 2026 (GitHub search API, 10 Dec 2026). Its README says right-to-left languages 'Arabic, Persian, Hebrew, Urdu' have 'basic support only'",
+          "value": "",
+          "source_url": "https://github.com/iamajmeena/neonclipping"
+        },
+        {
+          "metric": "Paid clipping tools: OpusClip Starter $15 a month and Pro $29 a month with 300 processing minutes (Castmagic, prices verified on OpusClip's pages on 20 Aug 2026). OpusClip's Hebrew support was not checked",
+          "value": "",
+          "source_url": "https://www.castmagic.io/blog/opus-clip-pricing"
+        },
+        {
+          "metric": "An open Hebrew speech-to-text model exists: ivrit.ai's faster-whisper model, Apache-2.0, trained on 295 hours of volunteer-transcribed and 93 hours of professionally transcribed speech. Its page gives no accuracy figures",
+          "value": "",
+          "source_url": "https://huggingface.co/ivrit-ai/whisper-large-v3-turbo-ct2"
+        },
+        {
+          "metric": "Not checked: how many Israeli podcasters and experts would pay, what local editors charge per episode, and how good the Hebrew auto-captions in CapCut and similar apps are",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. Runs on your own computer with free models; AI summary costs per episode were not priced.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "IL",
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Licence: NeonClipping moved to AGPL-3.0 on 24 Nov 2026 (earlier versions MIT). Using it in-house to make clips is fine; running a changed copy as a service for others means publishing your code. Its name and logo are the project's brand: never sell under them.",
+        "IP: take video files from the client. Do not download clients' or anyone else's videos from YouTube, and do not add copyrighted music.",
+        "Israel: local demand and prices were not checked, and the market is small. Phone apps with built-in Hebrew captions may be good enough for many buyers.",
+        "Hours-bound unless the work is templated; each episode needs a person to check the captions."
+      ],
+      "how_to_launch": [
+        "Make a sample this week: five captioned clips from one Hebrew episode you have permission to use.",
+        "Check the captions: count the errors per minute against a human transcript.",
+        "Show two podcasters: Valentin makes the contacts and asks for a price per episode.",
+        "Sell three paid episodes before automating anything, and time each one."
+      ]
+    },
+    {
       "id": "personalised-ai-character-video-kids",
       "title": "Personalised AI holiday-character video for kids",
       "one_line_pitch": "A short personalised AI video and phone call from a holiday character, bought by parents for one child.",
@@ -792,7 +889,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 8,
+      "rank": 9,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -899,7 +996,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 9,
+      "rank": 10,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -1019,7 +1116,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 10,
+      "rank": 11,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -1136,6 +1233,115 @@
       ]
     },
     {
+      "id": "home-red-alert-lamp",
+      "title": "Plug-in red-alert lamp and buzzer for homes",
+      "one_line_pitch": "A small Wi-Fi light and buzzer that flashes and sounds when the Home Front Command issues an alert for your area.",
+      "why_its_hot": "At least four people published their own home alert lamps on GitHub in March 2026; no consumer product turned up",
+      "category": "physical product",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 12,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "People keep building this for themselves and no product turned up, but the evidence is hobby projects with single-digit stars, demand rises and falls with the war, and a missed alert is a serious liability.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: sell it as a backup for the people a phone alert misses: hard-of-hearing relatives, elderly parents who silence their phone, children's rooms, workshops and noisy shops."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: this exists only because of Israel: the buyer is local, the alert feed is local, and Hebrew area names are the setup screen. Ship it with the area already set for the buyer."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Build one prototype on a cheap Wi-Fi board from a public alert feed, then show a 20-second video of it in a Hebrew parents group. Valentin posts it himself and counts how many ask the price."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: the 'parents' lamp': when it goes off at grandma's flat, the family WhatsApp group gets a message, and one button on the lamp sends back 'I'm in the shelter'. Sold to adult children as the gift, not to the parent. Untested: whether families pay for the message part, and the cost of sending messages."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10T18:57:07Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "GitHub: oref_alert, Home Assistant integration for Home Front Command alerts",
+          "url": "https://github.com/amitfin/oref_alert"
+        },
+        {
+          "label": "GitHub: pikud, Raspberry Pi alert LED (hobby project)",
+          "url": "https://github.com/erikzaadi/pikud"
+        },
+        {
+          "label": "GitHub: miklat-alert, visual alert indicator (hobby project)",
+          "url": "https://github.com/t0mer/miklat-alert"
+        },
+        {
+          "label": "GitHub: Alamp, alarm lamp (hobby project)",
+          "url": "https://github.com/Ofekgg/Alamp"
+        },
+        {
+          "label": "GitHub: alert_call, phone call on alert (hobby project)",
+          "url": "https://github.com/ophiri/alert_call"
+        },
+        {
+          "label": "Israel Hayom: Home Front Command home alert unit plan (Hebrew, 5 Mar 2019)",
+          "url": "https://www.israelhayom.co.il/article/638445"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Hobbyists keep building it: pikud (RGB LED, 7 stars), miklat-alert (LED strip, 6 stars), Alamp (alarm lamp, 4 stars) and alert_call (phone call, 5 stars) were all created on GitHub in March 2026 (GitHub search API, 10 Dec 2026). Low stars; the signal is that people build it for themselves",
+          "value": "",
+          "source_url": "https://github.com/t0mer/miklat-alert"
+        },
+        {
+          "metric": "oref_alert, a Home Assistant integration that monitors Home Front Command alerts and is configured entirely from the screen, has 214 stars, MIT licence, last updated 3 Dec 2026 (GitHub search API, 10 Dec 2026)",
+          "value": "",
+          "source_url": "https://github.com/amitfin/oref_alert"
+        },
+        {
+          "metric": "In 2019 the Home Front Command announced a home alert unit; the article says it might be required as part of safe-room rules or sold to citizens for more than ₪100, and that funding was not agreed (Israel Hayom, 5 Mar 2019). Whether it was ever sold was not checked",
+          "value": "",
+          "source_url": "https://www.israelhayom.co.il/article/638445"
+        },
+        {
+          "metric": "A Hebrew web search on 10 Dec 2026 turned up no consumer alert lamp. That is a search result, not proof that none exists",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. A Wi-Fi board, LED, buzzer and case per unit; not priced.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Safety and liability: if it fails to go off, someone may be hurt. Sell it only as a backup to official alerts, say so on the box, and never claim official status.",
+        "The alert feed is unofficial and can change or block access without notice. Write your own code; several of the hobby projects have no licence.",
+        "IP: do not use the Home Front Command's name or logo as branding.",
+        "Israel: Ministry of Communications approval for wireless devices and electrical-safety rules were not checked.",
+        "Demand rises and falls with the security situation."
+      ],
+      "how_to_launch": [
+        "Build one prototype this week from a public alert feed: board, LED, buzzer, your area only.",
+        "Check the rules: wireless-device approval and electrical safety for a plug-in device.",
+        "Film it and post it: Valentin posts the video himself in one parents group and counts price questions.",
+        "Pre-sell 20 before ordering parts in bulk."
+      ]
+    },
+    {
       "id": "vibe-coded-app-launch-rescue",
       "title": "Launch-ready fixes for AI-built apps, in Hebrew",
       "one_line_pitch": "A fixed-price service that makes apps built with AI app builders safe to launch, including Israeli payment hookup.",
@@ -1144,7 +1350,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 11,
+      "rank": 13,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -1283,7 +1489,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 12,
+      "rank": 14,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -1412,6 +1618,89 @@
       ]
     },
     {
+      "id": "connected-family-message-box",
+      "title": "Connected message box for families",
+      "one_line_pitch": "A small screen box that shows messages, photos and drawings sent from a phone app, made for grandparents and families apart.",
+      "why_its_hot": "Love Letter, a one-person US company: $53,934 in its last 30 days at $85 a device (TrustMRR)",
+      "category": "physical product",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 15,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "A one-person maker shows fast, payment-verified sales, but it is real hardware plus an app to keep running, and shipping devices from Israel is costly.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: sell to adult children for their parents and to grandparents for grandchildren abroad, not to couples, where the US brands already sell."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: Hebrew-first app and screen, and the families of reservists and of children who moved abroad as buyers. Assemble locally; the case can come from the laser-cutting idea on this dashboard."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Build one prototype on a cheap Wi-Fi board with a small screen and a simple web page that sends it a message. Give it to one family for a week and ask what they would pay."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: the 'voice-note fridge magnet': the box plays a short recorded voice note when the grandchild's drawing arrives, and the grandparent answers with one button that records a reply. Tie it to the music-memory and 'our story' ideas here as the device those gifts play on. Untested: parts cost at small volume and whether an app subscription would be accepted."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10T18:57:07Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "TrustMRR: Love Letter, revenue verified through Shopify",
+          "url": "https://trustmrr.com/startup/love-letter"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Love Letter (US, one person, founded Oct 2025), a little mailbox device to keep loved ones connected: $53,934 revenue in the last 30 days and $121,984 in total, $85 a device, about 1,500 users and 550+ lifetime sales, 40% margin (TrustMRR, updated 10 Dec 2026). The page body says revenue is verified through Shopify, its description says Stripe",
+          "value": "",
+          "source_url": "https://trustmrr.com/startup/love-letter"
+        },
+        {
+          "metric": "A research agent reported larger competitors with family packs; their prices were not checked at the source",
+          "value": "",
+          "source_url": null
+        },
+        {
+          "metric": "Not checked: whether a Hebrew version exists and what Israeli families would pay",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. Parts per device, a case and an app; not priced.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: do not use the names 'Love Letter' or 'Lovebox' or copy their designs. Write your own app.",
+        "Israel: shipping devices abroad from Israel is costly and slow, and wireless-device approval for sale in Israel was not checked.",
+        "Hardware means returns, repairs and an app that must keep working for years.",
+        "Privacy: family photos and messages pass through your server; Israeli privacy law applies (not checked)."
+      ],
+      "how_to_launch": [
+        "Build one prototype this week: a cheap Wi-Fi board, a small screen and a web page that sends a message.",
+        "One family test: a week with a grandparent; note every problem.",
+        "Price the parts for 20 units and a simple case.",
+        "Pre-sell 20 to families Valentin knows before ordering parts."
+      ]
+    },
+    {
       "id": "niche-company-lists-csv",
       "title": "Niche company lists sold as a download",
       "one_line_pitch": "A cleaned, regularly refreshed list of every business of one type, sold as a file to sales and marketing teams.",
@@ -1420,7 +1709,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 13,
+      "rank": 16,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -1518,7 +1807,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 14,
+      "rank": 17,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -1633,7 +1922,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 15,
+      "rank": 18,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -1737,7 +2026,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 16,
+      "rank": 19,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -1850,7 +2139,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 17,
+      "rank": 20,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -1948,7 +2237,7 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 18,
+      "rank": 21,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2079,7 +2368,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 19,
+      "rank": 22,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2206,6 +2495,107 @@
       ]
     },
     {
+      "id": "shabbat-alert-smart-home-setup",
+      "title": "Smart-home setup for Shabbat and Home Front alerts",
+      "one_line_pitch": "A fixed-price home automation install that runs Shabbat and holiday schedules and reacts to Home Front Command alerts.",
+      "why_its_hot": "Home Assistant already has a Jewish Calendar integration (850 active installations) and a maintained alert add-on (214 stars)",
+      "category": "service",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 23,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "The free building blocks exist and a Fiverr installer shows people pay for setup, but the local market is small, support is ongoing, and the alert part must never be sold as a safety device.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: sell one package, not open-ended tinkering: Shabbat lights and boiler on a schedule, the safe-room light and door reacting to an alert, all set up in one visit."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: the Jewish Calendar and alert pieces are Israel-only, so foreign installers do not sell this, and Hebrew support is the product."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Set it up in your own home or a friend's with existing smart plugs, film one Shabbat and one test alert, and ask three people in a local group what they would pay. Valentin makes the contacts."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: a 'family check-in' after every alert: each family member taps one button on their phone and the home screen shows who is safe. Pair it with the red-alert lamp idea on this dashboard as the hardware add-on. Untested: whether people pay a yearly support fee."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10T18:57:07Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Home Assistant: Jewish Calendar integration",
+          "url": "https://www.home-assistant.io/integrations/jewish_calendar/"
+        },
+        {
+          "label": "GitHub: oref_alert, Home Front Command alerts for Home Assistant",
+          "url": "https://github.com/amitfin/oref_alert"
+        },
+        {
+          "label": "GitHub: Home Assistant core",
+          "url": "https://github.com/home-assistant/core"
+        },
+        {
+          "label": "Fiverr: Home Assistant setup gig, reviews and order ranges",
+          "url": "https://fiverr.com/effortlesshome/do-home-assistant-consulting-setup-and-configuration"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Home Assistant's Jewish Calendar integration shows 850 active installations and provides Shabbat candle-lighting and Havdalah sensors, holidays in English and Hebrew and binary sensors for melacha restrictions (integration page). The count method is not explained",
+          "value": "",
+          "source_url": "https://www.home-assistant.io/integrations/jewish_calendar/"
+        },
+        {
+          "metric": "oref_alert, a Home Assistant integration for Home Front Command alerts, 214 stars, MIT, configured from the screen with a Hebrew demo video (GitHub search API and README, 10 Dec 2026)",
+          "value": "",
+          "source_url": "https://github.com/amitfin/oref_alert"
+        },
+        {
+          "metric": "A Fiverr Home Assistant setup gig shows 59 reviews at 5.0, with visible orders of up to $50 (3), $100 to $200 (1) and $200 to $400 (1). No package prices are listed",
+          "value": "",
+          "source_url": "https://fiverr.com/effortlesshome/do-home-assistant-consulting-setup-and-configuration"
+        },
+        {
+          "metric": "Not checked: Israeli smart-home installers and their prices",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. Mostly time; the client buys the hardware. Hardware prices were not checked.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "IL",
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: 'Home Assistant' is a trademark; say 'set up with', never brand the service with it.",
+        "Safety: the alert feed is unofficial; never sell the alert part as a replacement for official alerts. Electrical wiring needs a licensed electrician.",
+        "Support load: updates break automations, and clients will call.",
+        "Israel: a small market, and local installers were not checked."
+      ],
+      "how_to_launch": [
+        "Build the package at home this week: Shabbat schedule plus a test alert routine with smart plugs.",
+        "Film it: one short video of a Shabbat evening and an alert test.",
+        "Offer three installs at a low fixed price; Valentin makes the contacts.",
+        "Measure time per install and support calls in the first month."
+      ]
+    },
+    {
       "id": "squishies-israel",
       "title": "Squishy toys in Israel (squeeze toys)",
       "one_line_pitch": "Soft squeeze toys Israeli kids collect; for a new seller, a narrow angle like birthday parties or collector boxes.",
@@ -2214,7 +2604,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 20,
+      "rank": 24,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-10",
@@ -2350,7 +2740,7 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 21,
+      "rank": 25,
       "rank_change": null,
       "status": "new",
       "first_seen": "2026-12-10",
@@ -2478,7 +2868,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 22,
+      "rank": 26,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2564,6 +2954,103 @@
       ]
     },
     {
+      "id": "private-hebrew-meeting-notes-setup",
+      "title": "Private Hebrew meeting notes set up on the client's own computer",
+      "one_line_pitch": "Install and maintain an AI note-taker that records and summarises meetings on the client's own computer, in Hebrew, for firms that cannot send recordings to the cloud.",
+      "why_its_hot": "An open-source on-device note-taker reached 4,557 GitHub stars in a month (MIT licence)",
+      "category": "service",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 27,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Privacy-bound professions have a real reason to keep recordings off the cloud and the tools are free, but how well they handle Hebrew with several speakers is unproven and the buyers carry strict confidentiality duties.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: one profession at a time: small law offices or therapists, with a fixed install price and a monthly check-up."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: Israel's privacy law makes the pitch ('nothing leaves your office'), and an open Hebrew speech model already exists. Hebrew quality is the whole product, so test it first."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Install the tool with the Hebrew model on your own computer, record a 20-minute Hebrew conversation between three people, and count the errors and speaker mix-ups."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: a 'nothing leaves the clinic' sign for the waiting room and a one-page privacy summary the client can show their own customers, renewed each year with the check-up. Untested: whether buyers trust a one-person installer with confidential work."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10T18:57:07Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "GitHub: Yogurt, private on-device meeting notes (MIT)",
+          "url": "https://github.com/FrigadeHQ/yogurt"
+        },
+        {
+          "label": "Hugging Face: ivrit.ai Hebrew speech-to-text model (Apache-2.0)",
+          "url": "https://huggingface.co/ivrit-ai/whisper-large-v3-turbo-ct2"
+        },
+        {
+          "label": "Shibolet: first Amendment 13 privacy fine",
+          "url": "https://www.shibolet.com/?p=26776"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Yogurt records microphone and call audio and transcribes and summarises on the user's own Mac, Windows or Linux computer, as a free alternative to Granola, Otter and Fireflies: 4,557 stars, created 10 Nov 2026, MIT licence (README and GitHub search API, 10 Dec 2026)",
+          "value": "",
+          "source_url": "https://github.com/FrigadeHQ/yogurt"
+        },
+        {
+          "metric": "An open Hebrew speech-to-text model exists (ivrit.ai, Apache-2.0); its page gives no accuracy figures",
+          "value": "",
+          "source_url": "https://huggingface.co/ivrit-ai/whisper-large-v3-turbo-ct2"
+        },
+        {
+          "metric": "Israel's privacy-law enforcement has started: the first Amendment 13 fine was ₪256,000 on 21 Jul 2026 (Shibolet)",
+          "value": "",
+          "source_url": "https://www.shibolet.com/?p=26776"
+        },
+        {
+          "metric": "A research agent reported an open Yogurt issue about poor transcription in non-English languages; it was not opened at the source. Hebrew multi-speaker quality is unproven",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. The client provides the computer; the tools are free. Time per install was not measured.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "IL",
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: 'Yogurt' is the makers' brand; do not sell under it. Check the Hebrew model's licence terms before commercial use.",
+        "Confidentiality: lawyers, therapists and doctors have strict duties; recording consent rules apply to every meeting. Not checked with a lawyer.",
+        "Quality: Hebrew transcription and speaker separation with several people are unproven.",
+        "Israel: a small market, and support calls when updates break the setup."
+      ],
+      "how_to_launch": [
+        "Test the Hebrew quality this week on your own computer with a recorded three-person conversation.",
+        "Write a one-page install and privacy checklist.",
+        "Offer two free installs to small offices Valentin knows; ask what they would pay.",
+        "Measure: install time, errors per hour and support calls."
+      ]
+    },
+    {
       "id": "anglo-olim-concierge",
       "title": "English-language settling-in help for new immigrants",
       "one_line_pitch": "A paid helper for English-speaking newcomers to Israel, for one narrow job such as bank or health-fund paperwork.",
@@ -2572,7 +3059,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 23,
+      "rank": 28,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2655,7 +3142,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 24,
+      "rank": 29,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2768,7 +3255,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 25,
+      "rank": 30,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2874,7 +3361,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 26,
+      "rank": 31,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2957,7 +3444,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 27,
+      "rank": 32,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3097,7 +3584,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 28,
+      "rank": 33,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3200,7 +3687,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 29,
+      "rank": 34,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3326,7 +3813,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 30,
+      "rank": 35,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3443,7 +3930,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 31,
+      "rank": 36,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3527,6 +4014,97 @@
       ]
     },
     {
+      "id": "nfc-filament-tag-kits",
+      "title": "NFC filament tag kits for 3D-printer owners",
+      "one_line_pitch": "Pre-written NFC tags, printable spool clips and a setup guide that let home 3D printers read the filament type automatically.",
+      "why_its_hot": "A Bambu Studio feature request for NFC spool tags has 85 reactions and has stayed open since April 2023",
+      "category": "physical product",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 37,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "A long-ignored request and a sold-out reader prove a niche wants this, but it is small, the printer maker can lock it out at any time, and shipping from Israel adds cost.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: sell the tags pre-written for the popular filament brands, with the clip file free, so the buyer only sticks and scans."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: nothing local; it ships worldwide. Tags are tiny and light, which suits shipping from Israel better than most products here."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Buy a pack of blank NFC tags, write ten, test them with an open-source reader on a friend's printer, and list one kit on Etsy or Tindie."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: the 'spool passport': each tag also opens a phone page showing what is left on the spool and when it was opened, and sends a reorder reminder. Untested: whether printer owners pay for the page, and how the printer maker's software changes affect it."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10T18:57:07Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "GitHub: Bambu Studio issue 1662, NFC stickers for spools",
+          "url": "https://github.com/bambulab/BambuStudio/issues/1662"
+        },
+        {
+          "label": "GitHub: Bambu Studio issue 1186, filament inventory tracking",
+          "url": "https://github.com/bambulab/BambuStudio/issues/1186"
+        },
+        {
+          "label": "Tindie: OpenSpool Mini, open-source filament RFID reader",
+          "url": "https://www.tindie.com/products/spuder/openspool-mini/"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Bambu Studio issue 1662, 'Allow use of NFC stickers to save filament settings for a spool': 85 reactions, open since 23 Apr 2023; issue 1186, filament inventory tracking: 29 reactions, open (GitHub search API, 10 Dec 2026)",
+          "value": "",
+          "source_url": "https://github.com/bambulab/BambuStudio/issues/1662"
+        },
+        {
+          "metric": "OpenSpool Mini, an open-source RFID reader for 3D printers, $66, 'Sold out since Oct 05, 2025'; the seller lists 146 orders. Bambu printers on firmware 1.8 or newer need LAN-only mode (Tindie)",
+          "value": "",
+          "source_url": "https://www.tindie.com/products/spuder/openspool-mini/"
+        },
+        {
+          "metric": "A commenter in issue 1662 estimated tags at €0.20 to €0.50 each; reported by a research agent and not checked at the source",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. A pack of blank NFC tags and a phone that writes them; not priced.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: printer and filament brand names are trademarks; say 'works with'. Use an open tag format and write your own guide.",
+        "Platform: the printer maker can change its software or firmware and break third-party tags at any time.",
+        "Israel: postage and Etsy rules for small items shipped from Israel; the US duty-paid rule for Etsy orders applies.",
+        "A small niche with an open-source reader already selling."
+      ],
+      "how_to_launch": [
+        "Write ten tags this week and test them on one printer with an open-source reader.",
+        "Make the clip: one printable spool clip file, given away free.",
+        "List one kit on Etsy or Tindie with a short video.",
+        "Measure for three weeks: orders and returns; stop at zero orders."
+      ]
+    },
+    {
       "id": "mahjong-mats-original-designs",
       "title": "Mahjong table mats in original designs",
       "one_line_pitch": "Printed neoprene mahjong mats, personalised for hosts and clubs, for the new wave of home players.",
@@ -3535,7 +4113,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 32,
+      "rank": 38,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3668,7 +4246,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 33,
+      "rank": 39,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3752,7 +4330,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 34,
+      "rank": 40,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3839,7 +4417,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 35,
+      "rank": 41,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3930,7 +4508,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 36,
+      "rank": 42,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -3999,7 +4577,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 37,
+      "rank": 43,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -4059,7 +4637,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 38,
+      "rank": 44,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -4123,7 +4701,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 39,
+      "rank": 45,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -4192,7 +4770,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 40,
+      "rank": 46,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -4248,7 +4826,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 41,
+      "rank": 47,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -4317,7 +4895,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 42,
+      "rank": 48,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -4380,7 +4958,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 43,
+      "rank": 49,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -4448,7 +5026,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 44,
+      "rank": 50,
       "rank_change": null,
       "status": "new",
       "verdict": "skip",
@@ -4524,7 +5102,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 45,
+      "rank": 51,
       "rank_change": null,
       "status": "new",
       "verdict": "skip",
