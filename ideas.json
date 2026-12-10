@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-10T06:39:09Z",
-  "previous_scan_at": "2026-12-10T04:22:20Z",
-  "scan_id": "scan_20261210_0639_claude",
+  "generated_at": "2026-12-10T10:29:23Z",
+  "previous_scan_at": "2026-12-10T06:39:09Z",
+  "scan_id": "scan_20261210_1029_grok",
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
@@ -169,12 +169,12 @@
         {
           "metric": "STSICONIC cites a Times of Israel report (May 2026) that 99% of Israelis are active on WhatsApp. Second-hand, not checked at the source",
           "value": "",
-          "source_url": null
+          "source_url": "https://stsiconic.com/%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%94%D7%9E%D7%9C%D7%90-%D7%9C%D7%91%D7%95%D7%98-%D7%95%D7%95%D7%90%D7%98%D7%A1%D7%90%D7%A4-%D7%9C%D7%A2%D7%A1%D7%A7%D7%99%D7%9D-2026-2/"
         },
         {
           "metric": "US only: BrightLocal 2026 found use of AI tools for local business recommendations rose from 6% to 45% of consumers in a year",
           "value": "",
-          "source_url": null
+          "source_url": "https://www.brightlocal.com/research/lcrs-ai-trust/"
         },
         {
           "metric": "Price benchmarks (STSICONIC): freelancer setup ₪2,000-5,000 with ₪1,000-2,000 a month; dev firm ₪8,000-25,000 with ₪2,000-5,000 a month",
@@ -345,7 +345,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 4,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "A real origin advantage and high order values, but US orders must ship duty-paid and the tracked category has slid since May.",
@@ -435,7 +435,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 5,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "Entry is cheap and Shopify bills merchants for you, but revenue is concentrated: the youngest fifth of apps has a median of about $190 a month (Barn2 estimate).",
@@ -559,7 +559,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 6,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "Verified revenue for a young, narrow app, but it needs coding, Apple rejects copycats, and without a real trade niche it is just another AI wrapper.",
@@ -646,7 +646,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 7,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "Cheap, home-based, and no Israeli provider turned up, but every number is the franchisor's own and the job is pure advertising sales.",
@@ -735,7 +735,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 8,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "Verified revenue and nothing to ship, but the sums are small, growth depends on Google ranking and English competitors already exist.",
@@ -824,7 +824,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 9,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "One person's Stripe-verified sales within a month of launch, but it is a single seller, purely seasonal, and this season ends in three weeks.",
@@ -972,7 +972,7 @@
         {
           "metric": "Korea is booming with card-payment and button-operated machines (TBS NewsDig, 6 Dec 2026)",
           "value": "",
-          "source_url": null
+          "source_url": "https://newsdig.tbs.co.jp/articles/-/3107742?page=5"
         },
         {
           "metric": "In Israel: online gacha figures and home machines found, but no dedicated gacha store. That search was not exhaustive",
@@ -982,7 +982,7 @@
         {
           "metric": "Price points: Japan ¥300-500 per capsule is 90% of the market. Israel: ₪49 for one gacha figure",
           "value": "",
-          "source_url": null
+          "source_url": "https://japannews.yomiuri.co.jp/society/general-news/20261129-361547/"
         }
       ],
       "trend_data": [],
@@ -1223,7 +1223,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 13,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "The format has real reach (5.7M, 4.3M and 1.4M-view reels on one account) and Valentin can make it with tools he already pays for, but Fiverr sellers start at $15 to $125, Israeli studios already list prices, and no revenue for the 'app call-to-action' model was verified.",
@@ -1345,7 +1345,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 14,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "A fast-growing sport, in Israel too, with gifts on sale at £8 to £25, but no sales counts were found and the one padel store with public figures makes about $10,500 a year.",
@@ -1597,7 +1597,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 16,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-10",
       "last_updated": "2026-12-09T23:21:22Z",
@@ -1725,7 +1725,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 17,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "Arrivals are at a record and people already pay for this, but it sells your own hours and needs fluent English and bureaucracy know-how.",
@@ -1808,7 +1808,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 18,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "A two-person maker reports near six-figure sales, but it needs hands-on production and cheap items ship badly from Israel to the US.",
@@ -1911,7 +1911,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 19,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "Proven in the UK since 1994 and no specialist turned up in a Hebrew search, but it is physical work that sells your own hours.",
@@ -1996,7 +1996,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 20,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "A proven chain model in Denmark, but the shop version needs a lease; only a pop-up is cheap, and free Facebook and Yad2 listings compete.",
@@ -2079,7 +2079,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 21,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "Cheap parts and a documented craze in Korea, but crazes last months and Israeli demand is untested.",
@@ -2181,7 +2181,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 22,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "Two surveys confirm demand, but the field is saturated, typical projects are $150-300 and results are hard to prove; worth it only with existing SEO skill.",
@@ -2275,7 +2275,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 23,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "A fast-growing craft with a $7,000-to-$4.4M example, but the winners now have staff, and kits are bulky to ship from Israel.",
@@ -2383,7 +2383,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 24,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "Nothing to ship and a test costs a few listing fees, but about 28,000 listings compete at a $4.99 median and the best sellers lean on book fandoms that are not theirs to use.",
@@ -2475,7 +2475,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 25,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "Real, fast-growing spending and mats selling at $60 to $130, but the demand is American, brands with thousands of shop doors are already in, and players in Israel were not checked.",
@@ -2581,7 +2581,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 26,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "A large, documented craze in Japan with no sign of it in Israel yet, but the originals are a brand and original designs need a manufacturer and a minimum order.",
@@ -2665,7 +2665,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 27,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "The category earns verified money, but app stores treat it as crowded, the genre has a scam reputation and the Hebrew market is small.",
@@ -2799,7 +2799,8 @@
       "countries_seen": [],
       "launch_from_israel_fit": null,
       "risks": [
-        "Held back by game-art licensing."
+        "Held back by game-art licensing.",
+        "Israel-specific: framed posters are bulky and fragile to ship from Israel, and Etsy has required duty-paid (DDP) shipping for orders to the US from outside the US since 9 Jul 2026 (Alura); printing and framing near the buyer was not checked for cost."
       ],
       "how_to_launch": [
         "Idea Hunter's take: Sharper angle (opinion): sell the frame, not the game art. Frame-A-Game already sells a 'use your own sleeve' vinyl frame, so a product for records the customer owns avoids game-art licensing.",
@@ -2990,7 +2991,9 @@
       "countries_seen": [],
       "launch_from_israel_fit": null,
       "risks": [
-        "Dropped from the top 5 as crowded locally."
+        "Dropped from the top 5 as crowded locally.",
+        "IP or licensing: personalised books built around famous characters or existing story worlds need a licence; use original characters and stories.",
+        "Israel-specific: the local market is served by Magical Book, Booqli, Zikit, Lumebook and lullaby.ink; selling abroad means printing and shipping books from Israel, cost not checked."
       ],
       "how_to_launch": [
         "Idea Hunter's take: Sharper angle (opinion): if at all, a funny, video-driven version, such as a short personalised story video instead of a printed book. Not checked whether competitors already offer this.",
@@ -3094,7 +3097,7 @@
         {
           "metric": "Price seen: copper bracelet ₪139, pair ₪229, free shipping in Israel (the seller's Hanukkah promo)",
           "value": "",
-          "source_url": null
+          "source_url": "https://x.com/shellybrawlings/status/2130258931989491904"
         }
       ],
       "trend_data": [],
@@ -3173,7 +3176,8 @@
       "launch_from_israel_fit": null,
       "risks": [
         "Single-seller signal; demand is local.",
-        "Don't use city logos or business names without permission."
+        "Don't use city logos or business names without permission.",
+        "Israel-specific: the sold-out signal is one US neighbourhood shop; whether Israelis buy neighbourhood souvenirs, and production and shipping costs for small keychain runs in Israel, were not checked."
       ],
       "how_to_launch": [
         "Idea Hunter's take: Sharper angle (opinion): sell them as sets for collectors, or as gifts for people who moved away from their neighborhood, which gives an emotional reason to buy.",
@@ -3266,7 +3270,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 36,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "skip",
       "verdict_reason": "Widely promoted as a side hustle, but an Israel-based seller cannot open a US shop without a US company, tax number and bank account.",
@@ -3342,7 +3346,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 37,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "skip",
       "verdict_reason": "Heavily promoted online, but YouTube removes whole channels under its inauthentic-content rules and no verified earnings were found.",
