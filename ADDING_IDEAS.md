@@ -53,8 +53,8 @@ Required: `id`, `title`, `one_line_pitch`, `category`, `status`, `rank`.
 | `score`, `est_margin_pct`, `difficulty`, `launch_from_israel_fit`, `time_to_launch` | `null` unless you can show where the value comes from. |
 | `countries_seen` | Where the evidence comes from, as two-letter codes (`IL`, `US`). |
 | `first_seen`, `last_updated` | Today's date, and the current time in ISO UTC. |
-| `hero_image_url` | Optional. `images/<id>-<what>.jpg`, under 500 KB, at most 1600 px wide. Prefer a screenshot of the evidence or of a competitor's offer. |
-| `image_credit` | What the picture shows, where it is from and the date. Required when there is an image. |
+| `hero_image_url` | Optional. `images/<id>-<what>.jpg`, under 500 KB, at most 1600 px wide. Prefer a screenshot of the evidence or of a competitor's offer. When there is none, use an original concept illustration named `images/<id>-concept.jpg`: no brands, logos or characters, the subject in the middle third so phone thumbnails keep it, and never a picture made to look like a real product photo. Every idea should have one or the other. |
+| `image_credit` | What the picture shows, where it is from and the date. Required when there is an image. For a concept illustration, say that it is an illustration and who drew it. |
 
 ## 4. Template
 
