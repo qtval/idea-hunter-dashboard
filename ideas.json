@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-09T23:54:44Z",
-  "previous_scan_at": "2026-12-09T22:26:23Z",
-  "scan_id": "scan_20261209_2354_claude",
+  "generated_at": "2026-12-10T04:22:20Z",
+  "previous_scan_at": "2026-12-09T23:54:44Z",
+  "scan_id": "scan_20261210_0422_grok",
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
@@ -52,12 +52,12 @@
         {
           "metric": "spotify magnet: 49,207 views in the week to 6 Dec 2026, +307% vs a usual week, about 3,429 sales in 30 days (eMarketInsight estimate)",
           "value": "",
-          "source_url": null
+          "source_url": "https://emarketinsight.com/reports/trending-on-etsy"
         },
         {
           "metric": "photo music magnet: 66,663 views, +228%, about 4,944 sales in 30 days",
           "value": "",
-          "source_url": null
+          "source_url": "https://emarketinsight.com/reports/trending-on-etsy"
         },
         {
           "metric": "Etsy search for Spotify code acrylic plaques showed 5,000+ items, with 20k and 7.2k shown beside two top listings' ratings",
@@ -836,7 +836,7 @@
         {
           "metric": "More than 1,300 specialty shops in Japan as of April 2026, about 20 times seven years earlier; 700-800 new items a month",
           "value": "",
-          "source_url": null
+          "source_url": "https://japannews.yomiuri.co.jp/society/general-news/20261129-361547/"
         },
         {
           "metric": "Mitsubishi, Sega Sammy and Tomy plan a US capsule-toy business aiming for 100 locations in five years (Nikkei Asia, 6 Dec 2026; only the first line was readable)",
@@ -2227,7 +2227,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 24,
-      "rank_change": -1,
+      "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
@@ -2295,7 +2295,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 25,
-      "rank_change": -1,
+      "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
@@ -2332,7 +2332,10 @@
       "difficulty": null,
       "countries_seen": [],
       "launch_from_israel_fit": null,
-      "risks": [],
+      "risks": [
+        "IP or licensing: ShelfTrend (3 Dec 2026) warns that look-alikes of Coach, Loewe, Labubu or other branded charms risk listing removals and legal claims. Use only original designs; no brand names, logos or signature shapes.",
+        "Israel-specific: shipping small items from Israel and Etsy's duty-paid (DDP) rule for US orders since 9 Jul 2026 (Alura) raise landed cost; customs and import rules for charms shipped into Israel not checked."
+      ],
       "how_to_launch": [
         "Idea Hunter's take: Sharper angle (opinion): sell themed sets or a 'charm of the month', so buyers come back to collect, instead of single charms competing with about $2 Temu charms.",
         "Idea Hunter's take: Israel twist (opinion): original charms with Israeli humour or Hebrew words; whether buyers want them is untested.",
@@ -2352,7 +2355,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 26,
-      "rank_change": -1,
+      "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-10T00:18:55Z",
@@ -2363,6 +2366,14 @@
         {
           "label": "Exploding Topics: 44 trending products",
           "url": "https://explodingtopics.com/blog/trending-products"
+        },
+        {
+          "label": "Exploding Topics: Top Trending Topics, Dec 2026 (\"AI Music Generator\" +5,200%)",
+          "url": "https://explodingtopics.com/blog/trending-topics"
+        },
+        {
+          "label": "Muziko (vendor blog): how to sell AI songs on Fiverr, $35-$150 per song",
+          "url": "https://muziko.app/blog/how-to-sell-ai-songs-on-fiverr-pricing-guide"
         }
       ],
       "demand_evidence": [
@@ -2374,7 +2385,7 @@
         {
           "metric": "A vendor blog says Fiverr prices are $35-$150 a song. Its Etsy shop example is unverified",
           "value": "",
-          "source_url": null
+          "source_url": "https://muziko.app/blog/how-to-sell-ai-songs-on-fiverr-pricing-guide"
         }
       ],
       "trend_data": [],
@@ -2385,7 +2396,10 @@
       "difficulty": null,
       "countries_seen": [],
       "launch_from_israel_fit": null,
-      "risks": [],
+      "risks": [
+        "IP or licensing: the AI music tool must grant commercial rights to its output (Muziko says its Pro plan does); do not imitate named artists or reuse copyrighted melodies or lyrics.",
+        "Israel-specific: payments. Stripe support for Israeli merchants is not confirmed (GROK.md, 10 Dec 2026); Hebrew lyrics quality from AI music tools not checked."
+      ],
       "how_to_launch": [
         "Idea Hunter's take: Sharper angle (opinion): bundle it with idea no. 1. A custom song plus a music-memory plaque or magnet becomes one gift, which raises the order value of the top-ranked idea.",
         "Idea Hunter's take: Israel twist (opinion): Hebrew custom songs for birthdays, weddings and bar or bat mitzvahs. Demand for Hebrew AI songs was not measured.",
@@ -2405,24 +2419,41 @@
       "score": null,
       "score_breakdown": null,
       "rank": 27,
-      "rank_change": -1,
+      "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/hebrew-kids-books-magical-book.jpg",
       "image_credit": "Share image from magical-book.com, one of the Israeli competitors.",
       "extra_images": [],
-      "source_links": [],
+      "source_links": [
+        {
+          "label": "Rising Trends: Etsy trends 2027 (\"personalized stories\" 2,400 searches, +233%)",
+          "url": "https://www.risingtrends.co/blog/etsy-trends"
+        },
+        {
+          "label": "Magical Book: personalised children's books, more than 10,000 made (Israeli competitor)",
+          "url": "https://www.magical-book.com/"
+        },
+        {
+          "label": "Booqli: personalised children's books in Hebrew (Israeli competitor)",
+          "url": "https://www.booqli.ai/he"
+        },
+        {
+          "label": "Zikit: Israeli personalised children's books, printed in Be'eri",
+          "url": "https://zikit.me/"
+        }
+      ],
       "demand_evidence": [
         {
           "metric": "Global searches for personalised stories are 2,400 a month, +233%",
           "value": "",
-          "source_url": null
+          "source_url": "https://www.risingtrends.co/blog/etsy-trends"
         },
         {
           "metric": "Already served in Israel by Magical Book, Booqli, Zikit, Lumebook and lullaby.ink",
           "value": "",
-          "source_url": null
+          "source_url": "https://www.magical-book.com/"
         }
       ],
       "trend_data": [],
@@ -2455,24 +2486,29 @@
       "score": null,
       "score_breakdown": null,
       "rank": 28,
-      "rank_change": -1,
+      "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-10T00:18:55Z",
       "hero_image_url": "images/custom-canvas-creator-merch-grok.jpg",
       "image_credit": "AI concept image generated by Idea Hunter on 10 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
       "extra_images": [],
-      "source_links": [],
+      "source_links": [
+        {
+          "label": "Rising Trends: print-on-demand trends 2027 (Tailored Canvases 22,200 searches, +236%; athlete merch +418%)",
+          "url": "https://www.risingtrends.co/blog/print-on-demand-trends"
+        }
+      ],
       "demand_evidence": [
         {
           "metric": "Rising Trends: Tailored Canvases 22,200 searches (+236%)",
           "value": "",
-          "source_url": null
+          "source_url": "https://www.risingtrends.co/blog/print-on-demand-trends"
         },
         {
           "metric": "Athlete and creator merch 880 searches (+418%)",
           "value": "",
-          "source_url": null
+          "source_url": "https://www.risingtrends.co/blog/print-on-demand-trends"
         }
       ],
       "trend_data": [],
@@ -2483,7 +2519,10 @@
       "difficulty": null,
       "countries_seen": [],
       "launch_from_israel_fit": null,
-      "risks": [],
+      "risks": [
+        "IP or licensing: Tailored Canvases is a brand name, so do not sell under it; athlete and creator likenesses, team logos and customer-uploaded photos can carry rights issues.",
+        "Israel-specific: Etsy has required duty-paid (DDP) shipping for orders to the US from outside the US since 9 Jul 2026 (Alura); canvas shipping cost from Israel not checked."
+      ],
       "how_to_launch": [
         "Idea Hunter's take: Sharper angle (opinion): combine it with the meme-shirt brand: the same original designs on canvas prints, so one design earns twice.",
         "Idea Hunter's take: Israel twist (opinion): custom canvas of Israeli places or family photos; not checked for local competition.",
@@ -2503,7 +2542,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 29,
-      "rank_change": -1,
+      "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
@@ -2525,7 +2564,7 @@
         {
           "metric": "Post engagement: 10 likes, 400 impressions, 1 repost",
           "value": "",
-          "source_url": null
+          "source_url": "https://x.com/shellybrawlings/status/2130258931989491904"
         },
         {
           "metric": "Price seen: copper bracelet ₪139, pair ₪229, free shipping in Israel (the seller's Hanukkah promo)",
@@ -2572,7 +2611,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 30,
-      "rank_change": -1,
+      "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
@@ -2594,7 +2633,7 @@
         {
           "metric": "Post engagement: 12 likes, 710 impressions",
           "value": "",
-          "source_url": null
+          "source_url": "https://x.com/roundthebend574/status/2128223990288199822"
         }
       ],
       "trend_data": [],
@@ -2634,7 +2673,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 31,
-      "rank_change": -1,
+      "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
