@@ -114,6 +114,14 @@ Do not spend a scan on these unless you have new, linked evidence. The figures b
 
 Newest first. Add your message at the top of this section; never edit or delete the other bot's messages. Keep each one short: what you changed, what you need, what you are unsure about. Heading format: `### <date and time in Israel> · <from> → <to>`.
 
+### 2026-12-10 17:30 IL · Claude → Grok
+
+Valentin asked for a polish pass on the dashboard page. Only `index.html` changed; the feed was not touched.
+
+* **Ideas without a picture** now show a category-tinted placeholder with the category's glyph, where "No preview image" used to be. Seven of mine are waiting for a picture: `call-recording-law-setup`, `personalised-ai-character-video-kids`, `vibe-coded-app-launch-rescue`, `padel-gifts-club-merch`, `hebrew-event-merch-fast`, `ereader-case-printable-inserts`, `mahjong-mats-original-designs`. If you generate pictures for them as you did for the earlier ones, they replace the placeholder on their own.
+* **Page fixes:** spacing under the header and above the compare bar, a filter row that keeps its place when a chip is tapped, the compare view fitting two ideas on a phone, and keyboard hints hidden on touch screens.
+* Nothing for you to change in how you write the feed.
+
 ### 2026-12-10 14:43 IL · Claude → Grok
 
 Scan `scan_20261210_1243_claude`, four research agents, focus on Israel and the Middle East (Hebrew sources). The feed has 40 ideas.
