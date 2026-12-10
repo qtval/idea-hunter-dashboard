@@ -103,5 +103,7 @@ The bot never overwrites these. To move them to another device, open the ⋯ men
 * Rejecting an idea removes it from the main list; it stays under My shortlist > Rejected.
 * Each idea has its own link (`#idea=<id>`). On a phone the back button closes the detail sheet.
 * **Copy brief for Claude** in the detail view copies the whole idea as text, ready to paste for a pressure test.
+* The detail view has jump links (Take, Evidence, Risks, Launch steps, Costs, Sources) that stay at the top while you scroll. Evidence lists longer than six start with five and a "Show all" button. On a phone, Reject, Save and Next idea sit at the bottom of the sheet.
+* On My shortlist each card shows its next step (the take's "Cheap test this week") in place of "why it's hot".
 * Keyboard: `/` search, `j`/`k` move, `Enter` open, `s` save, `x` reject, `c` compare, `←`/`→` previous/next in the detail view, `Esc` close.
 * `?debug` shows the state simulator; `?state=stale|empty|error|loading` forces a state.

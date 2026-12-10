@@ -1771,6 +1771,98 @@
       .compare-table th { width: 74px; position: sticky; left: 0; z-index: 1; }
       .compare-table thead td > div { font-size: 13.5px !important; line-height: 1.3; }
     }
+    /* ===== Polish pass 2, 10 Dec 2026 ===== */
+
+    /* The top card grew as tall as its picture (a full-page screenshot made it 560px).
+       The text column now sets the height and the picture fills it. */
+    @media (min-width: 960px) {
+      .hero-media-wrap { min-height: 340px; }
+      .hero-media-wrap > .media-box { position: absolute; inset: 0; height: auto; min-height: 0; }
+      .hero-body { justify-content: flex-start; }
+      .hero-body .hero-actions { margin-top: auto; }
+    }
+
+    /* Cards: the "saved / exploring" word was cut off by the buttons on phones */
+    .card-evidence { white-space: normal; display: flex; flex-wrap: wrap; column-gap: 6px; }
+    .card-evidence .nowrap { white-space: nowrap; }
+    .card-hot.card-next { -webkit-line-clamp: 3; border-left-color: var(--green); }
+    .card-hot.card-next strong { color: var(--green); font-weight: 600; }
+
+    /* Shortlist on a phone: start with the shortlist, not the feed numbers */
+    @media (max-width: 767px) { body.view-shortlist #kpi-slot { display: none; } }
+
+    /* Detail panel: category and finder under the title on phones, so the header is one row */
+    .detail-meta-row { display: none; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+    @media (max-width: 767px) {
+      .detail-meta-row { display: flex; }
+      #detail-header-meta .src-chip { display: none; }
+      #detail-header-meta { flex-wrap: nowrap; }
+    }
+
+    /* Detail panel: jump links that stay at the top while you scroll */
+    .detail-jump {
+      position: sticky; top: -18px; z-index: 3; flex-shrink: 0;
+      margin: -6px -18px; padding: 8px 18px;
+      display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
+      background: var(--surface); border-bottom: 1px solid var(--border);
+    }
+    .detail-jump::-webkit-scrollbar { display: none; }
+    .jump-btn {
+      flex-shrink: 0; min-height: 32px; padding: 0 11px; border-radius: 999px;
+      border: 1px solid var(--border); background: transparent; color: var(--text-secondary);
+      font: inherit; font-size: 12.5px; font-weight: 500; cursor: pointer; white-space: nowrap;
+    }
+    .jump-btn:hover { background: var(--surface-hover); color: var(--text); }
+    .jump-btn.active { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent-hover); }
+    .jump-btn .n { color: var(--text-muted); font-variant-numeric: tabular-nums; margin-left: 3px; }
+    .jump-btn.active .n { color: inherit; opacity: 0.75; }
+    .detail-block { scroll-margin-top: 60px; }
+
+    /* Long evidence lists start short */
+    .evidence-list.is-collapsed > li:nth-child(n+6) { display: none; }
+    .evidence-list.is-collapsed > li:nth-child(5) { border-bottom: none; padding-bottom: 0; }
+    .show-all-btn {
+      margin-top: 12px; width: 100%; min-height: 38px; border-radius: 10px;
+      border: 1px solid var(--border); background: var(--surface); color: var(--text-secondary);
+      font: inherit; font-size: 13px; font-weight: 500; cursor: pointer;
+    }
+    .show-all-btn:hover { background: var(--surface-hover); color: var(--text); }
+
+    /* Startup cost given as a sentence reads as a sentence, not as a right-aligned bold figure */
+    .cost-text { font-size: 13px; line-height: 1.5; }
+    .cost-text .k { display: block; font-size: 12px; color: var(--text-muted); margin-bottom: 2px; }
+
+    /* Sources as a list: long names wrap instead of running off the panel, and show the site */
+    .source-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+    .source-list a {
+      display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+      padding: 9px 0; border-bottom: 1px solid var(--border);
+      color: var(--text); text-decoration: none; font-size: 13px; line-height: 1.4;
+    }
+    .source-list li:last-child a { border-bottom: none; padding-bottom: 0; }
+    .source-list li:first-child a { padding-top: 0; }
+    .source-list a:hover .source-name { text-decoration: underline; }
+    .source-name { min-width: 0; overflow-wrap: anywhere; }
+    .source-host { flex-shrink: 0; font-size: 11.5px; color: var(--text-muted); white-space: nowrap; }
+
+    /* Phone: save, reject and move on from the bottom of the sheet, under the thumb */
+    .triage-bar { display: none; }
+    @media (max-width: 767px) {
+      .triage-bar {
+        display: grid; grid-template-columns: 1fr 1fr 1.25fr; gap: 8px; flex-shrink: 0;
+        padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+        border-top: 1px solid var(--border); background: var(--surface);
+      }
+      .triage-btn {
+        min-height: 44px; border-radius: 12px; border: 1px solid var(--border);
+        background: var(--surface-2); color: var(--text); font: inherit; font-size: 14px; font-weight: 600;
+        cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      }
+      .triage-btn:disabled { opacity: 0.4; cursor: default; }
+      .triage-btn.is-saved { background: var(--green-soft, rgba(52, 211, 153, 0.14)); border-color: var(--green); color: var(--green); }
+      .triage-btn.is-rejected { background: var(--red-soft, rgba(248, 113, 113, 0.14)); border-color: var(--red); color: var(--red); }
+      .triage-btn.triage-next { background: var(--accent); border-color: var(--accent); color: #fff; }
+    }
   </style>
 </head>
 <body>
@@ -1854,6 +1946,13 @@
       </button>
     </div>
     <div class="panel-scroll" id="detail-body"></div>
+    <div class="triage-bar" id="detail-triage" role="group" aria-label="Decide on this idea">
+      <button class="triage-btn" id="triage-reject" aria-pressed="false">Reject</button>
+      <button class="triage-btn" id="triage-save" aria-pressed="false">Save</button>
+      <button class="triage-btn triage-next" id="triage-next">Next idea
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+      </button>
+    </div>
   </aside>
 
   <!-- Floating Compare Dock -->
@@ -2031,6 +2130,24 @@
       const fmtN = v => hasNum(v) ? String(v) : '—';
       const fmtPct = v => hasNum(v) ? v + '%' : '—';
       const fmtOf5 = v => hasNum(v) ? v + '/5' : '—';
+      // "2026-12-10" or a full timestamp -> "10 Dec 2026"; anything unreadable is shown as it came
+      function fmtDay(v) {
+        const str = String(v || '');
+        const d = new Date(str.length <= 10 ? str + 'T12:00:00' : str);
+        if (!str || Number.isNaN(d.getTime())) return str.slice(0, 10) || '\u2014';
+        return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+      }
+      // "IL" -> "Israel". Falls back to the code where the browser has no region names.
+      let regionNames = null;
+      try { regionNames = new Intl.DisplayNames(['en'], { type: 'region' }); } catch { /* older browser */ }
+      function countryName(code) {
+        const c = String(code || '').trim();
+        if (!/^[A-Za-z]{2}$/.test(c) || !regionNames) return c;
+        try { return regionNames.of(c.toUpperCase()) || c; } catch { return c; }
+      }
+      function hostOf(url) {
+        try { return new URL(url).hostname.replace(/^www\./, ''); } catch { return ''; }
+      }
       // Prefer the numeric cost range; otherwise show the bot's short text note (startup_cost_note)
       function costLabel(idea) {
         const r = fmtCostRange(idea.startup_cost_usd);
@@ -2093,6 +2210,7 @@
         idea._verdictText = verdictText;
         idea._take = take;
         idea._steps = steps;
+        idea._cheapTest = (take.find(t => /cheap test/i.test(t.label)) || {}).text || '';
         idea._evTotal = evidence.length;
         idea._evLinked = evidence.filter(e => e.source_url).length;
         idea._foundBy = foundByKey(idea);
@@ -3053,6 +3171,8 @@
         const compared = state.compareIds.includes(idea.id);
         const cost = costLabel(idea);
         const myColor = mySt === 'saved' ? 'var(--green)' : mySt === 'rejected' ? 'var(--red)' : 'var(--accent-hover)';
+        // On the shortlist a card shows what to do next, not why the idea was picked up
+        const nextStep = state.view === 'shortlist' && mySt !== 'rejected' ? idea._cheapTest : '';
         return `
           <article class="idea-card ${cardStateClasses(idea, flatIndex)}" data-idea-id="${esc(idea.id)}" data-flat-idx="${flatIndex}" tabindex="0">
             <div class="card-media">
@@ -3073,11 +3193,13 @@
               </div>
               <h3 class="card-title"><span class="unseen-dot" title="New for you"></span>${esc(idea.title)}</h3>
               <p class="card-pitch">${esc(idea.one_line_pitch)}</p>
-              ${idea.why_its_hot ? `<p class="card-hot">${esc(idea.why_its_hot)}</p>` : ''}
+              ${nextStep
+                ? `<p class="card-hot card-next"><strong>Next step:</strong> ${esc(nextStep)}</p>`
+                : (idea.why_its_hot ? `<p class="card-hot">${esc(idea.why_its_hot)}</p>` : '')}
               <div class="card-footer">
                 <div class="card-foot-info">
                   ${cost !== '\u2014' ? `<span class="cost-label" title="${esc(cost)}">${esc(cost)}</span>` : ''}
-                  <span class="card-evidence">${esc(evidenceLabel(idea))}${mySt !== 'new' ? ` \u00b7 <span class="card-mine" style="color:${myColor}">${esc(mySt)}</span>` : ''}</span>
+                  <span class="card-evidence">${mySt !== 'new' ? `<span class="card-mine" style="color:${myColor}">${esc(mySt)}</span>` : ''}<span class="nowrap">${esc(evidenceLabel(idea))}</span></span>
                 </div>
                 <div class="card-quick-actions">
                   <button class="mini-btn ${saved ? 'saved' : ''}" data-action="save" data-id="${esc(idea.id)}" aria-label="${saved ? 'Unsave' : 'Save'}" aria-pressed="${saved}">${saved ? '\u2605' : '\u2606'}</button>
@@ -3340,6 +3462,7 @@
         const wasOpen = Boolean(state.openIdeaId);
         state.openIdeaId = id;
         state.activeGalleryIdx = 0;
+        state.evidenceOpen = false;
         const panel = $('#detail-panel');
         panel.hidden = false;
         renderDetailPanel();
@@ -3445,10 +3568,12 @@
         const images = [idea.hero_image_url, ...(idea.extra_images || [])].filter(Boolean);
         const activeImg = images[state.activeGalleryIdx] || images[0] || '';
 
+        // A status badge that every idea carries (all "new" on a young feed) says nothing
+        const statusVaries = new Set(state.ideas.map(i => i.status || '')).size > 1;
         $('#detail-header-meta').innerHTML = `
           <span class="rank-pill">#${fmtN(idea.rank)}</span>
           ${renderVerdictBadge(idea)}
-          ${idea.status ? renderStatusBadge(idea.status) : ''}
+          ${idea.status && statusVaries ? renderStatusBadge(idea.status) : ''}
           ${renderMovement(idea)}
           <span class="cat-chip">${esc(idea.category)}</span>
           ${renderSourceChip(idea)}`;
@@ -3458,6 +3583,14 @@
         $('#detail-pos').textContent = pos >= 0 ? `${pos + 1} / ${order.length}` : '';
         $('#detail-prev').disabled = pos <= 0;
         $('#detail-next').disabled = pos < 0 || pos >= order.length - 1;
+        const tReject = $('#triage-reject'), tSave = $('#triage-save');
+        tReject.classList.toggle('is-rejected', mySt === 'rejected');
+        tReject.textContent = mySt === 'rejected' ? 'Rejected' : 'Reject';
+        tReject.setAttribute('aria-pressed', String(mySt === 'rejected'));
+        tSave.classList.toggle('is-saved', mySt === 'saved');
+        tSave.textContent = mySt === 'saved' ? '\u2605 Saved' : 'Save';
+        tSave.setAttribute('aria-pressed', String(mySt === 'saved'));
+        $('#triage-next').disabled = $('#detail-next').disabled;
 
         const trend = Array.isArray(idea.trend_data) ? idea.trend_data : [];
         const hasTrend = trend.length >= 2;
@@ -3487,6 +3620,17 @@
         const evidence = (idea.demand_evidence || []).filter(Boolean);
         const sources = (idea.source_links || []).filter(s => s && s.url);
         const countries = idea.countries_seen || [];
+        const risks = (idea.risks || []).filter(Boolean);
+        const EVIDENCE_SHOWN = 5;
+        const evidenceCollapsed = evidence.length > EVIDENCE_SHOWN + 1 && !state.evidenceOpen;
+        const jumps = [
+          idea._take.length ? ['dsec-take', 'Take', ''] : null,
+          evidence.length ? ['dsec-evidence', 'Evidence', evidence.length] : null,
+          risks.length ? ['dsec-risks', 'Risks', risks.length] : null,
+          idea._steps.length ? ['dsec-launch', 'Launch steps', idea._steps.length] : null,
+          ['dsec-costs', 'Costs', ''],
+          ['dsec-sources', 'Sources', sources.length || '']
+        ].filter(Boolean);
         const stepHtml = step => {
           const p = splitLabel(step);
           return p.label ? `<strong>${esc(p.label)}:</strong> ${esc(p.text)}` : esc(p.text);
@@ -3509,6 +3653,7 @@
             <div>
               <h2 id="detail-title" style="margin:0 0 6px;font-size:21px;line-height:1.25;letter-spacing:-0.02em;">${esc(idea.title)}</h2>
               <p style="margin:0;font-size:14px;color:var(--text-secondary);">${esc(idea.one_line_pitch)}</p>
+              <div class="detail-meta-row"><span class="cat-chip">${esc(idea.category)}</span>${renderSourceChip(idea)}</div>
             </div>
             ${renderScoreRing(idea.score, 58)}
           </div>
@@ -3530,7 +3675,11 @@
             </div>
           </div>
 
-          ${idea._take.length ? `<div class="detail-block">
+          ${jumps.length > 2 ? `<nav class="detail-jump" aria-label="Jump to a section">
+            ${jumps.map(([id, label, n]) => `<button class="jump-btn" data-jump="${id}">${label}${n !== '' ? `<span class="n">${n}</span>` : ''}</button>`).join('')}
+          </nav>` : ''}
+
+          ${idea._take.length ? `<div class="detail-block" id="dsec-take">
             <h4>Idea Hunter's take</h4>
             <ul class="take-list">
               ${idea._take.map(t => `
@@ -3538,9 +3687,9 @@
             </ul>
           </div>` : ''}
 
-          ${evidence.length ? `<div class="detail-block">
+          ${evidence.length ? `<div class="detail-block" id="dsec-evidence">
             <h4>Demand evidence \u00b7 ${esc(evidenceLabel(idea))}</h4>
-            <ul class="evidence-list">
+            <ul class="evidence-list ${evidenceCollapsed ? 'is-collapsed' : ''}">
               ${evidence.map(ev => `
                 <li class="evidence-item">
                   <div>
@@ -3552,18 +3701,19 @@
                   ${ev.value ? `<strong style="white-space:nowrap;font-variant-numeric:tabular-nums;">${esc(ev.value)}</strong>` : ''}
                 </li>`).join('')}
             </ul>
+            ${evidenceCollapsed ? `<button class="show-all-btn" id="btn-evidence-all">Show all ${evidence.length} signals</button>` : ''}
           </div>` : ''}
 
-          ${(idea.risks || []).length ? `<div class="detail-block">
+          ${risks.length ? `<div class="detail-block" id="dsec-risks">
             <h4>Risks, IP &amp; Licensing</h4>
             <ul class="risks-list">
-              ${(idea.risks || []).map(r => `
+              ${risks.map(r => `
                 <li class="risk-item"><span class="risk-dot"></span><span>${esc(r)}</span></li>
               `).join('')}
             </ul>
           </div>` : ''}
 
-          ${idea._steps.length ? `<div class="detail-block">
+          ${idea._steps.length ? `<div class="detail-block" id="dsec-launch">
             <h4>How to launch</h4>
             <ol class="steps-list">
               ${idea._steps.map((step, i) => `
@@ -3574,9 +3724,11 @@
             </ol>
           </div>` : ''}
 
-          <div class="detail-block">
+          <div class="detail-block" id="dsec-costs">
             <h4>Economics &amp; launch fit</h4>
-            ${cost !== '\u2014' ? `
+            ${cost !== '\u2014' && !hasCostRange ? `
+            <div class="cost-text"><span class="k">Startup cost</span>${esc(cost)}</div>` : ''}
+            ${hasCostRange ? `
             <div class="bar-row">
               <div class="bar-head" style="align-items:flex-start;gap:12px;"><span style="flex-shrink:0;">Startup cost</span><strong style="text-align:right;font-weight:600;">${esc(cost)}</strong></div>
               ${idea.startup_cost_note && hasCostRange ? `<div style="font-size:12px;color:var(--text-muted);margin-bottom:6px;">${esc(idea.startup_cost_note)}</div>` : ''}
@@ -3601,20 +3753,21 @@
             ${renderSparkline(trend, 460, 68, 'dtl')}
           </div>` : ''}
 
-          <div class="detail-block">
+          <div class="detail-block" id="dsec-sources">
             <h4>Sources</h4>
             ${countries.length ? `<div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;align-items:center;">
               <span style="font-size:12px;color:var(--text-muted);">Seen in</span>
-              ${countries.map(c => `<span class="cat-chip">${esc(c)}</span>`).join('')}
+              ${countries.map(c => `<span class="cat-chip" title="${esc(c)}">${esc(countryName(c))}</span>`).join('')}
             </div>` : ''}
-            ${sources.length ? `<div style="display:flex;flex-wrap:wrap;gap:8px;">
+            ${sources.length ? `<ul class="source-list">
               ${sources.map(s => `
-                <a class="chip" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
-                  ${esc(s.label || s.url)} \u2197
-                </a>`).join('')}
-            </div>` : '<div style="font-size:13px;color:var(--amber);">The bot gave no source link for this idea. Treat the numbers as unverified.</div>'}
+                <li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">
+                  <span class="source-name">${esc(s.label || s.url)}</span>
+                  <span class="source-host">${esc(hostOf(s.url))} \u2197</span>
+                </a></li>`).join('')}
+            </ul>` : '<div style="font-size:13px;color:var(--amber);">The bot gave no source link for this idea. Treat the numbers as unverified.</div>'}
             <div style="margin-top:12px;font-size:11px;color:var(--text-muted);">
-              First seen ${esc((idea.first_seen || '\u2014').slice(0, 10))}${idea.last_updated ? ' \u00b7 Last updated ' + esc(String(idea.last_updated).slice(0, 10)) : ''}
+              First seen ${esc(fmtDay(idea.first_seen))}${idea.last_updated ? ' \u00b7 Last updated ' + esc(fmtDay(idea.last_updated)) : ''}
             </div>
           </div>`;
 
@@ -3628,9 +3781,44 @@
         $$('[data-st]', $('#detail-body')).forEach(btn => {
           btn.addEventListener('click', () => setMyStatus(idea.id, btn.dataset.st));
         });
+        $('#btn-evidence-all')?.addEventListener('click', () => {
+          state.evidenceOpen = true;
+          $('.evidence-list', $('#detail-body'))?.classList.remove('is-collapsed');
+          $('#btn-evidence-all')?.remove();
+        });
+        $$('[data-jump]', $('#detail-body')).forEach(btn => {
+          btn.addEventListener('click', () => {
+            const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            document.getElementById(btn.dataset.jump)?.scrollIntoView({ block: 'start', behavior: calm ? 'auto' : 'smooth' });
+          });
+        });
+        syncJumpNav();
         $('#detail-compare-btn')?.addEventListener('click', () => toggleCompare(idea.id));
         $('#detail-copy-brief')?.addEventListener('click', () => copyText(ideaBrief(idea), 'Brief copied. Paste it into Claude.'));
         $('#detail-copy-link')?.addEventListener('click', () => copyText(ideaUrl(idea.id), 'Link copied.'));
+      }
+
+      // Mark the jump link of the section now at the top of the panel
+      function syncJumpNav() {
+        const body = $('#detail-body');
+        const nav = $('.detail-jump', body);
+        if (!nav) return;
+        const line = nav.getBoundingClientRect().bottom + 12;
+        let current = '';
+        $$('[data-jump]', nav).forEach(btn => {
+          const sec = document.getElementById(btn.dataset.jump);
+          if (sec && sec.getBoundingClientRect().top <= line) current = btn.dataset.jump;
+        });
+        // At the very end the last section may be too short to reach the top
+        const btns = $$('[data-jump]', nav);
+        if (current && body.scrollTop + body.clientHeight >= body.scrollHeight - 4) current = btns[btns.length - 1].dataset.jump;
+        $$('[data-jump]', nav).forEach(btn => {
+          const on = btn.dataset.jump === current;
+          if (on && !btn.classList.contains('active')) {
+            nav.scrollTo({ left: Math.max(0, btn.offsetLeft - nav.offsetLeft - 40) });
+          }
+          btn.classList.toggle('active', on);
+        });
       }
 
       /* Compare Dock & Modal */
@@ -3712,6 +3900,7 @@
       function renderAll() {
         $('#tab-all').setAttribute('aria-selected', String(state.view === 'all'));
         $('#tab-shortlist').setAttribute('aria-selected', String(state.view === 'shortlist'));
+        document.body.classList.toggle('view-shortlist', state.view === 'shortlist');
         renderHeaderFreshness();
         renderKpis();
         renderToolbar();
@@ -3932,6 +4121,15 @@
         $('#detail-backdrop').addEventListener('click', closeDetail);
         $('#detail-prev').addEventListener('click', () => stepDetail(-1));
         $('#detail-next').addEventListener('click', () => stepDetail(1));
+        $('#triage-next').addEventListener('click', () => stepDetail(1));
+        $('#triage-save').addEventListener('click', () => { if (state.openIdeaId) toggleSavedQuick(state.openIdeaId); });
+        $('#triage-reject').addEventListener('click', () => { if (state.openIdeaId) toggleRejectedQuick(state.openIdeaId); });
+        let jumpTick = false;
+        $('#detail-body').addEventListener('scroll', () => {
+          if (jumpTick) return;
+          jumpTick = true;
+          requestAnimationFrame(() => { jumpTick = false; syncJumpNav(); });
+        }, { passive: true });
         window.addEventListener('popstate', () => {
           closingViaHistory = false;
           const id = hashParam('idea');
