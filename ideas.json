@@ -1,113 +1,10 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-10T12:43:39Z",
-  "previous_scan_at": "2026-12-10T10:29:23Z",
-  "scan_id": "scan_20261210_1243_claude",
+  "generated_at": "2026-12-10T15:29:48Z",
+  "previous_scan_at": "2026-12-10T12:43:39Z",
+  "scan_id": "scan_20261210_1529_claude",
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
-    {
-      "id": "music-memory-gifts",
-      "title": "Music-memory gifts (Spotify plaques, photo-music magnets)",
-      "one_line_pitch": "Personalised gifts built on a customer's song: Spotify-code plaques, photo-music magnets, album-cover prints.",
-      "why_its_hot": "photo music magnet: 66,663 views, +228% in a week (eMarketInsight estimate)",
-      "category": "physical product",
-      "found_by": "grok",
-      "score": null,
-      "score_breakdown": null,
-      "rank": 1,
-      "rank_change": 0,
-      "status": "new",
-      "first_seen": "2026-12-09",
-      "last_updated": "2026-12-09T23:21:22Z",
-      "hero_image_url": "images/music-gifts-crop.png",
-      "image_credit": "Screenshot of eMarketInsight, Etsy rising phrases, data through 6 Dec 2026. Rows 12 and 25 are the music items.",
-      "extra_images": [],
-      "source_links": [
-        {
-          "label": "Etsy: Spotify code plaques",
-          "url": "https://www.etsy.com/market/spotify_code_plaques"
-        },
-        {
-          "label": "Etsy: Custom album cover framed posters (Bestseller)",
-          "url": "https://www.etsy.com/listing/4360730155/music-album-posters-framed"
-        },
-        {
-          "label": "Amazon: Custom Spotify plaque, $17.98",
-          "url": "https://www.amazon.com/Spotify-Personalized-Scannable-Customized-Acrylic/dp/B09F62GX14"
-        },
-        {
-          "label": "eMarketInsight: Trending on Etsy this week",
-          "url": "https://emarketinsight.com/reports/trending-on-etsy"
-        },
-        {
-          "label": "Etsy Community: Trend Edit Fall/Winter 2026",
-          "url": "https://community.etsy.com/forum/etsy-success-300/topic/etsy-insights-etsy-trend-edit-fallwinter-26-190171/"
-        },
-        {
-          "label": "Alura: Etsy requires duty-paid shipping to the US",
-          "url": "https://www.alura.io/news/us-orders-ddp-required"
-        }
-      ],
-      "demand_evidence": [
-        {
-          "metric": "spotify magnet: 49,207 views in the week to 6 Dec 2026, +307% vs a usual week, about 3,429 sales in 30 days (eMarketInsight estimate)",
-          "value": "",
-          "source_url": "https://emarketinsight.com/reports/trending-on-etsy"
-        },
-        {
-          "metric": "photo music magnet: 66,663 views, +228%, about 4,944 sales in 30 days",
-          "value": "",
-          "source_url": "https://emarketinsight.com/reports/trending-on-etsy"
-        },
-        {
-          "metric": "Etsy search for Spotify code acrylic plaques showed 5,000+ items, with 20k and 7.2k shown beside two top listings' ratings",
-          "value": "",
-          "source_url": null
-        },
-        {
-          "metric": "A custom album-cover framed poster listing carried Etsy's Bestseller badge (high sales over 6 months), seen 7 Sep 2026",
-          "value": "",
-          "source_url": null
-        },
-        {
-          "metric": "Price points seen: $17.98 on Amazon, $12.90 sale price on Etsy (search snippets)",
-          "value": "",
-          "source_url": null
-        },
-        {
-          "metric": "Etsy Trend Edit Fall/Winter 2026 (Etsy staff post, data as of 14 Sep 2026): searches for personalized friend gifts up 1,400% year over year; pet-gifting searches doubled",
-          "value": "",
-          "source_url": "https://community.etsy.com/forum/etsy-success-300/topic/etsy-insights-etsy-trend-edit-fallwinter-26-190171/"
-        }
-      ],
-      "trend_data": [],
-      "startup_cost_usd": null,
-      "startup_cost_note": "Low, estimate: samples, listing fees, design time",
-      "est_margin_pct": null,
-      "time_to_launch": null,
-      "difficulty": null,
-      "countries_seen": [],
-      "launch_from_israel_fit": null,
-      "risks": [
-        "Spotify's code and brand, and album art, belong to others. Customer-supplied art and a Spotify code can still draw takedowns.",
-        "Crowded: 5,000+ items in the plaque search alone.",
-        "Gift-driven: demand peaks around holidays and Valentine's Day.",
-        "Etsy has required duty-paid (DDP) shipping for orders sent to the US from outside the US since 9 Jul 2026 (Alura, checked 10 Dec 2026). Print and ship inside the US, or price the duty in."
-      ],
-      "how_to_launch": [
-        "Idea Hunter's take: Sharper angle (opinion): make 'audio guest book' the product. The buyer records a short voice note, like a partner's message or a grandparent singing, that plays when the plaque or magnet is scanned, alongside the customer's song. It also leans less on Spotify's code and album art; check what scannable audio the chosen supplier can actually link to.",
-        "Idea Hunter's take: Israel twist (opinion): sell an Israeli-made version locally (an Israeli laser or print shop plus local pickup) for anniversaries and weddings, with Hebrew dedication text. Etsy stays the route to US buyers.",
-        "Idea Hunter's take: Cheap test this week: 3 Etsy listings (plaque, photo-music magnet, set) plus 3 short Reels with a funny 'gift reaction' ending, using Valentin's funny-video skill. Count views, favourites and messages; order samples only after the first order or a strong signal.",
-        "Idea Hunter's take: Claude/Gemini: Claude writes Etsy titles, tags and descriptions and turns each customer's song link and photo into a mockup brief; Gemini helps draft the Reel scripts.",
-        "Idea Hunter's take: Imaginative upgrade (opinion): make the artwork the customer's own sound. Print the soundwave of their own recording (a first-dance clip, a child's laugh, a late parent's voicemail) instead of a streaming code, and link the scan to a page they can keep adding to each anniversary. It removes the Spotify and album-art problem and gives a reason to sell a yearly 'add a memory' refill.",
-        "Idea Hunter's take: Verdict: Go. Strongest tracked Etsy demand on the list and low cost, as long as the designs avoid Spotify branding and copied album art.",
-        "Confirm Etsy works from Israel: Israel is on Etsy's list of countries eligible for Etsy Payments.",
-        "Pick two products: a Spotify-code plaque and a photo-music magnet. Get quotes from a print-on-demand catalogue and one Israeli laser or print shop.",
-        "List three variants: customer sends a song link and a photo; you make the mockup from a template.",
-        "Show it in motion: a short video of the finished piece for Instagram Reels and TikTok.",
-        "Ship from the buyer's region: Printify's framed-poster rate to the rest of the world is $167.09 for the first item (10-30 days), so Israel-origin shipping is costly. Example from posters, not plaques."
-      ]
-    },
     {
       "id": "hebrew-ai-whatsapp-agents",
       "title": "Hebrew AI WhatsApp and phone agents for small businesses",
@@ -117,11 +14,11 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 2,
+      "rank": 1,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
-      "last_updated": "2026-12-10T12:43:39Z",
+      "last_updated": "2026-12-10T15:29:48Z",
       "hero_image_url": "images/ai-agents-connectop.png",
       "image_credit": "Screenshot of connectop.co.il, 9 Dec 2026. A competitor, shown to illustrate the offer and pricing.",
       "extra_images": [],
@@ -157,6 +54,10 @@
         {
           "label": "Knesset: Consumer Protection Law (Amendment 74), the call-recording duty (Hebrew PDF)",
           "url": "https://fs.knesset.gov.il/25/law/25_lsr_14187324.pdf"
+        },
+        {
+          "label": "TechCrunch: Meta's WhatsApp Business API rules for AI chatbots (5 Mar 2026)",
+          "url": "https://techcrunch.com/2026/03/05/meta-will-allow-rival-ai-chatbots-on-whatsapp-in-europe-but-for-a-fee/"
         }
       ],
       "demand_evidence": [
@@ -209,6 +110,11 @@
           "metric": "Rule change (Claude scan, 10 Dec 2026): Consumer Protection Law Amendment 74, published 22 Jul 2026, takes effect about 22 Mar 2027 (the minister can postpone it by up to four months). For a closed list of transactions of ₪750 or more, a business must record phone calls, announce the recording and hand it to the consumer within 10 business days. A phone agent that does this by itself gains a dated selling point; the set-up service is the separate idea 'call-recording-law-setup'",
           "value": "",
           "source_url": "https://fs.knesset.gov.il/25/law/25_lsr_14187324.pdf"
+        },
+        {
+          "metric": "Policy check (Claude scan, 10 Dec 2026): Meta's ban on AI chatbots in the WhatsApp Business API, in effect since 15 January, covers general-purpose assistants such as ChatGPT only; TechCrunch (5 Mar 2026) reports that 'the policy does not apply to businesses that are using AI to serve customers on WhatsApp'. The article is about Europe; Meta's own terms were not opened",
+          "value": "",
+          "source_url": "https://techcrunch.com/2026/03/05/meta-will-allow-rival-ai-chatbots-on-whatsapp-in-europe-but-for-a-fee/"
         }
       ],
       "trend_data": [],
@@ -245,105 +151,139 @@
       ]
     },
     {
-      "id": "coloring-blankets-pod",
-      "title": "Coloring blankets (print on demand)",
-      "one_line_pitch": "A blanket printed with a colour-in design and sold with fabric markers, made on demand with no inventory.",
-      "why_its_hot": "27,100 US searches a month, +834% in a year (Rising Trends)",
+      "id": "music-memory-gifts",
+      "title": "Music-memory gifts (Spotify plaques, photo-music magnets)",
+      "one_line_pitch": "Personalised gifts built on a customer's song: Spotify-code plaques, photo-music magnets, album-cover prints.",
+      "why_its_hot": "photo music magnet: 66,663 views, +228% in a week (eMarketInsight estimate)",
       "category": "physical product",
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 3,
+      "rank": 2,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
-      "last_updated": "2026-12-09T23:21:22Z",
-      "hero_image_url": "images/coloring-blanket.jpg",
-      "image_credit": "Product photo from PrintKK's own listing page (placeholder logo, so a supplier mockup shot), printkk.com.",
+      "last_updated": "2026-12-10T15:29:48Z",
+      "hero_image_url": "images/music-gifts-crop.png",
+      "image_credit": "Screenshot of eMarketInsight, Etsy rising phrases, data through 6 Dec 2026. Rows 12 and 25 are the music items.",
       "extra_images": [],
       "source_links": [
         {
-          "label": "PrintKK: DIY coloring blanket 50x60, 24 colors (supplier)",
-          "url": "https://www.printkk.com/product/info/diy-coloring-blanket-50-60-24colors"
+          "label": "Etsy: Spotify code plaques",
+          "url": "https://www.etsy.com/market/spotify_code_plaques"
         },
         {
-          "label": "Printify: custom blankets",
-          "url": "https://printify.com/custom-blankets/"
+          "label": "Etsy: Custom album cover framed posters (Bestseller)",
+          "url": "https://www.etsy.com/listing/4360730155/music-album-posters-framed"
         },
         {
-          "label": "RankHero: coloring blanket Etsy keyword data",
-          "url": "https://www.rankhero.com/keywords/coloring-blanket"
+          "label": "Amazon: Custom Spotify plaque, $17.98",
+          "url": "https://www.amazon.com/Spotify-Personalized-Scannable-Customized-Acrylic/dp/B09F62GX14"
         },
         {
-          "label": "Rising Trends: print-on-demand trends 2027",
-          "url": "https://www.risingtrends.co/blog/print-on-demand-trends"
+          "label": "eMarketInsight: Trending on Etsy this week",
+          "url": "https://emarketinsight.com/reports/trending-on-etsy"
+        },
+        {
+          "label": "Etsy Community: Trend Edit Fall/Winter 2026",
+          "url": "https://community.etsy.com/forum/etsy-success-300/topic/etsy-insights-etsy-trend-edit-fallwinter-26-190171/"
         },
         {
           "label": "Alura: Etsy requires duty-paid shipping to the US",
           "url": "https://www.alura.io/news/us-orders-ddp-required"
+        },
+        {
+          "label": "Spotify: Terms and Conditions for Spotify Codes (PDF)",
+          "url": "https://spotifycodes.com/assets/Terms_and_Conditions_for_Spotify_Codes_2025_10_09.pdf"
+        },
+        {
+          "label": "Honeybird (Israel): 'Music Glass' with a Spotify code, price in shekels (Hebrew)",
+          "url": "https://honeybird.jewelry/product/מיוזיק-גלאס/"
+        },
+        {
+          "label": "Grafline (Israel): 'Music Glass' with a Spotify or YouTube code (Hebrew)",
+          "url": "https://grafline.co.il/חנות/מיוזיק-גלאס/"
         }
       ],
       "demand_evidence": [
         {
-          "metric": "Rising Trends: 27,100 US searches a month in Nov 2026, up 834% in a year; it broke out in May 2026",
+          "metric": "spotify magnet: 49,207 views in the week to 6 Dec 2026, +307% vs a usual week, about 3,429 sales in 30 days (eMarketInsight estimate)",
           "value": "",
-          "source_url": "https://www.risingtrends.co/blog/print-on-demand-trends"
+          "source_url": "https://emarketinsight.com/reports/trending-on-etsy"
         },
         {
-          "metric": "RankHero: 1,051 Etsy listings for the keyword, keyword difficulty 14 out of 100, cost per click $0.71",
+          "metric": "photo music magnet: 66,663 views, +228%, about 4,944 sales in 30 days",
           "value": "",
-          "source_url": "https://www.rankhero.com/keywords/coloring-blanket"
+          "source_url": "https://emarketinsight.com/reports/trending-on-etsy"
         },
         {
-          "metric": "RankHero monthly searches: 8,100 in Nov 2025, 60,500 in Jun 2026, 40,500 in Sep 2026",
-          "value": "",
-          "source_url": "https://www.rankhero.com/keywords/coloring-blanket"
-        },
-        {
-          "metric": "The two trackers differ (27,100 vs 22,200 average); treat both as estimates",
+          "metric": "Etsy search for Spotify code acrylic plaques showed 5,000+ items, with 20k and 7.2k shown beside two top listings' ratings",
           "value": "",
           "source_url": null
         },
         {
-          "metric": "Selling price: median $29.99, range $13-$99.35 on Etsy (RankHero)",
+          "metric": "A custom album-cover framed poster listing carried Etsy's Bestseller badge (high sales over 6 months), seen 7 Sep 2026",
           "value": "",
-          "source_url": "https://www.rankhero.com/keywords/coloring-blanket"
+          "source_url": null
         },
         {
-          "metric": "PrintKK supplier base price $7.92 for the DIY Coloring Blanket 50x60 (page data, checked 10 Dec 2026); shipping to the US listed from $20.16 first item, $7.17 each additional",
+          "metric": "Price points seen: $17.98 on Amazon, $12.90 sale price on Etsy (search snippets)",
           "value": "",
-          "source_url": "https://www.printkk.com/product/info/diy-coloring-blanket-50-60-24colors"
+          "source_url": null
+        },
+        {
+          "metric": "Etsy Trend Edit Fall/Winter 2026 (Etsy staff post, data as of 14 Sep 2026): searches for personalized friend gifts up 1,400% year over year; pet-gifting searches doubled",
+          "value": "",
+          "source_url": "https://community.etsy.com/forum/etsy-success-300/topic/etsy-insights-etsy-trend-edit-fallwinter-26-190171/"
+        },
+        {
+          "metric": "Pressure test (Claude scan, 10 Dec 2026): Spotify's Terms and Conditions for Spotify Codes say 'You shall not use a Spotify code directly on products to be sold as it would imply an endorsement of your product', and that goods which lead to artist content cannot be sold without the rights holders' permission. The document carries no date; its file name suggests 9 Oct 2025",
+          "value": "",
+          "source_url": "https://spotifycodes.com/assets/Terms_and_Conditions_for_Spotify_Codes_2025_10_09.pdf"
+        },
+        {
+          "metric": "Israel already has sellers: Honeybird sells a 'Music Glass' acrylic piece with a photo and a code that plays the song on Spotify at ₪129 (the page also says ₪139), down from ₪199, rated 4.94 from 34 customer ratings; Grafline, with pickup in Kadima, sells the same kind of piece with a Spotify or YouTube code (its price was not confirmed)",
+          "value": "",
+          "source_url": "https://honeybird.jewelry/product/מיוזיק-גלאס/"
+        },
+        {
+          "metric": "No documented takedown or seller report from 2025 or 2026 was found by the research agent, so how often Spotify or Etsy act on this is not known",
+          "value": "",
+          "source_url": null
         }
       ],
       "trend_data": [],
       "startup_cost_usd": null,
-      "startup_cost_note": "Low, estimate: one sample order plus design time. Supplier base price $7.92 per blanket (PrintKK, checked 10 Dec 2026); US shipping listed from $20.16 for the first item, $7.17 each additional.",
+      "startup_cost_note": "Low, estimate: samples, listing fees, design time",
       "est_margin_pct": null,
       "time_to_launch": null,
       "difficulty": null,
       "countries_seen": [
-        "US"
+        "IL"
       ],
       "launch_from_israel_fit": null,
       "risks": [
-        "Seasonal swings: searches peaked in June 2026 and were lower by September.",
-        "Copycats: low difficulty invites new sellers.",
-        "Cross-border costs: the US duty-free limit is suspended; the EU added a €3 duty in July and a €2 handling fee in November 2026; Printify adds $0.40 per US order through 17 Jan 2027.",
-        "Children's textile safety rules were not researched.",
-        "Etsy has required duty-paid (DDP) shipping for orders sent to the US from outside the US since 9 Jul 2026 (Alura, checked 10 Dec 2026). Print and ship inside the US, or price the duty in."
+        "Spotify's code and brand, and album art, belong to others. Customer-supplied art and a Spotify code can still draw takedowns.",
+        "Crowded: 5,000+ items in the plaque search alone.",
+        "Gift-driven: demand peaks around holidays and Valentine's Day.",
+        "Etsy has required duty-paid (DDP) shipping for orders sent to the US from outside the US since 9 Jul 2026 (Alura, checked 10 Dec 2026). Print and ship inside the US, or price the duty in.",
+        "Spotify's own terms forbid the core product: a Spotify Code may not be put on products for sale (Spotify Codes terms, read 10 Dec 2026). The version built on the customer's own recording, already suggested in this card's take, avoids this, but the demand numbers above were measured on the Spotify version."
       ],
       "how_to_launch": [
-        "Idea Hunter's take: Sharper angle (opinion): position it as a shared parent-and-child activity, not just a blanket. The PrintKK photo itself shows a parent and child colouring together. Add a matching printable colouring page as a free bonus.",
-        "Idea Hunter's take: Israel twist (opinion): a Hebrew-alphabet (aleph-bet) colouring blanket, which the card already flags as something few competitors will have. Aim it at Israeli families and at Jewish families abroad; local demand for it was not measured.",
-        "Idea Hunter's take: Cheap test this week: order one sample to check print quality and marker bleed, list one Etsy design, and post a short colouring time-lapse video.",
-        "Idea Hunter's take: Claude/Gemini: Gemini's image generation can sketch original line-art designs, including Hebrew letters; Claude writes the Etsy listing and video captions.",
-        "Idea Hunter's take: Imaginative upgrade (opinion): the class blanket. Every child in a kindergarten group draws one square, the squares are joined into one colour-in blanket, and the parents buy it together as the end-of-year gift for the teacher. One sale reaches 30 families. Whether parents' committees would buy it is untested.",
-        "Idea Hunter's take: Verdict: Maybe. Big search growth, but demand swings by season and the supplier's US shipping (from $20.16 for the first item) eats into the margin.",
-        "Order one sample: from a US or EU print provider, to check print quality and marker bleed.",
-        "Draw five original designs: family, kids, animals, and a Hebrew-letter set that few competitors will have.",
-        "Open the Etsy listing: lead the title with the keyword 'coloring blanket' and add a short colouring video.",
-        "Sell to the US and EU: use providers in the buyer's region to avoid customs duties from Israel."
-      ]
+        "Idea Hunter's take: Sharper angle (opinion): make 'audio guest book' the product. The buyer records a short voice note, like a partner's message or a grandparent singing, that plays when the plaque or magnet is scanned, alongside the customer's song. It also leans less on Spotify's code and album art; check what scannable audio the chosen supplier can actually link to.",
+        "Idea Hunter's take: Israel twist (opinion): sell an Israeli-made version locally (an Israeli laser or print shop plus local pickup) for anniversaries and weddings, with Hebrew dedication text. Etsy stays the route to US buyers.",
+        "Idea Hunter's take: Cheap test this week: 3 Etsy listings (plaque, photo-music magnet, set) plus 3 short Reels with a funny 'gift reaction' ending, using Valentin's funny-video skill. Count views, favourites and messages; order samples only after the first order or a strong signal.",
+        "Idea Hunter's take: Claude/Gemini: Claude writes Etsy titles, tags and descriptions and turns each customer's song link and photo into a mockup brief; Gemini helps draft the Reel scripts.",
+        "Idea Hunter's take: Imaginative upgrade (opinion): make the artwork the customer's own sound. Print the soundwave of their own recording (a first-dance clip, a child's laugh, a late parent's voicemail) instead of a streaming code, and link the scan to a page they can keep adding to each anniversary. It removes the Spotify and album-art problem and gives a reason to sell a yearly 'add a memory' refill.",
+        "Idea Hunter's take: Verdict: Go. Strongest tracked Etsy demand on the list and low cost, as long as the designs avoid Spotify branding and copied album art.",
+        "Confirm Etsy works from Israel: Israel is on Etsy's list of countries eligible for Etsy Payments.",
+        "Pick two products: a Spotify-code plaque and a photo-music magnet. Get quotes from a print-on-demand catalogue and one Israeli laser or print shop.",
+        "List three variants: customer sends a song link and a photo; you make the mockup from a template.",
+        "Show it in motion: a short video of the finished piece for Instagram Reels and TikTok.",
+        "Ship from the buyer's region: Printify's framed-poster rate to the rest of the world is $167.09 for the first item (10-30 days), so Israel-origin shipping is costly. Example from posters, not plaques."
+      ],
+      "verdict": "maybe",
+      "verdict_reason": "The strongest tracked Etsy demand on the list, but Spotify's own terms forbid putting its codes on products for sale, so only a version built on the customer's own recording is safe and its demand is unmeasured. (Changed from Go by Claude's scan on 10 Dec 2026; a Go needs no open IP problem.)"
     },
     {
       "id": "israel-made-judaica-jewellery",
@@ -354,7 +294,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 4,
+      "rank": 3,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -454,7 +394,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 5,
+      "rank": 4,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -570,124 +510,6 @@
       ]
     },
     {
-      "id": "call-recording-law-setup",
-      "title": "Call-recording set-up for the 2027 consumer-law deadline",
-      "one_line_pitch": "Fixed-fee set-up of a recorded phone line, opening announcement and hand-over routine for small firms the new law covers.",
-      "why_its_hot": "Recording duty starts about 22 Mar 2027 for covered phone deals of ₪750 and up (Knesset, Consumer Protection Law Amendment 74)",
-      "category": "service",
-      "found_by": "claude",
-      "score": null,
-      "score_breakdown": null,
-      "rank": 6,
-      "rank_change": null,
-      "status": "new",
-      "verdict": "maybe",
-      "verdict_reason": "A dated legal duty forces covered businesses to act and the tooling is cheap, but nobody was found selling this set-up at a public price and the number of small businesses covered is unknown.",
-      "take": [
-        {
-          "label": "Sharper angle",
-          "text": "Opinion: do not sell 'compliance'. Sell one fixed package to one covered group: small firms that sell ongoing repair and maintenance contracts by phone. 'Recorded line, announcement and hand-over routine, working in two days.' Which firms the schedule really covers has to be checked case by case."
-        },
-        {
-          "label": "Israel twist",
-          "text": "Opinion: this exists only in Israel, which is the advantage: no foreign competitor, Hebrew paperwork, and the phone companies sell lines, not the routine around them. The start date can slip by up to four months, so sell 'ready by March' and never quote a fine amount; the press figures conflict."
-        },
-        {
-          "label": "Cheap test this week",
-          "text": "Write a one-page Hebrew checklist ('Does the recording law cover your business?') from the law's own list. Valentin shows it himself to five small firms that sell service contracts by phone and counts how many ask for a price."
-        },
-        {
-          "label": "Imaginative upgrade",
-          "text": "Opinion: turn the duty into something the owner wants. A monthly 'what your customers asked on the phone' digest made from the recordings the law makes them keep (top questions, promises made, lost sales), bundled with the Hebrew AI phone-agent idea on this dashboard, which can read the announcement and log every call by itself. Untested: whether owners would pay monthly for the digest, and what the privacy law allows anyone to do with those recordings."
-        }
-      ],
-      "first_seen": "2026-12-10",
-      "last_updated": "2026-12-10T12:43:39Z",
-      "hero_image_url": null,
-      "image_credit": null,
-      "extra_images": [],
-      "source_links": [
-        {
-          "label": "Knesset: Consumer Protection Law (Amendment 74), the call-recording duty (Hebrew PDF)",
-          "url": "https://fs.knesset.gov.il/25/law/25_lsr_14187324.pdf"
-        },
-        {
-          "label": "Walla: the amendment that makes companies record calls and hand them over (Hebrew, 16 Aug 2026)",
-          "url": "https://finance.walla.co.il/item/3861007"
-        },
-        {
-          "label": "TheMarker Supermarker: cloud phone systems for small businesses, prices (Hebrew, 30 Nov 2026)",
-          "url": "https://www.supermarker.themarker.com/bills/guides/cloud-pbx-small-business"
-        },
-        {
-          "label": "Times of Israel blog: a bot vendor's post on the recording law (22 Sep 2026)",
-          "url": "https://blogs.timesofisrael.com/the-recording-law-your-phone-isnt-ready-for/"
-        }
-      ],
-      "demand_evidence": [
-        {
-          "metric": "Consumer Protection Law (Amendment 74) was published on 22 Jul 2026 and takes effect eight months later, about 22 Mar 2027; the minister can postpone it by up to four months in total (law text, read 10 Dec 2026)",
-          "value": "",
-          "source_url": "https://fs.knesset.gov.il/25/law/25_lsr_14187324.pdf"
-        },
-        {
-          "metric": "The duty: record every voice call about a covered transaction of ₪750 or more, announce the recording at the start, keep it two years if a deal was made and six months if not, and give it to the consumer within 10 business days of a request (law text)",
-          "value": "",
-          "source_url": "https://fs.knesset.gov.il/25/law/25_lsr_14187324.pdf"
-        },
-        {
-          "metric": "It covers a closed list of transactions, not every business: non-food goods sold after a marketing approach, ongoing repair and maintenance contracts, ongoing medical-service contracts, telecom and content services, gas supply, loan brokerage and several rights-checking services (law text, ninth schedule)",
-          "value": "",
-          "source_url": "https://fs.knesset.gov.il/25/law/25_lsr_14187324.pdf"
-        },
-        {
-          "metric": "A business that does not hand over the recording is treated in a civil case as having accepted the consumer's version, unless the court decides otherwise (law text)",
-          "value": "",
-          "source_url": "https://fs.knesset.gov.il/25/law/25_lsr_14187324.pdf"
-        },
-        {
-          "metric": "Fines are not confirmed: Walla (16 Aug 2026) reports up to ₪53,070 per breach for a company and ₪29,490 for other businesses, while a vendor's blog citing ynet gives ₪26,500 and ₪14,750. The amendment's text states no amounts",
-          "value": "",
-          "source_url": "https://finance.walla.co.il/item/3861007"
-        },
-        {
-          "metric": "The tooling is cheap: Voicenter's Business package is listed at ₪80 per user a month before VAT with call recording included (TheMarker Supermarker guide, 30 Nov 2026)",
-          "value": "",
-          "source_url": "https://www.supermarker.themarker.com/bills/guides/cloud-pbx-small-business"
-        },
-        {
-          "metric": "One competitor is already writing about it: the founder of Achiya Automation (Ashdod), who sells WhatsApp bots and a phone assistant, published a post on the law on 22 Sep 2026. It shows no set-up service and no prices",
-          "value": "",
-          "source_url": "https://blogs.timesofisrael.com/the-recording-law-your-phone-isnt-ready-for/"
-        }
-      ],
-      "trend_data": [],
-      "startup_cost_usd": null,
-      "startup_cost_note": "No quote. The client pays for the phone system (Voicenter's package with recording is listed at ₪80 per user a month before VAT); the cost of a demo account was not checked.",
-      "est_margin_pct": null,
-      "time_to_launch": null,
-      "difficulty": null,
-      "countries_seen": [
-        "IL"
-      ],
-      "launch_from_israel_fit": null,
-      "risks": [
-        "Licensing: telling a business whether the law applies to it can count as legal advice, which in Israel is reserved for lawyers (not checked). Sell the technical set-up and a checklist, and send legal questions to a lawyer.",
-        "IP: none expected. Write your own checklist and do not copy a phone provider's documentation.",
-        "Israel: the privacy-law duties for holding call recordings (Amendment 13) were not checked. Keep recordings in the client's own phone-system account, not yours.",
-        "Timing: the start can be postponed by up to four months, and phone-system providers may bundle the whole routine for free.",
-        "Market size unknown: no count of small businesses covered by the law's list was found.",
-        "One-off work: once a client is set up there is little repeat income unless a monthly service is added."
-      ],
-      "how_to_launch": [
-        "Read the list this week: put the covered transaction types from the law text into plain Hebrew and pick one group of small firms.",
-        "Build one reference set-up: a recorded line with the opening announcement, the retention periods and a 10-business-day hand-over routine on one cloud phone system, written down step by step.",
-        "Test the offer: Valentin shows the one-page checklist himself to five covered firms and asks what a done-for-them set-up would be worth.",
-        "Price it: one fixed set-up fee and an optional monthly check. No competitor price was found, so the first quotes are the test.",
-        "Decide by the end of January 2027: no paying client by then means drop it, because the deadline is the whole pitch."
-      ]
-    },
-    {
       "id": "trade-specific-ai-prep-app",
       "title": "AI helper app for one trade (the tattoo-stencil model)",
       "one_line_pitch": "A small subscription app that does one preparation job for one trade, such as turning a photo into a tattoo stencil.",
@@ -696,7 +518,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 7,
+      "rank": 5,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -783,7 +605,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 8,
+      "rank": 6,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -872,7 +694,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 9,
+      "rank": 7,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -961,7 +783,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 10,
+      "rank": 8,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -985,7 +807,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-10T06:39:09Z",
+      "last_updated": "2026-12-10T15:29:48Z",
       "hero_image_url": null,
       "image_credit": null,
       "extra_images": [],
@@ -1001,6 +823,10 @@
         {
           "label": "App Store: 'Мороз На Связи', Russian-language competitor and its prices",
           "url": "https://apps.apple.com/us/app/-/id1597658312"
+        },
+        {
+          "label": "TrustMRR data feed: fastest-growing startups (copy of 9 Dec 2026)",
+          "url": "https://trustmrr.com/api/ai/discovery"
         }
       ],
       "demand_evidence": [
@@ -1023,6 +849,11 @@
           "metric": "Whether anyone already sells this in Hebrew or in Russian inside Israel was not checked in the 10 Dec 2026 scan",
           "value": "",
           "source_url": null
+        },
+        {
+          "metric": "Update: Nordpolgruß's revenue for the last 30 days rose to $9,244 and its total to $13,606 (TrustMRR data feed, copy of 9 Dec 2026, Stripe as payment provider)",
+          "value": "",
+          "source_url": "https://trustmrr.com/api/ai/discovery"
         }
       ],
       "trend_data": [],
@@ -1048,6 +879,251 @@
         "Sell ten by hand: Valentin offers it himself in parents' groups, takes payment the way he already does, and delivers each video as a link.",
         "Check licences and privacy: commercial use of the AI tools, and what happens to children's photos after delivery.",
         "Decide on 2 January: under ten paid orders, shelve it until next November; more than ten, build the birthday version."
+      ]
+    },
+    {
+      "id": "coloring-blankets-pod",
+      "title": "Coloring blankets (print on demand)",
+      "one_line_pitch": "A blanket printed with a colour-in design and sold with fabric markers, made on demand with no inventory.",
+      "why_its_hot": "27,100 US searches a month, +834% in a year (Rising Trends)",
+      "category": "physical product",
+      "found_by": "grok",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 9,
+      "rank_change": 0,
+      "status": "new",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-10T15:29:48Z",
+      "hero_image_url": "images/coloring-blanket.jpg",
+      "image_credit": "Product photo from PrintKK's own listing page (placeholder logo, so a supplier mockup shot), printkk.com.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "PrintKK: DIY coloring blanket 50x60, 24 colors (supplier)",
+          "url": "https://www.printkk.com/product/info/diy-coloring-blanket-50-60-24colors"
+        },
+        {
+          "label": "Printify: custom blankets",
+          "url": "https://printify.com/custom-blankets/"
+        },
+        {
+          "label": "RankHero: coloring blanket Etsy keyword data",
+          "url": "https://www.rankhero.com/keywords/coloring-blanket"
+        },
+        {
+          "label": "Rising Trends: print-on-demand trends 2027",
+          "url": "https://www.risingtrends.co/blog/print-on-demand-trends"
+        },
+        {
+          "label": "Alura: Etsy requires duty-paid shipping to the US",
+          "url": "https://www.alura.io/news/us-orders-ddp-required"
+        },
+        {
+          "label": "Etsy: colouring blankets with markers, visible prices",
+          "url": "https://www.etsy.com/market/coloring_blanket_with_markers"
+        },
+        {
+          "label": "Coloring Your Own: premium colouring blanket at $84.99",
+          "url": "https://coloringyourown.com/products/color-your-own-throw-blanket"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Rising Trends: 27,100 US searches a month in Nov 2026, up 834% in a year; it broke out in May 2026",
+          "value": "",
+          "source_url": "https://www.risingtrends.co/blog/print-on-demand-trends"
+        },
+        {
+          "metric": "RankHero: 1,051 Etsy listings for the keyword, keyword difficulty 14 out of 100, cost per click $0.71",
+          "value": "",
+          "source_url": "https://www.rankhero.com/keywords/coloring-blanket"
+        },
+        {
+          "metric": "RankHero monthly searches: 8,100 in Nov 2025, 60,500 in Jun 2026, 40,500 in Sep 2026",
+          "value": "",
+          "source_url": "https://www.rankhero.com/keywords/coloring-blanket"
+        },
+        {
+          "metric": "The two trackers differ (27,100 vs 22,200 average); treat both as estimates",
+          "value": "",
+          "source_url": null
+        },
+        {
+          "metric": "Selling price: median $29.99, range $13-$99.35 on Etsy (RankHero)",
+          "value": "",
+          "source_url": "https://www.rankhero.com/keywords/coloring-blanket"
+        },
+        {
+          "metric": "PrintKK supplier base price $7.92 for the DIY Coloring Blanket 50x60 (page data, checked 10 Dec 2026); shipping to the US listed from $20.16 first item, $7.17 each additional",
+          "value": "",
+          "source_url": "https://www.printkk.com/product/info/diy-coloring-blanket-50-60-24colors"
+        },
+        {
+          "metric": "Pressure test (Claude scan, 10 Dec 2026): on Etsy's 'coloring blanket with markers' page, most of the eight visible listings were on sale at $9.99 to $15.86, the cheapest at $8.69 and the dearest at $39.99 (stored copy of 7 Oct 2026). Against the supplier cost already on this card ($7.92 plus $20.16 US shipping for the first item), the cheap kits sell below a print-on-demand seller's cost",
+          "value": "",
+          "source_url": "https://www.etsy.com/market/coloring_blanket_with_markers"
+        },
+        {
+          "metric": "At the other end, the brand Coloring Your Own sells a 50x60 inch colouring blanket at $84.99 with markers not included (stored copy of 9 Dec 2026)",
+          "value": "",
+          "source_url": "https://coloringyourown.com/products/color-your-own-throw-blanket"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Low, estimate: one sample order plus design time. Supplier base price $7.92 per blanket (PrintKK, checked 10 Dec 2026); US shipping listed from $20.16 for the first item, $7.17 each additional.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Seasonal swings: searches peaked in June 2026 and were lower by September.",
+        "Copycats: low difficulty invites new sellers.",
+        "Cross-border costs: the US duty-free limit is suspended; the EU added a €3 duty in July and a €2 handling fee in November 2026; Printify adds $0.40 per US order through 17 Jan 2027.",
+        "Children's textile safety rules were not researched.",
+        "Etsy has required duty-paid (DDP) shipping for orders sent to the US from outside the US since 9 Jul 2026 (Alura, checked 10 Dec 2026). Print and ship inside the US, or price the duty in.",
+        "Margin: ready-made kits with markers sell on Etsy for about $10 to $16, less than a print-on-demand blanket costs to make and ship, so only an original design sold at a premium price can work."
+      ],
+      "how_to_launch": [
+        "Idea Hunter's take: Sharper angle (opinion): position it as a shared parent-and-child activity, not just a blanket. The PrintKK photo itself shows a parent and child colouring together. Add a matching printable colouring page as a free bonus.",
+        "Idea Hunter's take: Israel twist (opinion): a Hebrew-alphabet (aleph-bet) colouring blanket, which the card already flags as something few competitors will have. Aim it at Israeli families and at Jewish families abroad; local demand for it was not measured.",
+        "Idea Hunter's take: Cheap test this week: order one sample to check print quality and marker bleed, list one Etsy design, and post a short colouring time-lapse video.",
+        "Idea Hunter's take: Claude/Gemini: Gemini's image generation can sketch original line-art designs, including Hebrew letters; Claude writes the Etsy listing and video captions.",
+        "Idea Hunter's take: Imaginative upgrade (opinion): the class blanket. Every child in a kindergarten group draws one square, the squares are joined into one colour-in blanket, and the parents buy it together as the end-of-year gift for the teacher. One sale reaches 30 families. Whether parents' committees would buy it is untested.",
+        "Idea Hunter's take: Verdict: Maybe. Big search growth, but demand swings by season and the supplier's US shipping (from $20.16 for the first item) eats into the margin.",
+        "Order one sample: from a US or EU print provider, to check print quality and marker bleed.",
+        "Draw five original designs: family, kids, animals, and a Hebrew-letter set that few competitors will have.",
+        "Open the Etsy listing: lead the title with the keyword 'coloring blanket' and add a short colouring video.",
+        "Sell to the US and EU: use providers in the buyer's region to avoid customs duties from Israel."
+      ]
+    },
+    {
+      "id": "hebrew-event-merch-fast",
+      "title": "Personalised event merchandise in Hebrew, delivered fast",
+      "one_line_pitch": "Hebrew-personalised kippot, signs and party sets for weddings and bar mitzvahs, proofed on WhatsApp and delivered within days.",
+      "why_its_hot": "Israel Post: 'branded products for events' had the sharpest rise in demand among 3M+ parcels from abroad in Nov 2026 (ice)",
+      "category": "physical product",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 10,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Israelis are ordering more event merchandise from abroad and the local sellers checked take 8 to 14 business days, so speed is a real gap, but kippot sell for about ₪5 each and AliExpress and SHEIN win on price, leaving little margin outside kits and rush orders.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: do not compete on kippot by the thousand. Sell the small, late order the overseas sites cannot do: 'ordered Sunday, at the hall on Thursday', with a Hebrew proof approved on WhatsApp before anything is printed."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: the whole edge is local: right-to-left text set correctly, Hebrew dates, names spelled as the family spells them, and no three-week wait. An Israeli print shop prints; you sell design, proofing and delivery."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Mock up three sets (bar or bat mitzvah, henna, bachelorette) in original designs. Valentin asks one Israeli print shop himself for the price and turnaround of 30 and 100 pieces, shows the mock-ups to one event planner, and counts price requests."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: 'the event by guest'. Each item carries the guest's own name and table number from the host's list, so the merchandise doubles as the seating plan, and after the event the same design becomes a thank-you magnet. One QR code on every item can open the 'our story' gift page idea on this dashboard. Untested: whether a print shop will do per-guest names at a workable price and speed."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10T15:29:48Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "ice: Israel Post's November 2026 parcel figures (Hebrew, 3 Dec 2026)",
+          "url": "https://www.ice.co.il/consumerism/news/article/1140039"
+        },
+        {
+          "label": "Maariv: CBS marriage figures for 2024 (Hebrew, 28 Jul 2026)",
+          "url": "https://www.maariv.co.il/news/israel/article-1349633"
+        },
+        {
+          "label": "Dapei Zahav: price list for printed promotional products (Hebrew, undated)",
+          "url": "https://www.d.co.il/priceList-40900/"
+        },
+        {
+          "label": "Speedprint: printed wedding kippot, price, minimum and delivery time (Hebrew)",
+          "url": "https://speedprint.co.il/product-category/כיפות-ממותגות/כיפות-לחתונה/"
+        },
+        {
+          "label": "Hula: satin and printed kippot, prices (Hebrew)",
+          "url": "https://www.hula.co.il/product/כיפות-סאטן/"
+        },
+        {
+          "label": "Carousella: printed bachelorette kit, price and minimum (Hebrew)",
+          "url": "https://carousella.co.il/shop/מארז-ליידי/"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Israel Post, November 2026: more than 3 million parcels arrived from abroad, 10% more than a year earlier, and the sharpest rise in demand was in 'branded products for events'. No figure is given for that category (ice, 3 Dec 2026)",
+          "value": "",
+          "source_url": "https://www.ice.co.il/consumerism/news/article/1140039"
+        },
+        {
+          "metric": "Same report: more than 90% of those parcels came from China and about 80% from AliExpress alone, so this demand is currently met by cheap imports",
+          "value": "",
+          "source_url": "https://www.ice.co.il/consumerism/news/article/1140039"
+        },
+        {
+          "metric": "53,025 couples married in Israel in 2024 through recognised religious institutions, about 10% more than in 2023 (CBS figures reported by Maariv, 28 Jul 2026)",
+          "value": "",
+          "source_url": "https://www.maariv.co.il/news/israel/article-1349633"
+        },
+        {
+          "metric": "Local trade prices per unit: printed kippot ₪2.5-5 at 1,000 or more, printed mugs ₪10-20 at 100 or more, double-sided T-shirts ₪12-30 at 100 or more, photo keychains ₪2.5-7 at 100 or more. The list is undated and says vendors must confirm what is included (Dapei Zahav)",
+          "value": "",
+          "source_url": "https://www.d.co.il/priceList-40900/"
+        },
+        {
+          "metric": "Not checked: local retail prices for personalised event sets, how many Israeli sellers already offer them, and print prices for runs under 100 pieces",
+          "value": "",
+          "source_url": null
+        },
+        {
+          "metric": "Pressure test (10 Dec 2026), local retail prices and lead times: Speedprint sells printed wedding kippot at ₪5.50 each with a minimum of 50, delivered up to 8 business days after the artwork is approved; Hula lists a printed kippah at ₪5.90, or ₪4.90 for 100 or more",
+          "value": "",
+          "source_url": "https://speedprint.co.il/product-category/כיפות-ממותגות/כיפות-לחתונה/"
+        },
+        {
+          "metric": "Carousella sells a printed bachelorette kit (fabric bag, pocket mirror and fan) at ₪60 a unit with a minimum of 20; its site says orders generally take 10 to 14 business days",
+          "value": "",
+          "source_url": "https://carousella.co.il/shop/מארז-ליידי/"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. Trade prices are public (printed kippot ₪2.5-5 at 1,000 or more, mugs ₪10-20 at 100 or more), but small-run prices and sample costs were not checked.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: original designs only. Guests often ask for song lyrics, cartoon characters, team crests or brand logos; all of those belong to others.",
+        "Israel: AliExpress and SHEIN are cheaper, the market is small, and local competitors and their prices were not checked.",
+        "Deadline risk: a misprint or a late delivery cannot be fixed after the event, and the refund is yours.",
+        "The demand signal is a statement without a number: Israel Post gave no figure for the event category.",
+        "Established local sellers exist and kippot sell for about ₪5 each, so the margin is in kits and rush orders, not in kippot."
+      ],
+      "how_to_launch": [
+        "Get one price this week: Valentin asks one Israeli print shop himself for 30 and 100 pieces of two items, with turnaround time.",
+        "Design three sets: bar or bat mitzvah, henna and bachelorette, all original artwork with Hebrew text.",
+        "Show them: Valentin posts the mock-ups himself and offers a WhatsApp proof before printing.",
+        "First five orders: sell at cost plus a small margin to learn real turnaround and error rates.",
+        "Measure for four weeks: enquiries, referrals from one event planner and margin after reprints. No order means drop it."
       ]
     },
     {
@@ -1083,7 +1159,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-10T12:43:39Z",
+      "last_updated": "2026-12-10T15:29:48Z",
       "hero_image_url": null,
       "image_credit": null,
       "extra_images": [],
@@ -1107,6 +1183,18 @@
         {
           "label": "Fiverr: 'fix your vibe coded app' agency gig and its price",
           "url": "https://www.fiverr.com/ishurik21/fix-your-vibe-coded-app-or-saas-mvp"
+        },
+        {
+          "label": "base44devs.com: independent Base44 fix agency and its prices",
+          "url": "https://www.base44devs.com/"
+        },
+        {
+          "label": "Luma: Base44 Israel community meetup page, community size (Hebrew)",
+          "url": "https://luma.com/rkcq4u3f"
+        },
+        {
+          "label": "Fiverr: 'fix any base44 bug' gig from $10",
+          "url": "https://fiverr.com/oo_tola/fix-any-base44-bug-integration-deployment-or-debugging-issue"
         }
       ],
       "demand_evidence": [
@@ -1134,6 +1222,21 @@
           "metric": "Price anchor: a Ukraine-based agency on Fiverr sells a 'fix your vibe coded app' code and design assessment at $500 and shows a 5.0 rating from 232 reviews for the whole agency. Part of the page was read through a summary, and its other package prices were not visible",
           "value": "",
           "source_url": "https://www.fiverr.com/ishurik21/fix-your-vibe-coded-app-or-saas-mvp"
+        },
+        {
+          "metric": "Pressure test (10 Dec 2026): a specialist competitor publishes prices. base44devs.com, an independent agency that says it has shipped or debugged more than 100 Base44 apps (its own claim), charges $259 for an audit, $349 for a 48 to 72 hour fix sprint, $3,099 for a multi-bug rescue and $449 a month for a care plan",
+          "value": "",
+          "source_url": "https://www.base44devs.com/"
+        },
+        {
+          "metric": "At the bottom of the market, a Fiverr gig offers to 'fix any base44 bug' from $10",
+          "value": "",
+          "source_url": "https://fiverr.com/oo_tola/fix-any-base44-bug-integration-deployment-or-debugging-issue"
+        },
+        {
+          "metric": "Size of the local audience: the Base44 Israel community says it has 'over 15,000 members' (the community's own figure, on the page for a meetup at Wix in Tel Aviv; stored copy of 6 Oct 2026)",
+          "value": "",
+          "source_url": "https://luma.com/rkcq4u3f"
         }
       ],
       "trend_data": [],
@@ -1151,7 +1254,8 @@
         "Israel: touching a client's customer data brings privacy-law (Amendment 13) duties, which were not checked; payouts to Israel from Fiverr or Upwork were not checked either.",
         "Needs real development and security skill, and a broken payments fix is your liability.",
         "Crowded on Fiverr: a research agent's search returned about 20 near-identical gigs (not counted at the source). Only the Hebrew and Israeli-payments angle is different.",
-        "Platform risk: the app builder can bring built-in Israeli payments back at any time and close the gap."
+        "Platform risk: the app builder can bring built-in Israeli payments back at any time and close the gap.",
+        "Price pressure: a specialist agency sells fixes at $349 and Fiverr gigs start at $10, both in English; a Hebrew service has to justify its price on local payments and invoicing knowledge."
       ],
       "how_to_launch": [
         "Run the test build this week: one small AI-built app, one Israeli payment provider's test account, every broken step written down.",
@@ -1159,6 +1263,241 @@
         "Publish one offer: a fixed-price launch check with a fixed scope. Valentin posts it himself where Israeli builders gather.",
         "First three clients: a low fixed price in return for a written result, with every job timed.",
         "Measure after 30 days: enquiries, hours per job and whether anyone pays a second time. No paid job means drop it."
+      ]
+    },
+    {
+      "id": "call-recording-law-setup",
+      "title": "Call-recording set-up for the 2027 consumer-law deadline",
+      "one_line_pitch": "Fixed-fee set-up of a recorded phone line, opening announcement and hand-over routine for small firms the new law covers.",
+      "why_its_hot": "Recording duty starts about 22 Mar 2027 for covered phone deals of ₪750 and up (Knesset, Consumer Protection Law Amendment 74)",
+      "category": "service",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 12,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "A dated legal duty forces covered businesses to act and the tooling is cheap, but phone-system providers already market their own systems for the law, its scope is a closed list of transactions, and the number of small businesses covered is unknown.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: do not sell 'compliance'. Sell one fixed package to one covered group: small firms that sell ongoing repair and maintenance contracts by phone. 'Recorded line, announcement and hand-over routine, working in two days.' Which firms the schedule really covers has to be checked case by case."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: this exists only in Israel, which is the advantage: no foreign competitor, Hebrew paperwork, and the phone companies sell lines, not the routine around them. The start date can slip by up to four months, so sell 'ready by March' and never quote a fine amount; the press figures conflict."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Write a one-page Hebrew checklist ('Does the recording law cover your business?') from the law's own list. Valentin shows it himself to five small firms that sell service contracts by phone and counts how many ask for a price."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: turn the duty into something the owner wants. A monthly 'what your customers asked on the phone' digest made from the recordings the law makes them keep (top questions, promises made, lost sales), bundled with the Hebrew AI phone-agent idea on this dashboard, which can read the announcement and log every call by itself. Untested: whether owners would pay monthly for the digest, and what the privacy law allows anyone to do with those recordings."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10T15:29:48Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Knesset: Consumer Protection Law (Amendment 74), the call-recording duty (Hebrew PDF)",
+          "url": "https://fs.knesset.gov.il/25/law/25_lsr_14187324.pdf"
+        },
+        {
+          "label": "Walla: the amendment that makes companies record calls and hand them over (Hebrew, 16 Aug 2026)",
+          "url": "https://finance.walla.co.il/item/3861007"
+        },
+        {
+          "label": "TheMarker Supermarker: cloud phone systems for small businesses, prices (Hebrew, 30 Nov 2026)",
+          "url": "https://www.supermarker.themarker.com/bills/guides/cloud-pbx-small-business"
+        },
+        {
+          "label": "Times of Israel blog: a bot vendor's post on the recording law (22 Sep 2026)",
+          "url": "https://blogs.timesofisrael.com/the-recording-law-your-phone-isnt-ready-for/"
+        },
+        {
+          "label": "Teleco: call-recording systems and Amendment 74, prices (Hebrew, Nov 2026)",
+          "url": "https://www.teleco.co.il/מערכת-הקלטת-שיחות/"
+        },
+        {
+          "label": "Voipe: phone system for insurance agents, preparing for Amendment 74 (Hebrew)",
+          "url": "https://voipe.co.il/pbx/insurance-agents"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Consumer Protection Law (Amendment 74) was published on 22 Jul 2026 and takes effect eight months later, about 22 Mar 2027; the minister can postpone it by up to four months in total (law text, read 10 Dec 2026)",
+          "value": "",
+          "source_url": "https://fs.knesset.gov.il/25/law/25_lsr_14187324.pdf"
+        },
+        {
+          "metric": "The duty: record every voice call about a covered transaction of ₪750 or more, announce the recording at the start, keep it two years if a deal was made and six months if not, and give it to the consumer within 10 business days of a request (law text)",
+          "value": "",
+          "source_url": "https://fs.knesset.gov.il/25/law/25_lsr_14187324.pdf"
+        },
+        {
+          "metric": "It covers a closed list of transactions, not every business: non-food goods sold after a marketing approach, ongoing repair and maintenance contracts, ongoing medical-service contracts, telecom and content services, gas supply, loan brokerage and several rights-checking services (law text, ninth schedule)",
+          "value": "",
+          "source_url": "https://fs.knesset.gov.il/25/law/25_lsr_14187324.pdf"
+        },
+        {
+          "metric": "A business that does not hand over the recording is treated in a civil case as having accepted the consumer's version, unless the court decides otherwise (law text)",
+          "value": "",
+          "source_url": "https://fs.knesset.gov.il/25/law/25_lsr_14187324.pdf"
+        },
+        {
+          "metric": "Fines are not confirmed: Walla (16 Aug 2026) reports up to ₪53,070 per breach for a company and ₪29,490 for other businesses, while a vendor's blog citing ynet gives ₪26,500 and ₪14,750. The amendment's text states no amounts",
+          "value": "",
+          "source_url": "https://finance.walla.co.il/item/3861007"
+        },
+        {
+          "metric": "The tooling is cheap: Voicenter's Business package is listed at ₪80 per user a month before VAT with call recording included (TheMarker Supermarker guide, 30 Nov 2026)",
+          "value": "",
+          "source_url": "https://www.supermarker.themarker.com/bills/guides/cloud-pbx-small-business"
+        },
+        {
+          "metric": "One competitor is already writing about it: the founder of Achiya Automation (Ashdod), who sells WhatsApp bots and a phone assistant, published a post on the law on 22 Sep 2026. It shows no set-up service and no prices",
+          "value": "",
+          "source_url": "https://blogs.timesofisrael.com/the-recording-law-your-phone-isnt-ready-for/"
+        },
+        {
+          "metric": "Pressure test (10 Dec 2026): phone-system providers already sell for this law. Teleco's page (updated Nov 2026) explains Amendment 74 and lists a recording app from ₪25 per extension a month before VAT; its cloud system includes recording with storage for up to 60 days and charges extra for longer, which is short of the six months to two years the law requires",
+          "value": "",
+          "source_url": "https://www.teleco.co.il/מערכת-הקלטת-שיחות/"
+        },
+        {
+          "metric": "Voipe markets a phone system to insurance agents under the heading 'preparing for Amendment 74' (page updated 24 Oct 2026), with no prices on the page",
+          "value": "",
+          "source_url": "https://voipe.co.il/pbx/insurance-agents"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. The client pays for the phone system (Voicenter's package with recording is listed at ₪80 per user a month before VAT); the cost of a demo account was not checked.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Licensing: telling a business whether the law applies to it can count as legal advice, which in Israel is reserved for lawyers (not checked). Sell the technical set-up and a checklist, and send legal questions to a lawyer.",
+        "IP: none expected. Write your own checklist and do not copy a phone provider's documentation.",
+        "Israel: the privacy-law duties for holding call recordings (Amendment 13) were not checked. Keep recordings in the client's own phone-system account, not yours.",
+        "Timing: the start can be postponed by up to four months, and phone-system providers may bundle the whole routine for free.",
+        "Market size unknown: no count of small businesses covered by the law's list was found.",
+        "One-off work: once a client is set up there is little repeat income unless a monthly service is added.",
+        "Competition from the suppliers: phone-system providers are already marketing their own systems for Amendment 74, so a set-up service has to sell the routine, the retention settings and the hand-over process on top of whichever system the client has."
+      ],
+      "how_to_launch": [
+        "Read the list this week: put the covered transaction types from the law text into plain Hebrew and pick one group of small firms.",
+        "Build one reference set-up: a recorded line with the opening announcement, the retention periods and a 10-business-day hand-over routine on one cloud phone system, written down step by step.",
+        "Test the offer: Valentin shows the one-page checklist himself to five covered firms and asks what a done-for-them set-up would be worth.",
+        "Price it: one fixed set-up fee and an optional monthly check. No competitor price was found, so the first quotes are the test.",
+        "Decide by the end of January 2027: no paying client by then means drop it, because the deadline is the whole pitch."
+      ]
+    },
+    {
+      "id": "niche-company-lists-csv",
+      "title": "Niche company lists sold as a download",
+      "one_line_pitch": "A cleaned, regularly refreshed list of every business of one type, sold as a file to sales and marketing teams.",
+      "why_its_hot": "LISTMINER: $13,893 in its last 30 days from list sales and a data API (TrustMRR, paid through Stripe)",
+      "category": "digital",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 13,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "One list seller shows revenue recorded by its payment provider and the product costs almost nothing to build, but lists with personal contact details bring privacy and scraping problems, and which niche is still unserved was not checked.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: company-level data only. One list nobody sells yet (every business of one type on one platform or in one country) with what a buyer needs to act on it: website, category, size signals, tools used. No personal emails."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: sell abroad in dollars, but there is a home version: lists of Israeli businesses by type, built from public registries and directories, for the small agencies that sell to them. Whether Israeli buyers pay for lists was not checked, and each registry's reuse terms need reading first."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Pick one niche, build a 200-row sample by hand from public pages, and put up a one-page site with the sample free and the full list at a stated price with a 'reserve' button. Count reservations before building the rest."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: sell the change, not the list. A monthly 'what changed' file (new businesses, closed ones, ones that switched tools) is the part a buyer cannot get from a one-off scrape, and it turns a single sale into a subscription. It also feeds two other ideas on this dashboard: a list of Israeli firms the call-recording law covers, or of small businesses with no WhatsApp agent, is their prospect list. Untested: whether anyone pays monthly for changes."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10T15:29:48Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "TrustMRR data feed: LISTMINER's revenue (copy of 9 Dec 2026)",
+          "url": "https://trustmrr.com/api/ai/discovery"
+        },
+        {
+          "label": "AISO Tools: summary of StoreRadar's pricing (third party, 10 Dec 2026)",
+          "url": "https://aisotools.com/pricing/storeradar"
+        },
+        {
+          "label": "Starter Story: AngelMatch and two sister list sites (founder interview, 23 Aug 2026)",
+          "url": "https://www.starterstory.com/stories/i-make-32k-month-from-3-simple-boring-websites"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "LISTMINER ('people enrichment API and standalone list sales'): $13,893 revenue in the last 30 days and $165,005 in total, with Stripe as the payment provider (TrustMRR data feed, copy of 9 Dec 2026). The 30-day figure is a spike: its monthly recurring revenue is shown as $1,000",
+          "value": "",
+          "source_url": "https://trustmrr.com/api/ai/discovery"
+        },
+        {
+          "metric": "StoreRadar sells a file of about 2.6 million Shopify stores for $149 one-time, with a $149-a-year refresh add-on (a third-party pricing summary dated 10 Dec 2026; StoreRadar's own site was not opened). TrustMRR figures reported for it, $6,511 in 30 days and a $120,000 asking price, were read only through a summary and are not confirmed",
+          "value": "",
+          "source_url": "https://aisotools.com/pricing/storeradar"
+        },
+        {
+          "metric": "AngelMatch, a list of investors: about $29,000 monthly recurring revenue and 360 subscribers, from $59 a month. The founder's own figures in an interview (Starter Story, 23 Aug 2026), not verified",
+          "value": "",
+          "source_url": "https://www.starterstory.com/stories/i-make-32k-month-from-3-simple-boring-websites"
+        },
+        {
+          "metric": "Not checked: which niches are still unserved, and what buyers pay for company-only lists with no contact people",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. A domain, a simple page and time; the cost of any data tools was not checked.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP and terms: most sites' terms forbid scraping, and a database can itself be protected. Use public registries and pages whose terms allow reuse, and never resell another seller's list.",
+        "Privacy: names and personal emails fall under GDPR for EU buyers and under Israel's privacy law at home; two of the sellers above include contact data. Keeping to company-level data avoids most of it. Not checked with a lawyer.",
+        "Israel: a payment provider that pays out to an Israeli business has to be confirmed (Stripe is unconfirmed).",
+        "Lists go stale quickly and are easy to copy once sold.",
+        "Thin proof: one seller with payment-provider figures whose 30-day number is a spike, one self-reported, one read second-hand."
+      ],
+      "how_to_launch": [
+        "Choose the niche this week: write down three list ideas and check for each whether a seller already exists and what it charges.",
+        "Build the sample: 200 rows by hand from public pages whose terms allow it, in a clean spreadsheet.",
+        "Put up a one-page site: free sample, full-list price and a reserve button. Valentin posts it himself where the buyers are.",
+        "Build the full list only after five reservations, and set a refresh date.",
+        "Measure for 30 days: reservations, paid downloads and refund requests. Fewer than five reservations means another niche or drop it."
       ]
     },
     {
@@ -1170,7 +1509,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 12,
+      "rank": 14,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -1274,7 +1613,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 13,
+      "rank": 15,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -1387,7 +1726,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 14,
+      "rank": 16,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -1485,7 +1824,7 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 15,
+      "rank": 17,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -1616,7 +1955,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 16,
+      "rank": 18,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -1743,108 +2082,6 @@
       ]
     },
     {
-      "id": "hebrew-event-merch-fast",
-      "title": "Personalised event merchandise in Hebrew, delivered fast",
-      "one_line_pitch": "Hebrew-personalised kippot, signs and party sets for weddings and bar mitzvahs, proofed on WhatsApp and delivered within days.",
-      "why_its_hot": "Israel Post: 'branded products for events' had the sharpest rise in demand among 3M+ parcels from abroad in Nov 2026 (ice)",
-      "category": "physical product",
-      "found_by": "claude",
-      "score": null,
-      "score_breakdown": null,
-      "rank": 17,
-      "rank_change": null,
-      "status": "new",
-      "verdict": "maybe",
-      "verdict_reason": "Israelis are ordering more event merchandise from abroad and local print prices are public, but the demand signal has no number behind it and AliExpress and SHEIN win on price, so only speed and correct Hebrew can win.",
-      "take": [
-        {
-          "label": "Sharper angle",
-          "text": "Opinion: do not compete on kippot by the thousand. Sell the small, late order the overseas sites cannot do: 'ordered Sunday, at the hall on Thursday', with a Hebrew proof approved on WhatsApp before anything is printed."
-        },
-        {
-          "label": "Israel twist",
-          "text": "Opinion: the whole edge is local: right-to-left text set correctly, Hebrew dates, names spelled as the family spells them, and no three-week wait. An Israeli print shop prints; you sell design, proofing and delivery."
-        },
-        {
-          "label": "Cheap test this week",
-          "text": "Mock up three sets (bar or bat mitzvah, henna, bachelorette) in original designs. Valentin asks one Israeli print shop himself for the price and turnaround of 30 and 100 pieces, shows the mock-ups to one event planner, and counts price requests."
-        },
-        {
-          "label": "Imaginative upgrade",
-          "text": "Opinion: 'the event by guest'. Each item carries the guest's own name and table number from the host's list, so the merchandise doubles as the seating plan, and after the event the same design becomes a thank-you magnet. One QR code on every item can open the 'our story' gift page idea on this dashboard. Untested: whether a print shop will do per-guest names at a workable price and speed."
-        }
-      ],
-      "first_seen": "2026-12-10",
-      "last_updated": "2026-12-10T12:43:39Z",
-      "hero_image_url": null,
-      "image_credit": null,
-      "extra_images": [],
-      "source_links": [
-        {
-          "label": "ice: Israel Post's November 2026 parcel figures (Hebrew, 3 Dec 2026)",
-          "url": "https://www.ice.co.il/consumerism/news/article/1140039"
-        },
-        {
-          "label": "Maariv: CBS marriage figures for 2024 (Hebrew, 28 Jul 2026)",
-          "url": "https://www.maariv.co.il/news/israel/article-1349633"
-        },
-        {
-          "label": "Dapei Zahav: price list for printed promotional products (Hebrew, undated)",
-          "url": "https://www.d.co.il/priceList-40900/"
-        }
-      ],
-      "demand_evidence": [
-        {
-          "metric": "Israel Post, November 2026: more than 3 million parcels arrived from abroad, 10% more than a year earlier, and the sharpest rise in demand was in 'branded products for events'. No figure is given for that category (ice, 3 Dec 2026)",
-          "value": "",
-          "source_url": "https://www.ice.co.il/consumerism/news/article/1140039"
-        },
-        {
-          "metric": "Same report: more than 90% of those parcels came from China and about 80% from AliExpress alone, so this demand is currently met by cheap imports",
-          "value": "",
-          "source_url": "https://www.ice.co.il/consumerism/news/article/1140039"
-        },
-        {
-          "metric": "53,025 couples married in Israel in 2024 through recognised religious institutions, about 10% more than in 2023 (CBS figures reported by Maariv, 28 Jul 2026)",
-          "value": "",
-          "source_url": "https://www.maariv.co.il/news/israel/article-1349633"
-        },
-        {
-          "metric": "Local trade prices per unit: printed kippot ₪2.5-5 at 1,000 or more, printed mugs ₪10-20 at 100 or more, double-sided T-shirts ₪12-30 at 100 or more, photo keychains ₪2.5-7 at 100 or more. The list is undated and says vendors must confirm what is included (Dapei Zahav)",
-          "value": "",
-          "source_url": "https://www.d.co.il/priceList-40900/"
-        },
-        {
-          "metric": "Not checked: local retail prices for personalised event sets, how many Israeli sellers already offer them, and print prices for runs under 100 pieces",
-          "value": "",
-          "source_url": null
-        }
-      ],
-      "trend_data": [],
-      "startup_cost_usd": null,
-      "startup_cost_note": "No quote. Trade prices are public (printed kippot ₪2.5-5 at 1,000 or more, mugs ₪10-20 at 100 or more), but small-run prices and sample costs were not checked.",
-      "est_margin_pct": null,
-      "time_to_launch": null,
-      "difficulty": null,
-      "countries_seen": [
-        "IL"
-      ],
-      "launch_from_israel_fit": null,
-      "risks": [
-        "IP: original designs only. Guests often ask for song lyrics, cartoon characters, team crests or brand logos; all of those belong to others.",
-        "Israel: AliExpress and SHEIN are cheaper, the market is small, and local competitors and their prices were not checked.",
-        "Deadline risk: a misprint or a late delivery cannot be fixed after the event, and the refund is yours.",
-        "The demand signal is a statement without a number: Israel Post gave no figure for the event category."
-      ],
-      "how_to_launch": [
-        "Get one price this week: Valentin asks one Israeli print shop himself for 30 and 100 pieces of two items, with turnaround time.",
-        "Design three sets: bar or bat mitzvah, henna and bachelorette, all original artwork with Hebrew text.",
-        "Show them: Valentin posts the mock-ups himself and offers a WhatsApp proof before printing.",
-        "First five orders: sell at cost plus a small margin to learn real turnaround and error rates.",
-        "Measure for four weeks: enquiries, referrals from one event planner and margin after reprints. No order means drop it."
-      ]
-    },
-    {
       "id": "squishies-israel",
       "title": "Squishy toys in Israel (squeeze toys)",
       "one_line_pitch": "Soft squeeze toys Israeli kids collect; for a new seller, a narrow angle like birthday parties or collector boxes.",
@@ -1853,7 +2090,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 18,
+      "rank": 19,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-10",
@@ -1989,7 +2226,7 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 19,
+      "rank": 20,
       "rank_change": null,
       "status": "new",
       "first_seen": "2026-12-10",
@@ -2109,6 +2346,100 @@
       ]
     },
     {
+      "id": "hebrew-prank-gift-boxes",
+      "title": "Prank gift boxes with Hebrew jokes",
+      "one_line_pitch": "Empty gift boxes printed as absurd fake products, so the real present hides inside; for office gift swaps and birthdays.",
+      "why_its_hot": "Prank-O (US): $10M gross since 2013 at a $0.66 unit cost, the founders' own Shark Tank figures (Market Realist)",
+      "category": "physical product",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 21,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "A US company has sold the format for over a decade at about $9 a box and it suits funny short videos, but the only sales figure is the founders' own claim from early 2025 and the Israeli market is untested.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: do not translate American jokes. Three boxes built on Israeli life, for example a 'bureaucracy simulator' or a gadget that finds parking in Tel Aviv. The joke on the box is the product; the cardboard is cheap."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: the selling seasons are local: office gifts before Rosh Hashana and Passover, Purim, and farewell gifts. An Israeli packaging printer prints them, so there is no customs and no waiting. One research agent's two Hebrew searches found no local seller; that is not proof that none exists."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Design three boxes, print ten of each digitally, and film people opening them. Valentin posts the videos himself with a pre-order link; 30 pre-orders in two weeks is a pass."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: the personalised box. The fake product is invented around the recipient (their name, their job, their running joke), laid out in minutes and printed as a one-off sleeve that wraps a standard box. A company could order one per employee as the holiday gift, which turns a novelty into a bulk order, and it would sit well beside the event-merchandise idea on this dashboard. Untested: the cost of one-off printing, and whether an HR buyer finds it funny or risky."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10T15:29:48Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Market Realist: what happened to Prank-O after Shark Tank (17 Feb 2025)",
+          "url": "https://marketrealist.com/what-happened-to-prank-o-after-shark-tank"
+        },
+        {
+          "label": "PRWeb: Prank-O holiday 2024 press release with box prices (14 Nov 2024)",
+          "url": "https://www.prweb.com/releases/everyone-deserves-a-laugh-this-holiday-and-prank-o-delivers-302305938.html"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Prank-O has sold prank gift boxes since 2013. On Shark Tank its founders said it had made $10 million gross revenue since launch, that a box costs $0.66 to make and sells for just over $8. Their own statements, reported and not verified (Market Realist, 17 Feb 2025)",
+          "value": "",
+          "source_url": "https://marketrealist.com/what-happened-to-prank-o-after-shark-tank"
+        },
+        {
+          "metric": "The same founders said the company carried millions in debt, and the TV investment deal never closed (Market Realist)",
+          "value": "",
+          "source_url": "https://marketrealist.com/what-happened-to-prank-o-after-shark-tank"
+        },
+        {
+          "metric": "Prank-O listed its boxes at $8.99 each for the 2024 holiday season, on its own site and Amazon (company press release, 14 Nov 2024; the prices were read through a summary of the page)",
+          "value": "",
+          "source_url": "https://www.prweb.com/releases/everyone-deserves-a-laugh-this-holiday-and-prank-o-delivers-302305938.html"
+        },
+        {
+          "metric": "No sales figure from 2026 was found, and demand in Israel was not measured",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. Prank-O says a box costs $0.66 to make at its volumes; short-run prices at an Israeli printer were not checked.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: write original jokes and invent the fake brands. Do not copy Prank-O's designs, and do not parody real brands or use their logos.",
+        "Israel: a small, seasonal market; short-run printing prices and whether a local seller already exists were not checked.",
+        "Old, self-reported proof: one company's own figures from early 2025, from founders who said they were in debt.",
+        "Easy to copy: once a joke works, anyone can print it.",
+        "Taste: a joke that lands badly at an office party comes back as refunds."
+      ],
+      "how_to_launch": [
+        "Write ten box ideas this week: keep the three that make people laugh when read aloud.",
+        "Price a test run: Valentin asks one packaging printer himself what ten boxes of each design cost.",
+        "Film the opening: three short videos of real reactions, posted by Valentin with a pre-order link.",
+        "Sell the first batch before a gift season: Purim or the pre-Passover office gifts.",
+        "Measure: pre-orders per video and cost per box. Under 30 pre-orders in two weeks means drop it."
+      ]
+    },
+    {
       "id": "anglo-olim-concierge",
       "title": "English-language settling-in help for new immigrants",
       "one_line_pitch": "A paid helper for English-speaking newcomers to Israel, for one narrow job such as bank or health-fund paperwork.",
@@ -2117,7 +2448,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 20,
+      "rank": 22,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2200,7 +2531,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 21,
+      "rank": 23,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2313,7 +2644,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 22,
+      "rank": 24,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2337,7 +2668,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-10T00:18:55Z",
+      "last_updated": "2026-12-10T15:29:48Z",
       "hero_image_url": "images/oven-deep-clean-service-grok.jpg",
       "image_credit": "AI concept images generated by Idea Hunter on 10 Dec 2026 from the idea's description. They show the idea, not real product, seller or source.",
       "extra_images": [
@@ -2347,6 +2678,14 @@
         {
           "label": "Ovenu: franchise page (company claims)",
           "url": "https://www.ovenu.co.uk/oven-cleaning-franchise"
+        },
+        {
+          "label": "Curama (Japan): washing-machine cleaning, reviews and prices (Japanese)",
+          "url": "https://curama.jp/washer/"
+        },
+        {
+          "label": "Pro.co.il: mould in the washing machine, technician prices (Hebrew)",
+          "url": "https://www.pro.co.il/washing-machine-technicians/services/mold-in-the-washing-machine"
         }
       ],
       "demand_evidence": [
@@ -2364,6 +2703,16 @@
           "metric": "Only do-it-yourself guides and general cleaning firms appeared. Hebrew searches during the 10 Dec 2026 scan found no Israeli provider of this. That is a search result, not proof that none exists",
           "value": "",
           "source_url": null
+        },
+        {
+          "metric": "A second service to sell on the same visit: on Japan's Curama marketplace, washing-machine drum cleaning has 81,238 cumulative reviews with a 4.86 average as of August 2026; the listings read ran from ¥13,000 to ¥29,900 (part of the page was read through a summary)",
+          "value": "",
+          "source_url": "https://curama.jp/washer/"
+        },
+        {
+          "metric": "Israel: a technicians' directory prices a washing-machine technician's visit for mould at ₪250 to ₪350 and suggests home remedies first; a research agent's two Hebrew searches found no dedicated drum-cleaning service, which is not proof that none exists",
+          "value": "",
+          "source_url": "https://www.pro.co.il/washing-machine-technicians/services/mold-in-the-washing-machine"
         }
       ],
       "trend_data": [],
@@ -2373,14 +2722,17 @@
       "time_to_launch": null,
       "difficulty": null,
       "countries_seen": [
-        "GB"
+        "GB",
+        "JP",
+        "IL"
       ],
       "launch_from_israel_fit": null,
       "risks": [
         "IP: do not use Ovenu's name or its process claims.",
         "Israel: business licence, insurance for work inside homes and rules on cleaning chemicals were not checked.",
         "Liability for damaged appliances.",
-        "Physical, hours-bound work with a strong seasonal peak."
+        "Physical, hours-bound work with a strong seasonal peak.",
+        "Washing-machine cleaning means taking the machine apart: leaks, warranty and damage liability were not checked, and Israel's front-loading machines may need a different method from Japan's top-loaders."
       ],
       "how_to_launch": [
         "Clean three ovens this week: timed, with before-and-after photos.",
@@ -2398,7 +2750,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 23,
+      "rank": 25,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2481,7 +2833,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 24,
+      "rank": 26,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2505,7 +2857,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-10T12:43:39Z",
+      "last_updated": "2026-12-10T15:29:48Z",
       "hero_image_url": "images/decorate-your-own-craft-bar-grok.jpg",
       "image_credit": "AI concept images generated by Idea Hunter on 10 Dec 2026 from the idea's description. They show the idea, not real product, seller or source.",
       "extra_images": [
@@ -2531,6 +2883,14 @@
         {
           "label": "mako: TikTok's Discovery report, padel and craft searches (Hebrew, 20 Nov 2026)",
           "url": "https://www.mako.co.il/nexter-news/Article-e4df0ebd957f1a1027.htm"
+        },
+        {
+          "label": "ASInsight: Amazon US market for 'bedazzling' (third-party figures)",
+          "url": "https://www.asinsight.com/market-analysis/US/bedazzling"
+        },
+        {
+          "label": "Fast Company: craft stores and the gem-decorating trend (28 Sep 2026)",
+          "url": "https://www.fastcompany.com/91613368/everyone-loves-whimsymaxxing-including-your-local-craft-store"
         }
       ],
       "demand_evidence": [
@@ -2558,6 +2918,16 @@
           "metric": "TikTok's 'Discovery on TikTok' 2026 report (users aged 16 to 24): ceramic-painting searches up 1,664% in Germany and #CraftTok up 46% worldwide. No comparison period or base volume is given (mako, 20 Nov 2026)",
           "value": "",
           "source_url": "https://www.mako.co.il/nexter-news/Article-e4df0ebd957f1a1027.htm"
+        },
+        {
+          "metric": "ASInsight: the top 50 Amazon US listings for 'bedazzling' sold 294,300 units for an estimated $3.45M in July 2026, against 64,400 units in August 2025, at an average price of $10.68 (third-party figures)",
+          "value": "",
+          "source_url": "https://www.asinsight.com/market-analysis/US/bedazzling"
+        },
+        {
+          "metric": "Michaels' chief merchandising officer says searches on its own site for 'bedazzling kit' grew by 69,000 from May to August (Fast Company, 28 Sep 2026)",
+          "value": "",
+          "source_url": "https://www.fastcompany.com/91613368/everyone-loves-whimsymaxxing-including-your-local-craft-store"
         }
       ],
       "trend_data": [],
@@ -2568,7 +2938,8 @@
       "difficulty": null,
       "countries_seen": [
         "KR",
-        "DE"
+        "DE",
+        "US"
       ],
       "launch_from_israel_fit": null,
       "risks": [
@@ -2593,7 +2964,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 25,
+      "rank": 27,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2617,7 +2988,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-10T00:18:55Z",
+      "last_updated": "2026-12-10T15:29:48Z",
       "hero_image_url": "images/ai-search-visibility-audits-grok.jpg",
       "image_credit": "AI concept images generated by Idea Hunter on 10 Dec 2026 from the idea's description. They show the idea, not real product, seller or source.",
       "extra_images": [
@@ -2631,6 +3002,10 @@
         {
           "label": "Search Engine Journal: Fiverr survey of search freelancers",
           "url": "https://www.searchenginejournal.com/fiverr-survey-search-freelancers-geo-demand/590403/"
+        },
+        {
+          "label": "TrustMRR data feed: startups listed for sale (copy of 10 Dec 2026)",
+          "url": "https://trustmrr.com/api/ai"
         }
       ],
       "demand_evidence": [
@@ -2653,6 +3028,11 @@
           "metric": "Price pressure (same survey): 61% report typical projects of $150-300, and 61% say clients expect lower prices because AI is involved",
           "value": "",
           "source_url": "https://www.searchenginejournal.com/fiverr-survey-search-freelancers-geo-demand/590403/"
+        },
+        {
+          "metric": "A tool in the same field is for sale with its figures public: Mentions.so, which tracks brand mentions in AI answers, shows $8,942 revenue in the last 30 days, 84 active subscriptions and $259,752 in total, with revenue down about 2% in 30 days, and is listed at $89,000 (TrustMRR data feed, copy of 10 Dec 2026, payment provider Polar)",
+          "value": "",
+          "source_url": "https://trustmrr.com/api/ai"
         }
       ],
       "trend_data": [],
@@ -2687,7 +3067,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 26,
+      "rank": 28,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2804,7 +3184,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 27,
+      "rank": 29,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2896,7 +3276,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 28,
+      "rank": 30,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3002,7 +3382,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 29,
+      "rank": 31,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3086,7 +3466,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 30,
+      "rank": 32,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3165,6 +3545,97 @@
       ]
     },
     {
+      "id": "suitcase-rental-home-delivery",
+      "title": "Suitcase rental delivered to the door",
+      "one_line_pitch": "Rent good suitcases by the trip to people in small flats, delivered before the flight and collected after.",
+      "why_its_hot": "R&Y Rental (Japan): 1,826 shop reviews at 4.66; a mid-size Samsonite rents for ¥5,400 a week (Rakuten)",
+      "category": "service",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 33,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "A Japanese shop shows people rent suitcases in volume and a research agent's Hebrew searches found no general suitcase rental in Israel, but it needs stock, storage and two courier trips per order, and the one European example found is small.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: rent the size people do not own. Extra-large cases and ski or stroller bags for the one long trip a year, not the cabin bag everybody has. Fewer items, a higher price per rental."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: small flats and a population that flies a lot are the argument, and the peaks are known in advance (Passover, August, the autumn holidays). Flights get cancelled here at short notice, so the terms need a clear refund rule."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "A one-page Hebrew pre-order form with three case sizes and prices, and no stock bought. Valentin posts it himself in two travel groups before Passover; ten paid reservations justify buying the first cases."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: the packed suitcase. Rent the case already filled for the trip: a ski-week kit, a baby-abroad kit (travel cot, blackout blind, stroller bag), a trek kit. Nobody can compare that with the price of a cheap suitcase. A second buyer is the new immigrant or returning student who needs four cases once, which links to the settling-in idea on this dashboard. Untested: cleaning and damage costs, and whether people trust rented gear."
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10T15:29:48Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Rakuten: R&Y Rental, suitcase rental shop, reviews and prices (Japanese)",
+          "url": "https://www.rakuten.co.jp/ry-rental/"
+        },
+        {
+          "label": "Trustpilot: SwitchCase, luggage rental with home delivery (Amsterdam)",
+          "url": "https://at.trustpilot.com/review/switchcasenow.nl"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "R&Y Rental's shop on Rakuten (Japan) rents suitcases with free shipping both ways: 1,826 shop reviews with a 4.66 average; a mid-size Samsonite costs ¥5,400 for 7 days and ¥7,000 for 14 (stored copy of 23 Oct 2026)",
+          "value": "",
+          "source_url": "https://www.rakuten.co.jp/ry-rental/"
+        },
+        {
+          "metric": "SwitchCase (Amsterdam) rents luggage with home delivery and collection: 68 Trustpilot reviews and a 4.8 score, but only 7 reviews in the last 12 months, so it is small (read 10 Dec 2026)",
+          "value": "",
+          "source_url": "https://at.trustpilot.com/review/switchcasenow.nl"
+        },
+        {
+          "metric": "Israel: a research agent's three Hebrew searches on 10 Dec 2026 found no general suitcase rental, only bike-case and backpack rental. A search result, not proof that none exists, and it was not re-checked",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. Stock is the main cost; suitcase prices and courier rates were not checked.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "JP",
+        "NL",
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: none expected; name the suitcase model honestly and do not use the makers' logos as your own branding.",
+        "Israel: two-way courier cost, storage space and insurance for lost or damaged cases were not checked; cancelled flights mean refunds.",
+        "Needs stock: every case is bought up front and earns only a few times a year.",
+        "Cheap suitcases: many people will simply buy one.",
+        "Thin evidence outside Japan."
+      ],
+      "how_to_launch": [
+        "Put up the pre-order form this week: three sizes, a weekly price and delivery dates; no stock yet.",
+        "Price the logistics: Valentin asks one courier himself for a two-way door-to-door price for a large case.",
+        "Take ten reservations for one peak week, then buy only the cases that were reserved.",
+        "Run one season: track rentals per case, damage and courier cost.",
+        "Decide: if the cases have not paid for themselves by the end of the season, sell the stock and stop."
+      ]
+    },
+    {
       "id": "framed-album-decor-games",
       "title": "Framed 'album' decor for hit games",
       "one_line_pitch": "Frame a hit game's soundtrack album with vinyl as wall decor. Held back by game-art licensing.",
@@ -3173,7 +3644,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 31,
+      "rank": 34,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -3242,7 +3713,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 32,
+      "rank": 35,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -3302,7 +3773,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 33,
+      "rank": 36,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -3366,7 +3837,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 34,
+      "rank": 37,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -3435,7 +3906,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 35,
+      "rank": 38,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -3491,7 +3962,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 36,
+      "rank": 39,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -3560,7 +4031,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 37,
+      "rank": 40,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -3623,7 +4094,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 38,
+      "rank": 41,
       "rank_change": 0,
       "status": "new",
       "first_seen": "2026-12-09",
@@ -3691,7 +4162,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 39,
+      "rank": 42,
       "rank_change": null,
       "status": "new",
       "verdict": "skip",
@@ -3767,7 +4238,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 40,
+      "rank": 43,
       "rank_change": null,
       "status": "new",
       "verdict": "skip",
