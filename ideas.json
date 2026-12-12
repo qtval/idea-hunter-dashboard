@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-10T22:19:02Z",
-  "previous_scan_at": "2026-12-10T18:57:07Z",
-  "scan_id": "scan_20261210_2219_grok",
+  "generated_at": "2026-12-12T00:21:34Z",
+  "previous_scan_at": "2026-12-10T22:19:02Z",
+  "scan_id": "scan_20261212_0021_claude",
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
@@ -295,8 +295,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 3,
-      "rank_change": null,
-      "status": "new",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A real origin advantage and high order values, but US orders must ship duty-paid and the tracked category has slid since May.",
       "take": [
@@ -395,8 +395,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 4,
-      "rank_change": null,
-      "status": "new",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Entry is cheap and Shopify bills merchants for you, but revenue is concentrated: the youngest fifth of apps has a median of about $190 a month (Barn2 estimate).",
       "take": [
@@ -519,8 +519,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 5,
-      "rank_change": null,
-      "status": "new",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Verified revenue for a young, narrow app, but it needs coding, Apple rejects copycats, and without a real trade niche it is just another AI wrapper.",
       "take": [
@@ -615,8 +615,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 6,
-      "rank_change": null,
-      "status": "new",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Cheap, home-based, and no Israeli provider turned up, but every number is the franchisor's own and the job is pure advertising sales.",
       "take": [
@@ -704,8 +704,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 7,
-      "rank_change": null,
-      "status": "new",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Verified revenue and nothing to ship, but the sums are small, growth depends on Google ranking and English competitors already exist.",
       "take": [
@@ -793,8 +793,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 8,
-      "rank_change": null,
-      "status": "new",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Paid clipping tools prove the demand and the open-source tools are weak in Hebrew, but Israeli demand and prices were not checked, and phone apps with Hebrew captions may be good enough for many buyers.",
       "take": [
@@ -890,8 +890,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 9,
-      "rank_change": null,
-      "status": "new",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "One person's Stripe-verified sales within a month of launch, but it is a single seller, purely seasonal, and this season ends in three weeks.",
       "take": [
@@ -1117,8 +1117,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 11,
-      "rank_change": null,
-      "status": "new",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Israelis are ordering more event merchandise from abroad and the local sellers checked take 8 to 14 business days, so speed is a real gap, but kippot sell for about ₪5 each and AliExpress and SHEIN win on price, leaving little margin outside kits and rush orders.",
       "take": [
@@ -1242,8 +1242,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 12,
-      "rank_change": null,
-      "status": "new",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "People keep building this for themselves and no product turned up, but the evidence is hobby projects with single-digit stars, demand rises and falls with the war, and a missed alert is a serious liability.",
       "take": [
@@ -1351,8 +1351,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 13,
-      "rank_change": null,
-      "status": "new",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Demand for fixing AI-built work is rising on three freelance platforms and Israeli builders have a specific payments gap, but the evidence is job-post and search growth rather than sales, it needs real coding skill, and Fiverr already has similar gigs.",
       "take": [
@@ -1490,8 +1490,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 14,
-      "rank_change": null,
-      "status": "new",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A dated legal duty forces covered businesses to act and the tooling is cheap, but phone-system providers already market their own systems for the law, its scope is a closed list of transactions, and the number of small businesses covered is unknown.",
       "take": [
@@ -1627,8 +1627,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 15,
-      "rank_change": null,
-      "status": "new",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A one-person maker shows fast, payment-verified sales, but it is real hardware plus an app to keep running, and shipping devices from Israel is costly.",
       "take": [
@@ -1701,6 +1701,150 @@
       ]
     },
     {
+      "id": "used-ev-battery-health-certificate",
+      "title": "Battery-health certificate for used electric cars",
+      "one_line_pitch": "An independent battery test and certificate for people selling or buying a used electric car in Israel.",
+      "why_its_hot": "Aviloo's database holds more than one million independent battery tests, and Israel's standard pre-purchase check leaves the battery out (Electrive; auto.co.il)",
+      "category": "service",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 16,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Israel's standard pre-purchase check leaves the battery out and Hebrew searches found no independent certificate provider, but whether a paid battery-only report needs the Transport Ministry's 'profession 180' licence and what the test equipment costs are both unchecked.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: sell to the seller, not the buyer. A private owner selling a three-to-five-year-old electric car pays for the certificate so the ad can show it, and a small used-car lot buys tests in batches. A buyer-side test is a one-off, ordered under time pressure."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: do not fight the licence, sit inside it. Offer the battery test as an add-on at an existing licensed inspection station: it has the licence and the cars coming through, Valentin brings the kit and the certificate, and they split the fee. The first question for any supplier is which models its test reads, because the brands common on Israeli roads were not checked."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Two checks that cost nothing. Valentin writes to Aviloo and Generational himself and asks about supply to Israel, cost per test and supported models. He also puts up a one-page Hebrew waitlist ('a battery certificate for your electric car before you sell it') and shares it himself in two electric-car owners' groups. Twenty sellers on the list and one supplier saying yes is the bar."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: the test before the warranty runs out. Battery warranties are written as years, kilometres and a minimum capacity (Tesla Israel: 8 years and 70%, per an ev360.co.il guide), so an owner in the last year of cover has a reason to measure while a claim is still possible. Add a yearly re-test that builds a dated battery history to hand over at sale, and a QR code on the certificate that a buyer scans from the ad. Untested: whether importers accept a third-party reading in a warranty claim, and whether owners pay every year."
+        }
+      ],
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12T00:21:34Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Electrive: Nissan recognises Aviloo's battery tests (26 Nov 2026)",
+          "url": "https://www.electrive.com/2026/11/26/nissan-recognises-aviloos-battery-tests/"
+        },
+        {
+          "label": "Electrive: Generational brings battery testing to around 6,000 UK workshops (15 Jul 2026)",
+          "url": "https://www.electrive.com/2026/07/15/generational-brings-ev-battery-testing-to-6000-uk-workshops/"
+        },
+        {
+          "label": "paultan.org (advertorial): Aviloo test prices in Malaysia (16 Nov 2026)",
+          "url": "https://paultan.org/2026/11/16/aviloo-ev-battery-test-malaysia/"
+        },
+        {
+          "label": "auto.co.il: what Israel's pre-purchase car check covers, and the licence it needs (Hebrew, 18 Aug 2026)",
+          "url": "https://www.auto.co.il/articles/car-news/local-news/used-car-inspection/"
+        },
+        {
+          "label": "Maariv: electric vehicles in Israel in 2025, CBS data (Hebrew, 29 Apr 2026)",
+          "url": "https://www.maariv.co.il/lifestyle/car/article-1315547"
+        },
+        {
+          "label": "mcars.co.il: guide to checking a used electric car's battery, with price estimates (Hebrew, 26 Jul 2026)",
+          "url": "https://mcars.co.il/blog/bdikat-solela-rechev-chashmali-mshumash"
+        },
+        {
+          "label": "Aviloo: licence and equipment terms for its US web shop (PDF, 15 Jun 2026)",
+          "url": "https://shop.aviloo.com/files/webshop_b2b/us/box-license-equipment-terms.pdf"
+        },
+        {
+          "label": "Aviloo: business page, tests for dealers and resellers",
+          "url": "https://aviloo.com/en/aviloo-business"
+        },
+        {
+          "label": "ev360.co.il: buying a used electric car, battery reports and warranties (Hebrew, 19 Oct 2026)",
+          "url": "https://ev360.co.il/rehev-hashmali-yad-shniya/"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Aviloo (independent battery testing): its database 'now includes more than one million independent battery tests' from Europe, the Americas, Asia and Australia, and Nissan Automotive Europe accepts its certificates for certified used cars. The Flash test reads the car through the diagnostic port in three minutes, with no test drive (Electrive, 26 Nov 2026)",
+          "value": "",
+          "source_url": "https://www.electrive.com/2026/11/26/nissan-recognises-aviloos-battery-tests/"
+        },
+        {
+          "metric": "Britain: Generational signed a distribution agreement to bring battery-health testing to around 6,000 workshops. No price per test is given (Electrive, 15 Jul 2026)",
+          "value": "",
+          "source_url": "https://www.electrive.com/2026/07/15/generational-brings-ev-battery-testing-to-6000-uk-workshops/"
+        },
+        {
+          "metric": "Price abroad: in Malaysia the Aviloo Flash test costs RM320 and the Premium test RM410, before 8% sales tax (paultan.org, 16 Nov 2026). The page is marked as an advertorial and the site takes the bookings itself",
+          "value": "",
+          "source_url": "https://paultan.org/2026/11/16/aviloo-ev-battery-test-malaysia/"
+        },
+        {
+          "metric": "The gap in Israel: the standard pre-purchase check (Transport Ministry procedure 127) is a general check 'without computerised electronic systems', and in most cases battery condition is not part of it; some stations add their own tests (auto.co.il, 18 Aug 2026)",
+          "value": "",
+          "source_url": "https://www.auto.co.il/articles/car-news/local-news/used-car-inspection/"
+        },
+        {
+          "metric": "Market size in Israel: Maariv reports 216,265 electric vehicles registered in Israel in 2025, up 32.9% on the year before, crediting the Central Bureau of Statistics in its headline (29 Apr 2026). Read here as the number on the road and not one year's sales; the article does not spell that out",
+          "value": "",
+          "source_url": "https://www.maariv.co.il/lifestyle/car/article-1315547"
+        },
+        {
+          "metric": "Israeli price anchors, from a car dealer's guide that calls them its own 2026 market estimates: a battery-only check ₪300 to ₪600, a full electric-car check at an authorised station with a battery reading ₪950 to ₪1,500, and a replacement battery ₪25,000 to ₪80,000 before labour (mcars.co.il, 26 Jul 2026). It names no provider",
+          "value": "",
+          "source_url": "https://mcars.co.il/blog/bdikat-solela-rechev-chashmali-mshumash"
+        },
+        {
+          "metric": "Aviloo's own marketing claim, not independent: 'Buyers pay up to €1,100 more for certified EVs' (Aviloo business page, copy of 11 Dec 2026)",
+          "value": "",
+          "source_url": "https://aviloo.com/en/aviloo-business"
+        },
+        {
+          "metric": "Israel: Hebrew searches on 12 Dec 2026 (a research agent's four and two of the scan's own) found buying guides but no named independent or mobile battery-certificate provider. A search result, not proof that none exists",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. Aviloo's US terms charge an annual licence fee in advance and the test box stays Aviloo's property; the fee is not in the document. Cost per test, a car and insurance were not priced.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "IL",
+        "GB",
+        "MY"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Licensing in Israel: the Transport Ministry has a dedicated licence for pre-purchase and pre-sale car inspections, called 'profession 180', and the listed equipment includes a lift, a brake tester and a chassis dynamometer (auto.co.il). Whether a battery-only report sold on its own falls under it was not checked. This one question decides the idea.",
+        "IP and supplier terms: the test and the certificate belong to someone else. Aviloo's US web-shop terms (15 Jun 2026) keep the box as Aviloo's property, run for 12 months and renew automatically, license the software 'solely within the Sales Area' for the partner's 'internal business operations', and charge $555 per box returned late or damaged. Whether Aviloo or Generational supply Israel at all was not checked. Use their names and marks only under a partner agreement.",
+        "Model coverage: Aviloo claims its test works with over 95% of electric cars and plug-in hybrids (its own claim). Coverage of the brands common in Israel was not checked.",
+        "Competition can appear overnight: importers' service centres already read battery health with the manufacturer's own computer (ev360.co.il), inspection stations can add the test, and a basic diagnostic-port scanner costs about ₪100 to ₪300 for a rough self-check (mcars.co.il).",
+        "Liability: a wrong reading on a battery that costs ₪25,000 to ₪80,000 to replace. Professional insurance was not checked or priced."
+      ],
+      "how_to_launch": [
+        "Settle the licence question this week: Valentin asks the Transport Ministry's vehicle division, or a lawyer, whether a paid battery-only report needs the 'profession 180' licence. If it does, the only route is as an add-on inside a licensed station.",
+        "Get supplier terms in writing: Valentin writes to Aviloo and Generational himself and asks about supply to Israel, the licence fee, cost per test and the list of supported models.",
+        "Put up the waitlist page: one Hebrew page for sellers, priced inside the ₪300 to ₪600 range the Israeli guide quotes, with a sign-up button and no payment yet.",
+        "Pilot 20 tests: with one licensed inspection station or one used-car lot; count how many sellers put the certificate in their ad and whether it changes the asking price.",
+        "Decide: stop if the licence blocks it, if no supplier serves Israel, or if the supplier's cost per test leaves less than half the price."
+      ]
+    },
+    {
       "id": "niche-company-lists-csv",
       "title": "Niche company lists sold as a download",
       "one_line_pitch": "A cleaned, regularly refreshed list of every business of one type, sold as a file to sales and marketing teams.",
@@ -1709,9 +1853,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 16,
-      "rank_change": null,
-      "status": "new",
+      "rank": 17,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "One list seller shows revenue recorded by its payment provider and the product costs almost nothing to build, but lists with personal contact details bring privacy and scraping problems, and which niche is still unserved was not checked.",
       "take": [
@@ -1807,9 +1951,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 17,
-      "rank_change": null,
-      "status": "new",
+      "rank": 18,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A one-person tool has Stripe-verified sales and neither tool found works in Hebrew, but the sales are small and WhatsApp now transcribes voice messages itself, so only the single dated record is left to sell.",
       "take": [
@@ -1922,9 +2066,9 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 18,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 19,
+      "rank_change": -1,
+      "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/gacha-japan.jpg",
@@ -2026,9 +2170,9 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 19,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 20,
+      "rank_change": -1,
+      "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-10T12:43:39Z",
       "hero_image_url": "images/printable-elf-trend.png",
@@ -2139,9 +2283,9 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 20,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 21,
+      "rank_change": -1,
+      "status": "fading",
       "first_seen": "2026-12-09",
       "hero_image_url": "images/meme-shirts-riveroftees.jpg",
       "image_credit": "Product images from riveroftees.com: 'Beer calling...' and 'LOCK IN LIVER DADDY HAD A TOUGH WEEK', two designs the store published on 7 Dec 2026.",
@@ -2237,9 +2381,9 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 21,
-      "rank_change": null,
-      "status": "new",
+      "rank": 22,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "The format has real reach (5.7M, 4.3M and 1.4M-view reels on one account) and Valentin can make it with tools he already pays for, but Fiverr sellers start at $15 to $125, Israeli studios already list prices, and no revenue for the 'app call-to-action' model was verified.",
       "take": [
@@ -2360,6 +2504,100 @@
       ]
     },
     {
+      "id": "english-linkedin-ghostwriting-founders",
+      "title": "English LinkedIn ghostwriting for Israeli founders",
+      "one_line_pitch": "A monthly retainer writing English LinkedIn posts in the voice of Israeli founders and executives.",
+      "why_its_hot": "Public retainers: a median of $2,725 a month at agencies and $795 for freelancers, from 37 live price pages (LigoSocial, a vendor's own count, 20 Nov 2026)",
+      "category": "service",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 23,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "It costs almost nothing to start and public retainers run from hundreds to thousands of dollars a month, but the only income figure is one writer's own claim, no Israeli demand signal was found, and AI writing tools squeeze the low end.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: do not sell 'posts'. Sell one outcome to one kind of client, for example Israeli B2B founders who are hiring or selling in the US, and build it on a weekly 20-minute call that becomes three posts. The interview is the part an AI tool cannot do for the client."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: the buyer is the founder who sells abroad in a second language and has things to say but no time to write them in English. Interview in Hebrew, deliver in English. It only works if Valentin's written English is native-level; if it is not, this is a Skip."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Valentin picks 20 Israeli founders whose LinkedIn pages are quiet, drafts one sample post for each from their public interviews, and sends it himself with a price for a one-month trial. The writer in the Entrepreneur story got two paying clients from 20 messages; that is the bar."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: the voice-note subscription. The client sends a three-minute WhatsApp voice note in Hebrew after any meeting and gets an English post draft the next morning. It bundles with the Hebrew podcast clips idea on this dashboard: one recorded conversation becomes clips, show notes and a month of posts. A second buyer is a venture fund that pays once for all its founders. Untested: whether founders keep sending voice notes, and whether funds pay for this."
+        }
+      ],
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12T00:21:34Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "LigoSocial: LinkedIn ghostwriter prices from 37 providers (vendor blog, 20 Nov 2026)",
+          "url": "https://ligosocial.com/blog/linkedin-ghostwriter-cost"
+        },
+        {
+          "label": "Entrepreneur: a LinkedIn ghostwriting side business at $9,000 to $12,000 a month (self-reported, 30 Jul 2026)",
+          "url": "https://www.entrepreneur.com/side-hustle/i-turned-a-simple-observation-into-a-linkedin-based-side-hustle-that-makes-9000-to-12000-a-month"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Public prices: across 37 live price pages, agencies charge a median of about $2,725 a month (10 agencies, range $1,000 to $7,500) and marketplace freelancers a median of $795 a month (range $150 to $1,295); Fiverr and Contra packages work out to $9 to $104 a post (LigoSocial, 20 Nov 2026). The publisher sells an AI ghostwriting tool, so this is a vendor's count",
+          "value": "",
+          "source_url": "https://ligosocial.com/blog/linkedin-ghostwriter-cost"
+        },
+        {
+          "metric": "One writer, self-reported and not verified: Brandi Dunham (Las Vegas) says she has six clients at $1,200 to $2,500 a month, $9,000 to $12,000 a month in total beside a full-time job. She started at $300 a client for eight posts, got two paying clients from 20 messages within two weeks, and took about five months to reach steady income (Entrepreneur, 30 Jul 2026)",
+          "value": "",
+          "source_url": "https://www.entrepreneur.com/side-hustle/i-turned-a-simple-observation-into-a-linkedin-based-side-hustle-that-makes-9000-to-12000-a-month"
+        },
+        {
+          "metric": "Israel: two searches on 12 Dec 2026, one in Hebrew and one in English, returned only Fiverr, Upwork and Contra listings. No Israeli price or provider was found, so local demand is not shown",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": {
+        "min": 45,
+        "max": 50
+      },
+      "startup_cost_note": "From one cited example: the writer in the Entrepreneur story says her launch cost was under $50 (LinkedIn Premium at $29.99 a month and Canva Pro at about $15). Self-reported.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US",
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP and platform rules: write only from what the client says and approves, never from other writers' posts or templates. LinkedIn's rules on someone else posting from a client's account were not checked; hand over drafts and let the client post.",
+        "Israel: none of the evidence is Israeli. Invoicing Israeli clients is ordinary; how foreign clients would pay was not checked.",
+        "AI squeeze: the price page that supplies the figures also lists AI tools as the cheap option, and its publisher sells one. A client can try a chatbot first.",
+        "Language: clients will judge the English in the first sample. It has to read as native.",
+        "Time for money: the one example reaches its income with six clients. There is no scale without hiring.",
+        "The income figure is one person's own claim."
+      ],
+      "how_to_launch": [
+        "Pick the niche and write samples this week: one kind of client, and 20 sample posts drafted from those founders' public interviews.",
+        "Send them himself: Valentin sends each founder their sample with a price for a one-month trial.",
+        "Run two paid trials: eight posts and a weekly 20-minute call each, priced inside the freelancer range on the public price pages.",
+        "Measure: hours spent per client, and whether each client renews for a second month.",
+        "Decide after 60 days: two renewals mean continue and raise the price; none means stop."
+      ]
+    },
+    {
       "id": "padel-gifts-club-merch",
       "title": "Padel gifts and club merchandise (print on demand)",
       "one_line_pitch": "Funny and personalised padel gifts, plus small-run kit for clubs, printed on demand near the buyer.",
@@ -2368,9 +2606,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 22,
-      "rank_change": null,
-      "status": "new",
+      "rank": 24,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A fast-growing sport, in Israel too, with gifts on sale at £8 to £25, but no sales counts were found and the one padel store with public figures makes about $10,500 a year.",
       "take": [
@@ -2503,9 +2741,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 23,
-      "rank_change": null,
-      "status": "new",
+      "rank": 25,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "The free building blocks exist and a Fiverr installer shows people pay for setup, but the local market is small, support is ongoing, and the alert part must never be sold as a safety device.",
       "take": [
@@ -2604,9 +2842,9 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 24,
-      "rank_change": 0,
-      "status": "new",
+      "rank": 26,
+      "rank_change": -2,
+      "status": "fading",
       "first_seen": "2026-12-10",
       "hero_image_url": "images/squishies-osher-ad-store.jpg",
       "image_credit": "Osher Ad store and shelves of its squishy sets at ₪19.90. Photo: Yossi Aloni / Flash 90, via ice.co.il, 12 Nov 2026.",
@@ -2645,6 +2883,10 @@
         {
           "label": "The Toy Book: Faire retail trends, squishies and analog crafts (8 Sep 2026)",
           "url": "https://toybook.com/faire-retail-trends-squishy-slimy-analog/"
+        },
+        {
+          "label": "Social Media Today: YouTube's top trends of 2026 (1 Dec 2026)",
+          "url": "https://www.socialmediatoday.com/news/youtube-reveals-top-trends-of-2026/876084/"
         }
       ],
       "demand_evidence": [
@@ -2697,6 +2939,11 @@
           "metric": "US wholesale: on Faire, searches for squishies grew 185% in the 90 days to 28 Jul 2026 against the previous 90 days (Faire's trend expert writing in The Toy Book, 8 Sep 2026)",
           "value": "",
           "source_url": "https://toybook.com/faire-retail-trends-squishy-slimy-analog/"
+        },
+        {
+          "metric": "YouTube's 2026 trends list names 'Squishy' among the ten most talked-about topics of the year in the app, 'based on views, uploads and creator activity'. The ten read as an alphabetical list, so there is no rank, and the country covered is not stated (Social Media Today, 1 Dec 2026). Added by Claude, 12 Dec 2026",
+          "value": "",
+          "source_url": "https://www.socialmediatoday.com/news/youtube-reveals-top-trends-of-2026/876084/"
         }
       ],
       "trend_data": [],
@@ -2729,7 +2976,7 @@
         "Build on TikTok and Instagram: both Israeli leaders grew through unboxing and squeeze videos.",
         "Add a physical touchpoint: mall stands and events drive sales for Kiki."
       ],
-      "last_updated": "2026-12-10T12:43:39Z"
+      "last_updated": "2026-12-12T00:21:34Z"
     },
     {
       "id": "proven-niche-app-clone-solo",
@@ -2740,11 +2987,11 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 25,
-      "rank_change": null,
-      "status": "new",
+      "rank": 27,
+      "rank_change": -2,
+      "status": "fading",
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-09T23:21:22Z",
+      "last_updated": "2026-12-12T00:21:34Z",
       "hero_image_url": "images/app-clone-peak-games-stats.png",
       "image_credit": "Image from @peekly_app's X post of 9 Dec 2026: Peekly's App Store estimates for Peak Games (Toon Blast, Match Factory!, Toy Blast). Peekly estimates, not company figures.",
       "extra_images": [
@@ -2786,6 +3033,10 @@
         {
           "label": "Appsupa: what 931K indie apps earn",
           "url": "https://www.appsupa.com/blog/solo-app-developer-income"
+        },
+        {
+          "label": "TrustMRR: Enxovaly, payment-verified app revenue (Brazil)",
+          "url": "https://trustmrr.com/startup/enxovaly"
         }
       ],
       "demand_evidence": [
@@ -2823,6 +3074,11 @@
           "metric": "Base rate: share of 676,287 indie apps earning under $100 a month (Appsupa, Nov 2026); 3.3% earn $1K or more",
           "value": "90%",
           "source_url": "https://www.appsupa.com/blog/solo-app-developer-income"
+        },
+        {
+          "metric": "Enxovaly (Brazil, a baby-kit checklist and gift-registry app founded in June 2026): monthly recurring revenue verified through RevenueCat on TrustMRR, with 4,267 active subscriptions, $20,890 in the last 30 days and $57,963 in total (page copy of 10 Dec 2026). The founder has about 20.9k followers on X, so he did not start from zero. Added by Claude, 12 Dec 2026",
+          "value": "$9,123",
+          "source_url": "https://trustmrr.com/startup/enxovaly"
         }
       ],
       "trend_data": [],
@@ -2868,9 +3124,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 26,
-      "rank_change": null,
-      "status": "new",
+      "rank": 28,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A US company has sold the format for over a decade at about $9 a box and it suits funny short videos, but the only sales figure is the founders' own claim from early 2025 and the Israeli market is untested.",
       "take": [
@@ -2962,9 +3218,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 27,
-      "rank_change": null,
-      "status": "new",
+      "rank": 29,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Privacy-bound professions have a real reason to keep recordings off the cloud and the tools are free, but how well they handle Hebrew with several speakers is unproven and the buyers carry strict confidentiality duties.",
       "take": [
@@ -3059,9 +3315,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 28,
-      "rank_change": null,
-      "status": "new",
+      "rank": 30,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Arrivals are at a record and people already pay for this, but it sells your own hours and needs fluent English and bureaucracy know-how.",
       "take": [
@@ -3142,9 +3398,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 29,
-      "rank_change": null,
-      "status": "new",
+      "rank": 31,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A two-person maker reports near six-figure sales, but it needs hands-on production and cheap items ship badly from Israel to the US.",
       "take": [
@@ -3255,9 +3511,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 30,
-      "rank_change": null,
-      "status": "new",
+      "rank": 32,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Proven in the UK since 1994 and no specialist turned up in a Hebrew search, but it is physical work that sells your own hours.",
       "take": [
@@ -3361,9 +3617,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 31,
-      "rank_change": null,
-      "status": "new",
+      "rank": 33,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A proven chain model in Denmark, but the shop version needs a lease; only a pop-up is cheap, and free Facebook and Yad2 listings compete.",
       "take": [
@@ -3444,9 +3700,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 32,
-      "rank_change": null,
-      "status": "new",
+      "rank": 34,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Cheap parts and a documented craze in Korea, but crazes last months and Israeli demand is untested.",
       "take": [
@@ -3584,9 +3840,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 33,
-      "rank_change": null,
-      "status": "new",
+      "rank": 35,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Two surveys confirm demand, but the field is saturated, typical projects are $150-300 and results are hard to prove; worth it only with existing SEO skill.",
       "take": [
@@ -3687,9 +3943,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 34,
-      "rank_change": null,
-      "status": "new",
+      "rank": 36,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A fast-growing craft with a $7,000-to-$4.4M example, but the winners now have staff, and kits are bulky to ship from Israel.",
       "take": [
@@ -3813,9 +4069,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 35,
-      "rank_change": null,
-      "status": "new",
+      "rank": 37,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "No stock or shipping, and Etsy shops do sell these at about $10 to $13, but the sales seen are modest, Canva and WPS give templates away, and Hebrew demand is untested.",
       "take": [
@@ -3837,7 +4093,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-10T18:41:01Z",
+      "last_updated": "2026-12-12T00:21:34Z",
       "hero_image_url": null,
       "image_credit": null,
       "extra_images": [],
@@ -3865,6 +4121,10 @@
         {
           "label": "WPS: presentation-night ideas with free templates (Hebrew)",
           "url": "https://www.wps.com/he-IL/topic/powerpoint-night-ideas/"
+        },
+        {
+          "label": "Pinterest Predicts 2027: Pinterest's own page, with the comparison period",
+          "url": "https://business.pinterest.com/en-us/content/pinterest-predicts/"
         }
       ],
       "demand_evidence": [
@@ -3892,6 +4152,11 @@
           "metric": "Israel: the events portal Karamel says a professionally made hen-party presentation generally costs ₪300 to ₪1,000 and mentions no ready-made packs (article of 19 Mar 2024). WPS runs a Hebrew page of 'presentation night' ideas with free templates (dated 3 Jun 2026), so Hebrew interest and free competition both exist",
           "value": "",
           "source_url": "https://www.karamel.co.il/%D7%9E%D7%A6%D7%92%D7%AA_%D7%9C%D7%9E%D7%A1%D7%99%D7%91%D7%AA_%D7%A8%D7%95%D7%95%D7%A7%D7%95%D7%AA.asp"
+        },
+        {
+          "metric": "Pinterest's own Predicts 2027 page lists 'funny presentation night ideas +140%' under the trend 'Hobby Hangs', and a footnote gives the basis: global searches, September 2025 to August 2026 against the 12 months before. Still no base volume (read 12 Dec 2026)",
+          "value": "",
+          "source_url": "https://business.pinterest.com/en-us/content/pinterest-predicts/"
         }
       ],
       "trend_data": [],
@@ -3930,9 +4195,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 36,
-      "rank_change": null,
-      "status": "new",
+      "rank": 38,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Nothing to ship and a test costs a few listing fees, but about 28,000 listings compete at a $4.99 median and the best sellers lean on book fandoms that are not theirs to use.",
       "take": [
@@ -4022,9 +4287,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 37,
-      "rank_change": null,
-      "status": "new",
+      "rank": 39,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A long-ignored request and a sold-out reader prove a niche wants this, but it is small, the printer maker can lock it out at any time, and shipping from Israel adds cost.",
       "take": [
@@ -4113,9 +4378,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 38,
-      "rank_change": null,
-      "status": "new",
+      "rank": 40,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Real, fast-growing spending and mats selling at $60 to $130, but the demand is American, brands with thousands of shop doors are already in, and players in Israel were not checked.",
       "take": [
@@ -4246,9 +4511,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 39,
-      "rank_change": null,
-      "status": "new",
+      "rank": 41,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A large, documented craze in Japan with no sign of it in Israel yet, but the originals are a brand and original designs need a manufacturer and a minimum order.",
       "take": [
@@ -4330,9 +4595,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 40,
-      "rank_change": null,
-      "status": "new",
+      "rank": 42,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "The category earns verified money, but app stores treat it as crowded, the genre has a scam reputation and the Hebrew market is small.",
       "take": [
@@ -4417,9 +4682,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 41,
-      "rank_change": null,
-      "status": "new",
+      "rank": 43,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A Japanese shop shows people rent suitcases in volume and a research agent's Hebrew searches found no general suitcase rental in Israel, but it needs stock, storage and two courier trips per order, and the one European example found is small.",
       "take": [
@@ -4508,9 +4773,9 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 42,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 44,
+      "rank_change": -2,
+      "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/gta6-album-variants.jpg",
@@ -4577,9 +4842,9 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 43,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 45,
+      "rank_change": -2,
+      "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/bag-charms-peppermint-pal.jpg",
@@ -4637,9 +4902,9 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 44,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 46,
+      "rank_change": -2,
+      "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-10T00:18:55Z",
       "hero_image_url": "images/custom-ai-songs-gifts-grok.jpg",
@@ -4701,9 +4966,9 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 45,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 47,
+      "rank_change": -2,
+      "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/hebrew-kids-books-magical-book.jpg",
@@ -4770,9 +5035,9 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 46,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 48,
+      "rank_change": -2,
+      "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-10T00:18:55Z",
       "hero_image_url": "images/custom-canvas-creator-merch-grok.jpg",
@@ -4826,9 +5091,9 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 47,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 49,
+      "rank_change": -2,
+      "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/copper-bracelet-x-post.jpg",
@@ -4895,9 +5160,9 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 48,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 50,
+      "rank_change": -2,
+      "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/motel-keychain-x-post.jpg",
@@ -4958,9 +5223,9 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 49,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 51,
+      "rank_change": -2,
+      "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/fundelivered-x-post.jpg",
@@ -5026,9 +5291,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 50,
-      "rank_change": null,
-      "status": "new",
+      "rank": 52,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "skip",
       "verdict_reason": "Widely promoted as a side hustle, but an Israel-based seller cannot open a US shop without a US company, tax number and bank account.",
       "take": [
@@ -5102,9 +5367,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 51,
-      "rank_change": null,
-      "status": "new",
+      "rank": 53,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "skip",
       "verdict_reason": "Heavily promoted online, but YouTube removes whole channels under its inauthentic-content rules and no verified earnings were found.",
       "take": [
