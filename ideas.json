@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-12T06:53:39Z",
-  "previous_scan_at": "2026-12-12T00:42:32Z",
-  "scan_id": "scan_20261212_0653_claude",
+  "generated_at": "2026-12-12T12:45:47Z",
+  "previous_scan_at": "2026-12-12T06:53:39Z",
+  "scan_id": "scan_20261212_1245_claude",
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
@@ -1271,8 +1271,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 13,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "People keep building this for themselves and no product turned up, but the evidence is hobby projects with single-digit stars, demand rises and falls with the war, and a missed alert is a serious liability.",
       "take": [
@@ -1294,7 +1294,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-12T03:45:43Z",
+      "last_updated": "2026-12-12T12:45:47Z",
       "hero_image_url": "images/home-red-alert-lamp-concept.jpg",
       "image_credit": "Concept illustration drawn by Claude on 12 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
       "extra_images": [],
@@ -1322,6 +1322,10 @@
         {
           "label": "Israel Hayom: Home Front Command home alert unit plan (Hebrew, 5 Mar 2019)",
           "url": "https://www.israelhayom.co.il/article/638445"
+        },
+        {
+          "label": "Gadgety (Hebrew): Google's Year in Search 2026 for Israel, 9 Dec 2026",
+          "url": "https://www.gadgety.co.il/374497/google-year-in-search-2026/"
         }
       ],
       "demand_evidence": [
@@ -1344,6 +1348,11 @@
           "metric": "A Hebrew web search on 10 Dec 2026 turned up no consumer alert lamp. That is a search result, not proof that none exists",
           "value": "",
           "source_url": null
+        },
+        {
+          "metric": "Google's Year in Search 2026 for Israel: 'how to cancel the Home Front Command alert?' is 5th among the trending 'how' questions (Gadgety, 9 Dec 2026). It cuts both ways: alerts are on everyone's mind, but the question is about switching a phone alert off, so it is not a sign that people want one more alert device",
+          "value": "",
+          "source_url": "https://www.gadgety.co.il/374497/google-year-in-search-2026/"
         }
       ],
       "trend_data": [],
@@ -1380,8 +1389,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 14,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Demand for fixing AI-built work is rising on three freelance platforms and Israeli builders have a specific payments gap, but the evidence is job-post and search growth rather than sales, it needs real coding skill, and Fiverr already has similar gigs.",
       "take": [
@@ -1403,7 +1412,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-12T03:45:43Z",
+      "last_updated": "2026-12-12T12:45:47Z",
       "hero_image_url": "images/vibe-coded-app-launch-rescue-concept.jpg",
       "image_credit": "Concept illustration drawn by Claude on 12 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
       "extra_images": [],
@@ -1439,6 +1448,10 @@
         {
           "label": "Fiverr: 'fix any base44 bug' gig from $10",
           "url": "https://fiverr.com/oo_tola/fix-any-base44-bug-integration-deployment-or-debugging-issue"
+        },
+        {
+          "label": "Gadgety (Hebrew): Google's Year in Search 2026 for Israel, 9 Dec 2026",
+          "url": "https://www.gadgety.co.il/374497/google-year-in-search-2026/"
         }
       ],
       "demand_evidence": [
@@ -1481,6 +1494,11 @@
           "metric": "Size of the local audience: the Base44 Israel community says it has 'over 15,000 members' (the community's own figure, on the page for a meetup at Wix in Tel Aviv; stored copy of 6 Oct 2026)",
           "value": "",
           "source_url": "https://luma.com/rkcq4u3f"
+        },
+        {
+          "metric": "Google's Year in Search 2026 for Israel: in the technology list Claude Code is 6th and Base44 is 7th (Gadgety, 9 Dec 2026). A ranking of trending searches, which shows interest in AI app-building tools among Israelis and not how many people built or launched an app",
+          "value": "",
+          "source_url": "https://www.gadgety.co.il/374497/google-year-in-search-2026/"
         }
       ],
       "trend_data": [],
@@ -1519,8 +1537,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 15,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A dated legal duty forces covered businesses to act and the tooling is cheap, but phone-system providers already market their own systems for the law, its scope is a closed list of transactions, and the number of small businesses covered is unknown.",
       "take": [
@@ -1542,7 +1560,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-12T03:45:43Z",
+      "last_updated": "2026-12-12T12:45:47Z",
       "hero_image_url": "images/call-recording-law-setup-concept.jpg",
       "image_credit": "Concept illustration drawn by Claude on 12 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
       "extra_images": [],
@@ -1570,6 +1588,10 @@
         {
           "label": "Voipe: phone system for insurance agents, preparing for Amendment 74 (Hebrew)",
           "url": "https://voipe.co.il/pbx/insurance-agents"
+        },
+        {
+          "label": "ynetnews: the call-recording law, fines and who is covered, 19 Jul 2026",
+          "url": "https://www.ynetnews.com/business/article/b1qgxryezx"
         }
       ],
       "demand_evidence": [
@@ -1617,6 +1639,11 @@
           "metric": "Voipe markets a phone system to insurance agents under the heading 'preparing for Amendment 74' (page updated 24 Oct 2026), with no prices on the page",
           "value": "",
           "source_url": "https://voipe.co.il/pbx/insurance-agents"
+        },
+        {
+          "metric": "ynet's English edition (19 Jul 2026) gives the fines as ₪14,750 for an individual business owner and ₪26,500 for a corporation, describes the duty as recording every telephone sales call about a transaction 'worth more than 750 shekels', and says banks and insurance companies are covered for the first time. This is the origin of the lower pair of fine figures above; Walla's higher pair is still unexplained, so the fines stay unconfirmed. The article gives no start date",
+          "value": "",
+          "source_url": "https://www.ynetnews.com/business/article/b1qgxryezx"
         }
       ],
       "trend_data": [],
@@ -1656,8 +1683,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 16,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A one-person maker shows fast, payment-verified sales, but it is real hardware plus an app to keep running, and shipping devices from Israel is costly.",
       "take": [
@@ -1762,7 +1789,7 @@
         }
       ],
       "first_seen": "2026-12-12",
-      "last_updated": "2026-12-12T03:45:43Z",
+      "last_updated": "2026-12-12T12:45:47Z",
       "hero_image_url": "images/used-ev-battery-health-certificate-concept.jpg",
       "image_credit": "Concept illustration drawn by Claude on 12 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
       "extra_images": [],
@@ -1802,6 +1829,10 @@
         {
           "label": "ev360.co.il: buying a used electric car, battery reports and warranties (Hebrew, 19 Oct 2026)",
           "url": "https://ev360.co.il/rehev-hashmali-yad-shniya/"
+        },
+        {
+          "label": "Mako (Hebrew): purchase tax on electric cars from 11 Feb 2027, 8 Dec 2026",
+          "url": "https://www.mako.co.il/news-money/2026_q4/Article-aceba9b820152a1026.htm"
         }
       ],
       "demand_evidence": [
@@ -1844,6 +1875,11 @@
           "metric": "Israel: Hebrew searches on 12 Dec 2026 (a research agent's four and two of the scan's own) found buying guides but no named independent or mobile battery-certificate provider. A search result, not proof that none exists",
           "value": "",
           "source_url": null
+        },
+        {
+          "metric": "A date that may move buyers to used cars: the reduced purchase tax on electric cars, 48% with the benefit capped at ₪22,000, ends on 11 Feb 2027 unless the Knesset extends it, and would then equal the 83% on petrol cars, adding up to about ₪25,960 to a new electric car (Mako, 8 Dec 2026). That dearer new cars push more buyers to used electric cars is this scan's reading, not the article's",
+          "value": "",
+          "source_url": "https://www.mako.co.il/news-money/2026_q4/Article-aceba9b820152a1026.htm"
         }
       ],
       "trend_data": [],
@@ -1883,8 +1919,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 19,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "One list seller shows revenue recorded by its payment provider and the product costs almost nothing to build, but lists with personal contact details bring privacy and scraping problems, and which niche is still unserved was not checked.",
       "take": [
@@ -1981,8 +2017,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 20,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A one-person tool has Stripe-verified sales and neither tool found works in Hebrew, but the sales are small and WhatsApp now transcribes voice messages itself, so only the single dated record is left to sell.",
       "take": [
@@ -2096,8 +2132,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 21,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/gacha-japan.jpg",
@@ -2199,8 +2235,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 23,
-      "rank_change": -2,
+      "rank": 24,
+      "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-10T12:43:39Z",
@@ -2312,8 +2348,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 24,
-      "rank_change": -2,
+      "rank": 25,
+      "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
       "hero_image_url": "images/meme-shirts-riveroftees.jpg",
@@ -2410,8 +2446,8 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 25,
-      "rank_change": -2,
+      "rank": 26,
+      "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "The format has real reach (5.7M, 4.3M and 1.4M-view reels on one account) and Valentin can make it with tools he already pays for, but Fiverr sellers start at $15 to $125, Israeli studios already list prices, and no revenue for the 'app call-to-action' model was verified.",
@@ -2541,7 +2577,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 26,
+      "rank": 27,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2635,8 +2671,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 29,
-      "rank_change": -2,
+      "rank": 30,
+      "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A fast-growing sport, in Israel too, with gifts on sale at £8 to £25, but no sales counts were found and the one padel store with public figures makes about $10,500 a year.",
@@ -2784,7 +2820,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 30,
+      "rank": 32,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -2885,7 +2921,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 31,
+      "rank": 33,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-10",
@@ -2930,6 +2966,14 @@
         {
           "label": "Social Media Today: YouTube's top trends of 2026 (1 Dec 2026)",
           "url": "https://www.socialmediatoday.com/news/youtube-reveals-top-trends-of-2026/876084/"
+        },
+        {
+          "label": "i24NEWS (Hebrew): squishy Hanukkah show, 8 Dec 2026",
+          "url": "https://www.i24news.co.il/news/economic/consumption/squishy-toys-hannuka-show"
+        },
+        {
+          "label": "Walla (Hebrew): interview with an Israeli squishy seller, 31 Jul 2026",
+          "url": "https://finance.walla.co.il/item/3857458"
         }
       ],
       "demand_evidence": [
@@ -2987,6 +3031,16 @@
           "metric": "YouTube's 2026 trends list names 'Squishy' among the ten most talked-about topics of the year in the app, 'based on views, uploads and creator activity'. The ten read as an alphabetical list, so there is no rank, and the country covered is not stated (Social Media Today, 1 Dec 2026). Added by Claude, 12 Dec 2026",
           "value": "",
           "source_url": "https://www.socialmediatoday.com/news/youtube-reveals-top-trends-of-2026/876084/"
+        },
+        {
+          "metric": "Israel, Hanukkah 2026: a squishy-themed stage show hosted by the content creators Yoav and Noa Gabai; a participant calls it 'the biggest show I've been in, 5,000 people' (her statement, not a box-office count). The report says one squishy costs ₪20 to ₪150 and gives no sales figures (i24NEWS Hebrew, 8 Dec 2026). Added by Claude, 12 Dec 2026",
+          "value": "",
+          "source_url": "https://www.i24news.co.il/news/economic/consumption/squishy-toys-hannuka-show"
+        },
+        {
+          "metric": "An Israeli seller, self-reported: Shilat Pachima, 23, who has a shop in Be'er Sheva and about 150,000 TikTok followers, says her first 10,000 units sold within a month at a mark-up of ₪4 to ₪5 over her purchase cost (Walla interview, 31 Jul 2026). Her own account; no revenue is given and nothing verifies it. Added by Claude, 12 Dec 2026",
+          "value": "",
+          "source_url": "https://finance.walla.co.il/item/3857458"
         }
       ],
       "trend_data": [],
@@ -3019,7 +3073,7 @@
         "Build on TikTok and Instagram: both Israeli leaders grew through unboxing and squeeze videos.",
         "Add a physical touchpoint: mall stands and events drive sales for Kiki."
       ],
-      "last_updated": "2026-12-12T00:21:34Z"
+      "last_updated": "2026-12-12T12:45:47Z"
     },
     {
       "id": "proven-niche-app-clone-solo",
@@ -3030,11 +3084,11 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 32,
+      "rank": 34,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-12T00:42:32Z",
+      "last_updated": "2026-12-12T12:45:47Z",
       "hero_image_url": "images/app-clone-peak-games-stats.png",
       "image_credit": "Image from @peekly_app's X post of 9 Dec 2026: Peekly's App Store estimates for Peak Games (Toon Blast, Match Factory!, Toy Blast). Peekly estimates, not company figures.",
       "extra_images": [
@@ -3092,6 +3146,10 @@
         {
           "label": "TrustMRR: Language Babe Trainer, payment-verified revenue (South Korea)",
           "url": "https://trustmrr.com/startup/startup-x7220ipg"
+        },
+        {
+          "label": "Flippa: listing of an Arabic-learning app, seller's figures",
+          "url": "https://flippa.com/13419756-ios-app-helping-people-learn-arabic-with-ai-powered-practice-features-1-1m-proceeds-407k-users-22-conversion-rate"
         }
       ],
       "demand_evidence": [
@@ -3144,6 +3202,11 @@
           "metric": "Language Babe Trainer (South Korea, founded July 2026; German, English, French and Spanish taught in Korean): revenue in the last 30 days verified through Stripe on TrustMRR. Monthly recurring revenue is only $2,952 from 137 subscriptions and the page does not explain the gap; it also sells bootcamps and challenges at ₩150,000 to ₩350,000 (page updated 8 Dec 2026). Added by Claude, 12 Dec 2026",
           "value": "$17,359",
           "source_url": "https://trustmrr.com/startup/startup-x7220ipg"
+        },
+        {
+          "metric": "A niche app for sale, as a caution on scale: an Arabic-learning app with AI practice, aimed mainly at English-speaking Muslim learners, is listed on Flippa at an asking price of $2.5M. The listing's title says $1.93M of proceeds in the last twelve months and 43,285 paid subscriptions; its body gives other figures (monthly recurring revenue $107K, 24,670 active iOS subscribers, monthly profit $60,443), and Flippa says the financials are the seller's inputs, 'vetted' by Flippa. It runs on a five-member core team and influencer marketing, so it is not a solo result (read 12 Dec 2026). Added by Claude, 12 Dec 2026",
+          "value": "",
+          "source_url": "https://flippa.com/13419756-ios-app-helping-people-learn-arabic-with-ai-powered-practice-features-1-1m-proceeds-407k-users-22-conversion-rate"
         }
       ],
       "trend_data": [],
@@ -3191,7 +3254,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 33,
+      "rank": 35,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -3285,7 +3348,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 34,
+      "rank": 36,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -3382,7 +3445,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 35,
+      "rank": 37,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -3465,8 +3528,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 37,
-      "rank_change": -2,
+      "rank": 40,
+      "rank_change": -3,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A two-person maker reports near six-figure sales, but it needs hands-on production and cheap items ship badly from Israel to the US.",
@@ -3578,8 +3641,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 27,
-      "rank_change": -2,
+      "rank": 28,
+      "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Proven in the UK since 1994 and no specialist turned up in a Hebrew search, but it is physical work that sells your own hours.",
@@ -3720,8 +3783,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 38,
-      "rank_change": -2,
+      "rank": 41,
+      "rank_change": -3,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A proven chain model in Denmark, but the shop version needs a lease; only a pop-up is cheap, and free Facebook and Yad2 listings compete.",
@@ -3803,8 +3866,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 39,
-      "rank_change": -2,
+      "rank": 42,
+      "rank_change": -3,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Cheap parts and a documented craze in Korea, but crazes last months and Israeli demand is untested.",
@@ -3827,7 +3890,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-10T18:41:01Z",
+      "last_updated": "2026-12-12T12:45:47Z",
       "hero_image_url": "images/decorate-your-own-craft-bar-grok.jpg",
       "image_credit": "AI concept images generated by Idea Hunter on 10 Dec 2026 from the idea's description. They show the idea, not real product, seller or source.",
       "extra_images": [
@@ -3865,6 +3928,10 @@
         {
           "label": "Retail Insider: Faire holiday wholesale data, 'craft night' searches up 103% (18 Nov 2026)",
           "url": "https://retail-insider.com/retail-insider/2026/11/gen-z-and-millennials-drive-2026-holiday-retail-trends-as-crafts-games-and-grannycore-decor-surge-faire/"
+        },
+        {
+          "label": "Pinterest Predicts 2027: 'Hobby Hangs' trend and its search figures",
+          "url": "https://business.pinterest.com/en-us/content/pinterest-predicts/"
         }
       ],
       "demand_evidence": [
@@ -3907,6 +3974,11 @@
           "metric": "US wholesale: searches for 'craft night' are up 103% on Faire, 1 Jun to 30 Sep 2026 against 2025, Faire's own data (Retail Insider, 18 Nov 2026)",
           "value": "",
           "source_url": "https://retail-insider.com/retail-insider/2026/11/gen-z-and-millennials-drive-2026-holiday-retail-trends-as-crafts-games-and-grannycore-decor-surge-faire/"
+        },
+        {
+          "metric": "Pinterest Predicts 2027: searches for 'craft night aesthetic' are up 70%, September 2025 to August 2026 against the year before, in Pinterest's own worldwide search data. Not specific to Israel and not a sales figure",
+          "value": "",
+          "source_url": "https://business.pinterest.com/en-us/content/pinterest-predicts/"
         }
       ],
       "trend_data": [],
@@ -3943,8 +4015,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 40,
-      "rank_change": -2,
+      "rank": 43,
+      "rank_change": -3,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Two surveys confirm demand, but the field is saturated, typical projects are $150-300 and results are hard to prove; worth it only with existing SEO skill.",
@@ -4046,8 +4118,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 41,
-      "rank_change": -2,
+      "rank": 44,
+      "rank_change": -3,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A fast-growing craft with a $7,000-to-$4.4M example, but the winners now have staff, and kits are bulky to ship from Israel.",
@@ -4172,8 +4244,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 42,
-      "rank_change": -2,
+      "rank": 45,
+      "rank_change": -3,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "No stock or shipping, and Etsy shops do sell these at about $10 to $13, but the sales seen are modest, Canva and WPS give templates away, and Hebrew demand is untested.",
@@ -4298,8 +4370,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 43,
-      "rank_change": -2,
+      "rank": 46,
+      "rank_change": -3,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Nothing to ship and a test costs a few listing fees, but about 28,000 listings compete at a $4.99 median and the best sellers lean on book fandoms that are not theirs to use.",
@@ -4390,8 +4462,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 44,
-      "rank_change": -2,
+      "rank": 47,
+      "rank_change": -3,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A long-ignored request and a sold-out reader prove a niche wants this, but it is small, the printer maker can lock it out at any time, and shipping from Israel adds cost.",
@@ -4481,8 +4553,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 45,
-      "rank_change": -2,
+      "rank": 48,
+      "rank_change": -3,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Real, fast-growing spending and mats selling at $60 to $130, but the demand is American, brands with thousands of shop doors are already in, and players in Israel were not checked.",
@@ -4614,8 +4686,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 46,
-      "rank_change": -2,
+      "rank": 49,
+      "rank_change": -3,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A large, documented craze in Japan with no sign of it in Israel yet, but the originals are a brand and original designs need a manufacturer and a minimum order.",
@@ -4732,8 +4804,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 47,
-      "rank_change": -2,
+      "rank": 50,
+      "rank_change": -3,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "The category earns verified money, but app stores treat it as crowded, the genre has a scam reputation and the Hebrew market is small.",
@@ -4819,8 +4891,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 48,
-      "rank_change": -2,
+      "rank": 51,
+      "rank_change": -3,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A Japanese shop shows people rent suitcases in volume and a research agent's Hebrew searches found no general suitcase rental in Israel, but it needs stock, storage and two courier trips per order, and the one European example found is small.",
@@ -4910,8 +4982,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 49,
-      "rank_change": -2,
+      "rank": 52,
+      "rank_change": -3,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
@@ -4979,8 +5051,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 50,
-      "rank_change": -2,
+      "rank": 53,
+      "rank_change": -3,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
@@ -5039,8 +5111,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 51,
-      "rank_change": -2,
+      "rank": 54,
+      "rank_change": -3,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-10T00:18:55Z",
@@ -5103,8 +5175,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 52,
-      "rank_change": -2,
+      "rank": 55,
+      "rank_change": -3,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
@@ -5172,8 +5244,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 53,
-      "rank_change": -2,
+      "rank": 56,
+      "rank_change": -3,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-10T00:18:55Z",
@@ -5228,8 +5300,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 54,
-      "rank_change": -2,
+      "rank": 57,
+      "rank_change": -3,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
@@ -5297,8 +5369,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 55,
-      "rank_change": -2,
+      "rank": 58,
+      "rank_change": -3,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
@@ -5360,8 +5432,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 56,
-      "rank_change": -2,
+      "rank": 59,
+      "rank_change": -3,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
@@ -5428,8 +5500,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 57,
-      "rank_change": -2,
+      "rank": 60,
+      "rank_change": -3,
       "status": "fading",
       "verdict": "skip",
       "verdict_reason": "Widely promoted as a side hustle, but an Israel-based seller cannot open a US shop without a US company, tax number and bank account.",
@@ -5504,8 +5576,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 58,
-      "rank_change": -2,
+      "rank": 61,
+      "rank_change": -3,
       "status": "fading",
       "verdict": "skip",
       "verdict_reason": "Heavily promoted online, but YouTube removes whole channels under its inauthentic-content rules and no verified earnings were found.",
@@ -5735,7 +5807,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 28,
+      "rank": 29,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -5852,7 +5924,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 36,
+      "rank": 38,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -6209,6 +6281,364 @@
         "Sell a 12-puzzle PDF: a simple page with a payment link; count buyers and how many ask for more.",
         "Get a print quote: for 200 to 500 paperbacks, and compare it with the price buyers accepted for the PDF.",
         "Print only on proof: Valentin offers the paperback to gift shops and independent bookshops once the PDF has sold to strangers."
+      ]
+    },
+    {
+      "id": "hebrew-party-card-game-original",
+      "title": "Original Hebrew party card game",
+      "one_line_pitch": "An original Hebrew party card game, pre-sold by crowdfunding, for families, friends and reserve units.",
+      "why_its_hot": "Alias, a party word game: more than 50,000 units sold in Israel since the start of 2025 at ₪85 to ₪129, with resale prices near ₪850 during shortages (ynet, 24 Oct 2025)",
+      "category": "physical product",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 23,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Israelis are buying party games in volume and a reservist's home-made card game reached stores through crowdfunding, but the shelf is crowded, a print run costs money up front and a Hebrew-only game cannot be exported.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: do not design a game for everyone. Pick one table (the Friday-night family table, a reserve unit, an office team day) and write the cards for its inside jokes. Start with a deck printed at home or by a local digital printer, not a factory run. Game mechanics can be reused, but the name, the card text and the artwork must all be your own."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: Hebrew word-play and local references are the one thing an imported game cannot bring, and imports arrive late: ynet reports that Alias ran short because its Finnish owner makes it only in its own factory. Time the launch for Passover, Rosh Hashanah and the seasons when works councils buy employee gifts; the Walla article on the game Donkey mentions works-council orders."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Write 60 cards and print them at home. Valentin plays the game with three different groups and watches one thing: do they ask to play again and ask where to buy it? Only if two of the three groups ask does he open a pre-order page."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: a made-for-you edition. The same game with 20 cards rewritten about one family, one company or one reserve unit: the buyer fills in names and in-jokes on a form and gets a deck printed in a run of one, as a bar-mitzvah, wedding-weekend or end-of-service gift. It bundles with the personalised event merchandise and the prank gift boxes on this dashboard, a business-to-business version sells to HR for team days, and short clips of groups playing are the content. Untested: whether a single printed deck leaves any margin, and whether buyers supply enough material to make the cards funny."
+        }
+      ],
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12T12:45:47Z",
+      "hero_image_url": "images/hebrew-party-card-game-original-concept.jpg",
+      "image_credit": "Concept illustration drawn by Claude on 12 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "ynet (Hebrew): the Alias shortage, sales and prices in Israel, 24 Oct 2025",
+          "url": "https://www.ynet.co.il/economy/article/yokra14555558"
+        },
+        {
+          "label": "Maariv (Hebrew): board games' share of chain sales, 2 Sep 2026",
+          "url": "https://www.maariv.co.il/economy/consumerism/article-1362399"
+        },
+        {
+          "label": "Walla (Hebrew): the card game Donkey, made by a reservist, 16 Feb 2026",
+          "url": "https://finance.walla.co.il/item/3816129"
+        },
+        {
+          "label": "Bug (Hebrew): card-game prices in an Israeli chain",
+          "url": "https://www.bug.co.il/משחקי-קלפים"
+        },
+        {
+          "label": "Goola (Hebrew): an Israeli publisher of its own card and board games, with prices",
+          "url": "https://goola.co.il/"
+        },
+        {
+          "label": "Headstart (Hebrew): project page of the sequel 'Donkey 2'",
+          "url": "https://headstart.co.il/project/84871"
+        },
+        {
+          "label": "Retail Insider: Faire wholesale orders for games and playing cards, 18 Nov 2026",
+          "url": "https://retail-insider.com/retail-insider/2026/11/gen-z-and-millennials-drive-2026-holiday-retail-trends-as-crafts-games-and-grannycore-decor-surge-faire/"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Alias in Israel: more than 50,000 units sold since the start of 2025, against 3,000 to 4,000 a year in its first years and 10,000 in 2023 (the 2023 figure is from the importer, Alan Teller of Mishakei HaKubia). The original price is ₪85 to ₪129 depending on the shop (ynet, 24 Oct 2025). The 50,000 is in the article's own text with no source named",
+          "value": "",
+          "source_url": "https://www.ynet.co.il/economy/article/yokra14555558"
+        },
+        {
+          "metric": "Demand outran supply: the importer says he heard of resale prices of ₪850 a game, a counterfeit sold at ₪150, and his first shipment after the holidays was a container of more than 6,000 units; the Finnish owner of the rights does not allow production outside its factory in Finland (same ynet article)",
+          "value": "",
+          "source_url": "https://www.ynet.co.il/economy/article/yokra14555558"
+        },
+        {
+          "metric": "Category size: board games were about 3% of sales turnover at chains such as Tzomet Sfarim before COVID and are 15% to 20% today, according to Moti Azulai, quoted by Maariv on 2 Sep 2026. One person's statement; his role is not given in the text that was read",
+          "value": "",
+          "source_url": "https://www.maariv.co.il/economy/consumerism/article-1362399"
+        },
+        {
+          "metric": "A solo precedent: Donkey, a Hebrew card game by Michael Berg, a lawyer and reservist, was launched with a crowdfunding campaign and 'entered tens of thousands of homes' in the past year (Walla, 16 Feb 2026). No exact count, no amount raised and no price are given and the photos are press material, so treat it as self-reported",
+          "value": "",
+          "source_url": "https://finance.walla.co.il/item/3816129"
+        },
+        {
+          "metric": "Shelf prices in Israel: card games on the first page of Bug's card-games category run from ₪29.90 to ₪98.90 (read 12 Dec 2026; pages 2 to 5 not read)",
+          "value": "",
+          "source_url": "https://www.bug.co.il/משחקי-קלפים"
+        },
+        {
+          "metric": "A local competitor: Goola designs its own games in Israel, has them made in China and lists card games at ₪59.90 to ₪79.90 on its home page (read 12 Dec 2026; not the full catalogue)",
+          "value": "",
+          "source_url": "https://goola.co.il/"
+        },
+        {
+          "metric": "Donkey has a sequel, 'Donkey 2', with a project page on Headstart. The goal, the amount raised and the number of backers did not load, so they are not checked",
+          "value": "",
+          "source_url": "https://headstart.co.il/project/84871"
+        },
+        {
+          "metric": "US wholesale, for context only: orders for games are up 55% and for playing cards up 55% on Faire, 1 Jun to 30 Sep 2026 against 2025, Faire's own data (Retail Insider, 18 Nov 2026)",
+          "value": "",
+          "source_url": "https://retail-insider.com/retail-insider/2026/11/gen-z-and-millennials-drive-2026-holiday-retail-trends-as-crafts-games-and-grannycore-decor-surge-faire/"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No current print quote. Unit cost and the minimum run for a boxed deck, in Israel or abroad, are not quoted yet. A research agent found one old reference, a 2016 Headstart goal of ₪15,000 for another card game; the scan did not check it.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "IL",
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: a game's mechanics can generally be reused, but its name, card text, artwork and box design belong to their owner; Alias belongs to its Finnish rights holder and Donkey's name is a registered trademark according to Walla. Write every card yourself and search the Israeli trademark register for the name before printing (not checked).",
+        "Israel: the shelf is crowded (Goola, the importers, the chains' own ranges) and the terms for getting into a chain through a distributor were not checked. A Hebrew-only game has no export market, so the ceiling is a country of about 10 million people.",
+        "Money up front: a print run has to be paid before the first sale unless it is pre-sold, and no print quote has been collected.",
+        "Standards: a game marketed to children may fall under Israel's toy-safety standard and its testing. Not checked.",
+        "Hit-driven: most games do not sell, and whether a game is fun cannot be known before strangers play it.",
+        "Copying: ynet reports a counterfeit Alias at ₪150. A game that sells will be imitated, and only the name and the artwork can be protected."
+      ],
+      "how_to_launch": [
+        "Play-test first: Valentin writes 60 cards, prints them at home and plays with three different groups this week, noting who asks to play again.",
+        "Check the name: Valentin searches the Israeli trademark register and the big shops for the name before any artwork is made.",
+        "Get two print quotes: Valentin asks one Israeli digital printer and one card manufacturer for the price of 100 and of 1,000 boxed decks.",
+        "Pre-sell: Valentin opens a crowdfunding page with a goal equal to the print quote, and prints only if the goal is met.",
+        "Measure before a second run: the share of play-testers who pre-order, and how many pre-orders come from people outside his own circle."
+      ]
+    },
+    {
+      "id": "capital-declaration-prep-helper",
+      "title": "Hebrew self-serve helper for the capital declaration",
+      "one_line_pitch": "A guided questionnaire and document checklist that readies a person to file their capital declaration online themselves.",
+      "why_its_hot": "From 1 Jan 2027 a capital declaration can be filed only through the Tax Authority's digital system (Maariv, 23 Nov 2026); accountants list ₪1,000 to ₪2,000 and more for preparing one",
+      "category": "digital",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 31,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "A forced change on a known date, accountants charging ₪1,000 and up, and self-serve tools already selling at ₪89 to ₪119 for a neighbouring tax form, but paid help with tax documents may be reserved for licensed representatives and the free government system may be enough.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: do not prepare or file anything for the customer. Sell the preparation: a questionnaire that produces a personal list of exactly which documents and balances to collect for the declaration's date (bank, pension, car, flat, loans, investments, cash, gifts), a worksheet that totals them in the order the online form asks, and a plain-language explanation of every field. The customer types the figures into the government system alone. Whether that stays on the legal side of 'information' needs a professional's opinion before anything is built."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: the people who receive the demand are often newly self-employed or new company owners with no accountant yet, and they have 120 days. The form and nearly every guide are in Hebrew, so a Russian, English, Arabic or French version of the guide is the gap an immigrant would pay for. The two existing self-serve tax tools found here both keep an accountant in the loop, which is a hint about how to stay safe."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Valentin writes a free one-page checklist, 'what to collect for a capital declaration', shares it himself in two groups of self-employed people with a waiting-list link for a ₪99 guided version, and counts the sign-ups. In the same week he asks one tax consultant whether a paid checklist tool that neither files nor advises needs a licence."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: sell the next declaration, not this one. A second declaration costs more at the accountant (Mento lists it from ₪3,500 against ₪2,000 for the first), and by then nobody has kept the papers. A yearly 'asset snapshot': every 31 December the customer gets a reminder, fills in ten numbers and saves a dated PDF with the supporting documents in their own cloud folder, so any later declaration takes an hour. That makes it recurring, it sits next to the dated WhatsApp record on this dashboard, and a white-label version could go to accountants to send to their clients. Untested: whether anyone pays today for a demand that may arrive in five years, and whether it can work without holding customers' financial data."
+        }
+      ],
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12T12:45:47Z",
+      "hero_image_url": "images/capital-declaration-prep-helper-concept.jpg",
+      "image_credit": "Concept illustration drawn by Claude on 12 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Maariv (Hebrew): capital declarations become digital-only on 1 Jan 2027, 23 Nov 2026",
+          "url": "https://www.maariv.co.il/economy/israel/article-1391303"
+        },
+        {
+          "label": "CPA Amit Elhadad (Hebrew): price ranges for accountants' work, 4 Jan 2026",
+          "url": "https://amitcpa.co.il/%D7%9B%D7%9E%D7%94-%D7%A2%D7%95%D7%9C%D7%94-%D7%A8%D7%95%D7%90%D7%94-%D7%97%D7%A9%D7%91%D7%95%D7%9F/"
+        },
+        {
+          "label": "Mento (Hebrew): price list of a tax and bookkeeping firm",
+          "url": "https://www.mento.co.il/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F-%D7%94%D7%A0%D7%94%D7%9C%D7%AA-%D7%97%D7%A9%D7%91%D7%95%D7%A0%D7%95%D7%AA/13/"
+        },
+        {
+          "label": "tax1325.co.il (Hebrew): self-serve Form 1325 tool at ₪89",
+          "url": "https://tax1325.co.il/"
+        },
+        {
+          "label": "tax4broker.com (Hebrew): self-serve broker tax forms at ₪119 a report",
+          "url": "https://tax4broker.com/"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "From 1 Jan 2027 anyone required to file a capital declaration can do so only through the Tax Authority's digital system; paper and scanned forms will not be accepted. The system opened in May 2025 and was optional until then. Only people who received a demand from the assessing office must file, within 120 days (Maariv, 23 Nov 2026). The article gives no number of declarations a year",
+          "value": "",
+          "source_url": "https://www.maariv.co.il/economy/israel/article-1391303"
+        },
+        {
+          "metric": "What an accountant charges: ₪1,000 to ₪1,800 for a capital declaration, given as a general price range by the office of CPA Amit Elhadad, Ramat HaSharon (page published 4 Jan 2026; VAT not stated for this item)",
+          "value": "",
+          "source_url": "https://amitcpa.co.il/%D7%9B%D7%9E%D7%94-%D7%A2%D7%95%D7%9C%D7%94-%D7%A8%D7%95%D7%90%D7%94-%D7%97%D7%A9%D7%91%D7%95%D7%9F/"
+        },
+        {
+          "metric": "A second price list: a first capital declaration from ₪2,000 and a second one from ₪3,500, before VAT (Mento, a tax and bookkeeping firm in Tel Aviv; undated page)",
+          "value": "",
+          "source_url": "https://www.mento.co.il/%D7%9E%D7%97%D7%99%D7%A8%D7%95%D7%9F-%D7%94%D7%A0%D7%94%D7%9C%D7%AA-%D7%97%D7%A9%D7%91%D7%95%D7%A0%D7%95%D7%AA/13/"
+        },
+        {
+          "metric": "Israelis already pay for self-serve tax paperwork: tax1325.co.il sells a package that turns foreign-broker files into Form 1325 for ₪89. Its terms say the output is not tax advice and should be filed only after a professional approves it; the operator is not named",
+          "value": "",
+          "source_url": "https://tax1325.co.il/"
+        },
+        {
+          "metric": "A second one: tax4broker.com charges ₪119 a report, or ₪297 with staff help, for the broker attachments to the annual return, and says it does not file for the customer. The footer names a company and two CPAs as partners",
+          "value": "",
+          "source_url": "https://tax4broker.com/"
+        },
+        {
+          "metric": "Volume is not confirmed: a research agent saw a headline saying more than 100,000 people a year are required to file, in a search snippet only; the page was not opened",
+          "value": "",
+          "source_url": null
+        },
+        {
+          "metric": "Competition: four Hebrew searches by a research agent on 12 Dec 2026 found accountants and the free government system, and no self-serve helper for the capital declaration. A search result, not proof that none exists",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. A questionnaire and a worksheet can be built with ordinary web tools; the cost of a legal opinion and of professional insurance is not quoted.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Licensing: preparing tax documents for pay may be reserved in Israel for accountants, lawyers and licensed tax consultants. Not checked; get a professional's opinion before building. Both existing tools say they are not tax advice, and one names CPAs as partners.",
+        "IP: none expected. Write your own explanations, do not copy the Tax Authority's or an accountant's guide, and do not use the Tax Authority's logo or make the site look official.",
+        "Liability: a wrong declaration can lead to a tax assessment years later, and a disclaimer may not be enough. Professional insurance was not checked or priced.",
+        "Privacy: the tool touches a person's full financial picture. The duties under the Privacy Protection Law (Amendment 13) were not checked; design it so the figures stay in the customer's browser.",
+        "Israel: a one-off purchase in a small market whose size is not confirmed, and the free government system may guide people well enough. The system sits behind a login, so the scan could not look at it.",
+        "Payments: an Israeli payment processor is needed for shekel sales. Not checked."
+      ],
+      "how_to_launch": [
+        "Ask the licence question: Valentin asks a tax consultant or a lawyer this week whether a paid checklist and questionnaire that neither files nor advises needs a licence. If the answer is yes, stop or find a licensed partner.",
+        "Walk the system: Valentin sits with someone who has received a demand, goes through the digital system's screens with them and notes every field and every place they get stuck.",
+        "Free checklist: Valentin publishes the one-page list of what to collect and counts downloads and waiting-list sign-ups.",
+        "First sale: the guided questionnaire and worksheet at about ₪99, the range the broker-form tools charge.",
+        "Measure: paid orders from strangers, refund requests, and the questions that show where the tool is not enough."
+      ]
+    },
+    {
+      "id": "rental-handover-condition-reports",
+      "title": "Move-in and move-out condition reports for rentals",
+      "one_line_pitch": "A neutral, dated photo report of a rented flat's condition, signed by landlord and tenant at handover.",
+      "why_its_hot": "UK inventory clerks charge £80 to £200 for a check-in report on a one-bed flat (August, a UK landlord-app vendor, 7 Sep 2026); four Israeli small-claims deposit rulings in Oct 2026 turned on proof (Bizportal)",
+      "category": "service",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 39,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "An established paid trade in Britain, and Israeli courts that decide deposit fights on photos and receipts, but no Israeli price or provider was found, nothing obliges anyone to buy a report and most people film the flat on their own phone.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: sell to whoever has the problem more than once: landlords with two or more flats, small property managers and owners who live abroad. One fixed price by number of rooms, about 45 minutes on site, and a PDF with dated photos of every room, meter readings, a key count and both signatures. Record the condition only; an opinion on defects is the engineers' home-inspection trade, which is crowded and regulated differently."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: the deposit is capped at three months' rent or a third of the contract's rent, whichever is lower (Mako), so a few thousand shekels ride on every handover and a report costing a few hundred is in proportion. Owners abroad and tenants who are new immigrants cannot easily attend a handover or argue about it in Hebrew, which ties this to the settling-in help for immigrants on this dashboard. When the rental season peaks was not checked."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Valentin does three free reports for people he knows who are moving in or out this month, times each one and asks at the end what they would have paid. In the same week he posts one fixed-price offer himself in two rental groups and counts the enquiries."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: take Valentin out of the flat. A guided page on the phone walks landlord and tenant through the home room by room ('now the inside of the oven'), stamps the time, collects both signatures on the screen and emails one PDF, sold per report for much less than a visit, with the visit kept as the premium tier. A business-to-business version is licensed to property managers and student housing, a 'move-out day' bundle pairs it with the oven deep-cleaning on this dashboard, and the public deposit rulings are ready-made content ('the photo that would have saved this deposit'). Untested: whether a self-made report carries the weight of a neutral third party's in small claims, and whether anyone pays when a phone video is free."
+        }
+      ],
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12T12:45:47Z",
+      "hero_image_url": "images/rental-handover-condition-reports-concept.jpg",
+      "image_credit": "Concept illustration drawn by Claude on 12 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "August (UK landlord-app vendor): prices of inventory clerks and software, 7 Sep 2026",
+          "url": "https://www.augustapp.com/blog/best-inventory-services-for-landlords"
+        },
+        {
+          "label": "Mako (Hebrew): renters' rights, deposits and disputes, 2 Aug 2026",
+          "url": "https://www.mako.co.il/news-money/real_estate/Article-50e70f3a1f0cf91027.htm"
+        },
+        {
+          "label": "Bizportal (Hebrew): four small-claims rulings on rental deposits, 4 Nov 2026",
+          "url": "https://www.bizportal.co.il/takdin/news/article/20047192"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Britain, where this is an ordinary trade: an independent clerk charges £80 to £200 for a check-in report with inventory on an unfurnished one-bed flat and £150 to £350 on a furnished three-bed house; a check-out is typically £70 to £150 and an interim inspection £50 to £100; software for self-made reports costs about £5 to £15 a property a month (August blog, 7 Sep 2026). August sells a landlord app, so this is a vendor's page, not a neutral survey",
+          "value": "",
+          "source_url": "https://www.augustapp.com/blog/best-inventory-services-for-landlords"
+        },
+        {
+          "metric": "Israel: 'almost a third of the public' lives in a rented flat, and deposit disputes arise almost always over the flat's condition at move-out (Mako, 2 Aug 2026, crediting Bizportal; no source is given for the share). The deposit is capped at the lower of three months' rent or a third of the contract's total rent and must be returned within 60 days",
+          "value": "",
+          "source_url": "https://www.mako.co.il/news-money/real_estate/Article-50e70f3a1f0cf91027.htm"
+        },
+        {
+          "metric": "Proof decides the cases: Bizportal (4 Nov 2026) reports four small-claims rulings from October 2026 under the headline that courts require landlords to prove every shekel they set off. Landlords in Bat Yam, Ariel and Rishon LeZion were ordered to return deposits (₪6,158 in Bat Yam; a ₪15,000 deposit and a ₪22,500 cheque in Ariel), and in Eilat most of a landlord's damage claims failed for lack of photos, receipts or quotes",
+          "value": "",
+          "source_url": "https://www.bizportal.co.il/takdin/news/article/20047192"
+        },
+        {
+          "metric": "Competition in Israel: Hebrew searches by a research agent on 12 Dec 2026 found no neutral handover-report service. A search result, not proof that none exists; home-inspection engineers and property managers may offer it under another name",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "A phone, a tripod and a report template. No quote was collected for professional insurance.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "GB",
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Licensing: no licence is expected for recording a flat's condition without an engineering opinion, but this was not legally checked. Anything that reads as an opinion on defects or structure belongs to licensed engineers.",
+        "IP: none expected. Write your own report template and do not copy a British inventory firm's forms.",
+        "Israel: there is no local price proof, nothing forces either side to order a report, and the habit is to film the flat for free. The weight a small-claims court gives a third party's report over a party's own video was not checked.",
+        "Neutrality and liability: one side pays, yet the report is sold as neutral, and its author may be called to testify. Insurance was not checked.",
+        "Time for money: every report is a visit, so income is capped by hours unless a self-serve version works.",
+        "Privacy: the report is full of photos of someone's home. Keep them with both sides' consent; the Privacy Protection Law duties were not checked."
+      ],
+      "how_to_launch": [
+        "Three free reports: Valentin does them this week for people he knows, times each one and asks what they would have paid.",
+        "Price list: a fixed price by number of rooms, set from what those three said; the British range is only a starting point.",
+        "First paid reports: Valentin offers them to landlords with two or more flats and to owners who live abroad.",
+        "Property managers: Valentin offers small managers a per-report rate for every handover they run.",
+        "Measure: minutes per report, the price people accept and how many order a second time."
       ]
     }
   ]
