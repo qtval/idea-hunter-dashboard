@@ -1863,7 +1863,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 17,
+      "rank": 18,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -1961,7 +1961,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 18,
+      "rank": 19,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -2076,7 +2076,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 19,
+      "rank": 20,
       "rank_change": 0,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -2180,7 +2180,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 20,
+      "rank": 21,
       "rank_change": 0,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -2293,7 +2293,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 21,
+      "rank": 22,
       "rank_change": 0,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -2391,7 +2391,7 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 22,
+      "rank": 23,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -2522,7 +2522,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 23,
+      "rank": 24,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2616,7 +2616,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 25,
+      "rank": 27,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -2640,7 +2640,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-10T12:43:39Z",
+      "last_updated": "2026-12-12T03:04:10Z",
       "hero_image_url": null,
       "image_credit": null,
       "extra_images": [],
@@ -2672,6 +2672,10 @@
         {
           "label": "mako: TikTok's Discovery report, padel and craft searches (Hebrew, 20 Nov 2026)",
           "url": "https://www.mako.co.il/nexter-news/Article-e4df0ebd957f1a1027.htm"
+        },
+        {
+          "label": "Globes (Hebrew): padel courts in Israel, racket and court prices",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001534598"
         }
       ],
       "demand_evidence": [
@@ -2714,6 +2718,16 @@
           "metric": "TikTok's 'Discovery on TikTok' 2026 report (users aged 16 to 24): padel searches up 2,275% in Britain and 1,807% in Germany. The article gives the data window, Jul 2024 to Aug 2026, but no comparison period or base volume (mako, 20 Nov 2026)",
           "value": "",
           "source_url": "https://www.mako.co.il/nexter-news/Article-e4df0ebd957f1a1027.htm"
+        },
+        {
+          "metric": "Israel: there was not one padel court in 2019 and about 150 were operating by the end of 2025, by estimate; a racket costs ₪1,100 to ₪1,500 and court hire about ₪100 to ₪220 an hour. The same article quotes operators warning of saturation (Globes, 12 Feb 2026)",
+          "value": "",
+          "source_url": "https://www.globes.co.il/news/article.aspx?did=1001534598"
+        },
+        {
+          "metric": "A second thing to sell at the same clubs: racket crack repair. A research agent reports Spanish workshops charging about €22 to €35 and found no Israeli repairer in two Hebrew searches; neither was checked by Claude",
+          "value": "",
+          "source_url": null
         }
       ],
       "trend_data": [],
@@ -2751,7 +2765,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 26,
+      "rank": 28,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -2852,7 +2866,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 27,
+      "rank": 29,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-10",
@@ -2997,7 +3011,7 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 28,
+      "rank": 30,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-10",
@@ -3158,7 +3172,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 29,
+      "rank": 31,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -3252,7 +3266,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 30,
+      "rank": 32,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -3349,7 +3363,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 31,
+      "rank": 33,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -3432,7 +3446,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 32,
+      "rank": 35,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -3545,7 +3559,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 24,
+      "rank": 25,
       "rank_change": 8,
       "status": "rising",
       "verdict": "maybe",
@@ -3687,7 +3701,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 33,
+      "rank": 36,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -3770,7 +3784,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 34,
+      "rank": 37,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -3910,7 +3924,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 35,
+      "rank": 38,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -4013,7 +4027,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 36,
+      "rank": 39,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -4139,7 +4153,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 37,
+      "rank": 40,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -4265,7 +4279,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 38,
+      "rank": 41,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -4357,7 +4371,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 39,
+      "rank": 42,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -4448,7 +4462,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 40,
+      "rank": 43,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -4581,7 +4595,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 41,
+      "rank": 44,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -4699,7 +4713,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 42,
+      "rank": 45,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -4786,7 +4800,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 43,
+      "rank": 46,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -4877,7 +4891,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 44,
+      "rank": 47,
       "rank_change": 0,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -4946,7 +4960,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 45,
+      "rank": 48,
       "rank_change": 0,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -5006,7 +5020,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 46,
+      "rank": 49,
       "rank_change": 0,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -5070,7 +5084,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 47,
+      "rank": 50,
       "rank_change": 0,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -5139,7 +5153,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 48,
+      "rank": 51,
       "rank_change": 0,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -5195,7 +5209,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 49,
+      "rank": 52,
       "rank_change": 0,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -5264,7 +5278,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 50,
+      "rank": 53,
       "rank_change": 0,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -5327,7 +5341,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 51,
+      "rank": 54,
       "rank_change": 0,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -5395,7 +5409,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 52,
+      "rank": 55,
       "rank_change": 0,
       "status": "stable",
       "verdict": "skip",
@@ -5471,7 +5485,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 53,
+      "rank": 56,
       "rank_change": 0,
       "status": "stable",
       "verdict": "skip",
@@ -5545,6 +5559,378 @@
         "Do not launch the faceless version.",
         "Use video as marketing instead: one original short a day for the idea Valentin picks.",
         "Measure link clicks and orders, not views."
+      ]
+    },
+    {
+      "id": "helmet-cleaning-vending-machine",
+      "title": "Self-service helmet-cleaning machine for riders",
+      "one_line_pitch": "A pay-per-use box at garages, petrol stations and courier hubs that cleans and dries a rider's helmet in minutes.",
+      "why_its_hot": "Go Clean (Philippines) says it has sold nearly 1,000 helmet-cleaning machines (Radar, founder's claim, Jan 2026)",
+      "category": "local",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 17,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "The machines are spreading across South-East Asia and no Israeli operator turned up, but the sales figures are founders' claims, Taiwanese riders say the effect fades within half an hour, and import approvals are not checked.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: do not scatter machines. Put the first one where riders already wait, such as a courier hub, a motorcycle garage or a large two-wheeler parking area, and offer it to the host as an extra that brings riders in."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: Israeli summers make a sweaty helmet a daily problem, and almost nobody carries coins, so the machine needs the card and phone-payment reader that Israeli vending machines already use. A 2024 Hebrew pitch deck proposed this same machine and I found no sign that it launched: the gap looks open, but someone has already thought of it."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Before importing anything: Valentin asks 20 riders what they would pay for a clean and asks two garages or one courier-fleet manager whether they would host a machine. In parallel he requests single-unit quotes with CE documents from two makers."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: sell clean helmets to fleets, not single cleans to riders. A monthly plan for delivery fleets and for scooter and e-bike rental firms, with the machine in their depot and a 'cleaned today' tag on every shared helmet. A second twist: the machine's screen and wrap are advertising space for insurers and gear shops, the same model as the ad-funded bakery bags on this dashboard. Untested: whether fleets would pay, and whether a short cycle really cleans the lining."
+        }
+      ],
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12T03:04:10Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Radar (Philippines): Go Clean's founder on nearly 1,000 machines sold",
+          "url": "https://radar.ph/from-viral-idea-to-nationwide-rollout-how-a-gen-z-founder-built-go-cleans-helmet-cleaning-empire/"
+        },
+        {
+          "label": "Daily Tribune (Philippines): Go Clean machine prices",
+          "url": "https://tribune.net.ph/2025/10/03/gen-z-ceo-turns-smelly-helmets-into-fortune"
+        },
+        {
+          "label": "GMA News (Filipino): a second operator's machine cost and takings",
+          "url": "https://www.gmanetwork.com/news/balitambayan/trending/920402/helmet-cleaning-vendo-machine-epektibo-kaya-nakakalinis-at-kumusta-naman-ang-kita/story/"
+        },
+        {
+          "label": "Rojak Daily (Malaysia): RM5.90 helmet-cleaning machine at a transport terminal",
+          "url": "https://gempak.com/rojakdaily/lifestyle/theres-hidden-machine-tbg-cleans-your-smelly-helmet-rm590"
+        },
+        {
+          "label": "TVBS (Taiwan, Chinese): riders and a helmet shop criticise the machines",
+          "url": "https://cars.tvbs.com.tw/life/342384"
+        },
+        {
+          "label": "Maariv (Hebrew): vehicles registered in Israel in 2025, CBS figures",
+          "url": "https://www.maariv.co.il/news/israel/article-1378411"
+        },
+        {
+          "label": "Prezi (Hebrew): a 2024 pitch deck for a helmet-cleaning machine in Israel",
+          "url": "https://prezi.com/p/ovmfttnixphn/presentation/"
+        },
+        {
+          "label": "Ouyuan (China): single-helmet machine specification",
+          "url": "https://ouyuan-id.pages.dev/en/produk/oytk2501-1/"
+        },
+        {
+          "label": "Ouyuan (China): FAQ on power, cycle time and payment",
+          "url": "https://ouyuan-id.pages.dev/en/faq/"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Philippines: the founder of Go Clean says he has sold nearly 1,000 helmet-cleaning vending machines nationwide as of 2025, about 200 of them in Cavite province, to shops, laundries and petrol stations that charge ₱25 a clean. His own claim, not independently checked (Radar, 28 Jan 2026)",
+          "value": "",
+          "source_url": "https://radar.ph/from-viral-idea-to-nationwide-rollout-how-a-gen-z-founder-built-go-cleans-helmet-cleaning-empire/"
+        },
+        {
+          "metric": "The same company's machines are priced between ₱44,000 and ₱55,000 depending on the model, and it says it can build up to 60 a day (Daily Tribune, 4 Oct 2025)",
+          "value": "",
+          "source_url": "https://tribune.net.ph/2025/10/03/gen-z-ceo-turns-smelly-helmets-into-fortune"
+        },
+        {
+          "metric": "A second Philippine operator, Quick Fresh, paid ₱265,000 for each imported machine, charges ₱100 a clean, reports about 10 cleans per machine and claims at least ₱30,000 a month, depending on location. Self-reported (GMA News, 13 Sep 2024)",
+          "value": "",
+          "source_url": "https://www.gmanetwork.com/news/balitambayan/trending/920402/helmet-cleaning-vendo-machine-epektibo-kaya-nakakalinis-at-kumusta-naman-ang-kita/story/"
+        },
+        {
+          "metric": "Malaysia: a cashless machine in the car park of the Gombak transport terminal cleans a helmet in under 10 minutes for RM5.90, run by a hygiene brand with a vending company; social posts report more of them at malls (Rojak Daily, 11 May 2026)",
+          "value": "",
+          "source_url": "https://gempak.com/rojakdaily/lifestyle/theres-hidden-machine-tbg-cleans-your-smelly-helmet-rm590"
+        },
+        {
+          "metric": "Counter-signal from Taiwan: riders who used coin-operated helmet washers said the fragrance lasts half an hour and then the smell returns, and a helmet-shop manager said the machines treat only the surface and repeated heat can warp the lining (TVBS, 22 Oct 2026)",
+          "value": "",
+          "source_url": "https://cars.tvbs.com.tw/life/342384"
+        },
+        {
+          "metric": "Israel: 178,694 motorcycles were registered in 2025, out of 4,370,695 motor vehicles (Central Bureau of Statistics figures reported by Maariv, 18 Oct 2026). E-bike and scooter riders are not in that number",
+          "value": "",
+          "source_url": "https://www.maariv.co.il/news/israel/article-1378411"
+        },
+        {
+          "metric": "Israel, the gap: Hebrew and English searches on 12 Dec 2026 found only cleaning sprays, wipes and a home dryer for sale, plus a Hebrew pitch deck from November 2024 proposing this machine for garages and malls. No operating machine was found, which is a search result and not proof",
+          "value": "",
+          "source_url": "https://prezi.com/p/ovmfttnixphn/presentation/"
+        },
+        {
+          "metric": "What the machine is: a Chinese maker's single-helmet unit is about 0.36 square metres, weighs about 110 kg, draws 1,100 to 2,100 W from a wall socket, runs a 7 or 12 minute cycle with UV, ozone and hot-air drying, and takes QR, contactless cards, coins and notes. The price is on request; the maker's own example assumes a $1 clean",
+          "value": "",
+          "source_url": "https://ouyuan-id.pages.dev/en/produk/oytk2501-1/"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Go Clean's machines sell for ₱44,000 to ₱55,000 in the Philippines, and another operator paid ₱265,000 for an imported one. No quote for a single machine delivered to Israel, with shipping, VAT, approvals and a card reader, has been obtained.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "PH",
+        "MY",
+        "TW",
+        "CN",
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: Go Clean, Quick Fresh and Kleenso are other companies' names; use your own name and artwork on the machine. Whether any machine design is patented was not checked.",
+        "Israel: an imported electrical machine with UV and ozone has to meet Israeli standards, and one with a SIM or Wi-Fi module may need Ministry of Communications approval. Neither was checked, and nor were customs, VAT or the host's business-licence position.",
+        "It may not clean well enough: Taiwanese riders say the smell is back within half an hour, and a helmet damaged by heat is a safety and liability problem.",
+        "Every demand number is a founder's or seller's claim from countries where motorcycles are the main transport and a clean costs well under a dollar. Israel has far fewer riders and there is no evidence yet of what they would pay.",
+        "Machines left outdoors get vandalised, and one machine is one location: a poor site earns nothing."
+      ],
+      "how_to_launch": [
+        "Ask riders and hosts this week: Valentin asks 20 riders what they would pay and two garages or courier hubs whether they would host a machine.",
+        "Get two single-unit quotes: with CE documents, voltage, payment options and spare parts, and ask a customs agent which approvals an ozone and UV machine needs.",
+        "Test the clean before buying: ask the maker for video of a full cycle on a sweaty lining, and read helmet makers' care instructions on heat.",
+        "Place one machine: on a revenue share with one host, taking cards and phone payments.",
+        "Measure for 60 days: cleans per day, repeat users and faults, before ordering a second machine."
+      ]
+    },
+    {
+      "id": "phone-locking-pouches-israel",
+      "title": "Phone-locking pouches for schools and phone-free events",
+      "one_line_pitch": "Lockable pouches that keep phones shut away during school, shows and weddings, sold or rented with the unlocking magnets.",
+      "why_its_hot": "Yondr: more than 3 million students use its locking phone pouches every school day (company press release, Apr 2026)",
+      "category": "physical product",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 26,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Standard kit in schools abroad, and Israel's primary schools banned phones in February 2026, but the ministry lets phones stay in the bag, schools buy slowly and the leading maker holds patents.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: leave school tenders for later. Rent a few hundred pouches by the evening to weddings, bar and bat mitzvahs, comedy nights and company days that want a phone-free room. One event pays at once; a school takes a budget cycle."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: secondary-school principals set their own phone policy, so the buyer is one principal or one parents' committee, not the ministry. Religious schools and youth camps that already restrict phones may be the easiest first customers. That is a guess; nobody was asked."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Order ten generic pouches and one magnet. Valentin then offers a free phone-free evening to one organiser or teacher he knows and watches what goes wrong: the queue at the exit, pouches forced open, complaints."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: sell the phone-free evening, not the pouch. A host's kit with pouches, a printed sign, a table game for the hour without phones and an instant-photo corner so guests still go home with pictures; it bundles with the decorate-your-own craft bar on this dashboard. A recurring version: a 'phone-free Friday dinner' box for families. Untested: whether hosts will pay for an absence, and whether guests accept it."
+        }
+      ],
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12T03:04:10Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Business Wire: Yondr press release, 3 million students",
+          "url": "https://www.businesswire.com/news/home/20260413255451/en/"
+        },
+        {
+          "label": "Yondr: FAQ on how the pouches work, and its patent notice",
+          "url": "https://www.overyondr.com/faq"
+        },
+        {
+          "label": "TTS (UK school supplier): generic locking pouch, £19.99 before VAT",
+          "url": "https://www.tts-group.co.uk/go2-locking-pouch-for-mobile-phones/1055717.html"
+        },
+        {
+          "label": "Ynet (Hebrew): the phone ban in Israeli primary schools from 2 Feb 2026",
+          "url": "https://www.ynet.co.il/news/article/ryliyewuzx"
+        },
+        {
+          "label": "Ice (Hebrew): locking pouches in US schools and Tel Aviv's phone-locker pilot",
+          "url": "https://www.ice.co.il/career/news/article/1084026"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Yondr says more than 3 million students worldwide start the day in a school that uses its pouches. A vendor press release; the page's address is dated 13 Apr 2026",
+          "value": "",
+          "source_url": "https://www.businesswire.com/news/home/20260413255451/en/"
+        },
+        {
+          "metric": "Yondr says it works with thousands of schools in 27 countries and all 50 US states, and runs staffed phone-free shows where pouches are unlocked with magnets at the exits (company FAQ, copy of 11 Dec 2026)",
+          "value": "",
+          "source_url": "https://www.overyondr.com/faq"
+        },
+        {
+          "metric": "A generic version is ordinary school-supply stock in the UK: TTS lists the GO2 locking pouch at £19.99 before VAT, with a 30-pack and a separate unlocking magnet (part of the page was read through a summary, so which pack the price applies to is not confirmed)",
+          "value": "",
+          "source_url": "https://www.tts-group.co.uk/go2-locking-pouch-for-mobile-phones/1055717.html"
+        },
+        {
+          "metric": "Israel: from 2 Feb 2026 phones are banned in primary schools for the whole day, breaks included, and are to be kept switched off in the bag or elsewhere as staff decide; in secondary schools the principal sets the policy (Ynet, 28 Jan 2026)",
+          "value": "",
+          "source_url": "https://www.ynet.co.il/news/article/ryliyewuzx"
+        },
+        {
+          "metric": "Israel is already trying hardware for this: the Tel Aviv municipality began a pilot in five schools with lockers where pupils leave their phones (Ice, 15 Sep 2025). Lockers, not pouches",
+          "value": "",
+          "source_url": "https://www.ice.co.il/career/news/article/1084026"
+        },
+        {
+          "metric": "Four Hebrew and English searches on 12 Dec 2026 found no Israeli seller or renter of locking phone pouches. That is a search result, not proof that none exists",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "A UK school supplier lists a generic pouch at £19.99 before VAT. Factory prices for a few hundred pouches and magnets were not quoted.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US",
+        "GB",
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: Yondr says its products are covered by US patents 9,819,788 and 10,623,957. Whether equivalent patents are registered in Israel was not checked; ask a patent attorney before importing look-alike pouches, and do not use the Yondr name.",
+        "Israel: the Education Ministry's rule lets phones stay switched off in the bag, so no school has to buy anything, and school purchasing is slow. Import duty and VAT on the pouches were not checked.",
+        "Israel: people rely on their phones for Home Front alerts. A locked pouch does not silence a phone, but hosts and parents will ask, and an event needs a fast way to unlock everyone.",
+        "Pupils abroad are reported to defeat the pouches with spare phones or by forcing the lock; no figure was checked. Lost and broken pouches are a running cost."
+      ],
+      "how_to_launch": [
+        "Buy ten pouches and one magnet this week: test them on your own phone, including whether an alert is still heard through the pouch.",
+        "Run one free phone-free evening: Valentin offers it to an organiser he knows and times the hand-out and the unlock at the exit.",
+        "Ask a patent attorney one question: whether Yondr's patents are registered in Israel.",
+        "Price a rental per guest: and offer it to three event planners; Valentin makes the calls.",
+        "Approach one secondary school after an event has worked: with the pilot's photos and numbers."
+      ]
+    },
+    {
+      "id": "mosquito-trap-service-plan",
+      "title": "Mosquito traps on a monthly service plan",
+      "one_line_pitch": "Install professional mosquito traps in gardens, event venues and cafe patios, then empty and refill them every month.",
+      "why_its_hot": "Qista (France) sells its mosquito traps in more than 32 countries and forecast €6M revenue for 2024 (Presse-citron)",
+      "category": "service",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 34,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "The traps are sold in Israel with no service attached and makers abroad run monthly service through local partners, but no price for such a plan was found anywhere and the pest-control licence question is open.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: sell 'a garden you can sit in from April to October' to private homes in one town, as a season pass paid up front, and not single traps. Density is the business: ten gardens on neighbouring streets is one afternoon's round."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: venues answer mosquitoes today with fogging every two to three weeks. A quiet trap plan with no spraying is the pitch for kindergartens, cafe patios and event gardens that do not want chemicals near children and food. First check whether servicing traps counts as pest control under the Environmental Protection Ministry's licence."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Buy one professional trap and lure from the Israeli importer, run it for three weeks in one garden, count and photograph the catch, and ask five neighbours whether they would pay a monthly fee for the same."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: make the catch the product. Each visit sends the customer a photo and a count of what the trap caught, and a neighbourhood map shows where mosquitoes are worst this week; the map is free content for local Facebook groups and a reason for the next street to sign up. A business version: a 'serviced monthly, no spraying' sign for cafe patios. Untested: whether catches fall enough for customers to feel the difference."
+        }
+      ],
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12T03:04:10Z",
+      "hero_image_url": null,
+      "image_credit": null,
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Presse-citron (French): Qista's sales, countries and customers",
+          "url": "https://www.presse-citron.net/qui-est-qista-cette-petite-start-up-francaise-qui-promet-de-nous-debarrasser-des-moustiques/"
+        },
+        {
+          "label": "Biogents (Germany): mosquito traps with monthly service for hotels and restaurants",
+          "url": "https://eu.biogents.com/mosquito-traps-and-service-the-professional-solution/"
+        },
+        {
+          "label": "Oritec (Israel, Hebrew): trap and lure prices, sold without service",
+          "url": "https://oritec.co.il/"
+        },
+        {
+          "label": "Madbirim (Israel, Hebrew): pest-control prices for halls and event gardens",
+          "url": "https://www.madbirim.net/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%94%D7%93%D7%91%D7%A8%D7%94/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%90%D7%95%D7%9C%D7%9E%D7%95%D7%AA-%D7%95%D7%92%D7%A0%D7%99-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D/"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "France: the trap maker Qista sells in more than 32 countries and has sold 'thousands' of units since 2016; half its sales are to private individuals and the rest to towns such as Marseille and Toulouse, restaurants and hotels. It planned €6M revenue for 2024 and €10M for 2025, which are forecasts and not results (Presse-citron, 4 Jul 2024)",
+          "value": "",
+          "source_url": "https://www.presse-citron.net/qui-est-qista-cette-petite-start-up-francaise-qui-promet-de-nous-debarrasser-des-moustiques/"
+        },
+        {
+          "metric": "Germany: Biogents sells 'mosquito traps and service' to hotels, restaurants and campsites: installation plus a regular monthly visit to change catch bags and attractants and maintain the CO2 source, carried out by local partners, and its page says it is looking for more service partners (page modified 4 Mar 2024). No prices are published",
+          "value": "",
+          "source_url": "https://eu.biogents.com/mosquito-traps-and-service-the-professional-solution/"
+        },
+        {
+          "metric": "Israel: Oritec sells garden and professional traps, Biogents models included, at ₪399 to ₪849 and lures at ₪124 to ₪195 that last two to five months. Its site offers no rental, installation or service plan (read 12 Dec 2026)",
+          "value": "",
+          "source_url": "https://oritec.co.il/"
+        },
+        {
+          "metric": "What Israeli venues pay now: a pest-control firm lists a visit to a hall or event garden from ₪320 and mosquito treatment from ₪270, by fogging, repeated every two to three weeks in season. A company's marketing page, partly read through a summary; traps are not mentioned",
+          "value": "",
+          "source_url": "https://www.madbirim.net/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%94%D7%93%D7%91%D7%A8%D7%94/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%90%D7%95%D7%9C%D7%9E%D7%95%D7%AA-%D7%95%D7%92%D7%A0%D7%99-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D/"
+        },
+        {
+          "metric": "One Hebrew search on 12 Dec 2026 found pest-control firms that fog and none that offers a trap service plan. A thin check, not proof that none exists",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "A professional trap costs ₪639 to ₪849 at retail in Israel and a lure ₪124 to ₪195. Trade prices and the cost of CO2, where a trap uses it, were not quoted.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "FR",
+        "DE",
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: Biogents, Qista and Oritrap are other companies' brands. Service their traps under your own business name and do not repeat their efficacy claims as your own.",
+        "Israel: pest control is a licensed trade under the Environmental Protection Ministry. Whether installing and servicing traps with lures, with no pesticide, needs that licence was not checked, and the answer decides whether one person can start this.",
+        "Efficacy: the only figures are the makers' own (Biogents says 'up to 93%' fewer bites). A customer who is still bitten cancels.",
+        "Seasonal income, roughly April to October, and licensed pest controllers can add traps to their own rounds once the idea is shown to work.",
+        "No price for a trap service plan was found in any country, so the monthly fee is a guess until customers are asked."
+      ],
+      "how_to_launch": [
+        "Run one trap for three weeks: in one garden, with a count and photos of the catch.",
+        "Settle the licence question: Valentin asks a licensed pest controller or the ministry's pest-control unit whether servicing traps needs a licence.",
+        "Sell five season passes on one street: install, then visit monthly.",
+        "Ask the importer for trade prices: before buying more than five traps.",
+        "Measure renewals in October: and how many customers came from a neighbour."
       ]
     }
   ]
