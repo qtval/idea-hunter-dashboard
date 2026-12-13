@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-13T00:45:18Z",
-  "previous_scan_at": "2026-12-12T18:48:59Z",
-  "scan_id": "scan_20261213_0045_claude",
+  "generated_at": "2026-12-13T06:51:41Z",
+  "previous_scan_at": "2026-12-13T00:45:18Z",
+  "scan_id": "scan_20261213_0651_claude",
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
@@ -792,8 +792,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 7,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Cheap, home-based, and no Israeli provider turned up, but every number is the franchisor's own and the job is pure advertising sales.",
       "take": [
@@ -881,8 +881,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 8,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Verified revenue and nothing to ship, but the sums are small, growth depends on Google ranking and English competitors already exist.",
       "take": [
@@ -970,8 +970,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 9,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Paid clipping tools prove the demand and the open-source tools are weak in Hebrew, but Israeli demand and prices were not checked, and phone apps with Hebrew captions may be good enough for many buyers.",
       "take": [
@@ -1067,8 +1067,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 10,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "One person's Stripe-verified sales within a month of launch, but it is a single seller, purely seasonal, and this season ends in three weeks.",
       "take": [
@@ -1090,7 +1090,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-12T03:45:43Z",
+      "last_updated": "2026-12-13T06:51:41Z",
       "hero_image_url": "images/personalised-ai-character-video-kids-concept.jpg",
       "image_credit": "Concept illustration drawn by Claude on 12 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
       "extra_images": [],
@@ -1137,6 +1137,11 @@
           "metric": "Update: Nordpolgruß's revenue for the last 30 days rose to $9,244 and its total to $13,606 (TrustMRR data feed, copy of 9 Dec 2026, Stripe as payment provider)",
           "value": "",
           "source_url": "https://trustmrr.com/api/ai/discovery"
+        },
+        {
+          "metric": "Update: Nordpolgruß's revenue for the last 30 days stood at $11,206 and its total at $15,568, still a team of one with no subscriptions, so $11,206 of everything it has earned came in the last 30 days (TrustMRR, verified with a Stripe API key, page updated 12 Dec 2026)",
+          "value": "",
+          "source_url": "https://trustmrr.com/startup/nordpolgruss"
         }
       ],
       "trend_data": [],
@@ -1174,8 +1179,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 11,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-10T15:29:48Z",
       "hero_image_url": "images/coloring-blanket.jpg",
@@ -1294,8 +1299,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 12,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Israelis are ordering more event merchandise from abroad and the local sellers checked take 8 to 14 business days, so speed is a real gap, but kippot sell for about ₪5 each and AliExpress and SHEIN win on price, leaving little margin outside kits and rush orders.",
       "take": [
@@ -1657,8 +1662,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 15,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "People keep building this for themselves and no product turned up, but the evidence is hobby projects with single-digit stars, demand rises and falls with the war, and a missed alert is a serious liability.",
       "take": [
@@ -1766,6 +1771,151 @@
       ]
     },
     {
+      "id": "race-finisher-route-prints",
+      "title": "Personalised race-finisher prints (route, name, time)",
+      "one_line_pitch": "A print of the race route with the runner's name, date and finish time, bought as a gift.",
+      "why_its_hot": "Sweden's 'Christmas gift of the year 2026' is a race bib (HUI Research, 18 Nov 2026); UK sellers charge £6 to £39 for a personalised route print",
+      "category": "physical product",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 16,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Interest in running is at a record, the product is one design file printed per order and Tel Aviv's marathon is on 26 Feb 2027, but the UK shelf is crowded, one Etsy shop shows 34 sales in four years and there is no Israeli sales figure.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: skip London and the other famous races, where the shelf is full. Do Israeli races only, in Hebrew and English, starting with one design for Tel Aviv. Three tiers: the file, a print, a framed print. The buyer is the runner's partner or parent, not the runner, so sell it as a gift for a first 10 km, half or full marathon."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: print at a local print shop, so there is no customs or overseas postage. More than 40,000 runners were expected at Tel Aviv's 2025 race across all distances (Maariv Sport1), so offer every distance and not only the marathon. The selling window is short: the two weeks before the race and the two weeks after. Whether Israelis buy this is untested; no local seller turned up in a thin search."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Valentin draws one Tel Aviv route print himself (own drawing, no race logo or sponsor name), makes a mock-up with a made-up name and time, and shows it himself with a price in one running club's group before 26 Feb 2027. Ten paid pre-orders is a pass; under three, drop it."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: sell to the buyer with a budget. Companies and charities enter teams in these races; one order of a framed print for each team member, with the team's own name on it, is worth thirty single sales. Then make it recurring: a 'my year of running' print with every race the runner finished that year on one sheet, reordered each December. It pairs with the personalised event merchandise idea on this dashboard (same team organisers). Untested: whether companies pay for this, and whether runners want a print for a 10 km."
+        }
+      ],
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T06:51:41Z",
+      "hero_image_url": "images/race-finisher-route-prints-concept.jpg",
+      "image_credit": "Concept illustration drawn by Claude on 13 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "EFN (Swedish): HUI Research names the race bib 'Christmas gift of the year 2026' (18 Nov 2026)",
+          "url": "https://efn.se/klart-startnumret-ar-arets-julklapp"
+        },
+        {
+          "label": "London Marathon Events: 1,338,544 applicants for the 2027 race (May 2026)",
+          "url": "https://www.londonmarathonevents.co.uk/london-marathon/article/record-133-million-people-apply-2027-tcs-london-marathon"
+        },
+        {
+          "label": "Not On The High Street: a personalised route print at £39",
+          "url": "https://www.notonthehighstreet.com/hollyfrancesca/product/london-marathon-route-map-personalised-print"
+        },
+        {
+          "label": "Not On The High Street: a personalised route print from £6",
+          "url": "https://www.notonthehighstreet.com/hooddesignsco/product/personalised-london-marathon-print"
+        },
+        {
+          "label": "Etsy: RaceMaps shop, 34 sales since 2022 (a caution)",
+          "url": "https://www.etsy.com/se/shop/RaceMaps"
+        },
+        {
+          "label": "Finishers: Tel Aviv Marathon, next race on 26 Feb 2027",
+          "url": "https://www.finishers.com/en/event/tel-aviv-marathon"
+        },
+        {
+          "label": "Maariv Sport1 (Hebrew): more than 40,000 runners expected at Tel Aviv's 2025 race",
+          "url": "https://sport1.maariv.co.il/other-industries/article/1408122/"
+        },
+        {
+          "label": "Jerusalem Marathon (Hebrew): 2026 entry prices by distance",
+          "url": "https://jerusalem-marathon.com/1777-2"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Sweden: HUI Research named a race bib for a fun run the 'Christmas gift of the year 2026', giving growing interest in health and record interest in fun runs as the reasons (EFN, 18 Nov 2026). A sign of interest in running, not a sales figure for prints",
+          "value": "",
+          "source_url": "https://efn.se/klart-startnumret-ar-arets-julklapp"
+        },
+        {
+          "metric": "UK: 1,338,544 people applied in the ballot for the 2027 London Marathon, 18% more than the 1,133,813 for 2026; 1,008,091 were UK residents (the organiser's own figures, page dated May 2026)",
+          "value": "",
+          "source_url": "https://www.londonmarathonevents.co.uk/london-marathon/article/record-133-million-people-apply-2027-tcs-london-marathon"
+        },
+        {
+          "metric": "Competitor price, top end: 'London Marathon Route Map Personalised Print' by Holly Francesca on Not On The High Street, £39.00, personalised with name, year, time, charity and amount raised (opened 13 Dec 2026; the page showed no review count)",
+          "value": "",
+          "source_url": "https://www.notonthehighstreet.com/hollyfrancesca/product/london-marathon-route-map-personalised-print"
+        },
+        {
+          "metric": "Competitor price, bottom end: 'Personalised London Marathon Route Gift Print' by Hood Designs Co. on Not On The High Street, from £6, personalised with name, finish time, date and average pace (opened 13 Dec 2026; no review count shown)",
+          "value": "",
+          "source_url": "https://www.notonthehighstreet.com/hooddesignsco/product/personalised-london-marathon-print"
+        },
+        {
+          "metric": "Caution: the Etsy shop RaceMaps (Bristol, UK; on Etsy since 2022) shows 34 sales and 10 reviews, and a notice says the owner is away (stored copy of 3 Oct 2026). A listing alone does not sell",
+          "value": "",
+          "source_url": "https://www.etsy.com/se/shop/RaceMaps"
+        },
+        {
+          "metric": "Israel: the next Tel Aviv Marathon is on Friday 26 Feb 2027, with 42 km, 21 km, 10 km and 5 km courses (Finishers, copy of 12 Dec 2026; no participant number or price on the page)",
+          "value": "",
+          "source_url": "https://www.finishers.com/en/event/tel-aviv-marathon"
+        },
+        {
+          "metric": "Israel: more than 40,000 runners were expected at the Tel Aviv Marathon of 28 Feb 2025, across five courses (Maariv Sport1, 12 Nov 2024). An expectation from two editions ago; no 2027 figure was found",
+          "value": "",
+          "source_url": "https://sport1.maariv.co.il/other-industries/article/1408122/"
+        },
+        {
+          "metric": "Israel, what runners already pay: entry to the 2026 Jerusalem Marathon cost ₪90 to ₪120 for 5 km and ₪230 to ₪285 for the full marathon, by date of registration (the organiser's price page for the 27 Mar 2026 race)",
+          "value": "",
+          "source_url": "https://jerusalem-marathon.com/1777-2"
+        },
+        {
+          "metric": "Competition in Israel: one Hebrew search by Claude and one by a research agent on 13 Dec 2026 found no Israeli seller of personalised race-route prints. The search tool is US-based, so this is weak",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. A design tool and printing per order; Israeli print and frame prices were not collected.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "GB",
+        "SE",
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: race names, logos, sponsor names and medal designs are the organisers' trademarks and artwork, and their official course maps are theirs too. Draw the route yourself and describe it by city, distance and date. Whether a race's name may appear in the listing text was not checked.",
+        "Map data: a route traced over a map service carries that service's licence terms (OpenStreetMap asks for credit; the terms were not re-read in this run). Commercial map tiles need a licence.",
+        "Israel: a small market with a handful of large races a year, and races can be postponed in wartime (not checked). Selling abroad from Israel means duty-paid shipping; use a printer in the buyer's country or sell the file.",
+        "Crowded and cheap abroad: UK prints start at £6, and one Etsy shop has 34 sales in four years.",
+        "Seasonal and fiddly: orders cluster around race days, and a wrong name or time means a reprint."
+      ],
+      "how_to_launch": [
+        "One design this week: Valentin draws the Tel Aviv route and lays out a print with a made-up name and time.",
+        "Print quote: one local print shop, two sizes, with and without a frame. This sets the price.",
+        "Pre-orders before the race: Valentin shows the mock-up himself in one running club's group, with a price and an order-by date.",
+        "Deliver in race week: the buyer sends the finish time after the race; send each print within a week of 26 Feb 2027.",
+        "Measure before the next race: orders against the size of the group, the price people accepted and how many wanted a frame."
+      ]
+    },
+    {
       "id": "vibe-coded-app-launch-rescue",
       "title": "Launch-ready fixes for AI-built apps, in Hebrew",
       "one_line_pitch": "A fixed-price service that makes apps built with AI app builders safe to launch, including Israeli payment hookup.",
@@ -1774,7 +1924,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 16,
+      "rank": 17,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -1922,7 +2072,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 17,
+      "rank": 18,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -2068,7 +2218,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 18,
+      "rank": 19,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -2151,7 +2301,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 19,
+      "rank": 20,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -2304,9 +2454,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 20,
-      "rank_change": null,
-      "status": "new",
+      "rank": 21,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "The machines are spreading across South-East Asia and no Israeli operator turned up, but the sales figures are founders' claims, Taiwanese riders say the effect fades within half an hour, and import approvals are not checked.",
       "take": [
@@ -2450,7 +2600,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 21,
+      "rank": 22,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -2548,7 +2698,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 22,
+      "rank": 23,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -2663,7 +2813,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 23,
+      "rank": 24,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -2767,7 +2917,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 24,
+      "rank": 25,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2898,7 +3048,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 25,
+      "rank": 26,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3031,6 +3181,121 @@
       ]
     },
     {
+      "id": "club-sticker-album-own-members",
+      "title": "Sticker album of a club's or school's own members",
+      "one_line_pitch": "A collectible sticker album starring a youth club's or school's own members, paid for by local sponsors.",
+      "why_its_hot": "A Munich firm runs clubs' own albums at €1 per pack of five stickers, with sponsors covering a €2,500 start fee (Verbandsbüro, page modified 5 Oct 2026)",
+      "category": "local",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 27,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "A German firm has a price model that costs the club nothing and no Israeli provider turned up, but there is no sales figure for an amateur club's album, each project takes months, print is paid before sales and it uses children's photos.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: one youth football or basketball club with at least 250 children, one season, one local sponsor that pays before printing. Packs are sold at the club's kiosk and in one nearby shop for about two months. The sponsor's pages pay for the print; pack sales are the profit, shared with the club."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: Israeli children already know the format; the national football sticker album was in its 22nd year in 2018 (ynet). Israel also has buyers Germany lacks: parents' committees, youth-movement branches, and kibbutzim or moshavim marking an anniversary with an album of everyone who lives there. It needs a Hebrew, right-to-left layout. Untested: whether local sponsors pay, and how parents react to their child's photo on a sticker."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Valentin lays out a four-page sample album and one sticker sheet with stand-in pictures, gets one printer's quote for 250 albums plus stickers cut and packed in fives, and shows the sample himself to one club manager and one parents' committee head. Pass: one of them names a sponsor to ask."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: sell the sponsor footfall, not a logo. A few 'golden' stickers in the packs are swapped for a small gift at the sponsor's shop, and a swap day at the club brings families to the sponsor's stand; a local advertiser cannot get that from a banner. A second buyer with easier consent: companies, as an album of their own staff for a year-end event. The same local sponsors could also fund the ad-funded bakery bags idea on this dashboard. Untested: all of it, and whether stickers swapped for prizes count as a raffle under Israeli law (not checked)."
+        }
+      ],
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T06:51:41Z",
+      "hero_image_url": "images/club-sticker-album-own-members-concept.jpg",
+      "image_credit": "Concept illustration drawn by Claude on 13 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Verbandsbüro (German): how stickerfive's club sticker albums are priced and paid for",
+          "url": "https://www.verbandsbuero.de/sticker-sammelalbum-marketing/"
+        },
+        {
+          "label": "REWE press release (German): 35,000 albums and 8 million stickers for 1. FC Union Berlin (10 Feb 2020)",
+          "url": "https://mediacenter.rewe.de/article/pdf/download/286"
+        },
+        {
+          "label": "Ynet (Hebrew): Israel's national football sticker album in its 22nd year (5 Oct 2018)",
+          "url": "https://www.ynet.co.il/articles/0,7340,L-5363169,00.html"
+        },
+        {
+          "label": "Kipa (Hebrew): a sponsored guide to school and kindergarten yearbooks, the nearest Israeli product found",
+          "url": "https://www.kipa.co.il/כדאי-לדעת/1156369-0/?amp=1"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Germany, the price model: the Munich firm stickerfive makes sticker albums of a club's own members. Packs of five stickers sell for €1, the club sets the album price (€5 is recommended), sponsors cover a 'roll-out fee' of €2,500, and a one-page advert in the album can fetch around €500 (Verbandsbüro, a German trade site for clubs; first published 25 Jul 2022, page data says modified 5 Oct 2026). A description of the offer, not sales data, and the page says parts of it may be AI-written",
+          "value": "",
+          "source_url": "https://www.verbandsbuero.de/sticker-sammelalbum-marketing/"
+        },
+        {
+          "metric": "Same page, the terms: a club needs at least 250 active members or portraits; up to half a year of preparation, then about two months of sales; in two of the three packages the club keeps all album revenue plus 10% of pack sales, and the firm earns mainly from the stickers",
+          "value": "",
+          "source_url": "https://www.verbandsbuero.de/sticker-sammelalbum-marketing/"
+        },
+        {
+          "metric": "The format at scale, with a caution: REWE and 1. FC Union Berlin had 35,000 albums and more than eight million stickers produced for 94 supermarkets; a pack of five was free with a €10 shop and the album cost €2.50 (REWE press release, 10 Feb 2020). A professional club and a supermarket chain, almost seven years ago; it does not show what an amateur club sells",
+          "value": "",
+          "source_url": "https://mediacenter.rewe.de/article/pdf/download/286"
+        },
+        {
+          "metric": "Israel knows the format: the national football sticker album was launched for its 22nd consecutive year in October 2018, under an exclusive franchise that ran until 2021 (Ynet, 5 Oct 2018). Whether it is still published in 2026 was not checked",
+          "value": "",
+          "source_url": "https://www.ynet.co.il/articles/0,7340,L-5363169,00.html"
+        },
+        {
+          "metric": "Competition in Israel: Hebrew searches on 13 Dec 2026 (three by a research agent, three by Claude) found yearbook and photo-album printers, such as the one behind a sponsored yearbook guide on Kipa (27 Apr 2023), but nobody selling a sticker album of a school's or club's own members. The search tool is US-based, so this is weak",
+          "value": "",
+          "source_url": "https://www.kipa.co.il/כדאי-לדעת/1156369-0/?amp=1"
+        },
+        {
+          "metric": "Not found: how many amateur clubs have bought such an album, or what one project earned. No revenue figure of any kind is on this card",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. Printing the albums and the cut, packed stickers is the main cost and was not priced in Israel; the German firm's €2,500 start fee is paid by sponsors.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "DE",
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: the well-known sticker-album makers' names are trademarks; call it a sticker album. Use only the client's own crest and photos with written permission, and no league logos, professional players or kit makers' logos. The photographer's rights to the portraits must be signed over.",
+        "Children's photos: every child needs a parent's written consent, and one refusal leaves a gap in the album. Israeli privacy law and the Education Ministry's rules on photographing pupils were not checked.",
+        "Israel: whether a local sponsor pays anything like €500 a page is untested, and a printer that cuts and packs stickers in random fives was not found or priced.",
+        "Cash and time: print is paid before a single pack is sold unless the sponsor pays first; the German firm allows up to six months of preparation; unsold stock is waste.",
+        "Thin proof: the evidence is a trade article on one firm's price list and a professional club's campaign from 2020. No amateur-club sales figure exists on this card.",
+        "Workload: a photo day and 250 or more portraits, names and permissions is a lot for one person."
+      ],
+      "how_to_launch": [
+        "Sample this week: four album pages and one sticker sheet with stand-in pictures, in Hebrew.",
+        "Print quote: one digital printer, 250 albums and the stickers cut and packed in fives. This number decides the idea.",
+        "Two conversations: Valentin shows the sample himself to one youth club manager and one parents' committee head, and asks who their sponsors are.",
+        "Consent form first: a one-page parents' consent form, checked by a lawyer, before any photo day.",
+        "First project only with a sponsor's payment in hand that covers the print.",
+        "Measure: packs sold per child, weeks of sales and hours worked, before offering a second club."
+      ]
+    },
+    {
       "id": "hebrew-blank-year-book",
       "title": "Blank 'book of your year' in Hebrew",
       "one_line_pitch": "A cheap paperback with nothing inside but the dates, which the buyer fills in as the author.",
@@ -3039,7 +3304,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 26,
+      "rank": 28,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3141,7 +3406,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 27,
+      "rank": 29,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -3254,7 +3519,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 28,
+      "rank": 30,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -3352,7 +3617,7 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 29,
+      "rank": 31,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -3483,7 +3748,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 30,
+      "rank": 32,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -3577,7 +3842,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 31,
+      "rank": 33,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -3719,9 +3984,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 32,
-      "rank_change": null,
-      "status": "new",
+      "rank": 34,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Standard kit in schools abroad, and Israel's primary schools banned phones in February 2026, but the ministry lets phones stay in the bag, schools buy slowly and the leading maker holds patents.",
       "take": [
@@ -3743,7 +4008,7 @@
         }
       ],
       "first_seen": "2026-12-12",
-      "last_updated": "2026-12-12T03:45:43Z",
+      "last_updated": "2026-12-13T06:51:41Z",
       "hero_image_url": "images/phone-locking-pouches-israel-concept.jpg",
       "image_credit": "Concept illustration drawn by Claude on 12 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
       "extra_images": [],
@@ -3767,6 +4032,14 @@
         {
           "label": "Ice (Hebrew): locking pouches in US schools and Tel Aviv's phone-locker pilot",
           "url": "https://www.ice.co.il/career/news/article/1084026"
+        },
+        {
+          "label": "Mixmag: Eventbrite's study, phone-free events up about 567% in 2025",
+          "url": "https://mixmag.net/read/phone-free-club-events-up-by-567-new-data-reveals-news"
+        },
+        {
+          "label": "Time Out Tel Aviv (Hebrew): an 'evening without phones' at the Tel Aviv Museum of Art",
+          "url": "https://timeout.co.il/ערב-בלי-טלפונים-מוזיאון-רדיקל/"
         }
       ],
       "demand_evidence": [
@@ -3799,6 +4072,16 @@
           "metric": "Four Hebrew and English searches on 12 Dec 2026 found no Israeli seller or renter of locking phone pouches. That is a search result, not proof that none exists",
           "value": "",
           "source_url": null
+        },
+        {
+          "metric": "Phone-free events are growing: Mixmag (28 Apr 2026), reporting an Eventbrite study of event listings that use 'phone-free' or 'photo-free' wording, says their number rose by around 567% globally in 2025 and gives UK listings as up 1,200%. Percentages only, with no event counts, and Eventbrite's own report was not opened",
+          "value": "",
+          "source_url": "https://mixmag.net/read/phone-free-club-events-up-by-567-new-data-reveals-news"
+        },
+        {
+          "metric": "Israel already holds phone-free evenings, without pouches: Time Out Tel Aviv (20 Aug 2025) describes Bayit Radical's 'evening without phones' at the Tel Aviv Museum of Art on 10 Sep 2025, where guests put the phone in an envelope at the door. No attendance figure or ticket price is given",
+          "value": "",
+          "source_url": "https://timeout.co.il/ערב-בלי-טלפונים-מוזיאון-רדיקל/"
         }
       ],
       "trend_data": [],
@@ -3817,7 +4100,8 @@
         "IP: Yondr says its products are covered by US patents 9,819,788 and 10,623,957. Whether equivalent patents are registered in Israel was not checked; ask a patent attorney before importing look-alike pouches, and do not use the Yondr name.",
         "Israel: the Education Ministry's rule lets phones stay switched off in the bag, so no school has to buy anything, and school purchasing is slow. Import duty and VAT on the pouches were not checked.",
         "Israel: people rely on their phones for Home Front alerts. A locked pouch does not silence a phone, but hosts and parents will ask, and an event needs a fast way to unlock everyone.",
-        "Pupils abroad are reported to defeat the pouches with spare phones or by forcing the lock; no figure was checked. Lost and broken pouches are a running cost."
+        "Pupils abroad are reported to defeat the pouches with spare phones or by forcing the lock; no figure was checked. Lost and broken pouches are a running cost.",
+        "A paper envelope does the job at a small event: the Tel Aviv phone-free evening described by Time Out used envelopes, so event hosts may see no reason to pay for locking pouches. Added 13 Dec 2026"
       ],
       "how_to_launch": [
         "Buy ten pouches and one magnet this week: test them on your own phone, including whether an alert is still heard through the pouch.",
@@ -3836,7 +4120,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 33,
+      "rank": 35,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3937,7 +4221,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 34,
+      "rank": 36,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -4086,7 +4370,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 35,
+      "rank": 37,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -4208,7 +4492,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 36,
+      "rank": 38,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -4309,7 +4593,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 37,
+      "rank": 39,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-10",
@@ -4481,11 +4765,11 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 38,
+      "rank": 40,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-12T18:48:59Z",
+      "last_updated": "2026-12-13T06:51:41Z",
       "hero_image_url": "images/app-clone-peak-games-stats.png",
       "image_credit": "Image from @peekly_app's X post of 9 Dec 2026: Peekly's App Store estimates for Peak Games (Toon Blast, Match Factory!, Toy Blast). Peekly estimates, not company figures.",
       "extra_images": [
@@ -4555,6 +4839,14 @@
         {
           "label": "TrustMRR: PokeItem, a trading-card collection tracker, verified revenue",
           "url": "https://trustmrr.com/startup/pokeitem"
+        },
+        {
+          "label": "TrustMRR: Yuuna, a one-person book-shelf tracker, verified revenue",
+          "url": "https://trustmrr.com/startup/yuuna"
+        },
+        {
+          "label": "TrustMRR: Sublo, a dual-subtitle browser extension, verified revenue",
+          "url": "https://trustmrr.com/startup/sublo"
         }
       ],
       "demand_evidence": [
@@ -4622,6 +4914,16 @@
           "metric": "PokeItem (France, founded May 2026, team of 2 to 5; a collection-value tracker for trading-card games): $25,895 monthly recurring revenue from 4,159 active subscriptions and $47,454 in the last 30 days, verified through a RevenueCat API key on TrustMRR (copy of the page from 12 Dec 2026). Not a solo case, and it is built on other companies' card names, images and prices. Added by Claude, 12 Dec 2026",
           "value": "",
           "source_url": "https://trustmrr.com/startup/pokeitem"
+        },
+        {
+          "metric": "Yuuna (Italy, founded February 2026, team of one; a book tracker where each book read becomes a spine on a shelf the user designs): $3,031 monthly recurring revenue from 784 active subscriptions and $10,944 in the last 30 days, verified through a RevenueCat API key on TrustMRR (updated 10 Dec 2026). The page does not explain the gap between the two figures, and the app is listed for sale at $2,000,000, the seller's own asking price. Added by Claude, 13 Dec 2026",
+          "value": "",
+          "source_url": "https://trustmrr.com/startup/yuuna"
+        },
+        {
+          "metric": "Sublo (Germany, founded March 2026; a Chrome extension that shows translated and dual subtitles on streaming sites): $2,225 monthly recurring revenue from 551 active subscriptions at €2.89 a month and $3,290 in the last 30 days, verified through a Stripe API key on TrustMRR (updated 12 Dec 2026). The founder writes that there has been no marketing and all users came from the Chrome Web Store and search. A browser extension, not a phone app. Added by Claude, 13 Dec 2026",
+          "value": "",
+          "source_url": "https://trustmrr.com/startup/sublo"
         }
       ],
       "trend_data": [],
@@ -4644,7 +4946,8 @@
         "Health or dosing niches (e.g. peptide trackers) carry safety and liability risk.",
         "All the success figures are self-reported or estimated; the sources sell tools or courses.",
         "Language apps: both examples that earn serve a language pair the big apps skip, and Hebrew is not one (large apps and Israeli courses already teach it). Which pair is still open, and what the lessons and voices cost to produce, were not checked. Added by Claude, 12 Dec 2026.",
-        "Collector trackers (the PokeItem model) rest on other companies' trademarks, card images and price data; the terms for using them were not checked. Added by Claude, 12 Dec 2026"
+        "Collector trackers (the PokeItem model) rest on other companies' trademarks, card images and price data; the terms for using them were not checked. Added by Claude, 12 Dec 2026",
+        "Browser extensions that sit on top of streaming sites (the Sublo model) depend on those sites' terms and page layouts, which were not checked, and at €2.89 a month it takes hundreds of subscribers to matter. Added by Claude, 13 Dec 2026"
       ],
       "how_to_launch": [
         "Idea Hunter's take: Sharper angle (opinion): copy the distribution, not the app. STOPPR and Stacker grew on TikTok content, so pick a niche where Valentin can make funny short videos every day, and test the content before building anything.",
@@ -4670,7 +4973,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 39,
+      "rank": 41,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -4764,7 +5067,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 40,
+      "rank": 42,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -4861,7 +5164,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 41,
+      "rank": 43,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -4944,9 +5247,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 42,
-      "rank_change": null,
-      "status": "new",
+      "rank": 44,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "The traps are sold in Israel with no service attached and makers abroad run monthly service through local partners, but no price for such a plan was found anywhere and the pest-control licence question is open.",
       "take": [
@@ -5053,7 +5356,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 43,
+      "rank": 45,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -5153,7 +5456,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 44,
+      "rank": 46,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -5262,8 +5565,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 45,
-      "rank_change": -3,
+      "rank": 47,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A two-person maker reports near six-figure sales, but it needs hands-on production and cheap items ship badly from Israel to the US.",
@@ -5380,8 +5683,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 46,
-      "rank_change": -3,
+      "rank": 48,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A proven chain model in Denmark, but the shop version needs a lease; only a pop-up is cheap, and free Facebook and Yad2 listings compete.",
@@ -5463,8 +5766,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 47,
-      "rank_change": -3,
+      "rank": 49,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Cheap parts and a documented craze in Korea, but crazes last months and Israeli demand is untested.",
@@ -5641,8 +5944,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 48,
-      "rank_change": -3,
+      "rank": 50,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Two surveys confirm demand, but the field is saturated, typical projects are $150-300 and results are hard to prove; worth it only with existing SEO skill.",
@@ -5744,8 +6047,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 49,
-      "rank_change": -3,
+      "rank": 51,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A fast-growing craft with a $7,000-to-$4.4M example, but the winners now have staff, and kits are bulky to ship from Israel.",
@@ -5870,8 +6173,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 50,
-      "rank_change": -3,
+      "rank": 52,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "No stock or shipping, and Etsy shops do sell these at about $10 to $13, but the sales seen are modest, Canva and WPS give templates away, and Hebrew demand is untested.",
@@ -5996,8 +6299,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 51,
-      "rank_change": -3,
+      "rank": 53,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Nothing to ship and a test costs a few listing fees, but about 28,000 listings compete at a $4.99 median and the best sellers lean on book fandoms that are not theirs to use.",
@@ -6088,8 +6391,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 52,
-      "rank_change": -3,
+      "rank": 54,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A long-ignored request and a sold-out reader prove a niche wants this, but it is small, the printer maker can lock it out at any time, and shipping from Israel adds cost.",
@@ -6179,8 +6482,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 53,
-      "rank_change": -3,
+      "rank": 55,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Real, fast-growing spending and mats selling at $60 to $130, but the demand is American, brands with thousands of shop doors are already in, and players in Israel were not checked.",
@@ -6312,8 +6615,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 54,
-      "rank_change": -3,
+      "rank": 56,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A large, documented craze in Japan with no sign of it in Israel yet, but the originals are a brand and original designs need a manufacturer and a minimum order.",
@@ -6430,8 +6733,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 55,
-      "rank_change": -3,
+      "rank": 57,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "The category earns verified money, but app stores treat it as crowded, the genre has a scam reputation and the Hebrew market is small.",
@@ -6517,8 +6820,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 56,
-      "rank_change": -3,
+      "rank": 58,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A Japanese shop shows people rent suitcases in volume and a research agent's Hebrew searches found no general suitcase rental in Israel, but it needs stock, storage and two courier trips per order, and the one European example found is small.",
@@ -6608,8 +6911,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 57,
-      "rank_change": -3,
+      "rank": 59,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
@@ -6677,8 +6980,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 58,
-      "rank_change": -3,
+      "rank": 60,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-12T18:48:59Z",
@@ -6746,8 +7049,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 59,
-      "rank_change": -3,
+      "rank": 61,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-12T18:48:59Z",
@@ -6820,8 +7123,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 60,
-      "rank_change": -3,
+      "rank": 62,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
@@ -6889,8 +7192,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 61,
-      "rank_change": -3,
+      "rank": 63,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-10T00:18:55Z",
@@ -6945,8 +7248,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 62,
-      "rank_change": -3,
+      "rank": 64,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
@@ -7014,8 +7317,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 63,
-      "rank_change": -3,
+      "rank": 65,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
@@ -7077,8 +7380,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 64,
-      "rank_change": -3,
+      "rank": 66,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
@@ -7145,8 +7448,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 65,
-      "rank_change": -3,
+      "rank": 67,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "skip",
       "verdict_reason": "Widely promoted as a side hustle, but an Israel-based seller cannot open a US shop without a US company, tax number and bank account.",
@@ -7221,8 +7524,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 66,
-      "rank_change": -3,
+      "rank": 68,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "skip",
       "verdict_reason": "Heavily promoted online, but YouTube removes whole channels under its inauthentic-content rules and no verified earnings were found.",
