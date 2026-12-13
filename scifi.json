@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-13T02:54:19Z",
-  "previous_scan_at": null,
-  "scan_id": "scifi_2026-12-13_0254_claude",
+  "generated_at": "2026-12-13T03:46:02Z",
+  "previous_scan_at": "2026-12-13T02:54:19Z",
+  "scan_id": "scifi_2026-12-13_0346_claude",
   "setups": [
     {
       "id": "robot-dog-event-guest",
@@ -105,6 +105,11 @@
           "fact": "US vendor on GigSalad lists live hologram services at $200 to $500 per hour (vendor's own price range)",
           "source_url": "https://www.GigSalad.com/vx_holo_-_live_holograms_for_all_events_astor",
           "checked": "excerpt"
+        },
+        {
+          "fact": "Same firm's rental guide dated 12 Nov 2026: a standard rental includes the device, adapted 3D content, delivery, installation by a technician, staff training, support and pickup; installation takes under two hours for standard setups, and it advises booking two to four weeks ahead",
+          "source_url": "https://www.hologramme.co/blog/hologram-rental-guide",
+          "checked": "page"
         }
       ],
       "source_links": [
@@ -115,6 +120,10 @@
         {
           "label": "Newegg: hologram fan listing",
           "url": "https://www.newegg.com/p/0FC-065A-007J4"
+        },
+        {
+          "label": "Hologramme.co: rental guide",
+          "url": "https://www.hologramme.co/blog/hologram-rental-guide"
         }
       ],
       "risks": [
@@ -127,7 +136,7 @@
       "image": "images/scifi/hologram-fan-floating-ads.svg",
       "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
       "first_seen": "2026-12-13",
-      "last_updated": "2026-12-13T02:54:19Z"
+      "last_updated": "2026-12-13T03:46:02Z"
     },
     {
       "id": "hiking-exoskeleton-rental",
@@ -245,6 +254,93 @@
       "last_updated": "2026-12-13T02:54:19Z"
     },
     {
+      "id": "sim-cockpit-switch-panel",
+      "title": "Cockpit switch panels that plug into a home simulator",
+      "direction": "desk & workspace",
+      "one_line": "A small USB box of real toggle switches, guarded buttons and knobs that a PC sees as a game controller, used for flight, truck, racing and space simulators.",
+      "scifi_feel": "Flipping a row of guarded switches to start the engines is the launch sequence from every spaceship cockpit.",
+      "real_proof": "Small Etsy shops in Canada and the US sell them today with visible sales counts; hobbyists also publish their own builds.",
+      "price_note": "Etsy, 13 Dec 2026: single panels $45 to $179.75; a set of three flight panels $115; a two-screen cockpit module $778.50 (a pre-order ad). Parts cost not checked.",
+      "rank": 5,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "Small shops visibly sell these at about $60 to $180 each (one shows 456 sales since 2024); it needs soldering and case-making skill, and nearly all buyers are abroad.",
+      "business_angle": "Opinion: one narrow panel for one kind of simulator, with plain-word labels and a plug-and-play promise. The shops opened in this run sell mostly truck, racing and flight panels; space-flight panels looked thinner, but that was not counted.",
+      "israel_note": "Opinion: small, light and no battery, so posting abroad is plausible. Postage cost and delivery time from Israel against US and Canadian sellers not checked. The local market is probably tiny; not checked.",
+      "cheap_test": "Build one 8-switch USB panel from a microcontroller board and toggle switches, film a 20-second engine-start clip, and post it yourself in one simulator community; count how many people ask the price.",
+      "evidence": [
+        {
+          "fact": "Etsy shop Syntaxis (Vancouver, Canada), opened 13 Dec 2026: 456 sales, 4.7 stars from 115 reviews, on Etsy since 2024; five USB simulator panels at $59.92 to $179.75 (shop total, not revenue)",
+          "source_url": "https://www.etsy.com/shop/Syntaxis",
+          "checked": "page"
+        },
+        {
+          "fact": "Same shop: its $179.75 truck-simulator button box showed \"Over 20 people have this in their cart\"; its $179.75 flight panel showed \"Only 2 left\"",
+          "source_url": "https://www.etsy.com/shop/Syntaxis",
+          "checked": "page"
+        },
+        {
+          "fact": "Etsy listing by PilotWisdomShop (Pennsylvania, US), listed 10 Sep 2026: set of three flight-simulator switch panels for $115, \"only 2 left\", materials acrylic and PLA; the shop shows 124 sales in 1 year on Etsy",
+          "source_url": "https://www.etsy.com/listing/4390501046",
+          "checked": "page"
+        },
+        {
+          "fact": "Etsy search for \"button box\", 13 Dec 2026: \"5,000+ items\" (the count includes ordinary wooden boxes); simulator panels shown from $45 to $179.75, and a two-screen cockpit module on pre-order at $778.50",
+          "source_url": "https://www.etsy.com/market/button_box",
+          "checked": "page"
+        },
+        {
+          "fact": "Etsy shop SIM Kit Canada: 94 sales since 2023 and \"taking a short break\" to fulfil current orders (stored copy of the page from 3 Oct 2026)",
+          "source_url": "https://www.etsy.com/ca/shop/SIMKitCA",
+          "checked": "page"
+        },
+        {
+          "fact": "Tindie: a US maker lists a 17-function USB button box named for a space-flight game; the page copy fetched showed no price or sales figure",
+          "source_url": "https://www.tindie.com/products/djl1010/elite-dangerous-customizable-button-box",
+          "checked": "page"
+        },
+        {
+          "fact": "Hackaday.io: a hobbyist's space-simulator panel built from cardboard and an Arduino Mega, 1.4k views; a build log, not a product",
+          "source_url": "https://hackaday.io/project/191048-primary-buffer-panel-v1",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Etsy: Syntaxis shop",
+          "url": "https://www.etsy.com/shop/Syntaxis"
+        },
+        {
+          "label": "Etsy: PilotWisdomShop three-panel set",
+          "url": "https://www.etsy.com/listing/4390501046"
+        },
+        {
+          "label": "Etsy: button box search",
+          "url": "https://www.etsy.com/market/button_box"
+        },
+        {
+          "label": "Tindie: CustomSim button box",
+          "url": "https://www.tindie.com/products/djl1010/elite-dangerous-customizable-button-box"
+        }
+      ],
+      "risks": [
+        "IP: game names and aircraft-maker names are other people's trademarks. Describe compatibility in plain words, print no game logos, and do not copy a real cockpit maker's panel artwork. Not checked with a lawyer.",
+        "Israel: postage cost, delivery time and buyers' import charges when selling to the US and EU were not checked.",
+        "Skill: wiring, firmware and enclosure work; one dead switch returned from abroad can cost more than the margin.",
+        "Product rules: one listing carries a California lead warning for solder; electronics rules for EU buyers (CE, RoHS) not checked.",
+        "Sales counts are Etsy shop totals, not revenue, and say nothing about profit."
+      ],
+      "related_ideas": [
+        "laser-cut-tabletop-accessories",
+        "nfc-filament-tag-kits"
+      ],
+      "image": "images/scifi/sim-cockpit-switch-panel.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T03:46:02Z"
+    },
+    {
       "id": "private-voice-home-assistant",
       "title": "A home that answers by voice, with nothing sent to the cloud",
       "direction": "home",
@@ -252,7 +348,7 @@
       "scifi_feel": "Talking to your house and having it reason back is the ship's computer, in a flat.",
       "real_proof": "Home Assistant documents a fully local voice pipeline and sells a $59 voice puck; hobbyists post complete builds.",
       "price_note": "Voice puck $59 at launch. The AI model needs a spare PC or mini computer; cost depends on the build and was not quoted.",
-      "rank": 5,
+      "rank": 6,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -315,7 +411,7 @@
       "scifi_feel": "The portable hacker terminal from cyberpunk novels, sitting on a kitchen table.",
       "real_proof": "Raspberry Pi publishes its own build guide; maker sites cover new builds regularly.",
       "price_note": "No standard price: builds range from a mint tin to a mini PC. Not quoted.",
-      "rank": 6,
+      "rank": 7,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -372,7 +468,7 @@
       "scifi_feel": "Your plate becoming a moving world is the simulation room of space fiction, with cutlery.",
       "real_proof": "Running as ticketed dinners in Los Angeles, New York, Dubai, Singapore and South Africa.",
       "price_note": "Tickets around $175 to $200 a head in the US. A full room is quoted at $50,000 to $150,000 by one studio guide.",
-      "rank": 7,
+      "rank": 8,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -431,7 +527,7 @@
       "scifi_feel": "A sheet of \"paper\" that rewrites itself is the smart paper from near-future films.",
       "real_proof": "Sold by the maker and through electronics retailers in the US, UK and Germany.",
       "price_note": "About $139 to $150 retail. The maker offers wholesale at $92 a unit for 150 or more.",
-      "rank": 8,
+      "rank": 9,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -488,7 +584,7 @@
       "scifi_feel": "A memory you can peer into from the side is the hologram keepsake of film.",
       "real_proof": "Sold directly by the maker in three sizes, from a pocket frame to a 27-inch studio display.",
       "price_note": "Pocket model $199 on the maker's product page (another page says from $225). The 16-inch model is $3,000.",
-      "rank": 9,
+      "rank": 10,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -541,7 +637,7 @@
       "scifi_feel": "Retro-future: the mechanical wall of text from a 1970s space station.",
       "real_proof": "The maker reports $5 million in pre-orders for its smaller model and is shipping in the US and Europe.",
       "price_note": "Smaller model $1,099 from 1 Sep 2026 ($1,269 framed). The large one was listed at $3,499 in a March 2026 deal.",
-      "rank": 10,
+      "rank": 11,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -599,7 +695,7 @@
       "scifi_feel": "A screen only you can see, pinned in the air, is the heads-up display of every pilot film.",
       "real_proof": "On sale now from the maker and big electronics retailers.",
       "price_note": "$599 after a permanent $50 cut in April 2026.",
-      "rank": 11,
+      "rank": 12,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -636,6 +732,84 @@
       "last_updated": "2026-12-13T02:54:19Z"
     },
     {
+      "id": "life-size-hologram-box",
+      "title": "Life-size hologram box that puts a person in the room",
+      "direction": "displays",
+      "one_line": "A person-sized cabinet with a see-through screen that shows a life-size speaker or product with depth, live or recorded, bought or rented for events.",
+      "scifi_feel": "A far-away person standing in a glowing booth and talking to the room is the hologram call from every space saga.",
+      "real_proof": "A Dutch maker publishes purchase prices; a French agency publishes rental rates; a Dutch booking site lists a one-hour act with the box.",
+      "price_note": "To buy (Netherlands, before VAT and content): from €4,500 for a 22-inch tabletop to €25,000 for the 86-inch life-size. To rent (France): €1,500 to €5,000 per event. One-hour booked act (Netherlands): €2,250 before VAT. A US maker: $29,000 to $65,000 full-size, $5,900 tabletop (2024 article).",
+      "rank": 13,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "skip",
+      "verdict_reason": "Clients abroad pay €1,500 to €5,000 per event, but the life-size unit costs €25,000, weighs 200 kg and needs filmed content for every job: not cheap and not solo.",
+      "business_angle": "Opinion: the only solo-sized door is the tabletop unit (from €4,500) rented to shops and stands with content included, or filming content for whoever already owns a box. The life-size box is an agency business.",
+      "israel_note": "Not checked. Whether anyone in Israel already rents these, and at what price, was not searched in this run.",
+      "cheap_test": "Search in Hebrew for who rents a hologram box in Israel and write down any published price; if nobody publishes one, that is the finding.",
+      "evidence": [
+        {
+          "fact": "Holoconnects (Netherlands) pricing page, opened 13 Dec 2026, from-prices before VAT and content: 22-inch €4,500, 43-inch €9,000, 75-inch €18,500, 86-inch life-size €25,000; buy, lease or rent, with no rental figure given",
+          "source_url": "https://www.holoconnects.com/pricing/",
+          "checked": "page"
+        },
+        {
+          "fact": "Same maker's product page: the 86-inch unit is 140 cm wide, 206 cm tall and weighs 200 kg; ships in 6 to 8 weeks; maker's own claim that it was planned for 30 hotels in Scandinavia with 9 live",
+          "source_url": "https://www.holoconnects.com/products/holobox/",
+          "checked": "page"
+        },
+        {
+          "fact": "Holovisio (France) price guide dated 12 Nov 2026, before VAT: hologram box rental €1,500 to €5,000 per event, purchase €3,000 to €60,000 depending on format; studio filming of a person €3,000 to €10,000",
+          "source_url": "https://www.hologramme.co/blog/how-much-does-a-hologram-cost",
+          "checked": "page"
+        },
+        {
+          "fact": "Same agency's rental guide, 12 Nov 2026: a rental includes the device, adapted content, delivery, installation, staff training, support and pickup, and a per-event rental typically covers one to three days",
+          "source_url": "https://www.hologramme.co/blog/hologram-rental-guide",
+          "checked": "page"
+        },
+        {
+          "fact": "ShowBird booking site: a one-hour hologram box act by a performer in The Hague at €2,250 before 21% VAT, travel included",
+          "source_url": "https://showbird.com/en/acts/14720-3d-hologram-act-hereweholo-box",
+          "checked": "page"
+        },
+        {
+          "fact": "Entrepreneur, 27 Sep 2024: US maker Proto's full-size boxes cost $29,000 to $65,000 and its tabletop $5,900; founder's own claim (to CNN) of close to 1,000 boxes sold since 2018",
+          "source_url": "https://entrepreneur.com/business-news/proto-hologram-boxes-project-3d-images-like-the-jetsons/480494",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Holoconnects: pricing",
+          "url": "https://www.holoconnects.com/pricing/"
+        },
+        {
+          "label": "Hologramme.co: 2026 price guide",
+          "url": "https://www.hologramme.co/blog/how-much-does-a-hologram-cost"
+        },
+        {
+          "label": "ShowBird: hologram box act",
+          "url": "https://showbird.com/en/acts/14720-3d-hologram-act-hereweholo-box"
+        },
+        {
+          "label": "Entrepreneur: Proto hologram boxes",
+          "url": "https://entrepreneur.com/business-news/proto-hologram-boxes-project-3d-images-like-the-jetsons/480494"
+        }
+      ],
+      "risks": [
+        "IP: showing a person needs their written consent; a famous or dead person needs rights from them or their estate. No film characters.",
+        "Israel: importing a 200 kg mains-powered cabinet (freight, VAT, electrical approval) was not checked; local competitors and prices were not checked.",
+        "Capital: at the French rental range it takes about 5 to 17 events to match the €25,000 list price, before content, transport and VAT (my arithmetic).",
+        "Every job needs freshly made content, which both makers quote separately."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/life-size-hologram-box.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T03:46:02Z"
+    },
+    {
       "id": "humanoid-robot-event-host",
       "title": "Humanoid robot hired to host and dance",
       "direction": "robots",
@@ -643,7 +817,7 @@
       "scifi_feel": "A walking, waving android at a shop opening is the oldest robot dream there is.",
       "real_proof": "A whole rental market exists in China, with dedicated booking platforms.",
       "price_note": "China day rates fell from about 30,000 yuan in early 2025 to about 3,000 yuan by May 2026. The robot starts near 95,000 yuan there.",
-      "rank": 12,
+      "rank": 14,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -697,7 +871,7 @@
       "scifi_feel": "Lights assembling into a figure overhead is the alien-arrival scene, booked for a wedding.",
       "real_proof": "Sold as fixed-price wedding packages in the UK and by many US operators.",
       "price_note": "UK wedding packages from £6,500. US guides put small shows at $200 to $500 per drone.",
-      "rank": 13,
+      "rank": 15,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -742,7 +916,7 @@
       "scifi_feel": "Furniture that silently makes art by itself belongs in a starship lounge.",
       "real_proof": "Sold by the maker in sizes from a desktop piece to hardwood tables.",
       "price_note": "From $690 for the smallest desktop piece to $12,750 for a carved hardwood table.",
-      "rank": 14,
+      "rank": 16,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -786,7 +960,7 @@
       "scifi_feel": "The pilot couch from a deep-space cockpit, used for spreadsheets.",
       "real_proof": "Built to order by a US maker; a reviewer has used one daily for years.",
       "price_note": "$3,595 to $15,995 according to a review of the maker's range.",
-      "rank": 15,
+      "rank": 17,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -831,7 +1005,7 @@
       "scifi_feel": "Borrowing a robot body to go to work is pure science fiction, serving coffee in Tokyo.",
       "real_proof": "A permanent cafe in Nihonbashi, Tokyo, with more than 60 remote pilots according to one write-up.",
       "price_note": "A booking site shows ¥4,500; what that covers was not checked. Robot cost not published.",
-      "rank": 16,
+      "rank": 18,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -884,7 +1058,7 @@
       "scifi_feel": "The personal flying machine, finally delivered to actual garages.",
       "real_proof": "Deliveries began in autumn 2025 (Autoevolution); the maker reports more than 650 orders.",
       "price_note": "$148,000 before taxes; new orders are quoted for 2028.",
-      "rank": 17,
+      "rank": 19,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
