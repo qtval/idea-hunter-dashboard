@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-13T16:24:40Z",
-  "previous_scan_at": "2026-12-13T09:43:20Z",
-  "scan_id": "scifi_2026-12-13_1624_claude",
+  "generated_at": "2026-12-13T23:09:33Z",
+  "previous_scan_at": "2026-12-13T16:24:40Z",
+  "scan_id": "scifi_2026-12-13_2309_claude",
   "setups": [
     {
       "id": "robot-portrait-sketch-booth",
