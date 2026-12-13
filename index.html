@@ -1864,6 +1864,18 @@
       .triage-btn.triage-next { background: var(--accent); border-color: var(--accent); color: #fff; }
     }
   </style>
+  <style>
+    /* Link to the separate Sci-Fi Setups page: a tab on wide screens, a slim bar under the header on phones. */
+    a.nav-tab { text-decoration: none; }
+    a.nav-tab:hover { color: var(--text); text-decoration: none; }
+    .scifi-bar { display: none; }
+    @media (max-width: 720px) {
+      #link-scifi { display: none; }
+      .scifi-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 40px; padding: 0 16px;
+        font-size: 13px; font-weight: 600; color: var(--text); background: var(--accent-soft); border-bottom: 1px solid var(--accent-border); text-decoration: none; }
+      .scifi-bar span:last-child { color: var(--accent-hover); white-space: nowrap; }
+    }
+  </style>
 </head>
 <body>
   <header class="topbar">
@@ -1882,6 +1894,7 @@
         <button class="nav-tab" id="tab-shortlist" role="tab" aria-selected="false" data-view="shortlist">
           My shortlist <span class="tab-badge" id="shortlist-count">0</span>
         </button>
+        <a class="nav-tab" id="link-scifi" href="scifi.html" title="Sci-fi setups: a separate page">Sci-fi setups</a>
       </nav>
 
       <div class="topbar-actions">
@@ -1902,6 +1915,7 @@
       </div>
     </div>
   </header>
+  <a class="scifi-bar" href="scifi.html"><span>Sci-fi setups that are real</span><span>Open page →</span></a>
 
   <main class="container" id="app-root">
     <div id="stale-banner-slot"></div>

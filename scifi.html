@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0b0e">
+  <script>
+    try {
+      if (JSON.parse(localStorage.getItem('idea_hunter_theme_v1') || 'null') === 'light') {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    } catch (e) {}
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Crect width=%2724%27 height=%2724%27 rx=%276%27 fill=%27%236366f1%27/%3E%3Ccircle cx=%2712%27 cy=%2712%27 r=%273%27 fill=%27white%27/%3E%3C/svg%3E">
+  <title>Sci-Fi Setups — Idea Hunter</title>
+  <meta name="description" content="Real-life setups that feel like science fiction, crawled every 6 hours and judged for whether a solo founder could build a business on them.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0a0b0e; --surface: #12141a; --surface-2: #181b23; --surface-hover: #1d212b;
+      --border: rgba(255,255,255,.08); --border-strong: rgba(255,255,255,.16);
+      --text: #f4f5f7; --text-secondary: #9ca3af; --text-muted: #6b7280;
+      --accent: #6366f1; --accent-hover: #818cf8; --accent-soft: rgba(99,102,241,.14); --accent-border: rgba(99,102,241,.35);
+      --green: #34d399; --green-soft: rgba(52,211,153,.12);
+      --amber: #fbbf24; --amber-soft: rgba(251,191,36,.14);
+      --cyan: #22d3ee; --cyan-soft: rgba(34,211,238,.12);
+      --shadow: 0 12px 32px rgba(0,0,0,.45);
+      --radius-sm: 8px; --radius: 12px; --radius-lg: 16px;
+      --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+    [data-theme="light"] {
+      --bg: #f6f7f9; --surface: #fff; --surface-2: #f0f2f6; --surface-hover: #eaedf3;
+      --border: rgba(15,23,42,.09); --border-strong: rgba(15,23,42,.18);
+      --text: #0f172a; --text-secondary: #475569; --text-muted: #64748b;
+      --accent: #4f46e5; --accent-hover: #4338ca; --accent-soft: rgba(79,70,229,.1); --accent-border: rgba(79,70,229,.3);
+      --green: #059669; --green-soft: rgba(5,150,105,.1);
+      --amber: #b45309; --amber-soft: rgba(217,119,6,.12);
+      --cyan: #0e7490; --cyan-soft: rgba(14,116,144,.1);
+      --shadow: 0 12px 28px rgba(15,23,42,.1);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html { font-family: var(--font); background: var(--bg); color: var(--text); -webkit-font-smoothing: antialiased; }
+    body { margin: 0; min-height: 100dvh; line-height: 1.5; overflow-x: hidden; }
+    button, input { font-family: inherit; color: inherit; }
+    a { color: var(--accent-hover); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .container { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 16px; }
+    @media (min-width: 768px) { .container { padding: 0 24px; } }
+
+    .topbar { position: sticky; top: 0; z-index: 40; background: color-mix(in srgb, var(--bg) 82%, transparent);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); }
+    .topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 60px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; letter-spacing: -.02em; white-space: nowrap; color: var(--text); }
+    .brand:hover { text-decoration: none; }
+    .brand-mark { width: 30px; height: 30px; border-radius: 8px; background: var(--accent); color: #fff; display: grid; place-items: center; flex-shrink: 0; }
+    .nav-tabs { display: flex; align-items: center; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 3px; gap: 2px; }
+    .nav-tab { min-height: 36px; padding: 0 12px; color: var(--text-secondary); border-radius: 7px; font-size: 13px; font-weight: 500; display: inline-flex; align-items: center; white-space: nowrap; }
+    .nav-tab:hover { text-decoration: none; color: var(--text); }
+    .nav-tab[aria-current="page"] { background: var(--surface-2); color: var(--text); box-shadow: inset 0 0 0 1px var(--border); }
+    .topbar-actions { display: flex; align-items: center; gap: 8px; }
+    .fresh { font-size: 12px; color: var(--text-secondary); display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); }
+    .dot.stale { background: var(--amber); }
+    .icon-btn { width: 36px; height: 36px; border-radius: 9px; border: 1px solid var(--border); background: var(--surface); display: grid; place-items: center; cursor: pointer; }
+    @media (max-width: 720px) { .brand > span:not(.brand-mark) { display: none; } .nav-tab { padding: 0 10px; font-size: 12.5px; } .topbar .fresh { display: none; } }
+    .hero .fresh { margin-top: 10px; white-space: normal; }
+    @media (min-width: 721px) { .hero .fresh { display: none; } }
+
+    .hero { padding: 22px 0 6px; }
+    .hero h1 { margin: 0 0 6px; font-size: 24px; letter-spacing: -.02em; }
+    .hero p { margin: 0; color: var(--text-secondary); font-size: 14px; max-width: 720px; }
+    .kpis { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 16px 0; }
+    @media (min-width: 768px) { .kpis { grid-template-columns: repeat(4, 1fr); } }
+    .kpi { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; text-align: left; cursor: pointer; }
+    .kpi[aria-pressed="true"] { border-color: var(--accent-border); background: var(--accent-soft); }
+    .kpi b { display: block; font-size: 22px; line-height: 1.2; }
+    .kpi span { font-size: 12px; color: var(--text-secondary); }
+
+    .toolbar { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+    .search { width: 100%; min-height: 42px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); padding: 0 14px; font-size: 14px; }
+    .chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
+    .chips::-webkit-scrollbar { display: none; }
+    .chip { min-height: 34px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); font-size: 12.5px; color: var(--text-secondary); white-space: nowrap; cursor: pointer; }
+    .chip[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent-border); color: var(--text); }
+
+    .grid { display: grid; grid-template-columns: 1fr; gap: 14px; padding-bottom: 48px; }
+    @media (min-width: 640px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1024px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; cursor: pointer; text-align: left; padding: 0; display: flex; flex-direction: column; transition: border-color 140ms ease, transform 140ms ease; }
+    .card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
+    .card-art { aspect-ratio: 16 / 9; background: #0a0b0e; position: relative; }
+    .card-art img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .rank { position: absolute; top: 10px; left: 10px; background: rgba(10,11,14,.7); color: #fff; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; }
+    .newtag { position: absolute; top: 10px; right: 10px; background: var(--accent); color: #fff; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px; }
+    .card-body { padding: 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+    .card h2 { margin: 0; font-size: 16px; line-height: 1.3; letter-spacing: -.01em; }
+    .card p { margin: 0; font-size: 13.5px; color: var(--text-secondary); }
+    .meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 4px; }
+    .tag { font-size: 11.5px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: var(--surface-2); color: var(--text-secondary); }
+    .tag.go { background: var(--green-soft); color: var(--green); }
+    .tag.maybe { background: var(--amber-soft); color: var(--amber); }
+    .tag.skip { background: var(--cyan-soft); color: var(--cyan); }
+    .price { font-size: 12.5px; color: var(--text-muted); }
+
+    .state { padding: 56px 16px; text-align: center; color: var(--text-secondary); }
+    .state b { display: block; color: var(--text); font-size: 16px; margin-bottom: 4px; }
+
+    dialog { border: 1px solid var(--border-strong); background: var(--surface); color: var(--text); border-radius: var(--radius-lg); padding: 0; width: min(760px, 100vw - 24px); max-height: min(88dvh, 900px); box-shadow: var(--shadow); }
+    dialog::backdrop { background: rgba(0,0,0,.6); }
+    @media (max-width: 640px) { dialog { width: 100vw; max-width: 100vw; max-height: 92dvh; margin: auto 0 0; border-radius: 16px 16px 0 0; } }
+    .d-head { position: sticky; top: 0; background: var(--surface); border-bottom: 1px solid var(--border); padding: 12px 16px; display: flex; align-items: center; justify-content: space-between; gap: 10px; z-index: 2; }
+    .d-head b { font-size: 14px; }
+    .d-body { padding: 16px; display: flex; flex-direction: column; gap: 16px; }
+    .d-body img { width: 100%; border-radius: var(--radius); display: block; background: #0a0b0e; }
+    .d-body h2 { margin: 0; font-size: 20px; letter-spacing: -.02em; }
+    .d-body h3 { margin: 0 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--text-muted); }
+    .d-body p { margin: 0; font-size: 14px; }
+    .d-body ul { margin: 0; padding-left: 18px; font-size: 14px; display: flex; flex-direction: column; gap: 6px; }
+    .box { background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px; }
+    .credit { font-size: 12px; color: var(--text-muted); }
+    .how { font-size: 11px; color: var(--text-muted); border: 1px solid var(--border); border-radius: 999px; padding: 0 6px; white-space: nowrap; }
+    .btn { min-height: 40px; padding: 0 14px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface-2); font-size: 13px; font-weight: 600; cursor: pointer; }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .d-foot { position: sticky; bottom: 0; background: var(--surface); border-top: 1px solid var(--border); padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); display: flex; gap: 8px; justify-content: flex-end; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html" aria-label="Idea Hunter home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 3v3m0 12v3M3 12h3m12 0h3"></path><circle cx="12" cy="12" r="3" fill="currentColor"></circle></svg>
+        </span>
+        <span>Idea Hunter</span>
+      </a>
+      <nav class="nav-tabs" aria-label="Dashboard sections">
+        <a class="nav-tab" href="index.html">Business ideas</a>
+        <a class="nav-tab" href="scifi.html" aria-current="page">Sci-fi setups</a>
+      </nav>
+      <div class="topbar-actions">
+        <div class="fresh" aria-live="polite"><span class="dot" data-f="dot"></span><span data-f="fresh">Syncing…</span><span data-f="next"></span></div>
+        <button class="icon-btn" id="btn-theme" aria-label="Toggle light or dark theme" title="Toggle theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Sci-fi setups that are real</h1>
+      <p>Things you can buy, rent or visit today that look like they came from a film. Crawled every 6 hours, ranked by whether one person in Israel could build a business on them. Pictures are concept drawings, not product photos.</p>
+      <div class="fresh"><span class="dot" data-f="dot"></span><span data-f="fresh">Syncing…</span><span data-f="next"></span></div>
+    </section>
+    <section class="kpis" id="kpis" aria-label="Summary"></section>
+    <section class="toolbar" aria-label="Search and filters">
+      <input class="search" id="search" type="search" placeholder="Search setups, evidence, risks…" aria-label="Search setups">
+      <div class="chips" id="chips" role="group" aria-label="Filter by direction"></div>
+    </section>
+    <div id="content"><div class="state"><b>Loading setups…</b></div></div>
+  </main>
+
+  <dialog id="detail" aria-labelledby="d-title">
+    <div class="d-head"><b id="d-kicker"></b><button class="icon-btn" id="d-close" aria-label="Close">✕</button></div>
+    <div class="d-body" id="d-body"></div>
+    <div class="d-foot"><button class="btn" id="d-copy">Copy brief for Claude</button><button class="btn primary" id="d-next">Next setup</button></div>
+  </dialog>
+
+  <script>
+  (function () {
+    'use strict';
+    var FEED = 'scifi.json', CYCLE_H = 6, SEEN_KEY = 'idea_hunter_scifi_seen_v1', THEME_KEY = 'idea_hunter_theme_v1';
+    var VERDICT = { go: 'Go', maybe: 'Worth a test', skip: 'Wow only' };
+    var state = { feed: null, q: '', dir: 'all', kpi: 'all', seen: {}, open: null, list: [] };
+    var $ = function (id) { return document.getElementById(id); };
+
+    function esc(v) {
+      return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+      });
+    }
+    function safeUrl(u) { return typeof u === 'string' && /^https?:\/\//i.test(u) ? u : null; }
+    function safeImg(p) { return typeof p === 'string' && /^images\/scifi\/[a-z0-9-]+\.(svg|jpg|jpeg|png|webp)$/.test(p) ? p : null; }
+    function safeId(s) { return typeof s === 'string' && /^[a-z0-9-]+$/.test(s) ? s : null; }
+    function host(u) { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return 'source'; } }
+    function load(key) { try { return JSON.parse(localStorage.getItem(key) || '{}') || {}; } catch (e) { return {}; } }
+    function save(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); } catch (e) {} }
+    function ago(iso) {
+      var ms = Date.now() - new Date(iso).getTime();
+      if (!isFinite(ms)) return 'unknown';
+      var m = Math.max(0, Math.round(ms / 60000));
+      if (m < 60) return m + ' min ago';
+      var h = Math.round(m / 60);
+      return h < 48 ? h + ' h ago' : Math.round(h / 24) + ' days ago';
+    }
+
+    function setups() { return (state.feed && Array.isArray(state.feed.setups)) ? state.feed.setups.filter(function (s) { return s && safeId(s.id); }) : []; }
+    function isNew(s) { return !state.seen[s.id]; }
+    function testable(s) { return s.verdict === 'go' || s.verdict === 'maybe'; }
+
+    function filtered() {
+      var q = state.q.trim().toLowerCase();
+      return setups().filter(function (s) {
+        if (state.dir !== 'all' && s.direction !== state.dir) return false;
+        if (state.kpi === 'test' && !testable(s)) return false;
+        if (state.kpi === 'wow' && s.verdict !== 'skip') return false;
+        if (state.kpi === 'new' && !isNew(s)) return false;
+        if (!q) return true;
+        return JSON.stringify(s).toLowerCase().indexOf(q) !== -1;
+      }).sort(function (a, b) { return (a.rank || 999) - (b.rank || 999); });
+    }
+
+    function renderKpis() {
+      var all = setups();
+      var k = [
+        ['all', all.length, 'Setups found'],
+        ['test', all.filter(testable).length, 'Worth a cheap test'],
+        ['wow', all.filter(function (s) { return s.verdict === 'skip'; }).length, 'Wow only, no business'],
+        ['new', all.filter(isNew).length, 'New for you']
+      ];
+      $('kpis').innerHTML = k.map(function (x) {
+        return '<button class="kpi" data-kpi="' + x[0] + '" aria-pressed="' + (state.kpi === x[0]) + '"><b>' + x[1] + '</b><span>' + esc(x[2]) + '</span></button>';
+      }).join('');
+    }
+
+    function renderChips() {
+      var dirs = [];
+      setups().forEach(function (s) { if (s.direction && dirs.indexOf(s.direction) === -1) dirs.push(s.direction); });
+      dirs.sort();
+      $('chips').innerHTML = ['all'].concat(dirs).map(function (d) {
+        return '<button class="chip" data-dir="' + esc(d) + '" aria-pressed="' + (state.dir === d) + '">' + esc(d === 'all' ? 'All directions' : d) + '</button>';
+      }).join('');
+    }
+
+    function renderGrid() {
+      var list = state.list = filtered();
+      if (!list.length) {
+        $('content').innerHTML = '<div class="state"><b>Nothing matches</b>Clear the search or pick another filter.</div>';
+        return;
+      }
+      $('content').innerHTML = '<div class="grid">' + list.map(function (s) {
+        var img = safeImg(s.image);
+        return '<button class="card" data-id="' + esc(s.id) + '">' +
+          '<div class="card-art">' + (img ? '<img src="' + esc(img) + '" alt="" loading="lazy">' : '') +
+          '<span class="rank">#' + esc(s.rank) + '</span>' + (isNew(s) ? '<span class="newtag">New</span>' : '') + '</div>' +
+          '<div class="card-body"><h2>' + esc(s.title) + '</h2><p>' + esc(s.one_line) + '</p>' +
+          '<span class="price">' + esc(s.price_note || 'Price not found') + '</span>' +
+          '<div class="meta"><span class="tag ' + esc(s.verdict) + '">' + esc(VERDICT[s.verdict] || 'Not judged') + '</span>' +
+          '<span class="tag">' + esc(s.direction || '') + '</span></div></div></button>';
+      }).join('') + '</div>';
+    }
+
+    function section(title, html) { return html ? '<section><h3>' + esc(title) + '</h3>' + html + '</section>' : ''; }
+    function para(t) { return t ? '<p>' + esc(t) + '</p>' : ''; }
+
+    function renderDetail(s) {
+      var img = safeImg(s.image);
+      var ev = (s.evidence || []).map(function (e) {
+        var u = safeUrl(e.source_url);
+        return '<li>' + esc(e.fact) + ' ' + (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + esc(host(u)) + '</a>' : '<span class="how">no link</span>') +
+          ' <span class="how">' + (e.checked === 'page' ? 'page opened' : 'seen in search excerpt') + '</span></li>';
+      }).join('');
+      var risks = (s.risks || []).map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('');
+      var links = (s.source_links || []).map(function (l) {
+        var u = safeUrl(l.url);
+        return u ? '<li><a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + esc(l.label || host(u)) + '</a></li>' : '';
+      }).join('');
+      var rel = (s.related_ideas || []).map(safeId).filter(Boolean).map(function (id) {
+        return '<li><a href="index.html#idea=' + esc(id) + '">' + esc(id.replace(/-/g, ' ')) + '</a></li>';
+      }).join('');
+      $('d-kicker').textContent = '#' + s.rank + ' · ' + (s.direction || '');
+      $('d-body').innerHTML =
+        (img ? '<div><img src="' + esc(img) + '" alt=""><div class="credit">' + esc(s.image_credit || '') + '</div></div>' : '') +
+        '<h2 id="d-title">' + esc(s.title) + '</h2>' + para(s.one_line) +
+        '<div class="box"><span class="tag ' + esc(s.verdict) + '">' + esc(VERDICT[s.verdict] || 'Not judged') + '</span> ' + esc(s.verdict_reason || '') + '</div>' +
+        section('Why it feels like sci-fi', para(s.scifi_feel)) +
+        section('Where it is real today', para(s.real_proof)) +
+        section('What it costs', para(s.price_note)) +
+        section('Business angle (opinion)', para(s.business_angle)) +
+        section('From Israel', para(s.israel_note)) +
+        section('Cheap test this week', para(s.cheap_test)) +
+        section('Evidence', ev ? '<ul>' + ev + '</ul>' : '') +
+        section('Risks', risks ? '<ul>' + risks + '</ul>' : '') +
+        section('Related business ideas on the dashboard', rel ? '<ul>' + rel + '</ul>' : '') +
+        section('Sources', links ? '<ul>' + links + '</ul>' : '') +
+        '<div class="credit">Found by ' + esc(s.found_by || 'unknown') + ' · first seen ' + esc(s.first_seen || '?') + '</div>';
+    }
+
+    function openDetail(id, push) {
+      var s = setups().filter(function (x) { return x.id === id; })[0];
+      if (!s) return;
+      state.open = id;
+      renderDetail(s);
+      var d = $('detail');
+      if (!d.open) d.showModal();
+      $('d-body').scrollTop = 0; d.scrollTop = 0;
+      if (!state.seen[id]) { state.seen[id] = 1; save(SEEN_KEY, state.seen); renderKpis(); renderGrid(); }
+      if (push !== false) { try { history.replaceState(null, '', '#setup=' + id); } catch (e) {} }
+    }
+    function closeDetail() {
+      state.open = null;
+      if ($('detail').open) $('detail').close();
+      try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+    }
+    function brief(s) {
+      var L = ['Sci-fi setup: ' + s.title, s.one_line, 'Verdict: ' + (s.verdict || '?') + '. ' + (s.verdict_reason || ''),
+        'Cost: ' + (s.price_note || '?'), 'Real today: ' + (s.real_proof || '?'), 'Business angle: ' + (s.business_angle || ''),
+        'Israel: ' + (s.israel_note || ''), 'Cheap test: ' + (s.cheap_test || ''), 'Evidence:'];
+      (s.evidence || []).forEach(function (e) { L.push('- ' + e.fact + ' (' + (e.source_url || 'no link') + ')'); });
+      L.push('Risks:'); (s.risks || []).forEach(function (r) { L.push('- ' + r); });
+      L.push('', 'Pressure-test this as a cheap solo business from Israel. Be blunt.');
+      return L.join('\n');
+    }
+
+    function setAll(k, t) { Array.prototype.forEach.call(document.querySelectorAll('[data-f="' + k + '"]'), function (el) { el.textContent = t; }); }
+    function renderAll() { renderKpis(); renderChips(); renderGrid(); renderFresh(); }
+    function renderFresh() {
+      var f = state.feed; if (!f || !f.generated_at) return;
+      var ageH = (Date.now() - new Date(f.generated_at).getTime()) / 3600000;
+      var left = CYCLE_H - ageH;
+      var next = left > 0 ? '· next in ~' + (left < 1 ? Math.round(left * 60) + ' min' : Math.round(left) + ' h') : (ageH > 2 * CYCLE_H ? '· crawl is late' : '· next crawl due');
+      setAll('fresh', 'Crawled ' + ago(f.generated_at));
+      setAll('next', next);
+      Array.prototype.forEach.call(document.querySelectorAll('[data-f="dot"]'), function (el) { el.className = 'dot' + (ageH > 2 * CYCLE_H ? ' stale' : ''); });
+    }
+
+    function fetchFeed(first) {
+      fetch(FEED + '?t=' + Date.now(), { cache: 'no-store' }).then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      }).then(function (f) {
+        if (!f || !Array.isArray(f.setups)) throw new Error('bad feed');
+        var changed = !state.feed || state.feed.generated_at !== f.generated_at;
+        state.feed = f;
+        if (changed) { renderAll(); if (first) fromHash(); } else { renderFresh(); }
+      }).catch(function () {
+        if (!state.feed) $('content').innerHTML = '<div class="state"><b>Could not load the setups</b>The feed did not answer. It will retry on its own; the page must be served, not opened as a file.</div>';
+      });
+    }
+    function fromHash() {
+      var m = /^#setup=([a-z0-9-]+)$/.exec(location.hash);
+      if (m) openDetail(m[1], false);
+    }
+
+    document.addEventListener('click', function (e) {
+      var t = e.target.closest('[data-id],[data-dir],[data-kpi]');
+      if (!t) return;
+      if (t.dataset.id) openDetail(t.dataset.id);
+      else if (t.dataset.dir) { state.dir = t.dataset.dir; renderChips(); renderGrid(); }
+      else if (t.dataset.kpi) { state.kpi = state.kpi === t.dataset.kpi ? 'all' : t.dataset.kpi; renderKpis(); renderGrid(); }
+    });
+    $('search').addEventListener('input', function (e) { state.q = e.target.value; renderGrid(); });
+    $('d-close').addEventListener('click', closeDetail);
+    $('detail').addEventListener('close', function () { if (state.open) closeDetail(); });
+    $('detail').addEventListener('click', function (e) { if (e.target === $('detail')) closeDetail(); });
+    $('d-next').addEventListener('click', function () {
+      var list = state.list.length ? state.list : filtered();
+      var i = list.map(function (s) { return s.id; }).indexOf(state.open);
+      var n = list[(i + 1) % list.length];
+      if (n) openDetail(n.id);
+    });
+    $('d-copy').addEventListener('click', function () {
+      var s = setups().filter(function (x) { return x.id === state.open; })[0];
+      if (!s || !navigator.clipboard) return;
+      navigator.clipboard.writeText(brief(s)).then(function () {
+        $('d-copy').textContent = 'Copied';
+        setTimeout(function () { $('d-copy').textContent = 'Copy brief for Claude'; }, 1600);
+      }).catch(function () {});
+    });
+    $('btn-theme').addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem(THEME_KEY, JSON.stringify(next)); } catch (e) {}
+    });
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) fetchFeed(false); });
+    window.addEventListener('online', function () { fetchFeed(false); });
+    setInterval(function () { if (!document.hidden) fetchFeed(false); }, 5 * 60 * 1000);
+    setInterval(renderFresh, 60 * 1000);
+
+    state.seen = load(SEEN_KEY);
+    fetchFeed(true);
+  })();
+  </script>
+</body></html>

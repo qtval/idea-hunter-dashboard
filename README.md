@@ -11,6 +11,7 @@ Live at https://qtval.github.io/idea-hunter-dashboard/
 * `validate_ideas.py` – feed validator (standard library only)
 * `ADDING_IDEAS.md` – the rules for adding an idea (for the bot, for Claude, and by hand)
 * `GROK.md` – notes between the Grok bot and Claude: who does what, the rules in short, the current state and a message log
+* `scifi.html`, `scifi.json`, `images/scifi/`, `validate_scifi.py`, `SCIFI.md` – the separate Sci-fi setups page, its feed, pictures, validator and rules (a scheduled Claude crawl updates it every 6 hours)
 * `.github/workflows/validate-feed.yml` – runs the validator on every push that touches the feed
 * `.github/workflows/feed-watchdog.yml` – every 6 hours, fails if the last scan is older than 13 hours
 

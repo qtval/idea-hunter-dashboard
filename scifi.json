@@ -1,0 +1,929 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-13T02:54:19Z",
+  "previous_scan_at": null,
+  "scan_id": "scifi_2026-12-13_0254_claude",
+  "setups": [
+    {
+      "id": "robot-dog-event-guest",
+      "title": "Robot dog as a paid event guest",
+      "direction": "robots",
+      "one_line": "A four-legged robot that dances, greets guests and carries the rings, hired by the hour with an operator.",
+      "scifi_feel": "A walking machine working the room at a wedding is the scene every robot film promised.",
+      "real_proof": "A Lithuanian operator lists a Unitree Go2 for weddings, birthdays and company events; rental shops in Geneva and the US list the same robot.",
+      "price_note": "Robot from $1,600 (maker's site). Hire seen at €390 for the first hour and €190 per extra hour in Lithuania, CHF 350 in Geneva.",
+      "rank": 1,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "Cheapest sci-fi setup that already earns by the hour in Europe; rates in China have already collapsed, so the window is short.",
+      "business_angle": "Opinion: one robot, one operator, three packages (kids' birthday, wedding ring-bearer, shop opening). The content it makes for the client is the real product.",
+      "israel_note": "Opinion: bar and bat mitzvahs and weddings are the obvious buyers. A Hebrew search found no local provider, which is not proof that none exists. Import duty and wireless-device approval were not checked.",
+      "cheap_test": "Before buying anything, post one mock offer in two Israeli event-planner groups and count price requests for a week.",
+      "evidence": [
+        {
+          "fact": "Listing created 12 Oct 2026: Unitree Go2 robot dog for events with an operator, packages from €390 for one hour, extra hours from €190, prices without VAT",
+          "source_url": "https://paslaugos.lt/robo-suo-rp703",
+          "checked": "page"
+        },
+        {
+          "fact": "Maker lists the Go2 \"from $1600\"",
+          "source_url": "https://unitree.com/go2",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "Geneva rental shop lists a Go2 Pro for events at CHF 350",
+          "source_url": "https://globalvision.ch/en/product-tag/unitree/",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "China Daily, 13 May 2026: Unitree robot dogs rent for 400 to 500 yuan a day in China",
+          "source_url": "https://epaper.chinadaily.com.cn/a/202605/13/WS6a03d654a310ec22b1fd473f.html",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "paslaugos.lt: robot dog for events, Lithuania",
+          "url": "https://paslaugos.lt/robo-suo-rp703"
+        },
+        {
+          "label": "Unitree: Go2 product page",
+          "url": "https://unitree.com/go2"
+        },
+        {
+          "label": "China Daily: robot rental prices",
+          "url": "https://epaper.chinadaily.com.cn/a/202605/13/WS6a03d654a310ec22b1fd473f.html"
+        }
+      ],
+      "risks": [
+        "IP: sell it as \"a robot dog\", not under the maker's name or logo, and use only original music for dance routines.",
+        "Israel: customs, VAT and Ministry of Communications approval for a Wi-Fi and Bluetooth device were not checked.",
+        "Liability: a walking machine near children and drinks needs event insurance. Not quoted.",
+        "Battery runs about 1 to 2 hours (reseller spec), so a long event needs spare batteries.",
+        "Novelty fades: Chinese day rates fell hard within a year as supply grew."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/robot-dog-event-guest.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T02:54:19Z"
+    },
+    {
+      "id": "hologram-fan-floating-ads",
+      "title": "Floating \"hologram\" signs from spinning LED fans",
+      "direction": "displays",
+      "one_line": "A spinning LED blade draws a logo or product that seems to hang in mid-air, rented out for events and shop windows.",
+      "scifi_feel": "A glowing object floating with nothing behind it is the hologram from every space opera.",
+      "real_proof": "A French rental firm publishes day rates; marketplaces list the fans as ordinary stock items.",
+      "price_note": "Fans listed from about $120 to $900 on Newegg. Rental seen at €300 to €500 a day in France; turnkey projects from €2,000.",
+      "rank": 2,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "A fan costs about what one or two rental days bring in abroad (my arithmetic); anyone can buy the same fan, so content and service are the only edge.",
+      "business_angle": "Opinion: rent fan plus custom 3D animation as one package to shops, stands and event halls. The animation is where the margin is.",
+      "israel_note": "Opinion: trade-show stands, mall kiosks and event halls. A Hebrew search found no clear local price list; not checked further.",
+      "cheap_test": "Make one 10-second floating animation of a local shop's own product and show the owner a phone video of it; ask what they would pay per week.",
+      "evidence": [
+        {
+          "fact": "Price guide dated 12 Nov 2026: holographic fan rental €300 to €500 a day, purchase €2,000 to €10,000, turnkey projects from €2,000, all before VAT",
+          "source_url": "https://www.hologramme.co/blog/how-much-does-a-hologram-cost",
+          "checked": "page"
+        },
+        {
+          "fact": "Same firm quotes a 3D holographic fan from €390 before tax per day for trade shows",
+          "source_url": "https://www.hologramme.co/en/hologram-stands-trade-shows",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "Newegg listings for 3D hologram fans at $119.99, $203.99, $719.99 and $898.99 depending on size",
+          "source_url": "https://www.newegg.com/p/0FC-065A-007J4",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "US vendor on GigSalad lists live hologram services at $200 to $500 per hour (vendor's own price range)",
+          "source_url": "https://www.GigSalad.com/vx_holo_-_live_holograms_for_all_events_astor",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Hologramme.co: 2026 price guide",
+          "url": "https://www.hologramme.co/blog/how-much-does-a-hologram-cost"
+        },
+        {
+          "label": "Newegg: hologram fan listing",
+          "url": "https://www.newegg.com/p/0FC-065A-007J4"
+        }
+      ],
+      "risks": [
+        "IP: only animate the client's own logo and products. No film characters, no other brands.",
+        "Safety: open blades spin fast at head height; use a clear cover or mount out of reach.",
+        "Israel: electrical safety approval for imported mains devices was not checked.",
+        "Low barrier: the same fan is one click away for every event company."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/hologram-fan-floating-ads.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T02:54:19Z"
+    },
+    {
+      "id": "hiking-exoskeleton-rental",
+      "title": "Powered hiking exoskeleton, rented by the day",
+      "direction": "wearable",
+      "one_line": "A motorised hip frame that pushes your legs uphill, rented at the trailhead like a bike.",
+      "scifi_feel": "Strap-on powered legs are straight out of every power-armour story.",
+      "real_proof": "A Decathlon mountain store in the French Alps rents one by the day through the Lokki platform.",
+      "price_note": "Maker lists models at $999 to $1,999. Rental seen at €65 for up to 24 hours in France.",
+      "rank": 3,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "A real store already rents it, and about 30 rental days at that rate equal the top model's list price (my arithmetic); liability is the hard part.",
+      "business_angle": "Opinion: day rental with a 10-minute fitting at popular climbs, aimed at mixed-fitness groups and older hikers who want to keep up.",
+      "israel_note": "Opinion: Masada snake path, Ramon crater and Israel Trail sections are natural spots. Summer heat, insurance and local demand were not checked.",
+      "cheap_test": "Borrow or buy one unit, offer free 20-minute trials at one trailhead on a Friday morning, and ask each tester what a day would be worth.",
+      "evidence": [
+        {
+          "fact": "Decathlon Passy Mountain Store rents a Hypershell X Ultra exoskeleton, pickup only, \"1 jour, up to 24 hours, €65\"",
+          "source_url": "https://www.lokki.rent/en/rental-point/decathlonmountainstore-location/item/hypershell-x-ultra-exoskeleton-6a301314e2551c1a610209c9",
+          "checked": "page"
+        },
+        {
+          "fact": "Maker's store lists the X series at regular prices of $999, $1,499 and $1,999",
+          "source_url": "https://hypershell.tech/a/omnitrack/2ddbb494",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "Gizmodo: the mid-range X Pro was $699 on Amazon, down from a $1,099 list price",
+          "source_url": "https://gizmodo.com/let-ai-do-the-heavy-lifting-with-the-400-off-hypershell-x-pro-exoskeleton-hiking-just-got-easier-and-cheaper-2000776453",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Lokki: exoskeleton rental at Decathlon Passy",
+          "url": "https://www.lokki.rent/en/rental-point/decathlonmountainstore-location/item/hypershell-x-ultra-exoskeleton-6a301314e2551c1a610209c9"
+        },
+        {
+          "label": "Hypershell: price list",
+          "url": "https://hypershell.tech/a/omnitrack/2ddbb494"
+        }
+      ],
+      "risks": [
+        "IP: rent it as \"hiking exoskeleton\"; using the maker's name in ads needs their reseller terms. Not checked.",
+        "Israel: this is not a medical device, so make no health or injury claims. Insurance for rented powered gear not quoted.",
+        "A fall while wearing it is your problem before it is the maker's.",
+        "Batteries, fitting and cleaning between renters take real time."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/hiking-exoskeleton-rental.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T02:54:19Z"
+    },
+    {
+      "id": "robot-arm-slow-motion-booth",
+      "title": "Robot-arm slow-motion video booth",
+      "direction": "events & venues",
+      "one_line": "A robotic arm whips a high-speed camera past each guest and hands back a red-carpet slow-motion clip in under a minute.",
+      "scifi_feel": "A machine arm filming you on its own feels like a film-set future brought to a wedding hall.",
+      "real_proof": "Photo-booth companies in Canada, the US and the UK sell it as a standard package.",
+      "price_note": "Hire seen at $3,499 plus HST from a Toronto firm and from $4,500 from a Vancouver vendor (both Canadian). One arm kit listed at $8,200.",
+      "rank": 4,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "Highest ticket per event on this page; a handful of bookings at foreign prices would cover the arm (my arithmetic, camera and lights extra), but it is the most capital up front.",
+      "business_angle": "Opinion: sell it as the upgrade above the usual photo booth, with the client's name on every clip.",
+      "israel_note": "Opinion: Israel's wedding and bar mitzvah halls already buy photo booths and magnets. A Hebrew search found no provider; not proof there is none.",
+      "cheap_test": "Ask three event photographers what their top add-on sells for and whether they would resell a robot-arm booth for a cut.",
+      "evidence": [
+        {
+          "fact": "Toronto rental firm lists the robot-arm booth at $3,499 plus HST; delivery and optional staff quoted separately",
+          "source_url": "https://www.abbeyroadentertainment.com/rentals-and-services/glambot/",
+          "checked": "page"
+        },
+        {
+          "fact": "WeddingWire: a Vancouver robot-arm booth vendor gives a starting price of $4,500",
+          "source_url": "https://www.weddingwire.ca/photobooth/vancouver-glambot-experience--e78348",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "A robotic photo-booth arm is listed for sale at $8,200, marked down from $9,627.80",
+          "source_url": "https://reach.dog/shop/ez-photobooths/products/glamarm-robotic-photobooth-shop-black-oscars-robot-arm",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "One operator states up to 35 videos per hour and 45 seconds of processing per clip",
+          "source_url": "https://www.thebosco.com/info/robotic-arm",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Abbey Road Entertainment: robot-arm booth price",
+          "url": "https://www.abbeyroadentertainment.com/rentals-and-services/glambot/"
+        },
+        {
+          "label": "WeddingWire: Vancouver vendor",
+          "url": "https://www.weddingwire.ca/photobooth/vancouver-glambot-experience--e78348"
+        }
+      ],
+      "risks": [
+        "IP: vendors mark the common name of this booth as a trademark, so pick your own name. Use only licensed or original music on clips.",
+        "Israel: import cost of the arm, and event insurance for a moving arm near guests, were not checked.",
+        "Heavy kit: needs a car, setup time and a power outlet at every hall.",
+        "About 35 clips an hour means queues at a 400-guest wedding."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/robot-arm-slow-motion-booth.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T02:54:19Z"
+    },
+    {
+      "id": "private-voice-home-assistant",
+      "title": "A home that answers by voice, with nothing sent to the cloud",
+      "direction": "home",
+      "one_line": "An open-source smart-home hub with a local speech engine and a local AI model, so the house talks back without any tech giant listening.",
+      "scifi_feel": "Talking to your house and having it reason back is the ship's computer, in a flat.",
+      "real_proof": "Home Assistant documents a fully local voice pipeline and sells a $59 voice puck; hobbyists post complete builds.",
+      "price_note": "Voice puck $59 at launch. The AI model needs a spare PC or mini computer; cost depends on the build and was not quoted.",
+      "rank": 5,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "Parts are cheap and the demand is visible in the community; Hebrew voice quality is the unknown that decides it.",
+      "business_angle": "Opinion: a fixed-price install: hub, two voice pucks, ten automations, one support month.",
+      "israel_note": "Opinion: fits the two home-setup ideas already on the dashboard. Hebrew speech recognition quality was not checked and may be the blocker.",
+      "cheap_test": "Build it at home in Hebrew for one weekend. If it understands eight of ten everyday commands, film it; if not, drop it.",
+      "evidence": [
+        {
+          "fact": "Official guide: the assistant can run entirely on your own hardware, with local speech-to-text and text-to-speech",
+          "source_url": "https://www.home-assistant.io/docs/assist/voice_remote_local_assistant/",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "Launch report: dedicated voice hardware released at $59",
+          "source_url": "https://yro.slashdot.org/story/24/12/19/231255/home-assistants-new-voice-assistant-answers-to-hey-jarvis",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "A community member describes building a multi-GPU rig for a fully local home assistant (one person's own account)",
+          "source_url": "https://community.home-assistant.io/t/building-the-ai-powered-local-smart-home/929642/6",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "Second-hand, not checked at the source: a blog says the three local-voice add-ons are each used by 8.9% of active installs",
+          "source_url": "https://dev.to/kunal_d6a8fea2309e1571ee7/local-ai-voice-assistant-stack-2026-whisper-piper-ollama-wired-together-572l",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Home Assistant: fully local voice guide",
+          "url": "https://www.home-assistant.io/docs/assist/voice_remote_local_assistant/"
+        },
+        {
+          "label": "Home Assistant: AI in the local smart home",
+          "url": "https://www.home-assistant.io/blog/2025/09/11/ai-in-home-assistant"
+        }
+      ],
+      "risks": [
+        "IP: do not name or market the service after a film AI; the software itself is open source (Apache-2.0 per a third-party review, not checked).",
+        "Israel: Hebrew recognition and Hebrew voice quality not checked.",
+        "Support never ends: every router change becomes your phone call."
+      ],
+      "related_ideas": [
+        "shabbat-alert-smart-home-setup",
+        "private-hebrew-meeting-notes-setup",
+        "home-red-alert-lamp"
+      ],
+      "image": "images/scifi/private-voice-home-assistant.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T02:54:19Z"
+    },
+    {
+      "id": "cyberdeck-case-computer",
+      "title": "Cyberdecks: home-built computers in rugged cases",
+      "direction": "desk & workspace",
+      "one_line": "A small computer, screen and mechanical keyboard built into a hard case or 3D-printed shell.",
+      "scifi_feel": "The portable hacker terminal from cyberpunk novels, sitting on a kitchen table.",
+      "real_proof": "Raspberry Pi publishes its own build guide; maker sites cover new builds regularly.",
+      "price_note": "No standard price: builds range from a mint tin to a mini PC. Not quoted.",
+      "rank": 6,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "Clear hobby wave with official backing; buyers are builders who enjoy not buying finished things.",
+      "business_angle": "Opinion: sell the parts builders hate making: printed case shells, panel plates and cable kits. Not finished computers.",
+      "israel_note": "Opinion: flat printed parts ship cheaply from Israel; anything with a lithium battery does not. Not checked with a carrier.",
+      "cheap_test": "Publish one free case design and one paid plate kit; see whether anyone pays.",
+      "evidence": [
+        {
+          "fact": "Raspberry Pi's own guide to building a cyberdeck, recommending a hard case as a starting point",
+          "source_url": "https://www.raspberrypi.com/news/create-your-own-cyberdeck/",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "¡Hola!, June 2026: interest surged through 2025 and 2026 and build videos regularly draw millions of views (no exact figure given)",
+          "source_url": "https://www.hola.com/us/lifestyle/20260604905564/cyberdecks-it-item-tech-girls-diy-portable-computers/",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "Hackaday, April 2026: reader debate over a new build, a sign of an active scene",
+          "source_url": "https://hackaday.com/2026/04/20/cyberdeck-build-gets-closer-to-regular-laptop-than-most/",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Raspberry Pi: create your own cyberdeck",
+          "url": "https://www.raspberrypi.com/news/create-your-own-cyberdeck/"
+        },
+        {
+          "label": "¡Hola!: cyberdecks trend piece",
+          "url": "https://www.hola.com/us/lifestyle/20260604905564/cyberdecks-it-item-tech-girls-diy-portable-computers/"
+        }
+      ],
+      "risks": [
+        "IP: no film or game prop replicas and no game logos on cases.",
+        "Israel: shipping electronics with batteries abroad is restricted; sell passive parts only. Carrier rules not checked.",
+        "No sales figure found anywhere; the demand signal is attention, not revenue."
+      ],
+      "related_ideas": [
+        "laser-cut-tabletop-accessories",
+        "nfc-filament-tag-kits"
+      ],
+      "image": "images/scifi/cyberdeck-case-computer.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T02:54:19Z"
+    },
+    {
+      "id": "projection-mapped-dinner-table",
+      "title": "Dinner where the table itself is the screen",
+      "direction": "food & hospitality",
+      "one_line": "Overhead projectors turn the tabletop and plates into an animated story timed to each course.",
+      "scifi_feel": "Your plate becoming a moving world is the simulation room of space fiction, with cutlery.",
+      "real_proof": "Running as ticketed dinners in Los Angeles, New York, Dubai, Singapore and South Africa.",
+      "price_note": "Tickets around $175 to $200 a head in the US. A full room is quoted at $50,000 to $150,000 by one studio guide.",
+      "rank": 7,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "People pay several times a normal dinner for it; a full room is far out of budget, so only a one-table pop-up fits.",
+      "business_angle": "Opinion: a single-table kit with original animations, rented to chefs and event halls for private dinners.",
+      "israel_note": "Opinion: chef pop-ups and proposals are a real niche here. A one-table setup cost was not quoted.",
+      "cheap_test": "Project a 60-second original animation onto your own dinner table with any borrowed projector and film the reaction.",
+      "evidence": [
+        {
+          "fact": "LA Times via AOL: a downtown Los Angeles projection dinner runs about $200 per person",
+          "source_url": "https://www.aol.com/news/dine-amid-flowing-lava-downtown-110012469.html",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "US Foods: a New York projection dinner is $175 per person for a tasting menu",
+          "source_url": "https://www.usfoods.com/tools-tips-and-ideas/articles-and-publications/articles/journey-in-nyc--a-restaurant-experience-like-no-other",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "Daily Investor: a South African tabletop-projection dinner costs around R1,500 per person",
+          "source_url": "https://dailyinvestor.com/south-africa/144321/one-of-a-kind-south-african-restaurant-with-3d-animations-that-costs-r1500-per-person/",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "Studio guide (a vendor's own estimate): a full dining room with several projected surfaces costs $50,000 to $150,000",
+          "source_url": "https://www.utsubo.com/blog/immersive-dining-interactive-restaurant-installations-guide",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "AOL / LA Times: projection dining in Los Angeles",
+          "url": "https://www.aol.com/news/dine-amid-flowing-lava-downtown-110012469.html"
+        },
+        {
+          "label": "Utsubo: immersive dining guide",
+          "url": "https://www.utsubo.com/blog/immersive-dining-interactive-restaurant-installations-guide"
+        }
+      ],
+      "risks": [
+        "IP: the best-known tiny-chef show is a licensed format. Make original stories and characters only.",
+        "Israel: kosher kitchens and venue licences sit with the chef or hall, not with you. Not checked.",
+        "Animation is slow to produce; one show gets old after each guest has seen it once."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/projection-mapped-dinner-table.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T02:54:19Z"
+    },
+    {
+      "id": "e-ink-calm-dashboard",
+      "title": "Paper-like wall dashboard that never glows",
+      "direction": "displays",
+      "one_line": "A small e-ink screen that quietly shows the day: calendar, weather, numbers, with months of battery.",
+      "scifi_feel": "A sheet of \"paper\" that rewrites itself is the smart paper from near-future films.",
+      "real_proof": "Sold by the maker and through electronics retailers in the US, UK and Germany.",
+      "price_note": "About $139 to $150 retail. The maker offers wholesale at $92 a unit for 150 or more.",
+      "rank": 8,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "Cheap, open to third-party plugins and already selling through retailers; the hardware itself is not yours to win.",
+      "business_angle": "Opinion: write Hebrew, right-to-left plugins nobody else will: Shabbat times, bus departures, a family board.",
+      "israel_note": "Opinion: a Hebrew plugin pack is small work with no stock. Whether the device ships to Israel was not checked.",
+      "cheap_test": "Build one Hebrew plugin on the open platform and post it in an Israeli smart-home group.",
+      "evidence": [
+        {
+          "fact": "SparkFun lists the 7.5-inch e-ink dashboard at $149.95, in stock",
+          "source_url": "https://www.sparkfun.com/trmnl-e-ink-dashboard-7-5-inch.html",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "Maker's reseller page (its own claims): wholesale $92 a unit from 150 units; a German retailer sold 46+ units in its first week",
+          "source_url": "https://trmnl.app/b2b",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "Uncrate: the device cycles through a library of more than 400 plugins",
+          "source_url": "https://shop.uncrate.com/products/trmnl-og",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "SparkFun: e-ink dashboard listing",
+          "url": "https://www.sparkfun.com/trmnl-e-ink-dashboard-7-5-inch.html"
+        },
+        {
+          "label": "TRMNL: reseller page",
+          "url": "https://trmnl.app/b2b"
+        }
+      ],
+      "risks": [
+        "IP: plugins must respect the data source's terms (bus data, calendars). Do not use the maker's name as your brand.",
+        "Israel: shipping, VAT and right-to-left rendering on the device were not checked.",
+        "Free plugins are the norm; charging for one may not work."
+      ],
+      "related_ideas": [
+        "home-red-alert-lamp",
+        "connected-family-message-box"
+      ],
+      "image": "images/scifi/e-ink-calm-dashboard.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T02:54:19Z"
+    },
+    {
+      "id": "glasses-free-3d-photo-frame",
+      "title": "Photo frame that shows pictures in real depth",
+      "direction": "displays",
+      "one_line": "A pocket-size display that turns an ordinary photo into a 3D scene you can look around, no glasses.",
+      "scifi_feel": "A memory you can peer into from the side is the hologram keepsake of film.",
+      "real_proof": "Sold directly by the maker in three sizes, from a pocket frame to a 27-inch studio display.",
+      "price_note": "Pocket model $199 on the maker's product page (another page says from $225). The 16-inch model is $3,000.",
+      "rank": 9,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "Low price and a ready emotional use; the maker's own app already converts photos, so a service on top is thin.",
+      "business_angle": "Opinion: a ready gift: frame preloaded with a family's restored old photos in depth.",
+      "israel_note": "Opinion: fits the memory-gift ideas already on the dashboard. Shipping to Israel and import cost not checked.",
+      "cheap_test": "Buy one, convert five of your own family photos, and show it to ten people. Count who asks where to get one.",
+      "evidence": [
+        {
+          "fact": "Maker's product overview lists the 6-inch portable model at $199",
+          "source_url": "https://lookingglassfactory.com/product-overview",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "Another page on the maker's site says \"From US$225\" and ships within 2 to 3 business days",
+          "source_url": "https://lookingglassfactory.com/lkg-go",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "Maker lists the 16-inch desk model at $3,000",
+          "source_url": "https://lookingglassfactory.com/8k",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Looking Glass: product overview",
+          "url": "https://lookingglassfactory.com/product-overview"
+        }
+      ],
+      "risks": [
+        "IP: only the customer's own photos; reselling needs the maker's terms. Not checked.",
+        "Israel: import VAT and delivery not checked.",
+        "Two different prices on the maker's own pages; confirm before quoting anyone."
+      ],
+      "related_ideas": [
+        "music-memory-gifts",
+        "personalised-story-gift-page"
+      ],
+      "image": "images/scifi/glasses-free-3d-photo-frame.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T02:54:19Z"
+    },
+    {
+      "id": "split-flap-message-wall",
+      "title": "Clacking split-flap message board for home or shop",
+      "direction": "displays",
+      "one_line": "An old airport departure board reborn: hundreds of little flaps spin to spell any message sent from a phone.",
+      "scifi_feel": "Retro-future: the mechanical wall of text from a 1970s space station.",
+      "real_proof": "The maker reports $5 million in pre-orders for its smaller model and is shipping in the US and Europe.",
+      "price_note": "Smaller model $1,099 from 1 Sep 2026 ($1,269 framed). The large one was listed at $3,499 in a March 2026 deal.",
+      "rank": 10,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "skip",
+      "verdict_reason": "Proves people pay a lot for a calm mechanical display; the hardware is precision engineering, not a solo project.",
+      "business_angle": "Opinion: the only solo angle is software that makes a spare TV look and sound like one, in Hebrew, for cafes.",
+      "israel_note": "Opinion: whether the real board supports Hebrew letters was not checked.",
+      "cheap_test": "Not worth a test until one cafe owner says they would pay monthly for a Hebrew TV version.",
+      "evidence": [
+        {
+          "fact": "Maker's news, 21 Aug 2026: the smaller model rises to $1,099 frameless and $1,269 framed on 1 September",
+          "source_url": "https://www.vestaboard.com/news/vestaboard-note-price-increases",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "Maker's news, 8 Apr 2026 (its own figure): the smaller model passed $5 million in orders and began shipping",
+          "source_url": "https://www.vestaboard.com/news/5m-note-sales",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "DealNews: a retailer offered the large model at $3,499, reduced from $3,999; the offer expired 16 Mar 2026",
+          "source_url": "https://www.dealnews.com/products/Vestaboard/Vestaboard-Mechanical-Smart-Messaging-Display/497916.html",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "Maker's comparison page says custom commercial split-flap installs start at $15,000+ and that TV-software lookalikes are sold by subscription",
+          "source_url": "https://www.vestaboard.com/split-flap-display",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Vestaboard: price change notice",
+          "url": "https://www.vestaboard.com/news/vestaboard-note-price-increases"
+        },
+        {
+          "label": "Vestaboard: $5M pre-orders",
+          "url": "https://www.vestaboard.com/news/5m-note-sales"
+        }
+      ],
+      "risks": [
+        "IP: the name and design are the maker's; a lookalike app must use its own design and sound.",
+        "Israel: Hebrew support and shipping not checked."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/split-flap-message-wall.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T02:54:19Z"
+    },
+    {
+      "id": "ar-glasses-private-big-screen",
+      "title": "Sunglasses that hang a cinema screen in front of you",
+      "direction": "wearable",
+      "one_line": "Display glasses that plug into a phone or laptop and float a huge private screen anywhere.",
+      "scifi_feel": "A screen only you can see, pinned in the air, is the heads-up display of every pilot film.",
+      "real_proof": "On sale now from the maker and big electronics retailers.",
+      "price_note": "$599 after a permanent $50 cut in April 2026.",
+      "rank": 11,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "skip",
+      "verdict_reason": "Great personal setup, bad business: it is a finished retail gadget sold everywhere with no room for a solo reseller.",
+      "business_angle": "Opinion: use it, do not sell it. It could be a prop for content about working from anywhere.",
+      "israel_note": "Not checked.",
+      "cheap_test": "None.",
+      "evidence": [
+        {
+          "fact": "Android Authority, 23 Apr 2026: price permanently cut from $649 to $599; the glasses simulate a 171-inch screen",
+          "source_url": "https://www.androidauthority.com/xreal-smart-glasses-price-cut-3660556/",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "Maker's US store shows a regular price of $599",
+          "source_url": "https://us.shop.xreal.com/apps/arenza/products/xreal-one-pro?view=shop",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Android Authority: price cut report",
+          "url": "https://www.androidauthority.com/xreal-smart-glasses-price-cut-3660556/"
+        }
+      ],
+      "risks": [
+        "IP: none for personal use.",
+        "Israel: local price and warranty not checked."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/ar-glasses-private-big-screen.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T02:54:19Z"
+    },
+    {
+      "id": "humanoid-robot-event-host",
+      "title": "Humanoid robot hired to host and dance",
+      "direction": "robots",
+      "one_line": "A human-shaped robot rented by the day to greet, wave and perform at openings and galas.",
+      "scifi_feel": "A walking, waving android at a shop opening is the oldest robot dream there is.",
+      "real_proof": "A whole rental market exists in China, with dedicated booking platforms.",
+      "price_note": "China day rates fell from about 30,000 yuan in early 2025 to about 3,000 yuan by May 2026. The robot starts near 95,000 yuan there.",
+      "rank": 12,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "skip",
+      "verdict_reason": "The warning case for every rental idea on this page: prices fell tenfold in about a year once supply arrived.",
+      "business_angle": "Opinion: do not buy one. Watch it as the forecast for robot-dog rental prices.",
+      "israel_note": "Not checked.",
+      "cheap_test": "None.",
+      "evidence": [
+        {
+          "fact": "China Daily, 13 May 2026: humanoid day rent fell from around 30,000 yuan in early 2025 to roughly 3,000 yuan; the G1 rents for 2,500 to 3,500 yuan a day",
+          "source_url": "https://epaper.chinadaily.com.cn/a/202605/13/WS6a03d654a310ec22b1fd473f.html",
+          "checked": "page"
+        },
+        {
+          "fact": "Same report: a rental platform passed 200,000 registered users within three weeks and averaged over 200 orders a day",
+          "source_url": "https://epaper.chinadaily.com.cn/a/202605/13/WS6a03d654a310ec22b1fd473f.html",
+          "checked": "page"
+        },
+        {
+          "fact": "Humanoid.guide, citing Notebookcheck: some listings as low as 289 yuan a day; reported starting purchase price 95,000 yuan",
+          "source_url": "https://humanoid.guide/humanoid-robot-rental-prices-fall-as-chinese-supply-grows/",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "China Daily: robot rentals",
+          "url": "https://epaper.chinadaily.com.cn/a/202605/13/WS6a03d654a310ec22b1fd473f.html"
+        },
+        {
+          "label": "Humanoid.guide: rental prices fall",
+          "url": "https://humanoid.guide/humanoid-robot-rental-prices-fall-as-chinese-supply-grows/"
+        }
+      ],
+      "risks": [
+        "IP: none specific.",
+        "Israel: import, insurance and operator training not checked.",
+        "Capital: far above a cheap solo launch."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/humanoid-robot-event-host.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T02:54:19Z"
+    },
+    {
+      "id": "drone-light-show",
+      "title": "Drone swarm that draws pictures in the night sky",
+      "direction": "events & venues",
+      "one_line": "Dozens to hundreds of lit drones fly a choreographed shape above an event, replacing fireworks.",
+      "scifi_feel": "Lights assembling into a figure overhead is the alien-arrival scene, booked for a wedding.",
+      "real_proof": "Sold as fixed-price wedding packages in the UK and by many US operators.",
+      "price_note": "UK wedding packages from £6,500. US guides put small shows at $200 to $500 per drone.",
+      "rank": 13,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "skip",
+      "verdict_reason": "Clients clearly pay; a fleet, a pilot team and flight permits make it the opposite of cheap and solo.",
+      "business_angle": "Opinion: the solo slice is designing show animations for existing operators, not flying.",
+      "israel_note": "Opinion: Israeli airspace rules for drone swarms were not checked and are likely strict.",
+      "cheap_test": "None unless an Israeli operator says they outsource animation.",
+      "evidence": [
+        {
+          "fact": "Guides for Brides (details verified 1 Jun 2026): a UK operator sells wedding drone shows from £6,500, typical price £7,500",
+          "source_url": "https://guidesforbrides.co.uk/wedding-entertainment/london-central/flightshows-drone-light-shows/166015",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "Fash cost guide: $200 to $500+ per drone, $10,000 to $50,000 for 50 to 100 drones",
+          "source_url": "https://fash.com/costs/drone-show-cost",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Guides for Brides: UK wedding drone shows",
+          "url": "https://guidesforbrides.co.uk/wedding-entertainment/london-central/flightshows-drone-light-shows/166015"
+        }
+      ],
+      "risks": [
+        "IP: no logos or characters in the sky without a licence.",
+        "Israel: aviation permits not checked.",
+        "Capital and crew: not a solo business."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/drone-light-show.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T02:54:19Z"
+    },
+    {
+      "id": "kinetic-sand-table",
+      "title": "Coffee table that draws endless patterns in sand",
+      "direction": "home",
+      "one_line": "A hidden robot drags a steel ball through sand under glass, drawing and erasing patterns all day.",
+      "scifi_feel": "Furniture that silently makes art by itself belongs in a starship lounge.",
+      "real_proof": "Sold by the maker in sizes from a desktop piece to hardwood tables.",
+      "price_note": "From $690 for the smallest desktop piece to $12,750 for a carved hardwood table.",
+      "rank": 14,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "skip",
+      "verdict_reason": "Lovely object with real buyers; heavy, fragile furniture is the worst thing to make or ship from Israel.",
+      "business_angle": "Opinion: none worth pursuing solo.",
+      "israel_note": "Not checked.",
+      "cheap_test": "None.",
+      "evidence": [
+        {
+          "fact": "Maker lists its smallest open-sided desktop piece at $690",
+          "source_url": "https://sisyphus-industries.com/?p=38411",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "Maker lists a carved hardwood table at $12,750, reduced from $15,000",
+          "source_url": "https://sisyphus-industries.com/product/carved-hardwood-xyla-coffee-table/",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Sisyphus Industries: smallest model",
+          "url": "https://sisyphus-industries.com/?p=38411"
+        }
+      ],
+      "risks": [
+        "IP: the mechanism and pattern library are the maker's.",
+        "Israel: shipping glass-topped furniture not checked."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/kinetic-sand-table.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T02:54:19Z"
+    },
+    {
+      "id": "zero-gravity-workstation",
+      "title": "Reclined workstation with the screens above you",
+      "direction": "desk & workspace",
+      "one_line": "A motorised recliner with monitors and keyboard that follow you down until you work lying back.",
+      "scifi_feel": "The pilot couch from a deep-space cockpit, used for spreadsheets.",
+      "real_proof": "Built to order by a US maker; a reviewer has used one daily for years.",
+      "price_note": "$3,595 to $15,995 according to a review of the maker's range.",
+      "rank": 15,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "skip",
+      "verdict_reason": "Real, useful and striking; built to measure, freight-shipped and expensive, so not a cheap solo product.",
+      "business_angle": "Opinion: none solo. A good subject for content, not for sales.",
+      "israel_note": "Not checked.",
+      "cheap_test": "None.",
+      "evidence": [
+        {
+          "fact": "Reviewed: the maker's workstations range from $3,595 to $15,995",
+          "source_url": "https://www.reviewed.com/home-outdoors/features/zero-gravity-workstation-review-an-office-chair-for-back-pain",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "A Canadian dealer lists a build time of 6 to 9 weeks with freight billed separately",
+          "source_url": "https://specialneedscomputers.ca/fr/products/zero-gravity-workstation-1",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Reviewed: zero gravity workstation review",
+          "url": "https://www.reviewed.com/home-outdoors/features/zero-gravity-workstation-review-an-office-chair-for-back-pain"
+        }
+      ],
+      "risks": [
+        "IP: none specific.",
+        "Israel: freight and import cost not checked.",
+        "Do not make health claims about it."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/zero-gravity-workstation.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T02:54:19Z"
+    },
+    {
+      "id": "avatar-robot-cafe",
+      "title": "Cafe where the waiters are robots piloted from home",
+      "direction": "food & hospitality",
+      "one_line": "Small robots take orders and chat, each one driven remotely by a person who cannot leave home.",
+      "scifi_feel": "Borrowing a robot body to go to work is pure science fiction, serving coffee in Tokyo.",
+      "real_proof": "A permanent cafe in Nihonbashi, Tokyo, with more than 60 remote pilots according to one write-up.",
+      "price_note": "A booking site shows ¥4,500; what that covers was not checked. Robot cost not published.",
+      "rank": 16,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "skip",
+      "verdict_reason": "The most human idea here and proven for years in Tokyo; it needs custom robots and a venue, not a solo budget.",
+      "business_angle": "Opinion: none solo. Worth knowing if a cafe or a charity ever asks for a partner.",
+      "israel_note": "Not checked.",
+      "cheap_test": "None.",
+      "evidence": [
+        {
+          "fact": "Tokyo government site: housebound people work as service staff through remote-controlled robots; opened in 2021",
+          "source_url": "https://www.tokyoupdates.metro.tokyo.lg.jp/en/post-785",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "Cafe's own site: a permanent experimental cafe run by the robot's maker",
+          "source_url": "https://dawn2021.orylab.com/en/",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "UCLA article (second-hand): over 60 pilots work in and outside the cafe",
+          "source_url": "https://dcp.ucla.edu/node/185",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Tokyo Updates: avatar robot cafe",
+          "url": "https://www.tokyoupdates.metro.tokyo.lg.jp/en/post-785"
+        },
+        {
+          "label": "Avatar Robot Cafe: official site",
+          "url": "https://dawn2021.orylab.com/en/"
+        }
+      ],
+      "risks": [
+        "IP: the robots are the maker's own design.",
+        "Israel: employment rules for remote pilots not checked."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/avatar-robot-cafe.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T02:54:19Z"
+    },
+    {
+      "id": "personal-electric-aircraft",
+      "title": "One-seat electric aircraft you fly with a joystick",
+      "direction": "vehicles",
+      "one_line": "An eight-rotor single-seater that lifts off vertically, sold to private buyers.",
+      "scifi_feel": "The personal flying machine, finally delivered to actual garages.",
+      "real_proof": "Deliveries began in autumn 2025 (Autoevolution); the maker reports more than 650 orders.",
+      "price_note": "$148,000 before taxes; new orders are quoted for 2028.",
+      "rank": 17,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "skip",
+      "verdict_reason": "Pure wow. Nothing here for a cheap solo business.",
+      "business_angle": "Opinion: none.",
+      "israel_note": "Not checked.",
+      "cheap_test": "None.",
+      "evidence": [
+        {
+          "fact": "Autoevolution: customer deliveries began in autumn 2025 after more than two years of delay",
+          "source_url": "https://www.autoevolution.com/news/jetson-delivers-the-jetson-one-personal-evtol-to-its-first-owner-in-europe-273533.html",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "Maker's news, 13 Mar 2026 (its own figures): over 650 confirmed orders and 100 deliveries planned for 2026",
+          "source_url": "https://jetson.com/news/jetson-coastal-flight",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "Autoevolution: priced at $148,000 without taxes, earliest deliveries for new orders in 2028",
+          "source_url": "https://www.autoevolution.com/news/billionaire-rocket-pioneer-sir-peter-beck-becomes-the-proud-owner-of-a-jetson-one-278018.html",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Jetson: order milestone",
+          "url": "https://jetson.com/news/jetson-coastal-flight"
+        }
+      ],
+      "risks": [
+        "IP: none specific.",
+        "Israel: whether it may be flown at all was not checked."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/personal-electric-aircraft.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T02:54:19Z"
+    }
+  ]
+}
