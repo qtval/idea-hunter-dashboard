@@ -1,9 +1,93 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-13T03:46:02Z",
-  "previous_scan_at": "2026-12-13T02:54:19Z",
-  "scan_id": "scifi_2026-12-13_0346_claude",
+  "generated_at": "2026-12-13T09:43:20Z",
+  "previous_scan_at": "2026-12-13T03:46:02Z",
+  "scan_id": "scifi_2026-12-13_0943_claude",
   "setups": [
+    {
+      "id": "robot-portrait-sketch-booth",
+      "title": "Robot arm that draws each guest's portrait in a minute",
+      "direction": "robots",
+      "one_line": "A small tabletop robot arm takes a guest's photo and draws the portrait in pen while they watch; the guest takes the paper home.",
+      "scifi_feel": "A machine arm sketching your face with a pen is the robot artist that stories about thinking machines always promised.",
+      "real_proof": "A photo-booth maker sells it as a ready kit, and event companies in Pennsylvania, Rotterdam and London list it for hire with prices.",
+      "price_note": "Kit $2,950, or $5,950 turn-key (maker's US store). Hire seen at $550 for up to 3 hours in Pennsylvania, €1,295 for 4 hours in the Netherlands before VAT, and from £1,500 for two robots in the UK.",
+      "rank": 1,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "Three priced hire listings in three countries, and the kit pays back in roughly 6 to 11 bookings at the US rate (my arithmetic); any photo-booth company can buy the same kit, and the listings show prices, not bookings.",
+      "business_angle": "Opinion: it does the job of an event caricature artist or a magnet photographer, with a robot as the show. It fits on a table, works indoors and carries far less liability than a walking robot. Sell it per event with an attendant, and print the host's name or logo on the paper.",
+      "israel_note": "Opinion: bar and bat mitzvahs, weddings and company events already pay for take-home attractions, so the buyer exists. No Hebrew search was run in this crawl, so whether a local provider already offers it is not checked. Shipping to Israel, customs and VAT were not checked.",
+      "cheap_test": "Before buying anything, ask three event planners or halls you can reach yourself what they pay today for a caricature artist or a magnet photographer, and whether they would book a drawing robot at that price.",
+      "evidence": [
+        {
+          "fact": "Maker's store lists the drawing-robot kit at \"$2,950.00\" (bring-your-own package) and \"$5,950.00\" (turn-key package)",
+          "source_url": "https://fotomaster.com/products/draw-me-bot",
+          "checked": "page"
+        },
+        {
+          "fact": "Same page, maker's own terms: its cloud AI plans \"start at $39 per month per company\", plus a fee per drawing from $0.05",
+          "source_url": "https://fotomaster.com/products/draw-me-bot",
+          "checked": "page"
+        },
+        {
+          "fact": "Pennsylvania party-rental firm: \"$550 for a rental up to 3 hours\", extra hours $75 each, one attendant included; its own estimate is 25 to 30 guests an hour. No date on the page",
+          "source_url": "https://www.3monkeysinflatables.com/items/draw_me_bot",
+          "checked": "page"
+        },
+        {
+          "fact": "Rotterdam act on a Dutch booking marketplace: €1,295 for 4 hours, before 21% VAT, travel included; 1 review",
+          "source_url": "https://showbird.com/en/acts/29517-sketchbot",
+          "checked": "page"
+        },
+        {
+          "fact": "London and Essex hire firm: \"Prices start from £1500.00 for a two DoodleBot experience\", no duration given; read from a stored copy of the page, retrieval date unknown",
+          "source_url": "https://eventrhino.co.uk/photo-booth-hire/doodlebot/",
+          "checked": "page"
+        },
+        {
+          "fact": "Las Vegas robot-portrait provider on Thumbtack: 2 years in business, 1 review, no price shown, so proof of bookings is thin",
+          "source_url": "https://www.thumbtack.com/nv/las-vegas/photo-booth-rentals/as-drawn-by-robots/service/525295621247066117",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Foto Master: drawing-robot kit and prices",
+          "url": "https://fotomaster.com/products/draw-me-bot"
+        },
+        {
+          "label": "3 Monkeys Inflatables: hire in Pennsylvania",
+          "url": "https://www.3monkeysinflatables.com/items/draw_me_bot"
+        },
+        {
+          "label": "ShowBird: hire in Rotterdam",
+          "url": "https://showbird.com/en/acts/29517-sketchbot"
+        },
+        {
+          "label": "Event Rhino: hire in London",
+          "url": "https://eventrhino.co.uk/photo-booth-hire/doodlebot/"
+        }
+      ],
+      "risks": [
+        "IP: sell it as \"a portrait-drawing robot\", not under the maker's product name, and do not offer drawings in the style of a named artist or with film or cartoon characters. The maker's software licence terms were not checked.",
+        "Israel: shipping, customs, VAT and warranty service in Israel were not checked, and neither was whether a local event supplier already offers it.",
+        "Privacy: it photographs guests, often children, and sends the photo to the maker's cloud. Ask for consent and read the maker's data terms first. Not checked.",
+        "Lock-in: a monthly cloud fee and a fee per drawing go to the maker, and the hire firm's page says the venue needs Wi-Fi.",
+        "Speed: 25 to 30 guests an hour (a hire firm's estimate) means a queue at a 300-guest event unless you bring a second arm.",
+        "Competition: every photo-booth company can buy the same kit, so the price will be set by whoever buys it next."
+      ],
+      "related_ideas": [
+        "decorate-your-own-craft-bar",
+        "hebrew-event-merch-fast",
+        "guest-camcorder-wedding-film"
+      ],
+      "image": "images/scifi/robot-portrait-sketch-booth.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T09:43:20Z"
+    },
     {
       "id": "robot-dog-event-guest",
       "title": "Robot dog as a paid event guest",
@@ -12,7 +96,7 @@
       "scifi_feel": "A walking machine working the room at a wedding is the scene every robot film promised.",
       "real_proof": "A Lithuanian operator lists a Unitree Go2 for weddings, birthdays and company events; rental shops in Geneva and the US list the same robot.",
       "price_note": "Robot from $1,600 (maker's site). Hire seen at €390 for the first hour and €190 per extra hour in Lithuania, CHF 350 in Geneva.",
-      "rank": 1,
+      "rank": 2,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -77,7 +161,7 @@
       "scifi_feel": "A glowing object floating with nothing behind it is the hologram from every space opera.",
       "real_proof": "A French rental firm publishes day rates; marketplaces list the fans as ordinary stock items.",
       "price_note": "Fans listed from about $120 to $900 on Newegg. Rental seen at €300 to €500 a day in France; turnkey projects from €2,000.",
-      "rank": 2,
+      "rank": 3,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -146,7 +230,7 @@
       "scifi_feel": "Strap-on powered legs are straight out of every power-armour story.",
       "real_proof": "A Decathlon mountain store in the French Alps rents one by the day through the Lokki platform.",
       "price_note": "Maker lists models at $999 to $1,999. Rental seen at €65 for up to 24 hours in France.",
-      "rank": 3,
+      "rank": 4,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -201,7 +285,7 @@
       "scifi_feel": "A machine arm filming you on its own feels like a film-set future brought to a wedding hall.",
       "real_proof": "Photo-booth companies in Canada, the US and the UK sell it as a standard package.",
       "price_note": "Hire seen at $3,499 plus HST from a Toronto firm and from $4,500 from a Vancouver vendor (both Canadian). One arm kit listed at $8,200.",
-      "rank": 4,
+      "rank": 5,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -261,7 +345,7 @@
       "scifi_feel": "Flipping a row of guarded switches to start the engines is the launch sequence from every spaceship cockpit.",
       "real_proof": "Small Etsy shops in Canada and the US sell them today with visible sales counts; hobbyists also publish their own builds.",
       "price_note": "Etsy, 13 Dec 2026: single panels $45 to $179.75; a set of three flight panels $115; a two-screen cockpit module $778.50 (a pre-order ad). Parts cost not checked.",
-      "rank": 5,
+      "rank": 6,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -348,7 +432,7 @@
       "scifi_feel": "Talking to your house and having it reason back is the ship's computer, in a flat.",
       "real_proof": "Home Assistant documents a fully local voice pipeline and sells a $59 voice puck; hobbyists post complete builds.",
       "price_note": "Voice puck $59 at launch. The AI model needs a spare PC or mini computer; cost depends on the build and was not quoted.",
-      "rank": 6,
+      "rank": 7,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -411,7 +495,7 @@
       "scifi_feel": "The portable hacker terminal from cyberpunk novels, sitting on a kitchen table.",
       "real_proof": "Raspberry Pi publishes its own build guide; maker sites cover new builds regularly.",
       "price_note": "No standard price: builds range from a mint tin to a mini PC. Not quoted.",
-      "rank": 7,
+      "rank": 8,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -468,7 +552,7 @@
       "scifi_feel": "Your plate becoming a moving world is the simulation room of space fiction, with cutlery.",
       "real_proof": "Running as ticketed dinners in Los Angeles, New York, Dubai, Singapore and South Africa.",
       "price_note": "Tickets around $175 to $200 a head in the US. A full room is quoted at $50,000 to $150,000 by one studio guide.",
-      "rank": 8,
+      "rank": 9,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -527,7 +611,7 @@
       "scifi_feel": "A sheet of \"paper\" that rewrites itself is the smart paper from near-future films.",
       "real_proof": "Sold by the maker and through electronics retailers in the US, UK and Germany.",
       "price_note": "About $139 to $150 retail. The maker offers wholesale at $92 a unit for 150 or more.",
-      "rank": 9,
+      "rank": 10,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -584,7 +668,7 @@
       "scifi_feel": "A memory you can peer into from the side is the hologram keepsake of film.",
       "real_proof": "Sold directly by the maker in three sizes, from a pocket frame to a 27-inch studio display.",
       "price_note": "Pocket model $199 on the maker's product page (another page says from $225). The 16-inch model is $3,000.",
-      "rank": 10,
+      "rank": 11,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -637,7 +721,7 @@
       "scifi_feel": "Retro-future: the mechanical wall of text from a 1970s space station.",
       "real_proof": "The maker reports $5 million in pre-orders for its smaller model and is shipping in the US and Europe.",
       "price_note": "Smaller model $1,099 from 1 Sep 2026 ($1,269 framed). The large one was listed at $3,499 in a March 2026 deal.",
-      "rank": 11,
+      "rank": 12,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -695,7 +779,7 @@
       "scifi_feel": "A screen only you can see, pinned in the air, is the heads-up display of every pilot film.",
       "real_proof": "On sale now from the maker and big electronics retailers.",
       "price_note": "$599 after a permanent $50 cut in April 2026.",
-      "rank": 12,
+      "rank": 13,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -739,7 +823,7 @@
       "scifi_feel": "A far-away person standing in a glowing booth and talking to the room is the hologram call from every space saga.",
       "real_proof": "A Dutch maker publishes purchase prices; a French agency publishes rental rates; a Dutch booking site lists a one-hour act with the box.",
       "price_note": "To buy (Netherlands, before VAT and content): from €4,500 for a 22-inch tabletop to €25,000 for the 86-inch life-size. To rent (France): €1,500 to €5,000 per event. One-hour booked act (Netherlands): €2,250 before VAT. A US maker: $29,000 to $65,000 full-size, $5,900 tabletop (2024 article).",
-      "rank": 13,
+      "rank": 14,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -817,7 +901,7 @@
       "scifi_feel": "A walking, waving android at a shop opening is the oldest robot dream there is.",
       "real_proof": "A whole rental market exists in China, with dedicated booking platforms.",
       "price_note": "China day rates fell from about 30,000 yuan in early 2025 to about 3,000 yuan by May 2026. The robot starts near 95,000 yuan there.",
-      "rank": 14,
+      "rank": 15,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -871,7 +955,7 @@
       "scifi_feel": "Lights assembling into a figure overhead is the alien-arrival scene, booked for a wedding.",
       "real_proof": "Sold as fixed-price wedding packages in the UK and by many US operators.",
       "price_note": "UK wedding packages from £6,500. US guides put small shows at $200 to $500 per drone.",
-      "rank": 15,
+      "rank": 16,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -916,7 +1000,7 @@
       "scifi_feel": "Furniture that silently makes art by itself belongs in a starship lounge.",
       "real_proof": "Sold by the maker in sizes from a desktop piece to hardwood tables.",
       "price_note": "From $690 for the smallest desktop piece to $12,750 for a carved hardwood table.",
-      "rank": 16,
+      "rank": 17,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -960,7 +1044,7 @@
       "scifi_feel": "The pilot couch from a deep-space cockpit, used for spreadsheets.",
       "real_proof": "Built to order by a US maker; a reviewer has used one daily for years.",
       "price_note": "$3,595 to $15,995 according to a review of the maker's range.",
-      "rank": 17,
+      "rank": 18,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -1005,7 +1089,7 @@
       "scifi_feel": "Borrowing a robot body to go to work is pure science fiction, serving coffee in Tokyo.",
       "real_proof": "A permanent cafe in Nihonbashi, Tokyo, with more than 60 remote pilots according to one write-up.",
       "price_note": "A booking site shows ¥4,500; what that covers was not checked. Robot cost not published.",
-      "rank": 18,
+      "rank": 19,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -1058,7 +1142,7 @@
       "scifi_feel": "The personal flying machine, finally delivered to actual garages.",
       "real_proof": "Deliveries began in autumn 2025 (Autoevolution); the maker reports more than 650 orders.",
       "price_note": "$148,000 before taxes; new orders are quoted for 2028.",
-      "rank": 19,
+      "rank": 20,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
