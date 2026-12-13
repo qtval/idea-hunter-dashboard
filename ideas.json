@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-13T06:51:41Z",
-  "previous_scan_at": "2026-12-13T00:45:18Z",
-  "scan_id": "scan_20261213_0651_claude",
+  "generated_at": "2026-12-13T12:45:16Z",
+  "previous_scan_at": "2026-12-13T06:51:41Z",
+  "scan_id": "scan_20261213_1245_claude",
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
@@ -783,6 +783,122 @@
       ]
     },
     {
+      "id": "paid-ai-assistant-connector",
+      "title": "Paid connector that lets AI assistants do one niche job",
+      "one_line_pitch": "A paid add-on that plugs into Claude or ChatGPT and does one job for one kind of user.",
+      "why_its_hot": "CreativeClaw, built by one founder in Israel: $13,770 monthly recurring revenue from 246 subscriptions, eight months after it was founded (TrustMRR, verified through Polar)",
+      "category": "AI",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 7,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Two connectors show payment-verified revenue of about $14,000 to $15,000 a month within their first year, one of them built by a single founder in Israel, but both sit on a feature the assistant makers could ship themselves, the proof is two young products, and no Israeli or Hebrew paid connector was searched for.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: do not resell image or video generation; that is CreativeClaw's lane and every use costs money. Pick one job for one kind of user where the assistant has no hands today and the user already pays for a tool: the assistant reads from and writes to that one tool. Charge a flat monthly price only where your cost per use is close to zero."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: build the connectors nobody abroad will bother with: Israeli open data (data.gov.il), the Hebrew calendar and holidays for scheduling, or one Israeli business program that has a public interface. Buyers are Israelis who already pay for an assistant. Untested: how many of them there are, whether they pay for an add-on, and what each program's terms allow (not checked). Payment: Polar's docs list Israel for payouts, but that is unconfirmed until an account is opened."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Valentin builds one free connector over one public Israeli data set, lists it himself where connectors are listed, and puts a waiting-list page for a paid tier next to it. Twenty sign-ups or three people willing to pre-pay within two weeks is a pass; fewer, pick another job or drop it."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: sell it to businesses as 'your business inside the assistant'. The small-business clients of the Hebrew WhatsApp agents idea on this dashboard get a private connector, so the owner asks the assistant 'what did customers ask about this week?' and gets an answer from his own chats. Or turn the niche company lists idea into a live data connector on subscription in place of a one-off download. Untested: whether a small-business owner pays monthly for this, and the privacy duties of handling customers' chats (Amendment 13, not checked)."
+        }
+      ],
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T12:45:16Z",
+      "hero_image_url": "images/paid-ai-assistant-connector-concept.jpg",
+      "image_credit": "Concept illustration drawn by Claude on 13 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "TrustMRR: CreativeClaw, one founder in Israel, revenue verified through Polar",
+          "url": "https://trustmrr.com/startup/creativeclaw"
+        },
+        {
+          "label": "MRRCase: PlugKit listed at $15.5K monthly recurring revenue, tagged payment-verified (8 Dec 2026)",
+          "url": "https://www.mrrcase.com/"
+        },
+        {
+          "label": "Starter Story: PlugKit's plans at $49 and $97 a month, with a lower revenue estimate",
+          "url": "https://www.starterstory.com/businesses/plugkit"
+        },
+        {
+          "label": "Polar docs: countries it pays out to, Israel listed",
+          "url": "https://polar.sh/docs/merchant-of-record/supported-countries"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "CreativeClaw (connects Claude, ChatGPT and other assistants to image, video, audio and 3D generation): $13,770 monthly recurring revenue, 246 active subscriptions, founded April 2026, one person in Israel, bootstrapped; revenue verified through a Polar API key (TrustMRR, stored copy of 12 Dec 2026)",
+          "value": "",
+          "source_url": "https://trustmrr.com/startup/creativeclaw"
+        },
+        {
+          "metric": "Caution on the same page: it shows $488,951 of all-time revenue and a headline of '$217,574 in the last 30 days', which does not fit a $13,770 MRR. Part may be one-off credit sales; the 30-day figure is treated here as unreliable",
+          "value": "",
+          "source_url": "https://trustmrr.com/startup/creativeclaw"
+        },
+        {
+          "metric": "CreativeClaw's prices on that page: pay as you go at $10 for 1,000 credits, team plans from $50 a month",
+          "value": "",
+          "source_url": "https://trustmrr.com/startup/creativeclaw"
+        },
+        {
+          "metric": "PlugKit (a connector that lets an assistant run a user's social media accounts): MRR 'rose from $13,400 on November 29 to $15,483 on December 8', tagged 'Payment-verified · Dec 8, 2026' on MRRCase's home page. The PlugKit case page itself was not opened",
+          "value": "",
+          "source_url": "https://www.mrrcase.com/"
+        },
+        {
+          "metric": "The sources disagree on PlugKit: Starter Story's researched profile estimates about $9,500 a month as of November 2026 and calls its figures best-effort. The same page gives the plans: $49 a month or $97 a month, with a 7-day free trial. PlugKit's own pricing page was not opened",
+          "value": "",
+          "source_url": "https://www.starterstory.com/businesses/plugkit"
+        },
+        {
+          "metric": "Payments from Israel: Polar's docs say it 'uses Stripe Connect Express to issue payouts' and list Israel among the countries (stored copy of 27 Oct 2026, undated page). Not confirmed by opening an account",
+          "value": "",
+          "source_url": "https://polar.sh/docs/merchant-of-record/supported-countries"
+        },
+        {
+          "metric": "Competition in Israel: not checked. No search was made in this run for an Israeli or Hebrew paid connector",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. A domain, hosting and a payment account; any model or third-party fees are charged per use and were not priced.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP and terms: the assistants' names and logos belong to their makers, so follow their rules on how a connector may describe itself (not read in this run). A connector that drives someone else's service lives under that service's terms; neither example's terms were checked.",
+        "Platform risk: the assistant makers can ship the same feature themselves, or change how connectors are listed, reviewed or charged for. The listing rules were not checked.",
+        "Israel, payments: Polar's docs list Israel for payouts through Stripe Connect Express, while Stripe's own list of supported countries did not include Israel on 12 Dec 2026. Unconfirmed until an account is opened. Dodo Payments' docs list Israel (12 Dec scan).",
+        "Running cost: a connector that resells model, image or video output pays per use, so a flat monthly price can lose money.",
+        "Thin proof: two products, both under a year old. The sources disagree on PlugKit's revenue and CreativeClaw's page carries a 30-day figure that does not fit its MRR."
+      ],
+      "how_to_launch": [
+        "One job this week: Valentin writes down one kind of user, the one tool they already pay for and the three things the assistant should do in it.",
+        "Free version first: build the connector over a public data set or a tool with an open interface, and list it himself.",
+        "Paid tier: a waiting-list page with a price, then a payment account once people ask (check Polar or Dodo Payments for Israel first).",
+        "Measure before building more: installs, how many use it a second time, and how many join the paid list."
+      ]
+    },
+    {
       "id": "sponsored-bakery-bags",
       "title": "Ad-funded bakery bags",
       "one_line_pitch": "Sell a local business the advertising on paper bags that neighbourhood bakeries hand out for free.",
@@ -791,9 +907,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 7,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 8,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Cheap, home-based, and no Israeli provider turned up, but every number is the franchisor's own and the job is pure advertising sales.",
       "take": [
@@ -880,9 +996,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 8,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 9,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Verified revenue and nothing to ship, but the sums are small, growth depends on Google ranking and English competitors already exist.",
       "take": [
@@ -969,9 +1085,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 9,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 10,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Paid clipping tools prove the demand and the open-source tools are weak in Hebrew, but Israeli demand and prices were not checked, and phone apps with Hebrew captions may be good enough for many buyers.",
       "take": [
@@ -1066,9 +1182,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 10,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 11,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "One person's Stripe-verified sales within a month of launch, but it is a single seller, purely seasonal, and this season ends in three weeks.",
       "take": [
@@ -1178,9 +1294,9 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 11,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 12,
+      "rank_change": -1,
+      "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-10T15:29:48Z",
       "hero_image_url": "images/coloring-blanket.jpg",
@@ -1298,9 +1414,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 12,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 13,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Israelis are ordering more event merchandise from abroad and the local sellers checked take 8 to 14 business days, so speed is a real gap, but kippot sell for about ₪5 each and AliExpress and SHEIN win on price, leaving little margin outside kits and rush orders.",
       "take": [
@@ -1423,9 +1539,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 13,
-      "rank_change": null,
-      "status": "new",
+      "rank": 14,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Europe's shops ran out of these before the August 2026 eclipse and the next one covers about 80% of the sun over Israel on a known date, but nobody has shown Israelis will pay for a partial eclipse, the import rule is not checked and unsold stock is worthless a day later.",
       "take": [
@@ -1551,7 +1667,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 14,
+      "rank": 15,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -1661,9 +1777,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 15,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 16,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "People keep building this for themselves and no product turned up, but the evidence is hobby projects with single-digit stars, demand rises and falls with the war, and a missed alert is a serious liability.",
       "take": [
@@ -1779,7 +1895,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 16,
+      "rank": 17,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -1916,6 +2032,132 @@
       ]
     },
     {
+      "id": "hebrew-book-embosser-personalised",
+      "title": "Personalised Hebrew book embosser ('from the library of')",
+      "one_line_pitch": "A hand embosser that presses the owner's name in Hebrew into book pages, sold as a gift.",
+      "why_its_hot": "One US Etsy shop selling personalised book embossers shows 6,661 sales since 2024 (Etsy shop page); a tracker puts a single listing at 40,330 sales (FindNiche, undated)",
+      "category": "physical product",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 18,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "A small, light, personalised gift with real sales abroad and no Hebrew seller found, but Etsy prices have fallen to $7 to $9, Shein's Israel site has a category for custom embossers, and nobody has shown that Israelis buy one.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: do not sell on Etsy to the US at $7. Sell in Hebrew, in Israel, as a gift: for a reader, a teacher at the end of the year, a bar or bat mitzvah, a couple setting up a home. Five ready designs with the wording 'מספריית ...' and the family name, a gift box, and a clear price. The buyer is the reader's friend or relative."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: the best buyers may be religious households with large libraries of holy books, where marking a book with the owner's name is an old custom; an embosser is the tidy version of the ink stamp. Hebrew artwork is the edge: the one specialist page opened abroad says nothing about Hebrew. Untested: whether these households want an embosser, and what the usual wording should be (ask before designing)."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Valentin draws three Hebrew plate designs, asks one embosser maker himself for the price and lead time of a single custom plate, and shows a mock-up with a price himself in one Hebrew readers' group. Ten paid pre-orders is a pass; under three, drop it."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: sell the plate, not the press. One embosser body with plates that swap: the family's plate now, a plate for each child later, a new one after a wedding. That turns a one-off gift into repeat orders. Then a version for institutions: a synagogue, school or lending library ordering one press and one plate. It pairs with the blank 'book of your year' and the Hebrew-name jewellery on this dashboard as a gift set. Untested: whether plates swap easily on a cheap body, and whether anyone reorders."
+        }
+      ],
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T12:45:16Z",
+      "hero_image_url": "images/hebrew-book-embosser-personalised-concept.jpg",
+      "image_credit": "Concept illustration drawn by Claude on 13 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Etsy: BookishImprint, 6,661 sales since 2024, book embossers at $8.70",
+          "url": "https://www.etsy.com/shop/BookishImprint"
+        },
+        {
+          "label": "FindNiche: one Etsy book-embosser listing at 40,330 sales (a tracker's figure)",
+          "url": "https://findniche.com/etsy-product/personalized-book-embosser-custom-book-e-1817344410"
+        },
+        {
+          "label": "Simply Stamps: 'Custom Book Embosser - From the Library Of' at $32.99",
+          "url": "https://www.simplystamps.com/from-the-library-book-name-embosser"
+        },
+        {
+          "label": "Book Riot: ten library embossers at $34 to $51 (9 May 2022)",
+          "url": "https://bookriot.com/library-embossers-for-bookworms/"
+        },
+        {
+          "label": "Sipur Pashut (Tel Aviv bookshop): a personal library kit at ₪110",
+          "url": "https://www.sipurpashut.com/products/personal-library-kit-self-help-book-edition"
+        },
+        {
+          "label": "Zap (Hebrew): stamps category, 359 stamps",
+          "url": "https://www.zap.co.il/models.aspx?sog=h-stamp"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "BookishImprint (United States, on Etsy since 2024): 6,661 sales and 1,086 reviews averaging 4.9; its 14 book-embosser listings show a sale price of $8.70 against a list price of $15.00 (Etsy shop page, stored copy of 20 Sep 2026)",
+          "value": "",
+          "source_url": "https://www.etsy.com/shop/BookishImprint"
+        },
+        {
+          "metric": "A tracker's figure, not Etsy's own: FindNiche shows one listing, 'Personalized Book Embosser ... From The Library Of', from a shop shipping from the US, at $7.16 with 40,330 total sales and 131 in the last 30 days; released 24 Nov 2024. The page gives no date for the data and calls its numbers 'directional signals'",
+          "value": "",
+          "source_url": "https://findniche.com/etsy-product/personalized-book-embosser-custom-book-e-1817344410"
+        },
+        {
+          "metric": "Price at a specialist: Simply Stamps sells a 'Custom Book Embosser - From the Library Of' with one line of custom text at $32.99. The page says nothing about Hebrew or other non-Latin lettering (opened 13 Dec 2026)",
+          "value": "",
+          "source_url": "https://www.simplystamps.com/from-the-library-book-name-embosser"
+        },
+        {
+          "metric": "Older price point: Book Riot's list of ten library embossers priced them at $34 to $51 on 9 May 2022. Against the $7 to $9 on Etsy now, prices have dropped sharply; what the cheapest option includes was not checked",
+          "value": "",
+          "source_url": "https://bookriot.com/library-embossers-for-bookworms/"
+        },
+        {
+          "metric": "Israel, a neighbouring product: the Tel Aviv bookshop Sipur Pashut lists an imported 'Personal Library Kit' (book pockets, cards, a date stamp and ink pad) at ₪110, with one unit left (stored copy, date unknown). A sign that book-lover gifts sell locally, not a sales figure",
+          "value": "",
+          "source_url": "https://www.sipurpashut.com/products/personal-library-kit-self-help-book-edition"
+        },
+        {
+          "metric": "Competition in Israel: page 1 of 10 of Zap's stamps category (359 stamps) shows only office stamps at ₪99 to ₪175 and no book embosser; the other pages were not read. Four Hebrew searches by Claude and three by a research agent on 13 Dec 2026 found no Israeli seller of a personalised Hebrew book embosser. The search tool is US-based, so this is weak",
+          "value": "",
+          "source_url": "https://www.zap.co.il/models.aspx?sog=h-stamp"
+        },
+        {
+          "metric": "Cheap imports: a search result shows a category on Shein's Israel site titled 'מכונות הבלטות מותאמות אישית' (custom embossing machines). The page would not load, so its products, prices and whether Hebrew is offered are not checked",
+          "value": "",
+          "source_url": "https://m.shein.com/il/Customized-Embossing-Machines-c-9812.html"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. The cost of an embosser body and of one custom plate from Hebrew artwork, and the lead time, were not checked.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US",
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: use your own designs. No publishers' logos, no characters or quotations from books still in copyright, and no copying another seller's plate designs. Hebrew fonts are often licensed for commercial use separately; the licence of any font used on a plate was not checked.",
+        "Israel: the embosser bodies and plates would be imported; customs, VAT and the personal-import exemption were not checked (an earlier scan found sources disagreeing on the exemption threshold). The local market of people who buy gifts for readers is small and unmeasured.",
+        "Price pressure: Etsy sellers are at $7 to $9 and Shein appears to list custom embossers for Israel. If they accept Hebrew artwork, the only edge left is design and service.",
+        "Sourcing: whether a supplier makes a single plate from Hebrew artwork, at what price and how fast, is not checked. A spelling mistake in a name means a remade plate.",
+        "Product limits: embossing shows poorly on thin or glossy paper, so some buyers will be disappointed (opinion; not tested)."
+      ],
+      "how_to_launch": [
+        "Three designs this week: Valentin draws three round Hebrew plates as vector files, with a font he is licensed to use.",
+        "One supplier quote: Valentin asks one embosser maker himself for the price and lead time of a single plate made from his artwork, and of the bare embosser body. This sets the price.",
+        "Sample and honest photos: order one, emboss several kinds of paper, and photograph the results as they are.",
+        "Pre-orders: Valentin shows the photos himself in one Hebrew readers' group, with a price and an order-by date.",
+        "Measure before buying stock: orders against the size of the group, which design won, and how many names needed a remake."
+      ]
+    },
+    {
       "id": "vibe-coded-app-launch-rescue",
       "title": "Launch-ready fixes for AI-built apps, in Hebrew",
       "one_line_pitch": "A fixed-price service that makes apps built with AI app builders safe to launch, including Israeli payment hookup.",
@@ -1924,8 +2166,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 17,
-      "rank_change": -1,
+      "rank": 19,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Demand for fixing AI-built work is rising on three freelance platforms and Israeli builders have a specific payments gap, but the evidence is job-post and search growth rather than sales, it needs real coding skill, and Fiverr already has similar gigs.",
@@ -2072,8 +2314,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 18,
-      "rank_change": -1,
+      "rank": 20,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A dated legal duty forces covered businesses to act and the tooling is cheap, but phone-system providers already market their own systems for the law, its scope is a closed list of transactions, and the number of small businesses covered is unknown.",
@@ -2218,8 +2460,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 19,
-      "rank_change": -1,
+      "rank": 21,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A one-person maker shows fast, payment-verified sales, but it is real hardware plus an app to keep running, and shipping devices from Israel is costly.",
@@ -2301,8 +2543,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 20,
-      "rank_change": -1,
+      "rank": 22,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Israel's standard pre-purchase check leaves the battery out and Hebrew searches found no independent certificate provider, but whether a paid battery-only report needs the Transport Ministry's 'profession 180' licence and what the test equipment costs are both unchecked.",
@@ -2454,8 +2696,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 21,
-      "rank_change": -1,
+      "rank": 23,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "The machines are spreading across South-East Asia and no Israeli operator turned up, but the sales figures are founders' claims, Taiwanese riders say the effect fades within half an hour, and import approvals are not checked.",
@@ -2600,8 +2842,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 22,
-      "rank_change": -1,
+      "rank": 24,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "One list seller shows revenue recorded by its payment provider and the product costs almost nothing to build, but lists with personal contact details bring privacy and scraping problems, and which niche is still unserved was not checked.",
@@ -2698,8 +2940,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 23,
-      "rank_change": -1,
+      "rank": 25,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A one-person tool has Stripe-verified sales and neither tool found works in Hebrew, but the sales are small and WhatsApp now transcribes voice messages itself, so only the single dated record is left to sell.",
@@ -2813,8 +3055,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 24,
-      "rank_change": -1,
+      "rank": 26,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
@@ -2917,9 +3159,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 25,
-      "rank_change": null,
-      "status": "new",
+      "rank": 27,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A puzzle format that sells six figures in Spain and is out in 15 languages with no Hebrew edition listed or announced, but it means writing dozens of original puzzles, Hebrew book sales are small and a licensed Hebrew edition could appear at any time.",
       "take": [
@@ -3048,7 +3290,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 26,
+      "rank": 28,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3189,7 +3431,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 27,
+      "rank": 29,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3304,7 +3546,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 28,
+      "rank": 30,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3406,7 +3648,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 29,
+      "rank": 31,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -3519,7 +3761,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 30,
+      "rank": 32,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -3617,7 +3859,7 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 31,
+      "rank": 33,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -3748,7 +3990,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 32,
+      "rank": 34,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -3842,7 +4084,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 33,
+      "rank": 35,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -3984,7 +4226,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 34,
+      "rank": 36,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -4120,7 +4362,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 35,
+      "rank": 37,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -4221,7 +4463,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 36,
+      "rank": 38,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -4370,7 +4612,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 37,
+      "rank": 39,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -4492,7 +4734,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 38,
+      "rank": 40,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -4593,7 +4835,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 39,
+      "rank": 41,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-10",
@@ -4765,7 +5007,7 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 40,
+      "rank": 42,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-10",
@@ -4973,7 +5215,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 41,
+      "rank": 43,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -5067,7 +5309,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 42,
+      "rank": 44,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -5164,7 +5406,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 43,
+      "rank": 45,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -5247,7 +5489,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 44,
+      "rank": 46,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -5356,7 +5598,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 45,
+      "rank": 47,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -5456,7 +5698,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 46,
+      "rank": 48,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -5565,7 +5807,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 47,
+      "rank": 49,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -5683,7 +5925,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 48,
+      "rank": 50,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -5766,7 +6008,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 49,
+      "rank": 51,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -5944,7 +6186,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 50,
+      "rank": 52,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -6047,7 +6289,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 51,
+      "rank": 53,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -6173,7 +6415,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 52,
+      "rank": 54,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -6197,7 +6439,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-12T03:45:43Z",
+      "last_updated": "2026-12-13T12:45:16Z",
       "hero_image_url": "images/party-game-show-slide-packs-concept.jpg",
       "image_credit": "Concept illustration drawn by Claude on 12 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
       "extra_images": [],
@@ -6229,6 +6471,10 @@
         {
           "label": "Pinterest Predicts 2027: Pinterest's own page, with the comparison period",
           "url": "https://business.pinterest.com/en-us/content/pinterest-predicts/"
+        },
+        {
+          "label": "Axios: US music-bingo attendance up 149%, citing Eventbrite (22 Feb 2026)",
+          "url": "https://www.axios.com/2026/02/22/vinyl-night-music-bingo-event-genz-millennial"
         }
       ],
       "demand_evidence": [
@@ -6261,6 +6507,11 @@
           "metric": "Pinterest's own Predicts 2027 page lists 'funny presentation night ideas +140%' under the trend 'Hobby Hangs', and a footnote gives the basis: global searches, September 2025 to August 2026 against the 12 months before. Still no base volume (read 12 Dec 2026)",
           "value": "",
           "source_url": "https://business.pinterest.com/en-us/content/pinterest-predicts/"
+        },
+        {
+          "metric": "A live cousin of the slide pack: 'U.S. music bingo attendance is up 149%', Axios (22 Feb 2026) citing Eventbrite's trends report. The article gives no comparison period, and the same +149% appears in it for one-day choirs, so the figure may be mixed up; Eventbrite's own report was not opened",
+          "value": "",
+          "source_url": "https://www.axios.com/2026/02/22/vinyl-night-music-bingo-event-genz-millennial"
         }
       ],
       "trend_data": [],
@@ -6280,7 +6531,8 @@
         "Free competition: Canva and WPS give presentation-night templates away.",
         "Low price and modest proof: the one shop with a readable sales count sold 1,053 packs in about a year and a half.",
         "Etsy's rules on AI-made listings apply to an Etsy version (see 'holiday-printable-kits').",
-        "Close to 'holiday-printable-kits': the same download business with a different product, so do not run both at once."
+        "Close to 'holiday-printable-kits': the same download business with a different product, so do not run both at once.",
+        "A music round or a music-bingo pack played in a bar or at a company event is a public performance of music; in Israel that normally needs a licence from the rights societies, which the venue may or may not hold (not checked). Keep the packs free of recorded music."
       ],
       "how_to_launch": [
         "Build one pack this week: a Hebrew hen-party game in Google Slides with host notes and a scoreboard, in your own design.",
@@ -6299,7 +6551,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 53,
+      "rank": 55,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -6391,7 +6643,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 54,
+      "rank": 56,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -6482,7 +6734,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 55,
+      "rank": 57,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -6615,7 +6867,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 56,
+      "rank": 58,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -6733,7 +6985,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 57,
+      "rank": 59,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -6820,7 +7072,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 58,
+      "rank": 60,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -6911,7 +7163,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 59,
+      "rank": 61,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -6980,7 +7232,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 60,
+      "rank": 62,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -7049,7 +7301,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 61,
+      "rank": 63,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -7123,7 +7375,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 62,
+      "rank": 64,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -7192,7 +7444,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 63,
+      "rank": 65,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -7248,7 +7500,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 64,
+      "rank": 66,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -7317,7 +7569,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 65,
+      "rank": 67,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -7380,7 +7632,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 66,
+      "rank": 68,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -7448,7 +7700,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 67,
+      "rank": 69,
       "rank_change": -2,
       "status": "fading",
       "verdict": "skip",
@@ -7524,7 +7776,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 68,
+      "rank": 70,
       "rank_change": -2,
       "status": "fading",
       "verdict": "skip",
