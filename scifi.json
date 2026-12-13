@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-13T09:43:20Z",
-  "previous_scan_at": "2026-12-13T03:46:02Z",
-  "scan_id": "scifi_2026-12-13_0943_claude",
+  "generated_at": "2026-12-13T16:24:40Z",
+  "previous_scan_at": "2026-12-13T09:43:20Z",
+  "scan_id": "scifi_2026-12-13_1624_claude",
   "setups": [
     {
       "id": "robot-portrait-sketch-booth",
@@ -223,6 +223,84 @@
       "last_updated": "2026-12-13T03:46:02Z"
     },
     {
+      "id": "drink-foam-photo-printer-bar",
+      "title": "Your selfie printed on the foam of your coffee",
+      "direction": "food & hospitality",
+      "one_line": "A countertop printer puts a guest's photo, a name or a logo on the foam of a coffee, beer or cocktail in about ten seconds.",
+      "scifi_feel": "A machine that hands you a drink with your own face on it is the food dispenser of starship fiction, the one that knows who ordered.",
+      "real_proof": "On sale as a catering package from the maker's own online shop, and rented by the day inside the EU by a German firm.",
+      "price_note": "Maker's catering package from $2,785, plus a design plan at $360 a year; ink pods cost extra and their price is not shown. Day rental in Germany from €199, EU only. No Israeli price found.",
+      "rank": 4,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "A German renter says its machine was booked more than 438 times in two months and a machine costs under $3,000; every demand figure comes from a seller, and no Israeli price or buyer was checked.",
+      "business_angle": "Opinion: sell it as a per-event extra to people who already run coffee carts and bars at weddings, bar mitzvahs and company days, with guests' selfies or the hosts' own design on every drink. Do not run a coffee cart yourself.",
+      "israel_note": "Opinion: Israeli events already hire coffee carts, so the extra is easy to explain. Not checked: who already offers it here and at what price. The maker's list of recommended caterers has no one in Israel.",
+      "cheap_test": "Ask five Israeli event coffee-cart owners yourself what they would pay per event for selfie-printed drinks, before buying any machine.",
+      "evidence": [
+        {
+          "fact": "Ripples (maker's shop): the catering package is 'From: $2,785.00'; the page carries no date",
+          "source_url": "https://www.drinkripples.com/product/the-party-package/",
+          "checked": "page"
+        },
+        {
+          "fact": "Ripples (maker's shop): a print takes 'About 10 seconds'; a pod gives 1,200 to 1,600 prints, around 600 for selfie-style prints; the design plan costs $360 a year; pod price not shown",
+          "source_url": "https://www.drinkripples.com/product/the-party-package/",
+          "checked": "page"
+        },
+        {
+          "fact": "Ripples (its own claim, page modified 22 Nov 2026): '2-3 Events to cover the investment'",
+          "source_url": "https://www.drinkripples.com/solutions/catering-events/",
+          "checked": "page"
+        },
+        {
+          "fact": "Coffeecolorato, Germany: event rental from €199 for one day (€199 to €699 by option), deposit required, valid only inside the EU; its own claim: booked more than 438 times in the last 2 months",
+          "source_url": "https://coffeecolorato.com/en/products/eventmiete-coloranino-kaffeedrucker",
+          "checked": "page"
+        },
+        {
+          "fact": "Ripples case study (published by the maker): a mobile bar caterer reports about 20% more bookings and over 4,000 printed coffees plus 1,000 espresso martinis at one event",
+          "source_url": "https://www.drinkripples.com/blog/success_story/liquidchefs-mobile/",
+          "checked": "page"
+        },
+        {
+          "fact": "Ripples: its list of recommended caterers covers the US, Canada, Europe, the UK, Ireland and Mexico; Israel is not on it",
+          "source_url": "https://drinkripples.com/ripples-caterers",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Ripples: catering package",
+          "url": "https://www.drinkripples.com/product/the-party-package/"
+        },
+        {
+          "label": "Coffeecolorato: event rental of a coffee printer",
+          "url": "https://coffeecolorato.com/en/products/eventmiete-coloranino-kaffeedrucker"
+        },
+        {
+          "label": "Ripples: catering and events",
+          "url": "https://www.drinkripples.com/solutions/catering-events/"
+        }
+      ],
+      "risks": [
+        "IP: guests' own photos are fine; film characters, team crests and other companies' logos need permission. The printing method may be patented by the makers, so buy a machine and do not copy one. Not checked.",
+        "Israel: import approval for the food inks, kashrut for venues, and duty and VAT on the machine were not checked. The EU day rental does not ship to Israel.",
+        "Running cost is unknown: the maker's page does not show pod prices.",
+        "Every demand figure here comes from a seller or from the maker's own case study."
+      ],
+      "related_ideas": [
+        "hebrew-event-merch-fast",
+        "decorate-your-own-craft-bar",
+        "guest-camcorder-wedding-film"
+      ],
+      "image": "images/scifi/drink-foam-photo-printer-bar.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T16:24:40Z"
+    },
+    {
       "id": "hiking-exoskeleton-rental",
       "title": "Powered hiking exoskeleton, rented by the day",
       "direction": "wearable",
@@ -230,7 +308,7 @@
       "scifi_feel": "Strap-on powered legs are straight out of every power-armour story.",
       "real_proof": "A Decathlon mountain store in the French Alps rents one by the day through the Lokki platform.",
       "price_note": "Maker lists models at $999 to $1,999. Rental seen at €65 for up to 24 hours in France.",
-      "rank": 4,
+      "rank": 5,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -285,7 +363,7 @@
       "scifi_feel": "A machine arm filming you on its own feels like a film-set future brought to a wedding hall.",
       "real_proof": "Photo-booth companies in Canada, the US and the UK sell it as a standard package.",
       "price_note": "Hire seen at $3,499 plus HST from a Toronto firm and from $4,500 from a Vancouver vendor (both Canadian). One arm kit listed at $8,200.",
-      "rank": 5,
+      "rank": 6,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -345,7 +423,7 @@
       "scifi_feel": "Flipping a row of guarded switches to start the engines is the launch sequence from every spaceship cockpit.",
       "real_proof": "Small Etsy shops in Canada and the US sell them today with visible sales counts; hobbyists also publish their own builds.",
       "price_note": "Etsy, 13 Dec 2026: single panels $45 to $179.75; a set of three flight panels $115; a two-screen cockpit module $778.50 (a pre-order ad). Parts cost not checked.",
-      "rank": 6,
+      "rank": 7,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -432,7 +510,7 @@
       "scifi_feel": "Talking to your house and having it reason back is the ship's computer, in a flat.",
       "real_proof": "Home Assistant documents a fully local voice pipeline and sells a $59 voice puck; hobbyists post complete builds.",
       "price_note": "Voice puck $59 at launch. The AI model needs a spare PC or mini computer; cost depends on the build and was not quoted.",
-      "rank": 7,
+      "rank": 8,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -495,7 +573,7 @@
       "scifi_feel": "The portable hacker terminal from cyberpunk novels, sitting on a kitchen table.",
       "real_proof": "Raspberry Pi publishes its own build guide; maker sites cover new builds regularly.",
       "price_note": "No standard price: builds range from a mint tin to a mini PC. Not quoted.",
-      "rank": 8,
+      "rank": 9,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -552,7 +630,7 @@
       "scifi_feel": "Your plate becoming a moving world is the simulation room of space fiction, with cutlery.",
       "real_proof": "Running as ticketed dinners in Los Angeles, New York, Dubai, Singapore and South Africa.",
       "price_note": "Tickets around $175 to $200 a head in the US. A full room is quoted at $50,000 to $150,000 by one studio guide.",
-      "rank": 9,
+      "rank": 10,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -611,7 +689,7 @@
       "scifi_feel": "A sheet of \"paper\" that rewrites itself is the smart paper from near-future films.",
       "real_proof": "Sold by the maker and through electronics retailers in the US, UK and Germany.",
       "price_note": "About $139 to $150 retail. The maker offers wholesale at $92 a unit for 150 or more.",
-      "rank": 10,
+      "rank": 11,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -668,7 +746,7 @@
       "scifi_feel": "A memory you can peer into from the side is the hologram keepsake of film.",
       "real_proof": "Sold directly by the maker in three sizes, from a pocket frame to a 27-inch studio display.",
       "price_note": "Pocket model $199 on the maker's product page (another page says from $225). The 16-inch model is $3,000.",
-      "rank": 11,
+      "rank": 12,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -714,6 +792,161 @@
       "last_updated": "2026-12-13T02:54:19Z"
     },
     {
+      "id": "transparent-bubble-dome-room",
+      "title": "Clear inflatable bubble you sleep or party in",
+      "direction": "buildings & spaces",
+      "one_line": "A see-through inflatable dome, held up by a fan, used as a hotel room under the stars or as a pop-up party room.",
+      "scifi_feel": "A clear dome standing on bare desert is the first habitat of every off-world colony story.",
+      "real_proof": "Bookable as desert rooms in Texas and in Wadi Rum, Jordan, and as a stay in Australia; a 10-foot party version is sold online in the US.",
+      "price_note": "Stays: from $199 a night in Texas (2019); Wadi Rum from about $211 a night or $250 to $350 (one page gives both). A 10-foot party bubble is listed at $1,270 in the US. No Israeli stay or price found.",
+      "rank": 13,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "People pay $199 a night and more to sleep in one and a party-size bubble costs about $1,270; a stay needs land and permits, and no price for renting a pop-up bubble was found anywhere.",
+      "business_angle": "Opinion: not a hotel. One pop-up bubble rented for an evening in a garden or on a roof: proposals, anniversary dinners, photo shoots.",
+      "israel_note": "Opinion: two Hebrew travel round-ups send readers abroad for this and name no Israeli bubble, which hints at a gap, but Israeli listings were not checked. Heat limits it to evenings and the cooler months.",
+      "cheap_test": "Ask three Israeli proposal planners yourself whether clients ask for a clear bubble and what they would pay to rent one for an evening.",
+      "evidence": [
+        {
+          "fact": "Dwell (15 May 2019, updated 23 May 2019): two bubble suites in the West Texas desert 'starting at $199 per night'; 'nearly every weekend until 2020 is already booked'",
+          "source_url": "https://www.dwell.com/amp/article/basecamp-terlingua-bubble-hotel-ad50d726",
+          "checked": "page"
+        },
+        {
+          "fact": "Roomer Travel (undated): a Wadi Rum bubble hotel is 'Price: $250-350' in the summary box and 'around $211 per night' with dinner and breakfast in the text; the page gives both",
+          "source_url": "https://www.roomertravel.com/article/the-desert-disappears-and-the-stars-come-inside.a3076",
+          "checked": "page"
+        },
+        {
+          "fact": "The CEO Magazine (11 Sep 2018): a three-bubble stay in New South Wales was 'entirely booked out eight months in advance' within 48 hours of its first media story; no price or start-up cost given",
+          "source_url": "https://theceomagazine.com/business/start-ups-entrepreneurs/growing-a-simple-idea-of-sleeping-under-the-stars-into-a-thriving-business",
+          "checked": "page"
+        },
+        {
+          "fact": "AOL (undated): a 10-foot transparent inflatable bubble tent is shown at $1,270 in a US online listing; the article points to rental vendors by state and gives no rental price",
+          "source_url": "https://www.aol.com/spend-1-000-giant-party-190500649.html",
+          "checked": "page"
+        },
+        {
+          "fact": "Hidabroot (19 Mar 2026): a Hebrew round-up of bubble stays lists Jordan, France, Australia and others, and no stay in Israel",
+          "source_url": "https://www.hidabroot.org/article/1220464",
+          "checked": "page"
+        },
+        {
+          "fact": "Calcalist (15 Feb 2018): a Hebrew round-up of bubble stays lists Wadi Rum in Jordan and ten other places abroad, and no stay in Israel",
+          "source_url": "https://www.calcalist.co.il/articles/0,7340,L-3731785,00.html",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Dwell: bubble suites in the Texas desert",
+          "url": "https://www.dwell.com/amp/article/basecamp-terlingua-bubble-hotel-ad50d726"
+        },
+        {
+          "label": "Roomer Travel: bubble hotel in Wadi Rum",
+          "url": "https://www.roomertravel.com/article/the-desert-disappears-and-the-stars-come-inside.a3076"
+        },
+        {
+          "label": "AOL: inflatable party bubble",
+          "url": "https://www.aol.com/spend-1-000-giant-party-190500649.html"
+        },
+        {
+          "label": "Calcalist: staying in a bubble (Hebrew)",
+          "url": "https://www.calcalist.co.il/articles/0,7340,L-3731785,00.html"
+        }
+      ],
+      "risks": [
+        "IP: the best-known bubble rooms come from a French maker and the design may be protected. Buy from a maker and use your own name and photos. Not checked.",
+        "Israel: clear plastic in Israeli sun is a greenhouse, so it works only at night or in winter. Overnight stays need land, a business licence and a safety sign-off. None of this was checked.",
+        "It needs a fan running the whole time, so a power source; wind and punctures end the evening.",
+        "The Texas price is from a 2019 article and the Wadi Rum page carries no date, so both may be out of date."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/transparent-bubble-dome-room.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T16:24:40Z"
+    },
+    {
+      "id": "robot-cotton-candy-kiosk",
+      "title": "Robot behind glass that spins cotton candy into shapes",
+      "direction": "food & hospitality",
+      "one_line": "An unattended kiosk where a small robot arm spins a shaped cotton candy while the buyer watches and pays by card.",
+      "scifi_feel": "A sweet stall with nobody in it, only an arm working behind glass, is the automated street vendor of future-city stories.",
+      "real_proof": "On sale from a US vending dealer and from Chinese factories; a 12-machine route in US malls is listed for sale.",
+      "price_note": "About $4,600 to $5,800 factory-direct before freight and duty (a pricing site's tracking); $15,293.99 from a US dealer. A serving is S$3 on average in Singapore by the maker's own release. No Israeli price found.",
+      "rank": 14,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "skip",
+      "verdict_reason": "Machines are on sale and routes change hands, but the only operator figures found leave about $300 a month per machine before mall rent (my arithmetic, from a second-hand listing), on a machine that costs $4,600 to $15,300.",
+      "business_angle": "Opinion: this is a rent-and-maintenance business, not a gadget. It is the mall-corner model of a capsule-toy corner with food rules and twice-weekly cleaning added.",
+      "israel_note": "Not checked. I did not find whether these already stand in Israeli malls, or what a mall charges for one square metre.",
+      "cheap_test": "Walk through two big malls this week, note whether a cotton-candy robot already stands there and what it charges, and ask the mall office yourself what a one-square-metre stand costs per month.",
+      "evidence": [
+        {
+          "fact": "Original Pricing (published 2 Nov 2026, modified 24 Nov 2026): factory-direct machines are 'about $4,600 to $5,800' before freight and duties, and 'about $15,000' from the best-known US brand",
+          "source_url": "https://originalpricing.com/cotton-candy-vending-machine-price/",
+          "checked": "page"
+        },
+        {
+          "fact": "Gumball.com (US dealer): $15,293.99; 90 seconds per candy, up to 350 candies per filling, cleaning twice a week, weight 750 lb",
+          "source_url": "https://gumball.com/products/cotton-candy-vending-machine",
+          "checked": "page"
+        },
+        {
+          "fact": "LoopNet listing (undated): 12 machines in malls across six US states, asking $209,000, no revenue stated; the seller claims payback 'within 6-18 months'",
+          "source_url": "https://loopnet.com/biz/Business-Asset/spin-profits-cotton-candy-vending-machines-for-sale-in-malls/2310682",
+          "checked": "page"
+        },
+        {
+          "fact": "Chuanbo press release (the maker's own claim, 11 Nov 2025): one robot 'pulls in S$1,200 daily' in Singapore malls at an average of S$3 a candy",
+          "source_url": "https://markets.financialcontent.com/workboat/article/abnewswire-2025-11-11-parent-child-economy-alert-chuanbo-cotton-candy-robots-generates-1200-daily-in-singapore-malls-2025-unmanned-retail-boom",
+          "checked": "page"
+        },
+        {
+          "fact": "Original Pricing, relaying a seller's listing that could not be opened (second-hand, not checked at source): four machines took $45,000 in 2024, with costs of $640 a month each before location rent or commission",
+          "source_url": "https://originalpricing.com/cotton-candy-vending-machine-price/",
+          "checked": "page"
+        },
+        {
+          "fact": "Next Move Strategy Consulting (19 Nov 2026): prices of 'about USD 15,000' limit adoption by small operators; a US brand's 100-unit launch disclosed no revenue-share or uptime data",
+          "source_url": "https://www.nextmsc.com/news/sweet-robos-icee-launch-tests-whether-robotic-cotton-candy-can-scale-up",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Original Pricing: what operators pay and earn",
+          "url": "https://originalpricing.com/cotton-candy-vending-machine-price/"
+        },
+        {
+          "label": "Gumball.com: cotton candy vending machine",
+          "url": "https://gumball.com/products/cotton-candy-vending-machine"
+        },
+        {
+          "label": "LoopNet: 12-machine mall route for sale",
+          "url": "https://loopnet.com/biz/Business-Asset/spin-profits-cotton-candy-vending-machines-for-sale-in-malls/2310682"
+        }
+      ],
+      "risks": [
+        "IP: some machines come with licensed drink or cartoon branding. Buy an unbranded one and use your own artwork. Machine patents not checked.",
+        "Israel: selling food from a machine needs a business licence and Health Ministry approval, and most malls want kashrut. Import standards and the 220V version were not checked.",
+        "Fake shops on hijacked domains sell these robots at $2,419 to $8,000, according to the pricing site.",
+        "Cleaning twice a week by the dealer's own spec, and sugar suffers in humid air; the maker's revenue claims are far above the one operator figure found."
+      ],
+      "related_ideas": [
+        "gacha-capsule-corner-israel",
+        "helmet-cleaning-vending-machine"
+      ],
+      "image": "images/scifi/robot-cotton-candy-kiosk.svg",
+      "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13T16:24:40Z"
+    },
+    {
       "id": "split-flap-message-wall",
       "title": "Clacking split-flap message board for home or shop",
       "direction": "displays",
@@ -721,7 +954,7 @@
       "scifi_feel": "Retro-future: the mechanical wall of text from a 1970s space station.",
       "real_proof": "The maker reports $5 million in pre-orders for its smaller model and is shipping in the US and Europe.",
       "price_note": "Smaller model $1,099 from 1 Sep 2026 ($1,269 framed). The large one was listed at $3,499 in a March 2026 deal.",
-      "rank": 12,
+      "rank": 15,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -779,7 +1012,7 @@
       "scifi_feel": "A screen only you can see, pinned in the air, is the heads-up display of every pilot film.",
       "real_proof": "On sale now from the maker and big electronics retailers.",
       "price_note": "$599 after a permanent $50 cut in April 2026.",
-      "rank": 13,
+      "rank": 16,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -823,7 +1056,7 @@
       "scifi_feel": "A far-away person standing in a glowing booth and talking to the room is the hologram call from every space saga.",
       "real_proof": "A Dutch maker publishes purchase prices; a French agency publishes rental rates; a Dutch booking site lists a one-hour act with the box.",
       "price_note": "To buy (Netherlands, before VAT and content): from €4,500 for a 22-inch tabletop to €25,000 for the 86-inch life-size. To rent (France): €1,500 to €5,000 per event. One-hour booked act (Netherlands): €2,250 before VAT. A US maker: $29,000 to $65,000 full-size, $5,900 tabletop (2024 article).",
-      "rank": 14,
+      "rank": 17,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -901,7 +1134,7 @@
       "scifi_feel": "A walking, waving android at a shop opening is the oldest robot dream there is.",
       "real_proof": "A whole rental market exists in China, with dedicated booking platforms.",
       "price_note": "China day rates fell from about 30,000 yuan in early 2025 to about 3,000 yuan by May 2026. The robot starts near 95,000 yuan there.",
-      "rank": 15,
+      "rank": 18,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -955,7 +1188,7 @@
       "scifi_feel": "Lights assembling into a figure overhead is the alien-arrival scene, booked for a wedding.",
       "real_proof": "Sold as fixed-price wedding packages in the UK and by many US operators.",
       "price_note": "UK wedding packages from £6,500. US guides put small shows at $200 to $500 per drone.",
-      "rank": 16,
+      "rank": 19,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -1000,7 +1233,7 @@
       "scifi_feel": "Furniture that silently makes art by itself belongs in a starship lounge.",
       "real_proof": "Sold by the maker in sizes from a desktop piece to hardwood tables.",
       "price_note": "From $690 for the smallest desktop piece to $12,750 for a carved hardwood table.",
-      "rank": 17,
+      "rank": 20,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -1044,7 +1277,7 @@
       "scifi_feel": "The pilot couch from a deep-space cockpit, used for spreadsheets.",
       "real_proof": "Built to order by a US maker; a reviewer has used one daily for years.",
       "price_note": "$3,595 to $15,995 according to a review of the maker's range.",
-      "rank": 18,
+      "rank": 21,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -1089,7 +1322,7 @@
       "scifi_feel": "Borrowing a robot body to go to work is pure science fiction, serving coffee in Tokyo.",
       "real_proof": "A permanent cafe in Nihonbashi, Tokyo, with more than 60 remote pilots according to one write-up.",
       "price_note": "A booking site shows ¥4,500; what that covers was not checked. Robot cost not published.",
-      "rank": 19,
+      "rank": 22,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -1142,7 +1375,7 @@
       "scifi_feel": "The personal flying machine, finally delivered to actual garages.",
       "real_proof": "Deliveries began in autumn 2025 (Autoevolution); the maker reports more than 650 orders.",
       "price_note": "$148,000 before taxes; new orders are quoted for 2028.",
-      "rank": 20,
+      "rank": 23,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
