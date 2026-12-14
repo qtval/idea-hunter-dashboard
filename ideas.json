@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-13T18:44:59Z",
-  "previous_scan_at": "2026-12-13T12:45:16Z",
-  "scan_id": "scan_20261213_1844_claude",
+  "generated_at": "2026-12-14T00:50:32Z",
+  "previous_scan_at": "2026-12-13T18:44:59Z",
+  "scan_id": "scan_20261214_0050_claude",
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
@@ -677,8 +677,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 6,
-      "rank_change": null,
-      "status": "new",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "An app doing exactly this for one small country took a verified $37,609 in 30 days and Waze does not show average speed, but Israel's sections are not live, the date has already slipped once, and Waze could add the feature at any time.",
       "take": [
@@ -700,7 +700,7 @@
         }
       ],
       "first_seen": "2026-12-13",
-      "last_updated": "2026-12-13T00:45:18Z",
+      "last_updated": "2026-12-14T00:50:32Z",
       "hero_image_url": "images/average-speed-section-app-israel-concept.jpg",
       "image_credit": "Concept illustration drawn by Claude on 13 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
       "extra_images": [],
@@ -720,6 +720,10 @@
         {
           "label": "Waze Help: average speed enforcement zone alerts",
           "url": "https://support.google.com/waze/answer/14717826"
+        },
+        {
+          "label": "TrustMRR: utilities category list, TollTracker row (13 Dec 2026)",
+          "url": "https://trustmrr.com/category/utilities"
         }
       ],
       "demand_evidence": [
@@ -757,6 +761,11 @@
           "metric": "Competition in Israel: one search by a research agent on 13 Dec 2026 found no Israeli app that shows the average inside a section. Claude's own Hebrew searches did not run (the run's search limit was reached), so this is close to not checked",
           "value": "",
           "source_url": null
+        },
+        {
+          "metric": "Update, 14 Dec 2026: TrustMRR's utilities list (copy of 13 Dec 2026, rounded figures) shows TollTracker at $34k for the last 30 days, $21k monthly recurring revenue and $107k in total. The 30-day figure is below the $37,609 recorded above; the recurring revenue is unchanged",
+          "value": "",
+          "source_url": "https://trustmrr.com/category/utilities"
         }
       ],
       "trend_data": [],
@@ -1701,8 +1710,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 15,
-      "rank_change": null,
-      "status": "new",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "One US company shows couples pay $729 and up for a film their guests shot, and it began with a single $680 camcorder, but that is one company's story, every film is hours of editing, and Israeli on-site wedding content creators already sell from ₪1,300.",
       "take": [
@@ -1920,6 +1929,129 @@
       ]
     },
     {
+      "id": "hebrew-handwritten-notes-robot",
+      "title": "Robot-penned 'handwritten' notes in Hebrew for businesses",
+      "one_line_pitch": "A pen plotter writes real-ink Hebrew thank-you and follow-up notes, sold per note to shops and agents.",
+      "why_its_hot": "A US firm that sells robot-written notes took $9M in 2025, the founder's own figures (Latka interview, 21 Apr 2026)",
+      "category": "service",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 17,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Businesses in Japan and the US pay per note for pen-written mail and one machine is listed under $1,000, but both proven sellers are companies rather than one person, a Hebrew pen font is not checked, and nobody has shown that Israeli businesses pay for it.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: skip mailed sales letters. Sell parcel inserts to Israeli online shops: a short note with the buyer's first name in every parcel, sold as a monthly pack of 100. No postage, no address list, no post office, and the shop sees it in its repeat orders. Second buyers: estate agents, car dealers and clinics that want a thank-you after a sale."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: Hebrew is the edge. None of the foreign services' pages opened in this scan mentions Hebrew, and the search found no Israeli seller (a weak check, made through a US-based search tool). Israeli firms already send New Year and Passover greetings to clients, so the two holiday seasons are the natural peaks. Untested: whether a paper note stands out in a WhatsApp-first market or is simply binned."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "No machine yet. Valentin writes ten notes by hand himself, photographs them, and shows five online shop owners he can reach himself a priced pack of 100. In the same week he checks that a single-line Hebrew pen font with a commercial licence exists. Two shops paying for a first pack is a pass; none, or no usable Hebrew font, and the idea stops before any money is spent."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: 'in the owner's own hand'. The shop owner fills in one sample sheet once, and with their consent every note comes out in their own handwriting, queued automatically from each day's orders; that could ride on the niche Shopify app idea on this dashboard, and the same machine can address thank-you cards after an event for the personalised event merchandise idea. Say plainly on the note or the site that a pen robot wrote it. Untested: whether turning one person's Hebrew handwriting into a pen font is cheap enough, and whether buyers feel fooled when they learn a robot held the pen."
+        }
+      ],
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14T00:50:32Z",
+      "hero_image_url": "images/hebrew-handwritten-notes-robot-concept.jpg",
+      "image_credit": "Concept illustration drawn by Claude on 14 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Latka: interview with Handwrytten's founder, revenue and volumes in his own words, 21 Apr 2026",
+          "url": "https://getlatka.com/companies/handwrytten.com/interviews/handwrytten-david-wachs-2026"
+        },
+        {
+          "label": "Shopowner Support (Japanese): Robot Letter's prices and claimed volume, updated 9 Dec 2026",
+          "url": "https://www.shopowner-support.net/increase_sales/robot-letter/"
+        },
+        {
+          "label": "Shopowner Support (Japanese): eight handwritten-letter services compared, with prices",
+          "url": "https://www.shopowner-support.net/increase_sales/letter-writing-service/"
+        },
+        {
+          "label": "Bantam Tools: refurbished pen plotter with handwriting software, $892",
+          "url": "https://bantamtools.com/products/refurbished-handwriting-bundle"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Handwrytten (US, robot-written notes): the founder says 'We were only at 9 million' for 2025, after $9.4M in 2024 and $2.4M in 2019, reading from his own books in a Latka interview dated 21 Apr 2026. He expects about 350,000 notes for April 2026. Self-reported and not audited",
+          "value": "",
+          "source_url": "https://getlatka.com/companies/handwrytten.com/interviews/handwrytten-david-wachs-2026"
+        },
+        {
+          "metric": "The same interview on what the business really is: 60 employees, about 200 robots in one building, a profit of $350,000 on that $9M, and roughly 400 active clients out of 400,000 in the database. One veterinary franchise sends 80,000 notes a quarter and has done so for eight or nine years. So it is a company living on a few large repeat accounts, not a solo business",
+          "value": "",
+          "source_url": "https://getlatka.com/companies/handwrytten.com/interviews/handwrytten-david-wachs-2026"
+        },
+        {
+          "metric": "Robot Letter (Exness Co., Fukui, Japan): 8 million letters sent as of December 2026. The provider's own claim, relayed by a comparison article that carries an affiliation notice (updated 9 Dec 2026)",
+          "value": "",
+          "source_url": "https://www.shopowner-support.net/increase_sales/robot-letter/"
+        },
+        {
+          "metric": "Robot Letter's price list of 1 Jun 2026, as quoted there: a fully pen-written letter with envelope costs ¥913 each for 100 to 299 letters, falling to ¥418 for 36,000 and more, with writing, stuffing, stamp and posting included; the minimum is 100 letters and the fastest turnaround five business days. A second page on the same site gives lower, older prices (¥440 to ¥550), so the two do not agree",
+          "value": "",
+          "source_url": "https://www.shopowner-support.net/increase_sales/robot-letter/"
+        },
+        {
+          "metric": "Human-written rivals in Japan, same comparison site (it says its data is from February 2025): Renoas, written by a calligrapher, lists ¥400 to ¥770 a letter on its plans and a 100-letter trial at ¥99,000; letable charges ¥297,000 for up to 300 letters plus a ¥55,000 set-up fee. Eight services are listed in all",
+          "value": "",
+          "source_url": "https://www.shopowner-support.net/increase_sales/letter-writing-service/"
+        },
+        {
+          "metric": "Results the seller claims: Robot Letter says a pen-written mailing drew 2.5 times the response of a printed one in a test, and a rate of sales meetings 2.8 and 6.7 times higher in two unnamed client cases. The provider's own claims, not checked",
+          "value": "",
+          "source_url": "https://www.shopowner-support.net/increase_sales/robot-letter/"
+        },
+        {
+          "metric": "The machine: Bantam Tools lists a refurbished AxiDraw V3 'Handwriting Bundle' at $892 (regular $992), with an A4 easel, mail-merge software and a stroke-font utility (opened 14 Dec 2026). The page says nothing about Hebrew or right-to-left writing, and gives no shipping price to Israel",
+          "value": "",
+          "source_url": "https://bantamtools.com/products/refurbished-handwriting-bundle"
+        },
+        {
+          "metric": "Competition in Israel: five Hebrew searches on 14 Dec 2026 (two by a research agent, three by me) for handwritten business letters, thank-you cards and robot writing returned foreign services and freelance listings only, and no Israeli provider. The search tool is US-based, so this is weak evidence that nobody sells it",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "One refurbished pen plotter with mail-merge software is listed at $892 (Bantam Tools, 14 Dec 2026). Shipping to Israel, import taxes, pens, cards and a Hebrew pen font are not quoted.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US",
+        "JP"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP and honesty: pen fonts are licensed software, and the licence for commercial plotting was not checked. Never imitate a real person's handwriting or signature without their consent, and do not claim a person wrote a note that a machine wrote.",
+        "Israel: a single-line Hebrew font that a plotter can write, and right-to-left support in the merge software, are not checked. Without them the notes look like outlined print and the idea fails.",
+        "Israel: mailed letters depend on the post, whose reliability was not checked, and Israel's privacy rules on direct-mail lists were not checked either. Parcel inserts and hand-delivered cards avoid both. Import taxes on the machine are not checked.",
+        "Scale: the two proven sellers run hundreds of robots or have sent millions of letters, and the US one earns from a few very large accounts. How many notes one desktop machine writes in an hour was not measured, so the pay per hour is unknown.",
+        "Easy to copy: any print shop with a plotter can offer it once it sells, and a shop owner can buy the same machine."
+      ],
+      "how_to_launch": [
+        "Check the Hebrew pen font this week: Valentin looks for a single-line Hebrew font with a commercial licence and plots or simulates one line. If none exists, stop here.",
+        "Sell before buying: Valentin shows five online shop owners a hand-written sample himself, with a price for a pack of 100 notes. The machine is ordered only after two have paid.",
+        "First machine and timing: buy one plotter, write the first 100 notes, and time them. Notes per hour sets the real price.",
+        "Measure the reorder: count how many of the first shops buy a second pack. If none does within a month, drop it.",
+        "Holiday season next: offer New Year and Passover greeting cards to accountants, insurance agents and clinics, sold by the hundred."
+      ]
+    },
+    {
       "id": "race-finisher-route-prints",
       "title": "Personalised race-finisher prints (route, name, time)",
       "one_line_pitch": "A print of the race route with the runner's name, date and finish time, bought as a gift.",
@@ -1928,7 +2060,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 17,
+      "rank": 18,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2073,7 +2205,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 18,
+      "rank": 19,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2199,7 +2331,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 19,
+      "rank": 20,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2313,7 +2445,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 20,
+      "rank": 21,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -2461,7 +2593,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 21,
+      "rank": 22,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -2607,7 +2739,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 22,
+      "rank": 23,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -2690,7 +2822,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 23,
+      "rank": 24,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -2843,7 +2975,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 24,
+      "rank": 25,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -2989,7 +3121,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 25,
+      "rank": 26,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -3087,7 +3219,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 26,
+      "rank": 27,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -3202,7 +3334,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 27,
+      "rank": 28,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -3306,7 +3438,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 28,
+      "rank": 29,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -3437,7 +3569,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 29,
+      "rank": 30,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -3578,7 +3710,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 30,
+      "rank": 31,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3693,9 +3825,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 31,
-      "rank_change": null,
-      "status": "new",
+      "rank": 32,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A ¥572 paperback with only dates in it has sold over 3 million copies in Japan and now sells in Korea and China, but every figure is the publisher's own, the January 2027 start is already missed and Israel's diary shelf is crowded.",
       "take": [
@@ -3787,6 +3919,118 @@
       ]
     },
     {
+      "id": "hebrew-bath-wall-learning-posters",
+      "title": "Hebrew learning posters that cling to the bath wall",
+      "one_line_pitch": "Waterproof alef-bet, English and times-table posters that stick to wet tiles, sold to parents of young children.",
+      "why_its_hot": "One Japanese series of bath-wall study posters passed 1.6 million copies (JTB Publishing's own release, March 2023)",
+      "category": "physical product",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 33,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "A long-running Japanese category with a 1.6-million-copy series and small shops selling sets at ¥1,100 to ¥2,600, and nothing like it found in Hebrew, but the sales figure is from 2023, the rest are review counts, the price is low, and nobody has shown that Israeli parents want it.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: do not lead with the alef-bet for toddlers, where foam letters already sell. Lead with what parents of seven- to ten-year-olds chase: the times table and first English words, as a set of three sheets for the minutes a child stands in the shower anyway."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: Hebrew content is the edge, because an imported poster will not carry it; the searches in this scan found only foam letters and ordinary wall posters (a weak check). Print locally in small batches and sell through parents' groups and private tutors. A Hebrew-plus-English or Hebrew-plus-Russian sheet for immigrant families is a second version. Untested: many Israeli homes have a shower and no bath, and whether the sheet holds on those walls."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Valentin has one A3 times-table sheet printed on synthetic waterproof paper at a local print shop himself, wets his own shower wall, and sees whether it holds for a week. Then he shows the photo with a price for a set of three himself in one parents' group. Ten paid pre-orders is a pass; under three, drop it."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: 'this week's words on the wall'. A parent sends a photo of the teacher's weekly spelling list and gets that list as a shower sheet, or subscribes to a new sheet each month matched to the child's grade. A different buyer with a deadline: the bar- or bat-mitzvah child practising a Torah reading, with the family's own passage on a sheet. It bundles with the Hebrew name crayons and the kids' artwork keepsake book on this dashboard as gifts for the same parents. Untested: whether anyone pays monthly for paper, and what a single one-off print costs."
+        }
+      ],
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14T00:50:32Z",
+      "hero_image_url": "images/hebrew-bath-wall-learning-posters-concept.jpg",
+      "image_credit": "Concept illustration drawn by Claude on 14 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "ReseMom (Japanese): JTB Publishing's bath-poster series, 1.6 million copies, press release of 18 Mar 2023",
+          "url": "https://resemom.jp/release/prtimes/20230318/95787.html"
+        },
+        {
+          "label": "Rakuten (Japanese): a shop that sells only bath study posters, sets at ¥1,980 to ¥2,580",
+          "url": "https://www.rakuten.co.jp/routine-hakase/"
+        },
+        {
+          "label": "Rakuten (Japanese): reviews of a ¥2,600 geography bath poster, 236 reviews",
+          "url": "https://review.rakuten.co.jp/item/1/411996_10000014/1.1/"
+        },
+        {
+          "label": "Rakuten (Japanese): a plain A3 letters poster on synthetic paper that sticks with water",
+          "url": "https://item.rakuten.co.jp/minimalmap/caa3wp-all/"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "JTB Publishing's 'Kids Lesson' study posters for the bath wall: 'more than 1.6 million copies issued in total', a long seller, in the publisher's own press release of 18 Mar 2023. An old figure with no update found. Single sheets were ¥990 and two-sheet sets ¥1,320, printed on waterproof synthetic paper",
+          "value": "",
+          "source_url": "https://resemom.jp/release/prtimes/20230318/95787.html"
+        },
+        {
+          "metric": "A small Rakuten shop that sells only bath study posters: sets of two to four sheets at ¥1,980 to ¥2,580 (letters, maps, times table, entrance-exam sets), and a shop rating of 4.79 from 263 reviews (opened 14 Dec 2026). Reviews, not sales; the shop shows no sales count",
+          "value": "",
+          "source_url": "https://www.rakuten.co.jp/routine-hakase/"
+        },
+        {
+          "metric": "A second small seller, Gakupo: a waterproof geography poster for school entrance exams at ¥2,600 with free shipping, 236 reviews averaging 4.59 (opened 14 Dec 2026)",
+          "value": "",
+          "source_url": "https://review.rakuten.co.jp/item/1/411996_10000014/1.1/"
+        },
+        {
+          "metric": "A third, Minimal Map: a plain A3 letters poster from ¥1,100, 55 reviews averaging 4.29 (stored copy of 18 Oct 2026). It is printed on Yupo synthetic paper and 'sticks with water only', again and again. The seller's own warnings: hold depends on the wall, wash the back to prevent mould, no water above 45°C. One two-star review calls it thinner than expected and poor value",
+          "value": "",
+          "source_url": "https://item.rakuten.co.jp/minimalmap/caa3wp-all/"
+        },
+        {
+          "metric": "Nothing from the last 30 days: every figure here is a standing price or review count, or the 2023 release. The category is steady in Japan, not rising",
+          "value": "",
+          "source_url": null
+        },
+        {
+          "metric": "Competition in Israel: six Hebrew searches on 14 Dec 2026 (four by a research agent, two by me) for bath or shower learning posters returned foam letters, bath toys and ordinary wall posters, and no Hebrew poster made for a wet wall. The search tool is US-based, so this is weak evidence that nobody sells it",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. The local price of printing A3 sheets on synthetic waterproof paper was not checked. Japanese retail prices run from ¥990 a sheet to ¥2,600 a set.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "JP"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: use your own artwork and no characters; some titles in the Japanese series are licensed film characters. Hebrew fonts are often licensed separately for commercial use, not checked. The alef-bet and the times table themselves belong to nobody.",
+        "Israel: whether a children's study poster falls under Israel's toy or children's-product safety standards is not checked, and the mould warning has to go on the pack. Print cost, and the price of posting a flat or rolled sheet, are not checked.",
+        "Israel: many homes have a shower and no bath, and painted or textured walls may not hold the sheet. Not tested.",
+        "Thin evidence: the only sales figure is the publisher's own from 2023, and review counts are not sales. A low price means the margin after printing and postage may be small.",
+        "Easy to copy: any print shop, bookshop chain or importer can make a Hebrew sheet once it sells."
+      ],
+      "how_to_launch": [
+        "One sheet this week: Valentin lays out a times-table sheet with a font he is licensed to use and has a single A3 copy printed on synthetic waterproof paper.",
+        "Wall test: a week on his own shower wall, wetted daily, and on one painted wall, noting when it peels.",
+        "Pre-orders: Valentin shows the photo himself in one parents' group, with a price for a set of three and an order-by date.",
+        "Measure before printing more: print cost a sheet against the price, pre-orders against the size of the group, and which subject parents asked for.",
+        "Second buyer: show one bar-mitzvah tutor a sample sheet with a Torah passage and ask what a family would pay."
+      ]
+    },
+    {
       "id": "holiday-printable-kits",
       "title": "Holiday printable kits (Hebrew and English)",
       "one_line_pitch": "Etsy digital downloads: themed holiday activity kits for Jewish and Israeli holidays, in English and Hebrew.",
@@ -3795,8 +4039,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 32,
-      "rank_change": -1,
+      "rank": 34,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-10T12:43:39Z",
@@ -3908,8 +4152,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 33,
-      "rank_change": -1,
+      "rank": 35,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
       "hero_image_url": "images/meme-shirts-riveroftees.jpg",
@@ -4006,8 +4250,8 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 34,
-      "rank_change": -1,
+      "rank": 36,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "The format has real reach (5.7M, 4.3M and 1.4M-view reels on one account) and Valentin can make it with tools he already pays for, but Fiverr sellers start at $15 to $125, Israeli studios already list prices, and no revenue for the 'app call-to-action' model was verified.",
@@ -4137,8 +4381,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 35,
-      "rank_change": -1,
+      "rank": 37,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "It costs almost nothing to start and public retainers run from hundreds to thousands of dollars a month, but the only income figure is one writer's own claim, no Israeli demand signal was found, and AI writing tools squeeze the low end.",
@@ -4231,8 +4475,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 36,
-      "rank_change": -1,
+      "rank": 38,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Proven in the UK since 1994 and no specialist turned up in a Hebrew search, but it is physical work that sells your own hours.",
@@ -4255,7 +4499,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-12T00:42:32Z",
+      "last_updated": "2026-12-14T00:50:32Z",
       "hero_image_url": "images/oven-deep-clean-service-grok.jpg",
       "image_credit": "AI concept images generated by Idea Hunter on 10 Dec 2026 from the idea's description. They show the idea, not real product, seller or source.",
       "extra_images": [
@@ -4285,6 +4529,10 @@
         {
           "label": "SAG (Israel): washing-machine cleaning guide from a cleaning-products seller (Hebrew)",
           "url": "https://sagncs.co.il/%D7%A0%D7%99%D7%A7%D7%95%D7%99-%D7%9E%D7%9B%D7%95%D7%A0%D7%AA-%D7%9B%D7%91%D7%99%D7%A1%D7%94/"
+        },
+        {
+          "label": "Xinhua (Chinese): Double 11 shoppers 'stock up on services', JD's appliance-cleaning figures, 13 Nov 2026",
+          "url": "https://www.news.cn/20261113/c75fe52f8d574a6193381d11be3ecfd2/c.html"
         }
       ],
       "demand_evidence": [
@@ -4332,6 +4580,11 @@
           "metric": "Israel, second check on 12 Dec 2026: three more searches in Hebrew and English again turned up only repair technicians, do-it-yourself guides and cleaning-product sellers (one, SAG, sells a cleaner it says needs no disassembly), and no bookable drum deep-clean service. Midrag would not open, so its listings are not checked",
           "value": "",
           "source_url": "https://sagncs.co.il/%D7%A0%D7%99%D7%A7%D7%95%D7%99-%D7%9E%D7%9B%D7%95%D7%A0%D7%AA-%D7%9B%D7%91%D7%99%D7%A1%D7%94/"
+        },
+        {
+          "metric": "China: JD's own data for the 2026 'Double 11' sales, reported by Xinhua on 13 Nov 2026: range-hood cleaning up more than 250% on a year earlier and refrigerator cleaning up nearly six times; multi-visit home-cleaning cards up more than 550%. Growth rates only, with no base amounts and no figure for ovens or washing machines",
+          "value": "",
+          "source_url": "https://www.news.cn/20261113/c75fe52f8d574a6193381d11be3ecfd2/c.html"
         }
       ],
       "trend_data": [],
@@ -4373,8 +4626,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 37,
-      "rank_change": -1,
+      "rank": 39,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Standard kit in schools abroad, and Israel's primary schools banned phones in February 2026, but the ministry lets phones stay in the bag, schools buy slowly and the leading maker holds patents.",
@@ -4509,9 +4762,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 38,
-      "rank_change": null,
-      "status": "new",
+      "rank": 40,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A US company sells exactly this at $39 a box plus $75 and up a book, and Hebrew searches found no Israeli service, but the only sales figures are the brand's own, every book is hand work, and do-it-yourself photo albums cap the price.",
       "take": [
@@ -4610,8 +4863,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 39,
-      "rank_change": -1,
+      "rank": 41,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A fast-growing sport, in Israel too, with gifts on sale at £8 to £25, but no sales counts were found and the one padel store with public figures makes about $10,500 a year.",
@@ -4759,8 +5012,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 40,
-      "rank_change": -1,
+      "rank": 42,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A forced change on a known date, accountants charging ₪1,000 and up, and self-serve tools already selling at ₪89 to ₪119 for a neighbouring tax form, but paid help with tax documents may be reserved for licensed representatives and the free government system may be enough.",
@@ -4881,8 +5134,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 41,
-      "rank_change": -1,
+      "rank": 43,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "The free building blocks exist and a Fiverr installer shows people pay for setup, but the local market is small, support is ongoing, and the alert part must never be sold as a safety device.",
@@ -4982,8 +5235,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 42,
-      "rank_change": -1,
+      "rank": 44,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-10",
       "hero_image_url": "images/squishies-osher-ad-store.jpg",
@@ -5039,6 +5292,22 @@
         {
           "label": "Circana: US toy sales January to September 2026, squishies at $671M, 12 Nov 2026",
           "url": "https://www.circana.com/post/led-by-collectibles-fandoms-and-adult-consumers-u-s-toy-market-sales-are-up-20-circana-reports"
+        },
+        {
+          "label": "PR TIMES (Japanese): AMF's teen-trend list for 2026, squishies first among 'things', 30 Nov 2026",
+          "url": "https://prtimes.jp/main/html/rd/p/000000035.000017469.html"
+        },
+        {
+          "label": "Diamond Visionary (Japanese): Nikkei Trendy's hit products of 2026 explained, 11 Dec 2026",
+          "url": "https://www.diamondv.jp/article/a8og8FNko6UbLxbqWxuiJ6"
+        },
+        {
+          "label": "Newsis (Korean): squeeze-toy sales on Ably and Zigzag, 6 Jul 2026",
+          "url": "https://www.newsis.com/view/NISX20260706_0003697337"
+        },
+        {
+          "label": "Retail Insider: Faire on advent calendars, toys and squishies, 3 Nov 2026",
+          "url": "https://retail-insider.com/retail-insider/2026/11/advent-calendar-demand-surges-63-as-independent-retailers-expand-holiday-offerings-faire/"
         }
       ],
       "demand_evidence": [
@@ -5111,6 +5380,26 @@
           "metric": "Circana's own release (12 Nov 2026) updates the first-half figure above: in the US, squishy toys 'generated $671 million in sales this year through September – six times more than a year ago'. No unit figure is given. Added by Claude, 12 Dec 2026",
           "value": "",
           "source_url": "https://www.circana.com/post/led-by-collectibles-fandoms-and-adult-consumers-u-s-toy-market-sales-are-up-20-circana-reports"
+        },
+        {
+          "metric": "Japan: a yearly teen-trend list, AMF's 'JC・JK流行語大賞 2026' (30 Nov 2026), puts squishies (スクイーズ) first in its 'things' category and the squishy brand Mellojoy second. The list rests on a survey of only 50 schoolgirls, 18 to 23 Nov 2026, so it shows the fad is still alive in Japan, not how big it is. Added by Claude, 14 Dec 2026",
+          "value": "",
+          "source_url": "https://prtimes.jp/main/html/rd/p/000000035.000017469.html"
+        },
+        {
+          "metric": "Japan: Diamond Visionary (11 Dec 2026), summarising Nikkei Trendy's hit products of 2026 (October 2025 to September 2026), has 'water-feel squishies' at number 27 and says the leading product, Punikko, sells more than 100,000 a month. DIME (13 Nov 2026) puts a Mellojoy squishy at about ¥2,000 each. Second-hand figures from two magazines. Added by Claude, 14 Dec 2026",
+          "value": "",
+          "source_url": "https://www.diamondv.jp/article/a8og8FNko6UbLxbqWxuiJ6"
+        },
+        {
+          "metric": "Korea: the fashion app Ably says the transaction value of soft squeeze toys ('말랑이') in June 2026 was up 1,128% on June 2025 and searches were up 281.6%; Zigzag reports +235% for May (Newsis, 6 Jul 2026). The platforms' own figures, growth rates with no base amounts. Added by Claude, 14 Dec 2026",
+          "value": "",
+          "source_url": "https://www.newsis.com/view/NISX20260706_0003697337"
+        },
+        {
+          "metric": "US wholesale: Faire says orders of toy and squishy advent calendars are up 'nearly 10,000%' on a year earlier, from a base that 'barely existed'; its own spokesperson says 'I wouldn't expect growth like that to repeat' (Retail Insider, 3 Nov 2026). Cuts both ways: big now, and the seller of the data expects it to cool. Added by Claude, 14 Dec 2026",
+          "value": "",
+          "source_url": "https://retail-insider.com/retail-insider/2026/11/advent-calendar-demand-surges-63-as-independent-retailers-expand-holiday-offerings-faire/"
         }
       ],
       "trend_data": [],
@@ -5143,7 +5432,7 @@
         "Build on TikTok and Instagram: both Israeli leaders grew through unboxing and squeeze videos.",
         "Add a physical touchpoint: mall stands and events drive sales for Kiki."
       ],
-      "last_updated": "2026-12-12T18:48:59Z"
+      "last_updated": "2026-12-14T00:50:32Z"
     },
     {
       "id": "proven-niche-app-clone-solo",
@@ -5154,11 +5443,11 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 43,
-      "rank_change": -1,
+      "rank": 45,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-13T18:44:59Z",
+      "last_updated": "2026-12-14T00:50:32Z",
       "hero_image_url": "images/app-clone-peak-games-stats.png",
       "image_credit": "Image from @peekly_app's X post of 9 Dec 2026: Peekly's App Store estimates for Peak Games (Toon Blast, Match Factory!, Toy Blast). Peekly estimates, not company figures.",
       "extra_images": [
@@ -5240,6 +5529,14 @@
         {
           "label": "TrustMRR: TapSheet, a manual budgeting app, verified revenue",
           "url": "https://trustmrr.com/startup/tapsheet"
+        },
+        {
+          "label": "TrustMRR: Steady - Fear of Flying, verified revenue",
+          "url": "https://trustmrr.com/startup/steady-fear-of-flying"
+        },
+        {
+          "label": "TrustMRR: LED light controller app, revenue and sale listing",
+          "url": "https://trustmrr.com/startup/led-light-controller-led-lamp"
         }
       ],
       "demand_evidence": [
@@ -5322,6 +5619,16 @@
           "metric": "TapSheet (a simple manual budgeting app; founder named, team size, country and founding date not shown): $11,087 monthly recurring revenue from 3,900 active subscriptions, $10,584 in the last 30 days and $135,929 in total, verified through a RevenueCat API key on TrustMRR (updated 13 Dec 2026). Free to download, but adding transactions needs a subscription at $5.99 a week, $9.99 a month or $29.99 a year. A crowded category, so a caution as much as a model. Added by Claude, 13 Dec 2026",
           "value": "",
           "source_url": "https://trustmrr.com/startup/tapsheet"
+        },
+        {
+          "metric": "Steady - Fear of Flying (an iOS app for anxious flyers with a turbulence forecast; one founder named, team size and country not shown; founded June 2026): $3,374 monthly recurring revenue from 246 active subscriptions and $31,992 in total, verified through a RevenueCat API key on TrustMRR (updated 13 Dec 2026). Prices: $5.99 a week, $39.99 a year, $49.99 lifetime, and an $11.99 pass for 72 hours. A narrow fear with a paying moment (the flight) is the pattern worth copying. Added by Claude, 14 Dec 2026",
+          "value": "",
+          "source_url": "https://trustmrr.com/startup/steady-fear-of-flying"
+        },
+        {
+          "metric": "A caution on what the big numbers rest on: an iPhone app that controls LED strips and bulbs shows $755,815 in total revenue on TrustMRR and is listed for sale at $4,040,000; the page's summary line gives $161,338 for the last 30 days at $6.99 a week. The page body says the revenue is verified through an App Store key while its summary line says Stripe, and the founder, team size and founding date are blank (copy of 13 Dec 2026). It works only with other makers' LED hardware, so it depends on their protocols and brand names. Added by Claude, 14 Dec 2026",
+          "value": "",
+          "source_url": "https://trustmrr.com/startup/led-light-controller-led-lamp"
         }
       ],
       "trend_data": [],
@@ -5371,8 +5678,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 44,
-      "rank_change": -1,
+      "rank": 46,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A US company has sold the format for over a decade at about $9 a box and it suits funny short videos, but the only sales figure is the founders' own claim from early 2025 and the Israeli market is untested.",
@@ -5465,8 +5772,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 45,
-      "rank_change": -1,
+      "rank": 47,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Privacy-bound professions have a real reason to keep recordings off the cloud and the tools are free, but how well they handle Hebrew with several speakers is unproven and the buyers carry strict confidentiality duties.",
@@ -5562,8 +5869,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 46,
-      "rank_change": -1,
+      "rank": 48,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Arrivals are at a record and people already pay for this, but it sells your own hours and needs fluent English and bureaucracy know-how.",
@@ -5645,8 +5952,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 47,
-      "rank_change": -1,
+      "rank": 49,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "The traps are sold in Israel with no service attached and makers abroad run monthly service through local partners, but no price for such a plan was found anywhere and the pest-control licence question is open.",
@@ -5754,8 +6061,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 48,
-      "rank_change": -1,
+      "rank": 50,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "An established paid trade in Britain, and Israeli courts that decide deposit fights on photos and receipts, but no Israeli price or provider was found, nothing obliges anyone to buy a report and most people film the flat on their own phone.",
@@ -5854,7 +6161,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 49,
+      "rank": 51,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -5962,9 +6269,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 50,
-      "rank_change": null,
-      "status": "new",
+      "rank": 52,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Japan and Singapore show paying customers, public prices and waiting lists, and no Israeli provider turned up, but it is skilled hand work paid by the hour, the Israeli search was thin and the Singapore figures are from 2023.",
       "take": [
@@ -6071,7 +6378,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 51,
+      "rank": 53,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -6189,7 +6496,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 52,
+      "rank": 54,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -6272,7 +6579,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 53,
+      "rank": 55,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -6296,7 +6603,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-13T00:45:18Z",
+      "last_updated": "2026-12-14T00:50:32Z",
       "hero_image_url": "images/decorate-your-own-craft-bar-grok.jpg",
       "image_credit": "AI concept images generated by Idea Hunter on 10 Dec 2026 from the idea's description. They show the idea, not real product, seller or source.",
       "extra_images": [
@@ -6350,6 +6657,10 @@
         {
           "label": "Axios: Faire's craft and hobby order figures (28 Nov 2026)",
           "url": "https://www.axios.com/2026/11/28/holiday-season-grandma-core-arts-crafts-hobbies-gen-z"
+        },
+        {
+          "label": "WedMeGood: annual wedding industry report 2026-27, activity stations, 3 Dec 2026",
+          "url": "https://www.wedmegood.com/blog/wedmegood-annual-wedding-industry-report-2026-2027/"
         }
       ],
       "demand_evidence": [
@@ -6412,6 +6723,11 @@
           "metric": "Faire (via Axios, 28 Nov 2026): wholesale orders for crafts and hobbies rose 58% between June and September 2026. The article does not say against which period",
           "value": "",
           "source_url": "https://www.axios.com/2026/11/28/holiday-season-grandma-core-arts-crafts-hobbies-gen-z"
+        },
+        {
+          "metric": "India: WedMeGood's wedding industry report for 2026-27 (3 Dec 2026) says '36% of couples are adding activity stations' for guests, naming bangle, perfume, mehendi and flower bars. The page gives no sample size or method, only 'over 1.4 lakh data points', so read it as the publisher's own figure",
+          "value": "",
+          "source_url": "https://www.wedmegood.com/blog/wedmegood-annual-wedding-industry-report-2026-2027/"
         }
       ],
       "trend_data": [],
@@ -6450,7 +6766,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 54,
+      "rank": 56,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -6553,7 +6869,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 55,
+      "rank": 57,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -6679,7 +6995,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 56,
+      "rank": 58,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -6703,7 +7019,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-13T12:45:16Z",
+      "last_updated": "2026-12-14T00:50:32Z",
       "hero_image_url": "images/party-game-show-slide-packs-concept.jpg",
       "image_credit": "Concept illustration drawn by Claude on 12 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
       "extra_images": [],
@@ -6739,6 +7055,10 @@
         {
           "label": "Axios: US music-bingo attendance up 149%, citing Eventbrite (22 Feb 2026)",
           "url": "https://www.axios.com/2026/02/22/vinyl-night-music-bingo-event-genz-millennial"
+        },
+        {
+          "label": "TrustMRR: Renmory, a wedding guest quiz, verified revenue",
+          "url": "https://trustmrr.com/startup/renmory"
         }
       ],
       "demand_evidence": [
@@ -6776,6 +7096,11 @@
           "metric": "A live cousin of the slide pack: 'U.S. music bingo attendance is up 149%', Axios (22 Feb 2026) citing Eventbrite's trends report. The article gives no comparison period, and the same +149% appears in it for one-day choirs, so the figure may be mixed up; Eventbrite's own report was not opened",
           "value": "",
           "source_url": "https://www.axios.com/2026/02/22/vinyl-night-music-bingo-event-genz-millennial"
+        },
+        {
+          "metric": "A phone-played cousin of the slide pack: Renmory (Taiwan, founded January 2026) is a 'Kahoot for weddings' where guests scan a code and guess facts about the couple, with no app. $1,889 in the last 30 days and $13,428 in total, verified through a Stripe API key on TrustMRR (updated 12 Dec 2026); about 3,000 users; free up to 20 players, then a one-time purchase whose price the page does not show. Small money after eleven months, so a low ceiling. A research agent's two Hebrew searches found no dedicated Hebrew product; not checked by me",
+          "value": "",
+          "source_url": "https://trustmrr.com/startup/renmory"
         }
       ],
       "trend_data": [],
@@ -6815,7 +7140,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 57,
+      "rank": 59,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -6907,7 +7232,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 58,
+      "rank": 60,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -6998,7 +7323,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 59,
+      "rank": 61,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -7131,7 +7456,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 60,
+      "rank": 62,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -7155,7 +7480,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-12T00:42:32Z",
+      "last_updated": "2026-12-14T00:50:32Z",
       "hero_image_url": "images/puffy-sticker-swap-albums-grok.jpg",
       "image_credit": "AI concept images generated by Idea Hunter on 10 Dec 2026 from the idea's description. They show the idea, not real product, seller or source.",
       "extra_images": [
@@ -7181,6 +7506,14 @@
         {
           "label": "AFPBB: scene-building stickers spread to Japan (Japanese)",
           "url": "https://www.afpbb.com/articles/-/3637842"
+        },
+        {
+          "label": "Diamond Visionary (Japanese): Nikkei Trendy's hit products of 2026, Bonbon Drop stickers third, 11 Dec 2026",
+          "url": "https://www.diamondv.jp/article/a8og8FNko6UbLxbqWxuiJ6"
+        },
+        {
+          "label": "DIME (Japanese): Bonbon Drop shipments and prices on its product card, 13 Nov 2026",
+          "url": "https://dime.jp/genre/2166525/"
         }
       ],
       "demand_evidence": [
@@ -7213,6 +7546,11 @@
           "metric": "The format has reached Japan's 100-yen shops (AFPBB / Toho Shimpo, 11 Jun 2026); the article names no chain and gives no sales figure",
           "value": "",
           "source_url": "https://www.afpbb.com/articles/-/3637842"
+        },
+        {
+          "metric": "Update, 14 Dec 2026, two figures that do not agree: Diamond Visionary (11 Dec 2026), summarising Nikkei Trendy's hit products of 2026, says the Bonbon Drop Sticker line has passed 45 million sheets in total and ranks it third; DIME's product card (13 Nov 2026) says shipments of 'over 34 million' and gives prices of ¥418 to ¥770. Either way it is well above the 15 million of February recorded above. It is one maker's product (Q-LiA), so it shows demand for the format, not a design to copy",
+          "value": "",
+          "source_url": "https://www.diamondv.jp/article/a8og8FNko6UbLxbqWxuiJ6"
         }
       ],
       "trend_data": [],
@@ -7249,7 +7587,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 61,
+      "rank": 63,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -7336,7 +7674,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 62,
+      "rank": 64,
       "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
@@ -7427,7 +7765,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 63,
+      "rank": 65,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -7496,7 +7834,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 64,
+      "rank": 66,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -7565,7 +7903,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 65,
+      "rank": 67,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -7639,7 +7977,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 66,
+      "rank": 68,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -7708,7 +8046,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 67,
+      "rank": 69,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -7764,7 +8102,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 68,
+      "rank": 70,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -7833,7 +8171,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 69,
+      "rank": 71,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -7896,7 +8234,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 70,
+      "rank": 72,
       "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -7964,7 +8302,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 71,
+      "rank": 73,
       "rank_change": -2,
       "status": "fading",
       "verdict": "skip",
@@ -8040,7 +8378,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 72,
+      "rank": 74,
       "rank_change": -2,
       "status": "fading",
       "verdict": "skip",
