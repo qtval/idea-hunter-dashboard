@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-13T23:09:33Z",
-  "previous_scan_at": "2026-12-13T16:24:40Z",
-  "scan_id": "scifi_2026-12-13_2309_claude",
+  "generated_at": "2026-12-14T03:43:58Z",
+  "previous_scan_at": "2026-12-13T23:09:33Z",
+  "scan_id": "scifi_2026-12-14_0343_claude",
   "setups": [
     {
       "id": "robot-portrait-sketch-booth",
@@ -97,7 +97,7 @@
       "real_proof": "A Lithuanian operator lists a Unitree Go2 for weddings, birthdays and company events; rental shops in Geneva and the US list the same robot.",
       "price_note": "Robot from $1,600 (maker's site). Hire seen at €390 for the first hour and €190 per extra hour in Lithuania, CHF 350 in Geneva.",
       "rank": 2,
-      "status": "new",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Cheapest sci-fi setup that already earns by the hour in Europe; rates in China have already collapsed, so the window is short.",
@@ -162,7 +162,7 @@
       "real_proof": "A French rental firm publishes day rates; marketplaces list the fans as ordinary stock items.",
       "price_note": "Fans listed from about $120 to $900 on Newegg. Rental seen at €300 to €500 a day in France; turnkey projects from €2,000.",
       "rank": 3,
-      "status": "new",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "A fan costs about what one or two rental days bring in abroad (my arithmetic); anyone can buy the same fan, so content and service are the only edge.",
@@ -309,7 +309,7 @@
       "real_proof": "A Decathlon mountain store in the French Alps rents one by the day through the Lokki platform.",
       "price_note": "Maker lists models at $999 to $1,999. Rental seen at €65 for up to 24 hours in France.",
       "rank": 5,
-      "status": "new",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "A real store already rents it, and about 30 rental days at that rate equal the top model's list price (my arithmetic); liability is the hard part.",
@@ -364,7 +364,7 @@
       "real_proof": "Photo-booth companies in Canada, the US and the UK sell it as a standard package.",
       "price_note": "Hire seen at $3,499 plus HST from a Toronto firm and from $4,500 from a Vancouver vendor (both Canadian). One arm kit listed at $8,200.",
       "rank": 6,
-      "status": "new",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Highest ticket per event on this page; a handful of bookings at foreign prices would cover the arm (my arithmetic, camera and lights extra), but it is the most capital up front.",
@@ -511,7 +511,7 @@
       "real_proof": "Home Assistant documents a fully local voice pipeline and sells a $59 voice puck; hobbyists post complete builds.",
       "price_note": "Voice puck $59 at launch. The AI model needs a spare PC or mini computer; cost depends on the build and was not quoted.",
       "rank": 8,
-      "status": "new",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Parts are cheap and the demand is visible in the community; Hebrew voice quality is the unknown that decides it.",
@@ -574,7 +574,7 @@
       "real_proof": "Raspberry Pi publishes its own build guide; maker sites cover new builds regularly.",
       "price_note": "No standard price: builds range from a mint tin to a mini PC. Not quoted.",
       "rank": 9,
-      "status": "new",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Clear hobby wave with official backing; buyers are builders who enjoy not buying finished things.",
@@ -631,7 +631,7 @@
       "real_proof": "Running as ticketed dinners in Los Angeles, New York, Dubai, Singapore and South Africa.",
       "price_note": "Tickets around $175 to $200 a head in the US. A full room is quoted at $50,000 to $150,000 by one studio guide.",
       "rank": 10,
-      "status": "new",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "People pay several times a normal dinner for it; a full room is far out of budget, so only a one-table pop-up fits.",
@@ -690,7 +690,7 @@
       "real_proof": "Sold by the maker and through electronics retailers in the US, UK and Germany.",
       "price_note": "About $139 to $150 retail. The maker offers wholesale at $92 a unit for 150 or more.",
       "rank": 11,
-      "status": "new",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Cheap, open to third-party plugins and already selling through retailers; the hardware itself is not yours to win.",
@@ -747,7 +747,7 @@
       "real_proof": "Sold directly by the maker in three sizes, from a pocket frame to a 27-inch studio display.",
       "price_note": "Pocket model $199 on the maker's product page (another page says from $225). The 16-inch model is $3,000.",
       "rank": 12,
-      "status": "new",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Low price and a ready emotional use; the maker's own app already converts photos, so a service on top is thin.",
@@ -955,7 +955,7 @@
       "real_proof": "The maker reports $5 million in pre-orders for its smaller model and is shipping in the US and Europe.",
       "price_note": "Smaller model $1,099 from 1 Sep 2026 ($1,269 framed). The large one was listed at $3,499 in a March 2026 deal.",
       "rank": 15,
-      "status": "new",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "skip",
       "verdict_reason": "Proves people pay a lot for a calm mechanical display; the hardware is precision engineering, not a solo project.",
@@ -1013,7 +1013,7 @@
       "real_proof": "On sale now from the maker and big electronics retailers.",
       "price_note": "$599 after a permanent $50 cut in April 2026.",
       "rank": 16,
-      "status": "new",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "skip",
       "verdict_reason": "Great personal setup, bad business: it is a finished retail gadget sold everywhere with no room for a solo reseller.",
@@ -1135,7 +1135,7 @@
       "real_proof": "A whole rental market exists in China, with dedicated booking platforms.",
       "price_note": "China day rates fell from about 30,000 yuan in early 2025 to about 3,000 yuan by May 2026. The robot starts near 95,000 yuan there.",
       "rank": 18,
-      "status": "new",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "skip",
       "verdict_reason": "The warning case for every rental idea on this page: prices fell tenfold in about a year once supply arrived.",
@@ -1189,7 +1189,7 @@
       "real_proof": "Sold as fixed-price wedding packages in the UK and by many US operators.",
       "price_note": "UK wedding packages from £6,500. US guides put small shows at $200 to $500 per drone.",
       "rank": 19,
-      "status": "new",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "skip",
       "verdict_reason": "Clients clearly pay; a fleet, a pilot team and flight permits make it the opposite of cheap and solo.",
@@ -1234,7 +1234,7 @@
       "real_proof": "Sold by the maker in sizes from a desktop piece to hardwood tables.",
       "price_note": "From $690 for the smallest desktop piece to $12,750 for a carved hardwood table.",
       "rank": 20,
-      "status": "new",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "skip",
       "verdict_reason": "Lovely object with real buyers; heavy, fragile furniture is the worst thing to make or ship from Israel.",
@@ -1270,6 +1270,87 @@
       "last_updated": "2026-12-13T02:54:19Z"
     },
     {
+      "id": "desk-hologram-ai-companion",
+      "title": "Tiny 3D screen that puts a talking AI face above your laptop",
+      "direction": "desk & workspace",
+      "one_line": "A two-inch glasses-free 3D screen sits on top of a laptop lid and shows an animated AI assistant that listens and answers by voice.",
+      "scifi_feel": "A small glowing figure that floats beside your screen and talks back is the ship's computer given a face.",
+      "real_proof": "A US electronics chain lists one at $99, and two tech sites wrote about it in October and November 2025; one of them tested it. Whether it is in stock today is not shown on the listing.",
+      "price_note": "$99 for the hardware in the US (store listing and two 2025 articles). The maker's AI subscription costs extra: \"as much as $49 a month\" per a Nov 2025 review. A larger 8-inch rival had no price announced in Jan 2026.",
+      "rank": 21,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "skip",
+      "verdict_reason": "Real and only $99, but it is sold only in the US, works only with the maker's app and subscription, and no page shows anyone except the maker being paid for it.",
+      "business_angle": "Opinion: nothing here for a solo reseller. The hardware is locked to the maker's software, so the margin and the monthly fee stay with the maker. The part worth watching is the format: a small always-on character on a desk or shop counter. That only becomes a business if you write the character software for one job, which is a software project and not a cheap test.",
+      "israel_note": "Opinion: a Nov 2025 review says it is sold only in the US and needs a recent Mac. Hebrew voice support, shipping to Israel and any Israeli seller were not checked in this run.",
+      "cheap_test": "Stand an old phone on your desk playing a looping talking-avatar video during one week of video calls or meetings, and count how many people ask about it. If nobody asks, drop it.",
+      "evidence": [
+        {
+          "fact": "Tom's Guide, 20 Oct 2025: the device is \"available starting today for $99\" and is \"a glasses-free display that projects 3D AI companions into a dedicated space above your Mac screen\"; read from a stored copy of the page",
+          "source_url": "https://www.tomsguide.com/ai/napster-is-back-and-it-just-launched-a-usd99-holographic-ai-display",
+          "checked": "page"
+        },
+        {
+          "fact": "Same article: \"Subscription plans will be offered after the first month\"",
+          "source_url": "https://www.tomsguide.com/ai/napster-is-back-and-it-just-launched-a-usd99-holographic-ai-display",
+          "checked": "page"
+        },
+        {
+          "fact": "TechRadar review, 3 Nov 2025: the screen is \"roughly two-inch in diameter\", balances on top of a MacBook display and plugs in by USB; \"it's currently only available in the US\"; read from a stored copy of the page",
+          "source_url": "https://www.techradar.com/ai-platforms-assistants/i-put-napster-view-ai-on-my-macbook-pro-and-im-now-convinced-no-one-needs-this-much-face-time",
+          "checked": "page"
+        },
+        {
+          "fact": "Same review: the maker's AI services cost \"as much as $49 a month\"; the reviewer's verdict is \"a fascinating, if not necessarily useful, combination of hardware and AI software\"",
+          "source_url": "https://www.techradar.com/ai-platforms-assistants/i-put-napster-view-ai-on-my-macbook-pro-and-im-now-convinced-no-one-needs-this-much-face-time",
+          "checked": "page"
+        },
+        {
+          "fact": "Best Buy listing, opened 14 Dec 2026: \"View 3D Holographic AI Display for Mac\", 2.1-inch screen, price 99 with \"4 payments starting at $24.75\"; \"Reviews coming soon\", so no customer reviews, and no in-stock or sold-out text was visible",
+          "source_url": "https://www.bestbuy.com/product/napster-view-midnight-blue/JJGWT2T2KY",
+          "checked": "page"
+        },
+        {
+          "fact": "A rival with a curved 8-inch screen: a sponsored article of 11 Jan 2026 says \"pricing hasn't been announced yet\" and the maker \"says Ami will be available starting in July 2026\"; whether it shipped is not checked",
+          "source_url": "https://www.techlicious.com/blog/lepro-ami-ai-companion-lives-on-your-desk/",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Best Buy: Napster View listing",
+          "url": "https://www.bestbuy.com/product/napster-view-midnight-blue/JJGWT2T2KY"
+        },
+        {
+          "label": "TechRadar: hands-on review, Nov 2025",
+          "url": "https://www.techradar.com/ai-platforms-assistants/i-put-napster-view-ai-on-my-macbook-pro-and-im-now-convinced-no-one-needs-this-much-face-time"
+        },
+        {
+          "label": "Tom's Guide: launch article, Oct 2025",
+          "url": "https://www.tomsguide.com/ai/napster-is-back-and-it-just-launched-a-usd99-holographic-ai-display"
+        },
+        {
+          "label": "Techlicious: Lepro Ami preview (partner content)",
+          "url": "https://www.techlicious.com/blog/lepro-ami-ai-companion-lives-on-your-desk/"
+        }
+      ],
+      "risks": [
+        "IP: the avatars and the software belong to the maker. Do not sell under the maker's name, and never use a film, game or anime character or a real person's likeness as the avatar. The maker's licence terms were not checked.",
+        "Israel: US-only per a Nov 2025 review; shipping, customs, VAT, Hebrew voice support and any local seller were not checked.",
+        "Privacy: it has a microphone, and the reviewer wrote \"if I left the mic on, they listened to everything\". Not something to leave running near customers without telling them.",
+        "Lock-in: the hardware needs the maker's app, a recent Mac and, after the first month, a paid plan.",
+        "Stale: the two articles are from Oct and Nov 2025, and the store listing shows no customer reviews and no stock status, so how well it sells is unknown."
+      ],
+      "related_ideas": [
+        "hebrew-ai-whatsapp-agents"
+      ],
+      "image": "images/scifi/desk-hologram-ai-companion.svg",
+      "image_credit": "Concept illustration drawn by Claude, 14 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14T03:43:58Z"
+    },
+    {
       "id": "zero-gravity-workstation",
       "title": "Reclined workstation with the screens above you",
       "direction": "desk & workspace",
@@ -1277,8 +1358,8 @@
       "scifi_feel": "The pilot couch from a deep-space cockpit, used for spreadsheets.",
       "real_proof": "Built to order by a US maker; a reviewer has used one daily for years.",
       "price_note": "$3,595 to $15,995 according to a review of the maker's range.",
-      "rank": 21,
-      "status": "new",
+      "rank": 22,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
       "verdict_reason": "Real, useful and striking; built to measure, freight-shipped and expensive, so not a cheap solo product.",
@@ -1322,8 +1403,8 @@
       "scifi_feel": "Borrowing a robot body to go to work is pure science fiction, serving coffee in Tokyo.",
       "real_proof": "A permanent cafe in Nihonbashi, Tokyo, with more than 60 remote pilots according to one write-up.",
       "price_note": "A booking site shows ¥4,500; what that covers was not checked. Robot cost not published.",
-      "rank": 22,
-      "status": "new",
+      "rank": 23,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
       "verdict_reason": "The most human idea here and proven for years in Tokyo; it needs custom robots and a venue, not a solo budget.",
@@ -1375,8 +1456,8 @@
       "scifi_feel": "The personal flying machine, finally delivered to actual garages.",
       "real_proof": "Deliveries began in autumn 2025 (Autoevolution); the maker reports more than 650 orders.",
       "price_note": "$148,000 before taxes; new orders are quoted for 2028.",
-      "rank": 23,
-      "status": "new",
+      "rank": 24,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
       "verdict_reason": "Pure wow. Nothing here for a cheap solo business.",
