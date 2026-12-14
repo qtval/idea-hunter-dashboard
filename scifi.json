@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T15:45:44Z",
-  "previous_scan_at": "2026-12-14T03:43:58Z",
-  "scan_id": "scifi_2026-12-14_1545_claude",
+  "generated_at": "2026-12-14T21:44:52Z",
+  "previous_scan_at": "2026-12-14T15:45:44Z",
+  "scan_id": "scifi_2026-12-14_2144_claude",
   "setups": [
     {
       "id": "robot-portrait-sketch-booth",
@@ -231,7 +231,7 @@
       "real_proof": "On sale as a catering package from the maker's own online shop, and rented by the day inside the EU by a German firm.",
       "price_note": "Maker's catering package from $2,785, plus a design plan at $360 a year; ink pods cost extra and their price is not shown. Day rental in Germany from €199, EU only. No Israeli price found.",
       "rank": 4,
-      "status": "new",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "A German renter says its machine was booked more than 438 times in two months and a machine costs under $3,000; every demand figure comes from a seller, and no Israeli price or buyer was checked.",
@@ -588,6 +588,92 @@
       "last_updated": "2026-12-14T15:45:44Z"
     },
     {
+      "id": "artificial-skylight-ceiling-panel",
+      "title": "Ceiling panel that fakes a sunny sky in a windowless room",
+      "direction": "home",
+      "one_line": "A flat LED ceiling panel that imitates a skylight: a blue 'sky' surface with sun-like light that shifts from dawn to dusk through the day.",
+      "scifi_feel": "A fake window with fake daylight is how people live in the underground shelters and deep-space cabins of every space-colony story.",
+      "real_proof": "Sold now by a major lighting brand in Europe (since June 2026) and by smart-light makers in the US, including on Amazon; reviewed hands-on by a Swiss shop and a German tech site in autumn 2026.",
+      "price_note": "Europe: from €499.99. Switzerland: CHF 499 and CHF 699. US: $399.99 for a 21-inch round one, $249 for two cheaper models. A UK architectural panel is listed at £3,109.90. One Alibaba listing: $60 to $240 a piece, minimum 5, size and supplier not stated. No Israeli price checked.",
+      "rank": 9,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "Shop prices run about €400 to €700 while one Alibaba listing shows $60 to $240 a piece, so a supply-and-fit price has room (my arithmetic; the factory panel's look and quality are not checked); anyone can order the branded ones online, the wiring is electrician's work, and no Israeli buyer or price was checked.",
+      "business_angle": "Opinion: supply and fit for rooms with no window: inner bathrooms, basement offices, clinic treatment rooms, interior meeting rooms. Sell the finished ceiling at a fixed price per room, not the lamp, with the wiring done by a licensed electrician you subcontract. Start with businesses, which pay for a nicer room sooner than households do.",
+      "israel_note": "Opinion: many Israeli flats have an inner bathroom and many offices have interior rooms, so the surface exists. Not checked: whether Israeli lighting shops already sell these, local prices, import approval for mains-powered lights, and whether anything may be drilled into the ceiling of a sheltered room (mamad).",
+      "cheap_test": "Check three Israeli lighting shops' sites yourself for a sky-effect ceiling panel and note the prices; then show a photo of one to five owners of windowless treatment rooms or offices and ask what they would pay for it fitted.",
+      "evidence": [
+        {
+          "fact": "Tom's Guide (15 Jun 2026): the Philips Skylight starts at '499.99 euros — around $580'; cheaper sky-style ceiling lights it lists: a Govee model '$249', a Lumary model '$249', a Nanoleaf 3-pack 'was $199 now $149'",
+          "source_url": "https://www.tomsguide.com/home/smart-home/the-philips-skylight-arrived-with-an-expensive-price-tag-here-are-some-cheaper-alternatives-that-wont-break-the-bank",
+          "checked": "page"
+        },
+        {
+          "fact": "Yanko Design (12 Jun 2026): on sale in European markets from June 2026, US 'expected in September 2026'; IP44 across the range, so it 'can also be installed in bathrooms'; no app or hub needed",
+          "source_url": "https://www.yankodesign.com/2026/06/12/the-e499-ceiling-panel-that-shifts-like-the-sky-from-dawn-to-dusk/amp/",
+          "checked": "page"
+        },
+        {
+          "fact": "Galaxus, a Swiss shop's hands-on review (23 Oct 2026): shop prices CHF 499 (3,800 lm) and CHF 699 (5,300 lm, with a UV-B module); the small one is 45 by 65 cm, 8 cm tall, about 6 kg; ten screws for the ceiling mount, and the reviewer used an electrician",
+          "source_url": "https://www.galaxus.ch/en/page/the-philips-skylight-is-a-convincing-imitation-of-a-real-one-44130",
+          "checked": "page"
+        },
+        {
+          "fact": "Notebookcheck review (15 Sep 2026, updated 16 Sep): Govee 21-Inch Sky Ceiling Light at $399.99, same price on Amazon US as of 12 Dec 2026; 53.5 cm across, about 8.2 kg, up to 120 W; 'In Germany, the wiring may only be carried out by a qualified electrician'",
+          "source_url": "https://www.notebookcheck.net/A-porthole-to-the-sky-Govee-21-Inch-Sky-Ceiling-Light-review.1400227.0.html",
+          "checked": "page"
+        },
+        {
+          "fact": "Alibaba listing (undated, opened 14 Dec 2026): 'Blue Sky Led Panel Virtual Artificial Skylight' at '$60.00-240.00/ Piece', minimum order 5 pieces; recessed or surface mount; lifespan claims of 30,000 to 50,000 hours; no supplier name, size or wattage stated, and the page says its description is third-party generated",
+          "source_url": "https://www.alibaba.com/product-introduction/Artificial-Sunlight-Circadian-Rhythm-Ceiling-Window_1601212106373.html",
+          "checked": "page"
+        },
+        {
+          "fact": "Lights.co.uk (opened 14 Dec 2026): a 'Sky Window LED panel 120 x 60cm' for architects is priced at £3,109.90 in the page's price tag; the mounting frame is sold separately (that part is from a summary of the page, not read word for word)",
+          "source_url": "https://lights.co.uk/p/sky-window-led-panel-120-x-60cm-4514525.html",
+          "checked": "page"
+        },
+        {
+          "fact": "Philips' US product page (opened 14 Dec 2026), its own claims: 'as easy and straightforward to install as a regular luminaire'; of the UV-B version's vitamin D effect it says the product 'has not been tested as a full system for this effect'; no price on the page",
+          "source_url": "https://www.usa.lighting.philips.com/consumer/led-lights/led-skylight",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Tom's Guide: the Philips Skylight and cheaper alternatives",
+          "url": "https://www.tomsguide.com/home/smart-home/the-philips-skylight-arrived-with-an-expensive-price-tag-here-are-some-cheaper-alternatives-that-wont-break-the-bank"
+        },
+        {
+          "label": "Galaxus: hands-on review with Swiss prices",
+          "url": "https://www.galaxus.ch/en/page/the-philips-skylight-is-a-convincing-imitation-of-a-real-one-44130"
+        },
+        {
+          "label": "Notebookcheck: Govee 21-inch sky ceiling light review",
+          "url": "https://www.notebookcheck.net/A-porthole-to-the-sky-Govee-21-Inch-Sky-Ceiling-Light-review.1400227.0.html"
+        },
+        {
+          "label": "Alibaba: a factory listing for sky panels",
+          "url": "https://www.alibaba.com/product-introduction/Artificial-Sunlight-Circadian-Rhythm-Ceiling-Window_1601212106373.html"
+        }
+      ],
+      "risks": [
+        "IP: the big makers' optics and product names are theirs, and generic factory panels may copy them. Patents were not checked. Sell under your own plain description.",
+        "Israel: a mains-powered light sold here may need standards approval on import, and fixed wiring is a licensed electrician's job. Not checked.",
+        "Health claims: one version adds UV-B and a 'Vitamin D' mode, and its own maker says the system has not been tested for that effect. Never sell this as a health or mood treatment.",
+        "A cheap panel may look like a blue lamp, not a sky. The quality of the $60 to $240 factory panels was not checked, and the reviewed models weigh 6 to 8 kg on the ceiling."
+      ],
+      "related_ideas": [
+        "anti-shatter-window-film-fitting",
+        "shabbat-alert-smart-home-setup"
+      ],
+      "image": "images/scifi/artificial-skylight-ceiling-panel.svg",
+      "image_credit": "Concept illustration drawn by Claude, 14 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14T21:44:52Z"
+    },
+    {
       "id": "private-voice-home-assistant",
       "title": "A home that answers by voice, with nothing sent to the cloud",
       "direction": "home",
@@ -595,7 +681,7 @@
       "scifi_feel": "Talking to your house and having it reason back is the ship's computer, in a flat.",
       "real_proof": "Home Assistant documents a fully local voice pipeline and sells a $59 voice puck; hobbyists post complete builds.",
       "price_note": "Voice puck $59 at launch. The AI model needs a spare PC or mini computer; cost depends on the build and was not quoted.",
-      "rank": 9,
+      "rank": 10,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -658,7 +744,7 @@
       "scifi_feel": "The portable hacker terminal from cyberpunk novels, sitting on a kitchen table.",
       "real_proof": "Raspberry Pi publishes its own build guide; maker sites cover new builds regularly.",
       "price_note": "No standard price: builds range from a mint tin to a mini PC. Not quoted.",
-      "rank": 10,
+      "rank": 11,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -715,7 +801,7 @@
       "scifi_feel": "Your plate becoming a moving world is the simulation room of space fiction, with cutlery.",
       "real_proof": "Running as ticketed dinners in Los Angeles, New York, Dubai, Singapore and South Africa.",
       "price_note": "Tickets around $175 to $200 a head in the US. A full room is quoted at $50,000 to $150,000 by one studio guide.",
-      "rank": 11,
+      "rank": 12,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -774,7 +860,7 @@
       "scifi_feel": "A sheet of \"paper\" that rewrites itself is the smart paper from near-future films.",
       "real_proof": "Sold by the maker and through electronics retailers in the US, UK and Germany.",
       "price_note": "About $139 to $150 retail. The maker offers wholesale at $92 a unit for 150 or more.",
-      "rank": 12,
+      "rank": 13,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -831,7 +917,7 @@
       "scifi_feel": "A memory you can peer into from the side is the hologram keepsake of film.",
       "real_proof": "Sold directly by the maker in three sizes, from a pocket frame to a 27-inch studio display.",
       "price_note": "Pocket model $199 on the maker's product page (another page says from $225). The 16-inch model is $3,000.",
-      "rank": 13,
+      "rank": 14,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -877,6 +963,87 @@
       "last_updated": "2026-12-13T02:54:19Z"
     },
     {
+      "id": "smart-mirror-info-display",
+      "title": "Mirror that shows the time, weather and your day in the glass",
+      "direction": "home",
+      "one_line": "A two-way mirror with a screen and a tiny computer behind it, so the time, weather, calendar and news glow through the glass while you still see your reflection.",
+      "scifi_feel": "A bathroom mirror that briefs you on your day while you brush your teeth is the morning routine of every near-future story.",
+      "real_proof": "A US glass maker sells the mirror glass cut to size and complete framed mirrors, shipping worldwide; Chinese factories list finished touchscreen mirrors from one unit; the software is free and open source.",
+      "price_note": "US maker: mirror glass alone from $23 (no size attached); one 'Custom Smart Mirror' line shows $9,351.93 with no size or spec; its complete-mirror page shows no real price. A trade site says $150 to over $5,000 and names no source. No Israeli price checked.",
+      "rank": 15,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "The glass starts at $23 and the software is free, so a first build around a used monitor costs little; no page showed what a finished one actually sells for, factories sell finished units from one piece, and no Israeli buyer was checked.",
+      "business_angle": "Opinion: built-to-order mirrors in Hebrew for one kind of buyer, such as hair salons, small gyms or boutique hotel rooms, showing their own prices, queue or class times, not a generic weather mirror for homes. The work is framing and set-up; the product is the Hebrew screen layout.",
+      "israel_note": "Opinion: a right-to-left Hebrew layout with Hebrew dates and Shabbat times is what a factory unit does not ship with, and it is the only edge here. Not checked: Hebrew support in the open-source software, Israeli prices and local sellers.",
+      "cheap_test": "Build one yourself from a used monitor, a small single-board computer and a sheet of two-way mirror acrylic, set it up in Hebrew, hang it at home and post a short video of it to see whether anyone asks the price.",
+      "evidence": [
+        {
+          "fact": "Two Way Mirrors, a US maker's smart-mirror page (modified 2 Sep 2026): 'Mirror Only' from '$23+', with no size attached to that price",
+          "source_url": "https://www.twowaymirrors.com/smart-mirror/",
+          "checked": "page"
+        },
+        {
+          "fact": "Same page: a 'Custom Smart Mirror' line shows '$9,351.93' with no size or spec given, so it says nothing about a typical price",
+          "source_url": "https://www.twowaymirrors.com/smart-mirror/",
+          "checked": "page"
+        },
+        {
+          "fact": "Same page, the maker's own claims: custom sizes up to 63 x 96 inches ship in '1 Day' from its factory in Toledo, Ohio, and 'we do ship worldwide'; the buyer supplies the monitor and the small computer",
+          "source_url": "https://www.twowaymirrors.com/smart-mirror/",
+          "checked": "page"
+        },
+        {
+          "fact": "Same page: it points buyers to free software, including the open-source 'MagicMirror2', and links a step-by-step build guide; no parts costs are given",
+          "source_url": "https://www.twowaymirrors.com/smart-mirror/",
+          "checked": "page"
+        },
+        {
+          "fact": "The maker's complete-mirror page (modified 9 Feb 2020): a finished unit includes display, mirror and frame, 'Ready to Mount on Wall', '1 week until shipped', in sizes from 24 to 75 inches; the only price shown is a '$0.00' placeholder",
+          "source_url": "https://www.twowaymirrors.com/premium-complete-smart-mirror/",
+          "checked": "page"
+        },
+        {
+          "fact": "Global Sources trade article (undated; it says 'as we move into 2026'): Chinese suppliers list finished touchscreen mirrors of 13.3 and 43 inches at a minimum order of 1 unit, lead times 3 to 15 days; no prices shown",
+          "source_url": "https://www.globalsources.com/knowledge/smart-mirrors-trends-in-2025/",
+          "checked": "page"
+        },
+        {
+          "fact": "Second-hand, not checked at the source: the same article cites Global Market Insights for a worldwide smart-mirror market of about $1.8 billion in 2024, and gives '$150 for basic models to over $5,000' with no source",
+          "source_url": "https://www.globalsources.com/knowledge/smart-mirrors-trends-in-2025/",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Two Way Mirrors: smart mirror glass and guide",
+          "url": "https://www.twowaymirrors.com/smart-mirror/"
+        },
+        {
+          "label": "Two Way Mirrors: complete smart mirror",
+          "url": "https://www.twowaymirrors.com/premium-complete-smart-mirror/"
+        },
+        {
+          "label": "Global Sources: smart mirror suppliers and trends",
+          "url": "https://www.globalsources.com/knowledge/smart-mirrors-trends-in-2025/"
+        }
+      ],
+      "risks": [
+        "IP: the open-source mirror software has its own licence and project name; read the licence before selling units with it installed and do not use the project's name as your brand. Not checked.",
+        "Israel: a mains-powered screen inside a frame, hung in a damp bathroom, is an electrical-safety question; standards and import rules not checked. Hebrew right-to-left support in the software not checked.",
+        "Factories sell finished touchscreen mirrors from one unit, so a hand-built one cannot win on price, only on the Hebrew set-up and service.",
+        "No page opened in this run showed a finished mirror's selling price or a single paying customer, so demand is unproven."
+      ],
+      "related_ideas": [
+        "shabbat-alert-smart-home-setup"
+      ],
+      "image": "images/scifi/smart-mirror-info-display.svg",
+      "image_credit": "Concept illustration drawn by Claude, 14 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14T21:44:52Z"
+    },
+    {
       "id": "transparent-bubble-dome-room",
       "title": "Clear inflatable bubble you sleep or party in",
       "direction": "buildings & spaces",
@@ -884,8 +1051,8 @@
       "scifi_feel": "A clear dome standing on bare desert is the first habitat of every off-world colony story.",
       "real_proof": "Bookable as desert rooms in Texas and in Wadi Rum, Jordan, and as a stay in Australia; a 10-foot party version is sold online in the US.",
       "price_note": "Stays: from $199 a night in Texas (2019); Wadi Rum from about $211 a night or $250 to $350 (one page gives both). A 10-foot party bubble is listed at $1,270 in the US. No Israeli stay or price found.",
-      "rank": 14,
-      "status": "new",
+      "rank": 16,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "People pay $199 a night and more to sleep in one and a party-size bubble costs about $1,270; a stay needs land and permits, and no price for renting a pop-up bubble was found anywhere.",
@@ -962,8 +1129,8 @@
       "scifi_feel": "A sweet stall with nobody in it, only an arm working behind glass, is the automated street vendor of future-city stories.",
       "real_proof": "On sale from a US vending dealer and from Chinese factories; a 12-machine route in US malls is listed for sale.",
       "price_note": "About $4,600 to $5,800 factory-direct before freight and duty (a pricing site's tracking); $15,293.99 from a US dealer. A serving is S$3 on average in Singapore by the maker's own release. No Israeli price found.",
-      "rank": 15,
-      "status": "new",
+      "rank": 17,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
       "verdict_reason": "Machines are on sale and routes change hands, but the only operator figures found leave about $300 a month per machine before mall rent (my arithmetic, from a second-hand listing), on a machine that costs $4,600 to $15,300.",
@@ -1039,7 +1206,7 @@
       "scifi_feel": "Retro-future: the mechanical wall of text from a 1970s space station.",
       "real_proof": "The maker reports $5 million in pre-orders for its smaller model and is shipping in the US and Europe.",
       "price_note": "Smaller model $1,099 from 1 Sep 2026 ($1,269 framed). The large one was listed at $3,499 in a March 2026 deal.",
-      "rank": 16,
+      "rank": 18,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1097,7 +1264,7 @@
       "scifi_feel": "A screen only you can see, pinned in the air, is the heads-up display of every pilot film.",
       "real_proof": "On sale now from the maker and big electronics retailers.",
       "price_note": "$599 after a permanent $50 cut in April 2026.",
-      "rank": 17,
+      "rank": 19,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1141,7 +1308,7 @@
       "scifi_feel": "A far-away person standing in a glowing booth and talking to the room is the hologram call from every space saga.",
       "real_proof": "A Dutch maker publishes purchase prices; a French agency publishes rental rates; a Dutch booking site lists a one-hour act with the box.",
       "price_note": "To buy (Netherlands, before VAT and content): from €4,500 for a 22-inch tabletop to €25,000 for the 86-inch life-size. To rent (France): €1,500 to €5,000 per event. One-hour booked act (Netherlands): €2,250 before VAT. A US maker: $29,000 to $65,000 full-size, $5,900 tabletop (2024 article).",
-      "rank": 18,
+      "rank": 20,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1219,7 +1386,7 @@
       "scifi_feel": "A walking, waving android at a shop opening is the oldest robot dream there is.",
       "real_proof": "A whole rental market exists in China, with dedicated booking platforms.",
       "price_note": "China day rates fell from about 30,000 yuan in early 2025 to about 3,000 yuan by May 2026. The robot starts near 95,000 yuan there.",
-      "rank": 19,
+      "rank": 21,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1273,7 +1440,7 @@
       "scifi_feel": "Ordering from a machine that talks back and hands you a drink is the lounge deck of a space liner.",
       "real_proof": "Offered for event hire in the US, the UK and Germany; a unit by a company an Israeli paper calls Israeli was shown at a Jaffa event in 2021 and described as available to rent.",
       "price_note": "UK guide: a robot-arm bar hires at £2,000 to £5,000 a day. A New York service using a cocktail machine plus human bartenders charges $55 to $225 per guest, $1,500 minimum. No purchase price for any machine and no Israeli price found.",
-      "rank": 20,
+      "rank": 22,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -1351,7 +1518,7 @@
       "scifi_feel": "Lights assembling into a figure overhead is the alien-arrival scene, booked for a wedding.",
       "real_proof": "Sold as fixed-price wedding packages in the UK and by many US operators.",
       "price_note": "UK wedding packages from £6,500. US guides put small shows at $200 to $500 per drone.",
-      "rank": 21,
+      "rank": 23,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1396,7 +1563,7 @@
       "scifi_feel": "Furniture that silently makes art by itself belongs in a starship lounge.",
       "real_proof": "Sold by the maker in sizes from a desktop piece to hardwood tables.",
       "price_note": "From $690 for the smallest desktop piece to $12,750 for a carved hardwood table.",
-      "rank": 22,
+      "rank": 24,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1440,7 +1607,7 @@
       "scifi_feel": "A small glowing figure that floats beside your screen and talks back is the ship's computer given a face.",
       "real_proof": "A US electronics chain lists one at $99, and two tech sites wrote about it in October and November 2025; one of them tested it. Whether it is in stock today is not shown on the listing.",
       "price_note": "$99 for the hardware in the US (store listing and two 2025 articles). The maker's AI subscription costs extra: \"as much as $49 a month\" per a Nov 2025 review. A larger 8-inch rival had no price announced in Jan 2026.",
-      "rank": 23,
+      "rank": 25,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -1521,7 +1688,7 @@
       "scifi_feel": "The pilot couch from a deep-space cockpit, used for spreadsheets.",
       "real_proof": "Built to order by a US maker; a reviewer has used one daily for years.",
       "price_note": "$3,595 to $15,995 according to a review of the maker's range.",
-      "rank": 24,
+      "rank": 26,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1566,7 +1733,7 @@
       "scifi_feel": "Borrowing a robot body to go to work is pure science fiction, serving coffee in Tokyo.",
       "real_proof": "A permanent cafe in Nihonbashi, Tokyo, with more than 60 remote pilots according to one write-up.",
       "price_note": "A booking site shows ¥4,500; what that covers was not checked. Robot cost not published.",
-      "rank": 25,
+      "rank": 27,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1619,7 +1786,7 @@
       "scifi_feel": "The personal flying machine, finally delivered to actual garages.",
       "real_proof": "Deliveries began in autumn 2025 (Autoevolution); the maker reports more than 650 orders.",
       "price_note": "$148,000 before taxes; new orders are quoted for 2028.",
-      "rank": 26,
+      "rank": 28,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
