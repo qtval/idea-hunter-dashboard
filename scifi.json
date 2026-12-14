@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T03:43:58Z",
-  "previous_scan_at": "2026-12-13T23:09:33Z",
-  "scan_id": "scifi_2026-12-14_0343_claude",
+  "generated_at": "2026-12-14T15:45:44Z",
+  "previous_scan_at": "2026-12-14T03:43:58Z",
+  "scan_id": "scifi_2026-12-14_1545_claude",
   "setups": [
     {
       "id": "robot-portrait-sketch-booth",
@@ -13,7 +13,7 @@
       "real_proof": "A photo-booth maker sells it as a ready kit, and event companies in Pennsylvania, Rotterdam and London list it for hire with prices.",
       "price_note": "Kit $2,950, or $5,950 turn-key (maker's US store). Hire seen at $550 for up to 3 hours in Pennsylvania, €1,295 for 4 hours in the Netherlands before VAT, and from £1,500 for two robots in the UK.",
       "rank": 1,
-      "status": "new",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Three priced hire listings in three countries, and the kit pays back in roughly 6 to 11 bookings at the US rate (my arithmetic); any photo-booth company can buy the same kit, and the listings show prices, not bookings.",
@@ -424,7 +424,7 @@
       "real_proof": "Small Etsy shops in Canada and the US sell them today with visible sales counts; hobbyists also publish their own builds.",
       "price_note": "Etsy, 13 Dec 2026: single panels $45 to $179.75; a set of three flight panels $115; a two-screen cockpit module $778.50 (a pre-order ad). Parts cost not checked.",
       "rank": 7,
-      "status": "new",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Small shops visibly sell these at about $60 to $180 each (one shows 456 sales since 2024); it needs soldering and case-making skill, and nearly all buyers are abroad.",
@@ -503,6 +503,91 @@
       "last_updated": "2026-12-13T03:46:02Z"
     },
     {
+      "id": "switchable-privacy-glass-film",
+      "title": "Glass that turns from clear to frosted at a switch",
+      "direction": "buildings & spaces",
+      "one_line": "A thin liquid-crystal film stuck onto existing glass that changes between frosted and clear when a small current is switched.",
+      "scifi_feel": "A window that fogs over on command is the cabin wall of a starship and the boardroom of every near-future thriller.",
+      "real_proof": "Priced and fitted by window-film installers in the US and UK; a listed smart-glass maker's Tel Aviv page says it works across Israel through local installers.",
+      "price_note": "US guides: film alone about $25 to $75 per square foot; fitted on existing glass about $70 to $175 per square foot. UK guide: film £350 to £600 per square metre. No Israeli price found; the maker's Tel Aviv page is quote-only.",
+      "rank": 8,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "US pages price the film at $25 to $75 a square foot and the fitted job at $70 to $175, so the money is in the fitting; a maker already covers Israel through installers, and no Israeli price, factory film cost or paying customer was checked.",
+      "business_angle": "Opinion: a small fitting service for one niche, such as meeting-room partitions in offices and clinics or shower glass, ordering film cut to size per job so no stock is held. The edge is clean fitting and tidy wiring, not the film.",
+      "israel_note": "Opinion: glass-walled offices and glass shower screens are common here, so there is surface to cover, but you would be one more installer next to an existing network. Not checked: Israeli prices, how many installers already offer it, and who may connect it to mains power.",
+      "cheap_test": "Ask three Israeli office fit-out or shower-glass firms yourself what they pay today per square metre for switchable film, fitted, and whether they would hand that job to a subcontractor.",
+      "evidence": [
+        {
+          "fact": "ThePricer, US price guide (updated 14 Nov 2026): supply-only switchable film 'commonly appears around $25 to $75 per square foot'; fitted on existing glass '$70 to $150 per square foot', which the page calls a planning range, not a national average",
+          "source_url": "https://www.thepricer.org/how-much-does-smart-tint-cost/",
+          "checked": "page"
+        },
+        {
+          "fact": "ThePricer (updated 14 Nov 2026), quoting an installer's FAQ: 'a film-fitting labor budget of $20 to $35 per square foot', wiring not included",
+          "source_url": "https://www.thepricer.org/how-much-does-smart-tint-cost/",
+          "checked": "page"
+        },
+        {
+          "fact": "Rapid Window Tinting, a Los Angeles installer's own blog (6 Mar 2026): fitted film 'ranges from $75 to $175 per square foot'; a 15-square-foot window '$1,125 to $2,625'. The installer's own figures",
+          "source_url": "https://www.rapidwindowtinting.com/post/the-cost-of-switchable-smart-films-explained-smart-film-pricing-details",
+          "checked": "page"
+        },
+        {
+          "fact": "HomeGuide, US cost guide (dated 1 Apr 2024): tint material '$25 to $55 per square foot'; the page contradicts itself on whether that includes fitting; smart film 'generally' lasts '10 to 20 years'",
+          "source_url": "https://homeguide.com/costs/smart-glass-cost",
+          "checked": "page"
+        },
+        {
+          "fact": "Checkatrade, UK cost guide (the page shows both 31 Mar 2022 and May 2024 as its update date): privacy glass film 'between £350 - £600 per square metre'; whether fitting is included is not stated",
+          "source_url": "https://www.checkatrade.com/blog/cost-guides/privacy-glass-cost",
+          "checked": "page"
+        },
+        {
+          "fact": "Gauzy's Tel Aviv page (modified 3 Sep 2025), its own claims: it 'operates throughout the entire country' with 'a network of local partners' and does not install itself; adhesive film for retrofit; quote form only, no price",
+          "source_url": "https://www.gauzy.com/smart-glass-locations/israel/tel-aviv/",
+          "checked": "page"
+        },
+        {
+          "fact": "Alibaba listing (opened 14 Dec 2026): self-adhesive switchable film at $4.70 to $5 per 'piece', custom cut from 0.5 m x 0.5 m; the area of a piece and the supplier's name are not stated, so no factory price per square metre is confirmed",
+          "source_url": "https://www.alibaba.com/product-introduction/PDLC-Smart-Film-Smart-Building-Glass_1600468236715.html",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "ThePricer: switchable film cost guide (US)",
+          "url": "https://www.thepricer.org/how-much-does-smart-tint-cost/"
+        },
+        {
+          "label": "Rapid Window Tinting: an installer's price breakdown",
+          "url": "https://www.rapidwindowtinting.com/post/the-cost-of-switchable-smart-films-explained-smart-film-pricing-details"
+        },
+        {
+          "label": "Gauzy: smart glass in Tel Aviv",
+          "url": "https://www.gauzy.com/smart-glass-locations/israel/tel-aviv/"
+        },
+        {
+          "label": "Checkatrade: privacy glass cost (UK)",
+          "url": "https://www.checkatrade.com/blog/cost-guides/privacy-glass-cost"
+        }
+      ],
+      "risks": [
+        "IP: the film is a generic material sold by many factories, but the big makers' product names are trademarks; sell under your own name. Patents were not checked.",
+        "Israel: the film runs from a transformer on mains power, so the connection may need a licensed electrician, and shower glass needs a film rated for moisture. Not checked.",
+        "A maker with an installer network already covers Israel, so this is a crowded trade to enter, not an empty one. How crowded was not checked.",
+        "Lifetime claims conflict: one marketplace listing gives 5, 7, 10 and 15 years on the same page. A film that fails early means a free refit."
+      ],
+      "related_ideas": [
+        "shabbat-alert-smart-home-setup"
+      ],
+      "image": "images/scifi/switchable-privacy-glass-film.svg",
+      "image_credit": "Concept illustration drawn by Claude, 14 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14T15:45:44Z"
+    },
+    {
       "id": "private-voice-home-assistant",
       "title": "A home that answers by voice, with nothing sent to the cloud",
       "direction": "home",
@@ -510,8 +595,8 @@
       "scifi_feel": "Talking to your house and having it reason back is the ship's computer, in a flat.",
       "real_proof": "Home Assistant documents a fully local voice pipeline and sells a $59 voice puck; hobbyists post complete builds.",
       "price_note": "Voice puck $59 at launch. The AI model needs a spare PC or mini computer; cost depends on the build and was not quoted.",
-      "rank": 8,
-      "status": "stable",
+      "rank": 9,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Parts are cheap and the demand is visible in the community; Hebrew voice quality is the unknown that decides it.",
@@ -573,8 +658,8 @@
       "scifi_feel": "The portable hacker terminal from cyberpunk novels, sitting on a kitchen table.",
       "real_proof": "Raspberry Pi publishes its own build guide; maker sites cover new builds regularly.",
       "price_note": "No standard price: builds range from a mint tin to a mini PC. Not quoted.",
-      "rank": 9,
-      "status": "stable",
+      "rank": 10,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Clear hobby wave with official backing; buyers are builders who enjoy not buying finished things.",
@@ -630,8 +715,8 @@
       "scifi_feel": "Your plate becoming a moving world is the simulation room of space fiction, with cutlery.",
       "real_proof": "Running as ticketed dinners in Los Angeles, New York, Dubai, Singapore and South Africa.",
       "price_note": "Tickets around $175 to $200 a head in the US. A full room is quoted at $50,000 to $150,000 by one studio guide.",
-      "rank": 10,
-      "status": "stable",
+      "rank": 11,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "People pay several times a normal dinner for it; a full room is far out of budget, so only a one-table pop-up fits.",
@@ -689,8 +774,8 @@
       "scifi_feel": "A sheet of \"paper\" that rewrites itself is the smart paper from near-future films.",
       "real_proof": "Sold by the maker and through electronics retailers in the US, UK and Germany.",
       "price_note": "About $139 to $150 retail. The maker offers wholesale at $92 a unit for 150 or more.",
-      "rank": 11,
-      "status": "stable",
+      "rank": 12,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Cheap, open to third-party plugins and already selling through retailers; the hardware itself is not yours to win.",
@@ -746,8 +831,8 @@
       "scifi_feel": "A memory you can peer into from the side is the hologram keepsake of film.",
       "real_proof": "Sold directly by the maker in three sizes, from a pocket frame to a 27-inch studio display.",
       "price_note": "Pocket model $199 on the maker's product page (another page says from $225). The 16-inch model is $3,000.",
-      "rank": 12,
-      "status": "stable",
+      "rank": 13,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Low price and a ready emotional use; the maker's own app already converts photos, so a service on top is thin.",
@@ -799,7 +884,7 @@
       "scifi_feel": "A clear dome standing on bare desert is the first habitat of every off-world colony story.",
       "real_proof": "Bookable as desert rooms in Texas and in Wadi Rum, Jordan, and as a stay in Australia; a 10-foot party version is sold online in the US.",
       "price_note": "Stays: from $199 a night in Texas (2019); Wadi Rum from about $211 a night or $250 to $350 (one page gives both). A 10-foot party bubble is listed at $1,270 in the US. No Israeli stay or price found.",
-      "rank": 13,
+      "rank": 14,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -877,7 +962,7 @@
       "scifi_feel": "A sweet stall with nobody in it, only an arm working behind glass, is the automated street vendor of future-city stories.",
       "real_proof": "On sale from a US vending dealer and from Chinese factories; a 12-machine route in US malls is listed for sale.",
       "price_note": "About $4,600 to $5,800 factory-direct before freight and duty (a pricing site's tracking); $15,293.99 from a US dealer. A serving is S$3 on average in Singapore by the maker's own release. No Israeli price found.",
-      "rank": 14,
+      "rank": 15,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -954,8 +1039,8 @@
       "scifi_feel": "Retro-future: the mechanical wall of text from a 1970s space station.",
       "real_proof": "The maker reports $5 million in pre-orders for its smaller model and is shipping in the US and Europe.",
       "price_note": "Smaller model $1,099 from 1 Sep 2026 ($1,269 framed). The large one was listed at $3,499 in a March 2026 deal.",
-      "rank": 15,
-      "status": "stable",
+      "rank": 16,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
       "verdict_reason": "Proves people pay a lot for a calm mechanical display; the hardware is precision engineering, not a solo project.",
@@ -1012,8 +1097,8 @@
       "scifi_feel": "A screen only you can see, pinned in the air, is the heads-up display of every pilot film.",
       "real_proof": "On sale now from the maker and big electronics retailers.",
       "price_note": "$599 after a permanent $50 cut in April 2026.",
-      "rank": 16,
-      "status": "stable",
+      "rank": 17,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
       "verdict_reason": "Great personal setup, bad business: it is a finished retail gadget sold everywhere with no room for a solo reseller.",
@@ -1056,8 +1141,8 @@
       "scifi_feel": "A far-away person standing in a glowing booth and talking to the room is the hologram call from every space saga.",
       "real_proof": "A Dutch maker publishes purchase prices; a French agency publishes rental rates; a Dutch booking site lists a one-hour act with the box.",
       "price_note": "To buy (Netherlands, before VAT and content): from €4,500 for a 22-inch tabletop to €25,000 for the 86-inch life-size. To rent (France): €1,500 to €5,000 per event. One-hour booked act (Netherlands): €2,250 before VAT. A US maker: $29,000 to $65,000 full-size, $5,900 tabletop (2024 article).",
-      "rank": 17,
-      "status": "new",
+      "rank": 18,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
       "verdict_reason": "Clients abroad pay €1,500 to €5,000 per event, but the life-size unit costs €25,000, weighs 200 kg and needs filmed content for every job: not cheap and not solo.",
@@ -1134,8 +1219,8 @@
       "scifi_feel": "A walking, waving android at a shop opening is the oldest robot dream there is.",
       "real_proof": "A whole rental market exists in China, with dedicated booking platforms.",
       "price_note": "China day rates fell from about 30,000 yuan in early 2025 to about 3,000 yuan by May 2026. The robot starts near 95,000 yuan there.",
-      "rank": 18,
-      "status": "stable",
+      "rank": 19,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
       "verdict_reason": "The warning case for every rental idea on this page: prices fell tenfold in about a year once supply arrived.",
@@ -1181,6 +1266,84 @@
       "last_updated": "2026-12-13T02:54:19Z"
     },
     {
+      "id": "robot-bartender-cocktail-bar",
+      "title": "Robot bartender that mixes your cocktail to order",
+      "direction": "food & hospitality",
+      "one_line": "A machine bar, either a robot arm behind a counter or a tall dispensing unit with a screen and a voice, that takes the order and pours the cocktail itself.",
+      "scifi_feel": "Ordering from a machine that talks back and hands you a drink is the lounge deck of a space liner.",
+      "real_proof": "Offered for event hire in the US, the UK and Germany; a unit by a company an Israeli paper calls Israeli was shown at a Jaffa event in 2021 and described as available to rent.",
+      "price_note": "UK guide: a robot-arm bar hires at £2,000 to £5,000 a day. A New York service using a cocktail machine plus human bartenders charges $55 to $225 per guest, $1,500 minimum. No purchase price for any machine and no Israeli price found.",
+      "rank": 20,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "skip",
+      "verdict_reason": "Event hire is real and a UK guide puts it at £2,000 to £5,000 a day; the arm version weighs about half a tonne, travels by truck with an operator, shows no purchase price, and an Israeli maker already exists.",
+      "business_angle": "Opinion: not a solo business. The only light version is the New York model, a countertop cocktail machine with a human bartender sold per guest, and the price of that machine was not checked.",
+      "israel_note": "Opinion: the home market already has a native maker, shown in Jaffa in 2021. Not checked: whether it still rents in Israel in 2026 and at what price.",
+      "cheap_test": "Ask two Israeli event-bar companies yourself whether clients have asked for a robot or machine bar and what they were quoted.",
+      "evidence": [
+        {
+          "fact": "Robots of London, a UK hire firm's own guide (10 Jul 2025): 'Robot Arm (Barista/Bar)' hire at '£2,000–£5,000' a day and '£7,000–£15,000' a week, given as UK averages",
+          "source_url": "https://robotsoflondon.co.uk/insights/how-much-does-it-cost-to-rent-a-robot-for-an-event-in-the-uk/",
+          "checked": "page"
+        },
+        {
+          "fact": "Barsys private-events page, New York (undated, footer 2026): '$55/pp' to '$225/pp', '$1,500 event minimum', minimum 25 guests, for an 'AI cocktail machine' plus human bartenders; its own claim of '200+' events. The page's worked totals do not match its per-guest prices",
+          "source_url": "https://happyhours.barsys.com/private-events",
+          "checked": "page"
+        },
+        {
+          "fact": "CTech (21 Apr 2021): a 'virtual bartender' about eight feet tall with a touch screen and voice, shown at a tech event in Jaffa, 'readily available to be rented at occasions or events'; cost 'depends on whether she is needed on an hourly or daily basis', no amount given; 120 drinks an hour is the maker's claim",
+          "source_url": "https://www.calcalistech.com/ctech/articles/0%2C7340%2CL-3905595%2C00.html",
+          "checked": "page"
+        },
+        {
+          "fact": "Globes (16 Feb 2022, Hebrew): calls the maker, Cecilia.ai, an Israeli company; a cooperation agreement with Bacardi 'estimated at tens of thousands of dollars' places the robot at a Florida university; about 120 cocktails an hour from a set menu (company figure). No price",
+          "source_url": "https://www.globes.co.il/news/article.aspx?did=1001402581",
+          "checked": "page"
+        },
+        {
+          "fact": "MYBOTSHOP RoboBar page (undated): a robot-arm bar to rent or buy for 'corporate events, trade fairs, weddings, birthdays, concerts'; 2.40 m x 2.90 m x 2.63 m, 'approx. 500 kg', moved by truck; no price shown",
+          "source_url": "https://www.mybotshop.de/RoboBar_1",
+          "checked": "page"
+        },
+        {
+          "fact": "Richtech Robotics rental page (undated, footer 2026): dual-arm and single-arm robot bars rented for US events 'with at least one operator at each event'; no price shown",
+          "source_url": "https://www.richtechrobotics.com/robot-rentals",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Robots of London: UK robot hire price guide",
+          "url": "https://robotsoflondon.co.uk/insights/how-much-does-it-cost-to-rent-a-robot-for-an-event-in-the-uk/"
+        },
+        {
+          "label": "Barsys: machine open bar for private events, New York",
+          "url": "https://happyhours.barsys.com/private-events"
+        },
+        {
+          "label": "CTech: virtual bartender shown in Jaffa",
+          "url": "https://www.calcalistech.com/ctech/articles/0%2C7340%2CL-3905595%2C00.html"
+        },
+        {
+          "label": "Globes: Israeli robot bartender (Hebrew)",
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001402581"
+        }
+      ],
+      "risks": [
+        "IP: the machines and their software belong to their makers, so you would rent or resell on their terms. Trademarks and patents were not checked.",
+        "Israel: alcohol service and kashrut at events sit with the hall or caterer, and importing a 500 kg food machine raises standards approval. Not checked.",
+        "The Israeli coverage is from 2021 and 2022; the maker's status and prices in 2026 were not checked.",
+        "Novelty acts are often booked once; no repeat-booking figure was found."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/robot-bartender-cocktail-bar.svg",
+      "image_credit": "Concept illustration drawn by Claude, 14 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14T15:45:44Z"
+    },
+    {
       "id": "drone-light-show",
       "title": "Drone swarm that draws pictures in the night sky",
       "direction": "events & venues",
@@ -1188,8 +1351,8 @@
       "scifi_feel": "Lights assembling into a figure overhead is the alien-arrival scene, booked for a wedding.",
       "real_proof": "Sold as fixed-price wedding packages in the UK and by many US operators.",
       "price_note": "UK wedding packages from £6,500. US guides put small shows at $200 to $500 per drone.",
-      "rank": 19,
-      "status": "stable",
+      "rank": 21,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
       "verdict_reason": "Clients clearly pay; a fleet, a pilot team and flight permits make it the opposite of cheap and solo.",
@@ -1233,8 +1396,8 @@
       "scifi_feel": "Furniture that silently makes art by itself belongs in a starship lounge.",
       "real_proof": "Sold by the maker in sizes from a desktop piece to hardwood tables.",
       "price_note": "From $690 for the smallest desktop piece to $12,750 for a carved hardwood table.",
-      "rank": 20,
-      "status": "stable",
+      "rank": 22,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
       "verdict_reason": "Lovely object with real buyers; heavy, fragile furniture is the worst thing to make or ship from Israel.",
@@ -1277,7 +1440,7 @@
       "scifi_feel": "A small glowing figure that floats beside your screen and talks back is the ship's computer given a face.",
       "real_proof": "A US electronics chain lists one at $99, and two tech sites wrote about it in October and November 2025; one of them tested it. Whether it is in stock today is not shown on the listing.",
       "price_note": "$99 for the hardware in the US (store listing and two 2025 articles). The maker's AI subscription costs extra: \"as much as $49 a month\" per a Nov 2025 review. A larger 8-inch rival had no price announced in Jan 2026.",
-      "rank": 21,
+      "rank": 23,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -1358,7 +1521,7 @@
       "scifi_feel": "The pilot couch from a deep-space cockpit, used for spreadsheets.",
       "real_proof": "Built to order by a US maker; a reviewer has used one daily for years.",
       "price_note": "$3,595 to $15,995 according to a review of the maker's range.",
-      "rank": 22,
+      "rank": 24,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1403,7 +1566,7 @@
       "scifi_feel": "Borrowing a robot body to go to work is pure science fiction, serving coffee in Tokyo.",
       "real_proof": "A permanent cafe in Nihonbashi, Tokyo, with more than 60 remote pilots according to one write-up.",
       "price_note": "A booking site shows ¥4,500; what that covers was not checked. Robot cost not published.",
-      "rank": 23,
+      "rank": 25,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1456,7 +1619,7 @@
       "scifi_feel": "The personal flying machine, finally delivered to actual garages.",
       "real_proof": "Deliveries began in autumn 2025 (Autoevolution); the maker reports more than 650 orders.",
       "price_note": "$148,000 before taxes; new orders are quoted for 2028.",
-      "rank": 24,
+      "rank": 26,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
