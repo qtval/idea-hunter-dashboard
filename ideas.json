@@ -6,6 +6,154 @@
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
+      "id": "hebrew-ai-creator-channel",
+      "title": "Hebrew AI creator: learn AI with me, from zero",
+      "one_line_pitch": "A Hebrew channel (Reels, TikTok, Shorts, then YouTube) where Valentin learns and tests AI tools on camera, for Israelis who feel behind.",
+      "why_its_hot": "English AI channels earn mostly from sponsors: Matt Wolfe (about 980K subscribers) has 19 detected sponsor brands, estimated $2.2K to $4.4K per sponsored video (SponsorRadar estimate)",
+      "category": "content",
+      "found_by": "valentin",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 1,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Ranked first by Valentin's choice. For: the English model is proven, paid Hebrew AI courses exist, and every other idea here gets cheaper to sell with an audience. Against: Hebrew AI talk is already crowded with podcasts and courses, no Hebrew creator's revenue was verified, and income takes months.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: don't be another 'AI news in Hebrew' account; podcasts and courses already do that. Be the beginner who tests things for real: 'I tried X so you don't have to', with the result on screen, including the failures. Being new is the hook, not a weakness."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: test what English creators can't: how well each tool handles Hebrew (right-to-left text, voices, captions, WhatsApp bots, Israeli forms and sites). A running 'Hebrew score' per tool is a format nobody in English can copy."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Post 5 vertical videos of 45 to 60 seconds in 7 days, each one tool solving one everyday Israeli task, recorded on your phone. Count saves and follows per video; the topic with the most saves is your series."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: make the channel a window into this lab. 'My AI bots find a business idea every 6 hours; today I test one' turns Idea Hunter into a daily show, and the audience votes which idea you launch. Later, a voice clone and avatar of yourself (with clear labels) could post on days you don't film. Untested: whether Israelis follow a build-in-public channel."
+        },
+        {
+          "label": "Pipeline (opinion)",
+          "text": "1) Claude collects AI news and new tools each morning, as the Idea Hunter bots already do. 2) You pick one and test it for 20 minutes on screen. 3) Claude writes a Hebrew script of about 120 words: hook, result, how to. 4) You record your face plus the screen recording. 5) Edit with Hebrew captions, post the same clip to Reels, TikTok and Shorts. 6) Once a week, stitch the best 3 into one longer YouTube video. 7) Every post sends people to a WhatsApp channel, which you own."
+        },
+        {
+          "label": "Gear (opinion)",
+          "text": "Start with the phone you have. Found in your email: a USB microphone (AliExpress, June 2023) and a SteelSeries Arctis Nova headset (Feb 2024), which is enough for voice-over; check you still have them. Worth adding later: a clip-on wireless mic, a phone tripod and one soft light. Free software: OBS for screen recording, CapCut or DaVinci Resolve for editing. Prices not quoted yet."
+        },
+        {
+          "label": "Topics to start (opinion)",
+          "text": "Claude, ChatGPT and Gemini in Hebrew for work; AI for small businesses (WhatsApp replies, quotes, posts); AI for students and parents; spotting AI scams and fake calls; AI video and images; 'I let AI run my day'. Check what gets saves, not likes."
+        }
+      ],
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14T20:38:27Z",
+      "hero_image_url": "images/hebrew-ai-creator-channel-concept.jpg",
+      "image_credit": "Concept illustration by Claude, 14 Dec 2026. Not a photo of a real product or person.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "SponsorRadar: Matt Wolfe sponsors and estimated earnings",
+          "url": "https://sponsorradar.com/channels/mreflow"
+        },
+        {
+          "label": "Kingy AI: AI creator sponsorship index 2026",
+          "url": "https://kingy.ai/news/the-ai-creator-sponsorship-index-2026/"
+        },
+        {
+          "label": "study.co.il: Hebrew AI course with its price",
+          "url": "https://study.co.il/ai/"
+        },
+        {
+          "label": "Drushim Academy: LetsAI's AI content creators course",
+          "url": "https://www.drushim.co.il/academy/4/"
+        },
+        {
+          "label": "Podcast Republic: a Hebrew AI-for-business podcast, 87+ episodes",
+          "url": "https://podcastrepublic.net/podcast/1775083507"
+        },
+        {
+          "label": "Maariv: Israeli companies building Hebrew AI influencers",
+          "url": "https://www.maariv.co.il/economy/tech/article-1334712"
+        },
+        {
+          "label": "Kikar HaShabbat: YouTube's 2026 AI tools and Shorts views",
+          "url": "https://www.kikar.co.il/technology-news/youtube-ai-content-creation-tools"
+        },
+        {
+          "label": "Tubefilter: YouTube's rules on repetitive content and fake AI experts",
+          "url": "https://www.tubefilter.com/tag/ai-counterpart/"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Matt Wolfe's AI channel: about 980K subscribers, 19 sponsor brands detected, estimated $2.2K to $4.4K per sponsored video (third-party estimate, not confirmed by the channel; search excerpt)",
+          "value": "",
+          "source_url": "https://sponsorradar.com/channels/mreflow"
+        },
+        {
+          "metric": "Among 82 AI channels with 262K to 1M subscribers, 60% had at least one detected sponsor (SponsorRadar estimate; search excerpt)",
+          "value": "",
+          "source_url": "https://sponsorradar.com/youtube-money-calculator?c=mreflow"
+        },
+        {
+          "metric": "Sponsored mid-roll rates for AI and productivity creators: $28 to $55 per 1,000 views in 2026, per OutlierKit's rate card as reported by Kingy AI (second-hand)",
+          "value": "",
+          "source_url": "https://kingy.ai/news/the-ai-creator-sponsorship-index-2026/"
+        },
+        {
+          "metric": "Israelis pay to learn AI in Hebrew: an online AI course on study.co.il is priced ₪149 (regular ₪270)",
+          "value": "",
+          "source_url": "https://study.co.il/ai/"
+        },
+        {
+          "metric": "LetsAI sells a 'content creators with AI' course that includes building AI influencers and avatars (Drushim Academy listing; search excerpt, page did not open)",
+          "value": "",
+          "source_url": "https://www.drushim.co.il/academy/4/"
+        },
+        {
+          "metric": "Competition: a Hebrew podcast on AI agents for business had reached episode 87 by 28 Jun 2026",
+          "value": "",
+          "source_url": "https://podcastrepublic.net/podcast/1775083507"
+        },
+        {
+          "metric": "YouTube says over a million channels use its AI tools daily and Shorts get about 200 billion views a day (Kikar HaShabbat, citing YouTube)",
+          "value": "",
+          "source_url": "https://www.kikar.co.il/technology-news/youtube-ai-content-creation-tools"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Can start at about zero with the phone and the microphone already owned. Prices for a clip-on mic, tripod and light are not quoted yet. The real cost is time: an estimated hour or two per short video at the start (my estimate, untested).",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "IL",
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: never use other people's music, film clips or logos in videos; use licence-free music and your own screen recordings. Showing a tool's interface to review it is common, but not checked legally for Israel.",
+        "YouTube does not pay for repetitive or mass-produced content or fake AI 'experts' (Tubefilter), so an AI avatar of yourself must be clearly labelled and not the whole channel.",
+        "Crowded in Hebrew: AI podcasts, courses and news pages already exist; without a clear angle the channel looks like everyone else.",
+        "Slow money: audience first. No Hebrew AI creator's income was verified, and Hebrew ad rates were not checked.",
+        "Israel: paid sponsorships must be marked as advertising; the exact rules for Israeli influencers were not checked.",
+        "Sponsor and recommendation figures above are third-party estimates, not the channels' own numbers."
+      ],
+      "how_to_launch": [
+        "This week: 5 test videos, 45 to 60 seconds each, on your phone; one tool, one everyday Israeli task, result on screen.",
+        "Name and accounts: pick one handle and open it on Instagram, TikTok and YouTube, plus a WhatsApp channel; same name everywhere.",
+        "Daily pipeline: Claude finds the news and writes the Hebrew script, you test and record, then edit with Hebrew captions and post to all three.",
+        "After 30 days: keep the 2 formats with the most saves and follows; drop the rest. Start one weekly longer YouTube video.",
+        "First money: a paid 2-hour Hebrew AI workshop for small businesses, sold to your WhatsApp channel; later sponsors, and the services on this dashboard (AI how-to reels, WhatsApp agents).",
+        "Valentin makes every contact and every post himself."
+      ]
+    },
+    {
       "id": "hebrew-ai-whatsapp-agents",
       "title": "Hebrew AI WhatsApp and phone agents for small businesses",
       "one_line_pitch": "Set up and maintain a Hebrew AI agent that answers WhatsApp or calls and books appointments, for one type of local business.",
@@ -14,7 +162,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 1,
+      "rank": 2,
       "rank_change": 0,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -187,7 +335,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 2,
+      "rank": 3,
       "rank_change": 0,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -322,7 +470,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 3,
+      "rank": 4,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -422,7 +570,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 4,
+      "rank": 5,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -608,7 +756,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 5,
+      "rank": 6,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -737,7 +885,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 6,
+      "rank": 7,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -863,7 +1011,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 7,
+      "rank": 8,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -952,7 +1100,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 8,
+      "rank": 9,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -1041,7 +1189,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 9,
+      "rank": 10,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -1138,7 +1286,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 10,
+      "rank": 11,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -1256,7 +1404,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 11,
+      "rank": 12,
       "rank_change": 0,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -1376,7 +1524,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 12,
+      "rank": 13,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -1552,7 +1700,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 13,
+      "rank": 14,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -1680,7 +1828,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 14,
+      "rank": 15,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -1790,7 +1938,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 15,
+      "rank": 16,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -1908,7 +2056,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 16,
+      "rank": 17,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2031,7 +2179,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 17,
+      "rank": 18,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -2176,7 +2324,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 18,
+      "rank": 19,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -2311,7 +2459,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 19,
+      "rank": 20,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -2425,7 +2573,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 20,
+      "rank": 21,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -2577,7 +2725,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 21,
+      "rank": 22,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -2676,7 +2824,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 22,
+      "rank": 23,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -2824,7 +2972,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 23,
+      "rank": 24,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -2970,7 +3118,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 24,
+      "rank": 25,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -3053,7 +3201,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 25,
+      "rank": 26,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -3206,7 +3354,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 26,
+      "rank": 27,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -3352,7 +3500,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 27,
+      "rank": 28,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -3450,7 +3598,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 28,
+      "rank": 29,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -3565,7 +3713,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 29,
+      "rank": 30,
       "rank_change": 0,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -3669,7 +3817,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 30,
+      "rank": 31,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -3800,7 +3948,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 31,
+      "rank": 32,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -3941,7 +4089,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 32,
+      "rank": 33,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -4056,7 +4204,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 33,
+      "rank": 34,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -4158,7 +4306,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 34,
+      "rank": 35,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -4270,7 +4418,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 35,
+      "rank": 36,
       "rank_change": 0,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -4383,7 +4531,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 36,
+      "rank": 37,
       "rank_change": 0,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -4481,7 +4629,7 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 37,
+      "rank": 38,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -4612,7 +4760,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 38,
+      "rank": 39,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -4706,7 +4854,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 39,
+      "rank": 40,
       "rank_change": 0,
       "status": "stable",
       "verdict": "maybe",
@@ -4875,6 +5023,115 @@
       ]
     },
     {
+      "id": "anti-shatter-window-film-fitting",
+      "title": "Anti-shatter window film fitted in flats",
+      "one_line_pitch": "Clear safety film fitted to existing windows, so glass holds together instead of flying, for flats and offices.",
+      "why_its_hot": "An Israeli fitter prices anti-shatter film from ₪180 to ₪400 a square metre fitted, while 100 to 200 micron film sells from ₪102 to ₪156 (handymann.co.il; Reflective)",
+      "category": "local",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 41,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Israelis already pay for it at public prices and the kit is a squeegee, a knife and film, but fitters already sell it, demand rises and falls with the war, and the margin per metre is not confirmed.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: do not sell 'protection'. Sell one fixed package for the room a family shelters in when there is no mamad: 'stairwell or inner-room windows, done in one visit, fixed price'. A fixed price per window size is easier to buy than a price per square metre."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: sell building by building. One post in a building's WhatsApp group, a price for the stairwell glass paid by the house committee, then the flats one by one on the same day. Older buildings without a mamad are the buyers. Untested: whether house committees pay for shared glass."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Valentin buys one roll of film, fits it on one window at home and times it, then on a friend's window, and photographs the result. If he can do a window neatly in under an hour, he asks five neighbours himself what they would pay for a fixed-price window and counts the yeses."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: make it a 'safe-corner kit' with other ideas on this dashboard: film on the window, the red-alert lamp by the door and a checklist card for the shelter corner, sold to landlords as a feature for rental listings or to companies for staff who work from home. Untested: whether landlords pay for it and whether insurers count it for anything."
+        }
+      ],
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14T19:53:10Z",
+      "hero_image_url": "images/anti-shatter-window-film-fitting-concept.jpg",
+      "image_credit": "Concept illustration drawn by Claude on 14 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "handymann.co.il (Hebrew): anti-shatter window film, fitted prices per square metre",
+          "url": "https://www.handymann.co.il/%D7%9E%D7%99%D7%92%D7%95%D7%9F-%D7%97%D7%9C%D7%95%D7%A0%D7%95%D7%AA-%D7%A0%D7%92%D7%93-%D7%94%D7%93%D7%A3/"
+        },
+        {
+          "label": "Reflective (Hebrew): do-it-yourself anti-shatter film, 100 and 200 micron, with prices",
+          "url": "https://www.reflective.co.il/diywindowsfilms"
+        },
+        {
+          "label": "MyBuilder (UK): price guide for safety and security window film",
+          "url": "https://www.mybuilder.com/windows-door-fitting/price-guides/home-window-tinting-cost"
+        },
+        {
+          "label": "Globes via mako (Hebrew, Nov 2023): alternatives to a mamad and what the Home Front Command approves",
+          "url": "https://www.mako.co.il/news-money/real_estate/Article-3892cdde5f3ab81027.htm"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "An Israeli fitter, Avni Holdings (handymann.co.il), sells anti-shatter and blast film for windows in the Tel Aviv area: fitted price 'starts at ₪180 a square metre' and 'may reach ₪200 to ₪400', by area, thickness and cuts, in 100, 200 and 350 micron (page modified 28 Sep 2026). The prices were read from a summary of a truncated page, so treat them as approximate",
+          "value": "",
+          "source_url": "https://www.handymann.co.il/%D7%9E%D7%99%D7%92%D7%95%D7%9F-%D7%97%D7%9C%D7%95%D7%A0%D7%95%D7%AA-%D7%A0%D7%92%D7%93-%D7%94%D7%93%D7%A3/"
+        },
+        {
+          "metric": "Material in Israel: Reflective sells clear anti-shatter window film at ₪102 (100 micron) and ₪156 (200 micron, roll width 152 cm) for do-it-yourself fitting. The page does not say how many metres the price buys, so the cost per square metre and the fitter's margin are not known (opened 14 Dec 2026, undated)",
+          "value": "",
+          "source_url": "https://www.reflective.co.il/diywindowsfilms"
+        },
+        {
+          "metric": "The same service in the UK: MyBuilder's price guide puts fitted safety and security film at £90 to £150 a square metre and labour at £50 to £100 an hour (updated 21 Aug 2026)",
+          "value": "",
+          "source_url": "https://www.mybuilder.com/windows-door-fitting/price-guides/home-window-tinting-cost"
+        },
+        {
+          "metric": "Why people want it, and the limit: a Globes article (Nov 2023, republished on mako) on alternatives for homes without a mamad covers steel and concrete room systems tested by the Home Front Command and does not mention window film at all. So film has no Home Front Command standing that was found",
+          "value": "",
+          "source_url": "https://www.mako.co.il/news-money/real_estate/Article-3892cdde5f3ab81027.htm"
+        },
+        {
+          "metric": "No search-volume figure was found for the Hebrew terms, and no count of Israeli fitters was made; demand here rests on fitters and film sellers publishing prices",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote for a starter kit. Film rolls from ₪102 to ₪156 each at Reflective (length per roll not stated), plus a squeegee, a cutter and a ladder; none of the tools priced here.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "IL",
+        "GB"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Claims: never call film 'protection' or 'approved'. No Home Front Command standing for window film was found; sell it as holding glass together and reducing flying shards, and send people to the Home Front Command's own guidance for shelter. A false safety claim is a consumer-law problem and a moral one.",
+        "Israel: no licence requirement for fitting film was found, but this was not checked against any regulation. The fitter's claim that insurers require 350 micron film instead of window bars is the seller's own and was not checked with any insurer.",
+        "Competition: fitters and do-it-yourself film sellers already advertise in Hebrew, so this is joining a trade, not filling a gap.",
+        "Demand follows the war: enquiries rise in escalations and fall in quiet months, and work during alerts is limited.",
+        "Work at height: upper-floor windows need care and maybe a second person; a bad fit with bubbles is visible and brings refunds.",
+        "IP: none found; do not copy a film maker's brand or product names in adverts."
+      ],
+      "how_to_launch": [
+        "One window this week: Valentin buys one roll of 100 or 200 micron film, fits one window at home, times it and checks the finish.",
+        "Price per window: from that time and the roll cost, set a fixed price for a standard window and compare it with ₪180 to ₪400 a square metre fitted.",
+        "Three friendly jobs: Valentin fits windows for three friends or neighbours at cost, with before-and-after photos taken with their permission.",
+        "One building day: Valentin offers the fixed price himself in his own building or one friend's, stairwell first, flats after.",
+        "Measure before buying more film: paid windows a week, time per window, and how many jobs come from neighbours who saw it."
+      ]
+    },
+    {
       "id": "phone-locking-pouches-israel",
       "title": "Phone-locking pouches for schools and phone-free events",
       "one_line_pitch": "Lockable pouches that keep phones shut away during school, shows and weddings, sold or rented with the unlocking magnets.",
@@ -4883,7 +5140,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 41,
+      "rank": 42,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -5028,7 +5285,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 42,
+      "rank": 43,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -5129,7 +5386,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 43,
+      "rank": 44,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -5278,7 +5535,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 44,
+      "rank": 45,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -5400,7 +5657,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 45,
+      "rank": 46,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -5501,7 +5758,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 46,
+      "rank": 47,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-10",
@@ -5718,7 +5975,7 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 47,
+      "rank": 48,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-10",
@@ -5977,7 +6234,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 48,
+      "rank": 49,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -6071,7 +6328,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 49,
+      "rank": 50,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -6168,7 +6425,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 50,
+      "rank": 51,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -6251,7 +6508,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 51,
+      "rank": 52,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -6360,7 +6617,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 52,
+      "rank": 53,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -6460,7 +6717,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 53,
+      "rank": 54,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -6568,7 +6825,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 54,
+      "rank": 55,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -6684,7 +6941,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 55,
+      "rank": 56,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -6793,7 +7050,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 56,
+      "rank": 57,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -6911,7 +7168,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 57,
+      "rank": 58,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -6994,7 +7251,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 58,
+      "rank": 59,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7181,7 +7438,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 59,
+      "rank": 60,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7284,7 +7541,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 60,
+      "rank": 61,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7419,7 +7676,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 61,
+      "rank": 62,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7564,7 +7821,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 62,
+      "rank": 63,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7656,7 +7913,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 63,
+      "rank": 64,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7747,7 +8004,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 64,
+      "rank": 65,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7895,7 +8152,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 65,
+      "rank": 66,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8026,7 +8283,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 66,
+      "rank": 67,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8113,7 +8370,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 67,
+      "rank": 68,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8204,7 +8461,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 68,
+      "rank": 69,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8273,7 +8530,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 69,
+      "rank": 70,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8342,7 +8599,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 70,
+      "rank": 71,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8416,7 +8673,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 71,
+      "rank": 72,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8485,7 +8742,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 72,
+      "rank": 73,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8541,7 +8798,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 73,
+      "rank": 74,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8610,7 +8867,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 74,
+      "rank": 75,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8673,7 +8930,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 75,
+      "rank": 76,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8741,7 +8998,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 76,
+      "rank": 77,
       "rank_change": -1,
       "status": "fading",
       "verdict": "skip",
@@ -8826,7 +9083,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 77,
+      "rank": 78,
       "rank_change": -1,
       "status": "fading",
       "verdict": "skip",
@@ -8900,115 +9157,6 @@
         "Do not launch the faceless version.",
         "Use video as marketing instead: one original short a day for the idea Valentin picks.",
         "Measure link clicks and orders, not views."
-      ]
-    },
-    {
-      "id": "anti-shatter-window-film-fitting",
-      "title": "Anti-shatter window film fitted in flats",
-      "one_line_pitch": "Clear safety film fitted to existing windows, so glass holds together instead of flying, for flats and offices.",
-      "why_its_hot": "An Israeli fitter prices anti-shatter film from ₪180 to ₪400 a square metre fitted, while 100 to 200 micron film sells from ₪102 to ₪156 (handymann.co.il; Reflective)",
-      "category": "local",
-      "found_by": "claude",
-      "score": null,
-      "score_breakdown": null,
-      "rank": 40,
-      "rank_change": null,
-      "status": "new",
-      "verdict": "maybe",
-      "verdict_reason": "Israelis already pay for it at public prices and the kit is a squeegee, a knife and film, but fitters already sell it, demand rises and falls with the war, and the margin per metre is not confirmed.",
-      "take": [
-        {
-          "label": "Sharper angle",
-          "text": "Opinion: do not sell 'protection'. Sell one fixed package for the room a family shelters in when there is no mamad: 'stairwell or inner-room windows, done in one visit, fixed price'. A fixed price per window size is easier to buy than a price per square metre."
-        },
-        {
-          "label": "Israel twist",
-          "text": "Opinion: sell building by building. One post in a building's WhatsApp group, a price for the stairwell glass paid by the house committee, then the flats one by one on the same day. Older buildings without a mamad are the buyers. Untested: whether house committees pay for shared glass."
-        },
-        {
-          "label": "Cheap test this week",
-          "text": "Valentin buys one roll of film, fits it on one window at home and times it, then on a friend's window, and photographs the result. If he can do a window neatly in under an hour, he asks five neighbours himself what they would pay for a fixed-price window and counts the yeses."
-        },
-        {
-          "label": "Imaginative upgrade",
-          "text": "Opinion: make it a 'safe-corner kit' with other ideas on this dashboard: film on the window, the red-alert lamp by the door and a checklist card for the shelter corner, sold to landlords as a feature for rental listings or to companies for staff who work from home. Untested: whether landlords pay for it and whether insurers count it for anything."
-        }
-      ],
-      "first_seen": "2026-12-14",
-      "last_updated": "2026-12-14T19:53:10Z",
-      "hero_image_url": "images/anti-shatter-window-film-fitting-concept.jpg",
-      "image_credit": "Concept illustration drawn by Claude on 14 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
-      "extra_images": [],
-      "source_links": [
-        {
-          "label": "handymann.co.il (Hebrew): anti-shatter window film, fitted prices per square metre",
-          "url": "https://www.handymann.co.il/%D7%9E%D7%99%D7%92%D7%95%D7%9F-%D7%97%D7%9C%D7%95%D7%A0%D7%95%D7%AA-%D7%A0%D7%92%D7%93-%D7%94%D7%93%D7%A3/"
-        },
-        {
-          "label": "Reflective (Hebrew): do-it-yourself anti-shatter film, 100 and 200 micron, with prices",
-          "url": "https://www.reflective.co.il/diywindowsfilms"
-        },
-        {
-          "label": "MyBuilder (UK): price guide for safety and security window film",
-          "url": "https://www.mybuilder.com/windows-door-fitting/price-guides/home-window-tinting-cost"
-        },
-        {
-          "label": "Globes via mako (Hebrew, Nov 2023): alternatives to a mamad and what the Home Front Command approves",
-          "url": "https://www.mako.co.il/news-money/real_estate/Article-3892cdde5f3ab81027.htm"
-        }
-      ],
-      "demand_evidence": [
-        {
-          "metric": "An Israeli fitter, Avni Holdings (handymann.co.il), sells anti-shatter and blast film for windows in the Tel Aviv area: fitted price 'starts at ₪180 a square metre' and 'may reach ₪200 to ₪400', by area, thickness and cuts, in 100, 200 and 350 micron (page modified 28 Sep 2026). The prices were read from a summary of a truncated page, so treat them as approximate",
-          "value": "",
-          "source_url": "https://www.handymann.co.il/%D7%9E%D7%99%D7%92%D7%95%D7%9F-%D7%97%D7%9C%D7%95%D7%A0%D7%95%D7%AA-%D7%A0%D7%92%D7%93-%D7%94%D7%93%D7%A3/"
-        },
-        {
-          "metric": "Material in Israel: Reflective sells clear anti-shatter window film at ₪102 (100 micron) and ₪156 (200 micron, roll width 152 cm) for do-it-yourself fitting. The page does not say how many metres the price buys, so the cost per square metre and the fitter's margin are not known (opened 14 Dec 2026, undated)",
-          "value": "",
-          "source_url": "https://www.reflective.co.il/diywindowsfilms"
-        },
-        {
-          "metric": "The same service in the UK: MyBuilder's price guide puts fitted safety and security film at £90 to £150 a square metre and labour at £50 to £100 an hour (updated 21 Aug 2026)",
-          "value": "",
-          "source_url": "https://www.mybuilder.com/windows-door-fitting/price-guides/home-window-tinting-cost"
-        },
-        {
-          "metric": "Why people want it, and the limit: a Globes article (Nov 2023, republished on mako) on alternatives for homes without a mamad covers steel and concrete room systems tested by the Home Front Command and does not mention window film at all. So film has no Home Front Command standing that was found",
-          "value": "",
-          "source_url": "https://www.mako.co.il/news-money/real_estate/Article-3892cdde5f3ab81027.htm"
-        },
-        {
-          "metric": "No search-volume figure was found for the Hebrew terms, and no count of Israeli fitters was made; demand here rests on fitters and film sellers publishing prices",
-          "value": "",
-          "source_url": null
-        }
-      ],
-      "trend_data": [],
-      "startup_cost_usd": null,
-      "startup_cost_note": "No quote for a starter kit. Film rolls from ₪102 to ₪156 each at Reflective (length per roll not stated), plus a squeegee, a cutter and a ladder; none of the tools priced here.",
-      "est_margin_pct": null,
-      "time_to_launch": null,
-      "difficulty": null,
-      "countries_seen": [
-        "IL",
-        "GB"
-      ],
-      "launch_from_israel_fit": null,
-      "risks": [
-        "Claims: never call film 'protection' or 'approved'. No Home Front Command standing for window film was found; sell it as holding glass together and reducing flying shards, and send people to the Home Front Command's own guidance for shelter. A false safety claim is a consumer-law problem and a moral one.",
-        "Israel: no licence requirement for fitting film was found, but this was not checked against any regulation. The fitter's claim that insurers require 350 micron film instead of window bars is the seller's own and was not checked with any insurer.",
-        "Competition: fitters and do-it-yourself film sellers already advertise in Hebrew, so this is joining a trade, not filling a gap.",
-        "Demand follows the war: enquiries rise in escalations and fall in quiet months, and work during alerts is limited.",
-        "Work at height: upper-floor windows need care and maybe a second person; a bad fit with bubbles is visible and brings refunds.",
-        "IP: none found; do not copy a film maker's brand or product names in adverts."
-      ],
-      "how_to_launch": [
-        "One window this week: Valentin buys one roll of 100 or 200 micron film, fits one window at home, times it and checks the finish.",
-        "Price per window: from that time and the roll cost, set a fixed price for a standard window and compare it with ₪180 to ₪400 a square metre fitted.",
-        "Three friendly jobs: Valentin fits windows for three friends or neighbours at cost, with before-and-after photos taken with their permission.",
-        "One building day: Valentin offers the fixed price himself in his own building or one friend's, stairwell first, flats after.",
-        "Measure before buying more film: paid windows a week, time per window, and how many jobs come from neighbours who saw it."
       ]
     }
   ]
