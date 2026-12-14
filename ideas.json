@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-14T19:53:10Z",
-  "previous_scan_at": "2026-12-14T19:51:06Z",
-  "scan_id": "scan_20261214_1953_claude",
+  "generated_at": "2026-12-14T22:23:19Z",
+  "previous_scan_at": "2026-12-14T19:53:10Z",
+  "scan_id": "scan_20261214_2223_grok",
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
@@ -15,7 +15,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 1,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "Ranked first by Valentin's choice. For: the English model is proven, paid Hebrew AI courses exist, and every other idea here gets cheaper to sell with an audience. Against: Hebrew AI talk is already crowded with podcasts and courses, no Hebrew creator's revenue was verified, and income takes months.",
@@ -2057,7 +2057,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 17,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "Businesses in Japan and the US pay per note for pen-written mail and one machine is listed under $1,000, but both proven sellers are companies rather than one person, a Hebrew pen font is not checked, and nobody has shown that Israeli businesses pay for it.",
@@ -2726,7 +2726,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 22,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "A boxing version earns verified five figures a month within seven months and Krav Maga is an Israeli export with a credibility edge, but a Krav Maga AI app with Hebrew already exists, boxing clones are multiplying, and reliable camera scoring is hard for one person to build.",
@@ -4307,7 +4307,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 35,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "A long-running Japanese category with a 1.6-million-copy series and small shops selling sets at ¥1,100 to ¥2,600, and nothing like it found in Hebrew, but the sales figure is from 2023, the rest are review counts, the price is low, and nobody has shown that Israeli parents want it.",
@@ -5032,7 +5032,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 41,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "Israelis already pay for it at public prices and the kit is a squeegee, a knife and film, but fitters already sell it, demand rises and falls with the war, and the margin per metre is not confirmed.",
@@ -5141,8 +5141,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 42,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Standard kit in schools abroad, and Israel's primary schools banned phones in February 2026, but the ministry lets phones stay in the bag, schools buy slowly and the leading maker holds patents.",
       "take": [
@@ -5286,8 +5286,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 43,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A US company sells exactly this at $39 a box plus $75 and up a book, and Hebrew searches found no Israeli service, but the only sales figures are the brand's own, every book is hand work, and do-it-yourself photo albums cap the price.",
       "take": [
@@ -5387,8 +5387,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 44,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A fast-growing sport, in Israel too, with gifts on sale at £8 to £25, but no sales counts were found and the one padel store with public figures makes about $10,500 a year.",
       "take": [
@@ -5536,8 +5536,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 45,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A forced change on a known date, accountants charging ₪1,000 and up, and self-serve tools already selling at ₪89 to ₪119 for a neighbouring tax form, but paid help with tax documents may be reserved for licensed representatives and the free government system may be enough.",
       "take": [
@@ -5658,8 +5658,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 46,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "The free building blocks exist and a Fiverr installer shows people pay for setup, but the local market is small, support is ongoing, and the alert part must never be sold as a safety device.",
       "take": [
@@ -5759,8 +5759,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 47,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "first_seen": "2026-12-10",
       "hero_image_url": "images/squishies-osher-ad-store.jpg",
       "image_credit": "Osher Ad store and shelves of its squishy sets at ₪19.90. Photo: Yossi Aloni / Flash 90, via ice.co.il, 12 Nov 2026.",
@@ -5976,8 +5976,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 48,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "first_seen": "2026-12-10",
       "last_updated": "2026-12-14T19:53:10Z",
       "hero_image_url": "images/app-clone-peak-games-stats.png",
@@ -6235,8 +6235,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 49,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A US company has sold the format for over a decade at about $9 a box and it suits funny short videos, but the only sales figure is the founders' own claim from early 2025 and the Israeli market is untested.",
       "take": [
@@ -6329,8 +6329,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 50,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Privacy-bound professions have a real reason to keep recordings off the cloud and the tools are free, but how well they handle Hebrew with several speakers is unproven and the buyers carry strict confidentiality duties.",
       "take": [
@@ -6426,8 +6426,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 51,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Arrivals are at a record and people already pay for this, but it sells your own hours and needs fluent English and bureaucracy know-how.",
       "take": [
@@ -6509,8 +6509,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 52,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "The traps are sold in Israel with no service attached and makers abroad run monthly service through local partners, but no price for such a plan was found anywhere and the pest-control licence question is open.",
       "take": [
@@ -6618,8 +6618,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 53,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "An established paid trade in Britain, and Israeli courts that decide deposit fights on photos and receipts, but no Israeli price or provider was found, nothing obliges anyone to buy a report and most people film the flat on their own phone.",
       "take": [
@@ -6718,8 +6718,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 54,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "It costs a marker and paper to try and three US sellers publish prices, but there is no revenue figure anywhere, it depends on the performer being funny, and caricaturists already fill this slot at Israeli events.",
       "take": [
@@ -6826,7 +6826,7 @@
       "score": null,
       "score_breakdown": null,
       "rank": 55,
-      "rank_change": null,
+      "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
       "verdict_reason": "Sellers in the US and Canada publish prices of $185 to $400 an hour and one lists three gigs in the last month, but none shows revenue, it needs people who can write a good Hebrew poem in three minutes, and no Israeli buyer is shown.",
@@ -6933,6 +6933,178 @@
       ]
     },
     {
+      "id": "hebrew-name-embroidered-sweatshirts",
+      "title": "Embroidered 'Savta' / 'Ima' sweatshirts with the kids' names",
+      "one_line_pitch": "A sweatshirt embroidered with 'Savta' or 'Ima' on the chest and the children's Hebrew names on the sleeve, sold as a family gift.",
+      "why_its_hot": "'embroidered sweatshirt' averages 12,100 Etsy searches a month, peaking at 22,200 in December 2025 (RankHero)",
+      "category": "physical product",
+      "found_by": "grok",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 56,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Steady December gift demand in English with a clear Hebrew gap (no Hebrew seller found), but the English market is crowded (413,379 Etsy listings) and nobody has shown that Israelis buy it at a gift price.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: sell it for one moment, not as 'a sweatshirt'. 'Savta's first winter as Savta' (a new grandchild) or a matching family set for a bar/bat mitzvah or a brit: the names on the sleeve are the reason to buy, the sweatshirt is just the carrier. One clean design in two thread colours keeps embroidery files reusable."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: Hebrew names with nikud and final letters are the edge; the US listings are Latin letters only. Make it locally with an Israeli embroidery shop (embroidery shops already sell named robes from ₪149) instead of shipping from a US printer, so delivery is days, not weeks, and Etsy's US duty rule never applies. Untested: a local shop's price per piece for a small run."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Valentin asks one local embroidery shop himself for a quote on one sample (a 'סבתא' chest line plus four names on a sleeve), and shoots a funny 15-second Reel: Savta opening it and counting whether her name order matches the birth order. Show it with a price in two family groups. Ten paid pre-orders is a pass; under three, drop it. Claude can draft the Hebrew name layouts; Gemini can write three Reel hooks."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: a 'growing sleeve'. Each new grandchild gets added to the same sweatshirt by mail-in re-embroidery, a small repeat order every birth, and a story families share. Bundle with the Hebrew book embosser or the name crayons on this dashboard as a 'new grandchild' pack. Untested: whether re-embroidering a worn garment is practical for a shop."
+        }
+      ],
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14T22:23:19Z",
+      "hero_image_url": "images/hebrew-name-embroidered-sweatshirts-amazon-listing.jpg",
+      "image_credit": "Product photo from a competitor's Amazon listing, 'Evamall Custom Text Embroidered Hoodie With Names On Sleeve' (amazon.com/clp/B0DDSXN3VG), downloaded 15 Dec 2026. Shown as evidence of the product format; not Valentin's product.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "RankHero: 'embroidered sweatshirt', 12,100 monthly Etsy searches, 413,379 listings (updated 16 Nov 2026)",
+          "url": "https://www.rankhero.com/keywords/embroidered-sweatshirt"
+        },
+        {
+          "label": "RankHero: 'custom grandma sweatshirt', 1,000 monthly searches, 3,600 in Dec 2025",
+          "url": "https://www.rankhero.com/keywords/custom-grandma-sweatshirt"
+        },
+        {
+          "label": "ASInsight: best-selling 'custom embroidered sweatshirt' on Amazon US, June 2026",
+          "url": "https://www.asinsight.com/report/US/custom-embroidered-sweatshirt"
+        },
+        {
+          "label": "Amazon: Evamall custom embroidered hoodie with names on the sleeve, 4.0 from 29 ratings",
+          "url": "https://www.amazon.com/clp/B0DDSXN3VG"
+        },
+        {
+          "label": "eRank: Etsy Trends 2027, 'embroidered sweatshirt' about 9,078 searches a month and rising",
+          "url": "https://help.erank.com/blog/etsy-trends-2027/"
+        },
+        {
+          "label": "Etsy: a US listing of an embroidered grandma sweatshirt with grandkids' names on the sleeve (not opened; Etsy blocks automated reads)",
+          "url": "https://www.etsy.com/listing/1854802394/custom-embroidered-grandma-sweatshirt"
+        },
+        {
+          "label": "Israel: 'Rikma Besha'a' embroidery shop, named robes from ₪149",
+          "url": "https://one-hour-embroidery.co.il/"
+        },
+        {
+          "label": "Israel: Elron Print, custom printed (not embroidered) sweatshirts at ₪99",
+          "url": "https://elronprint.co.il/pages/sweatshirt-printing-custom"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "'embroidered sweatshirt': 12,100 average monthly Etsy searches; 18,100 in Nov 2025 and 22,200 in Dec 2025, falling to 5,400 in Jun-Jul 2026 and back to 14,800 in Oct 2026; 413,379 competing listings; most priced around $36 (RankHero estimate, page updated 16 Nov 2026)",
+          "value": "",
+          "source_url": "https://www.rankhero.com/keywords/embroidered-sweatshirt"
+        },
+        {
+          "metric": "'custom grandma sweatshirt': 1,000 average monthly Etsy searches, 2,400 in Nov 2025 and 3,600 in Dec 2025; 45,929 competing listings; typical price $32.95 (RankHero estimate, page updated 26 Sep 2026)",
+          "value": "",
+          "source_url": "https://www.rankhero.com/keywords/custom-grandma-sweatshirt"
+        },
+        {
+          "metric": "Amazon US, keyword 'custom embroidered sweatshirt', June 2026: the top product sold about 1K units that month, the second about 900, the third about 500; 142 products tracked (ASInsight's estimate from Amazon data, not Amazon's own figure)",
+          "value": "",
+          "source_url": "https://www.asinsight.com/report/US/custom-embroidered-sweatshirt"
+        },
+        {
+          "metric": "eRank's Etsy Trends 2027 (24 Nov 2026): 'embroidered sweatshirt' averages about 9,078 searches a month, 'with searches rising in the last few months'; ties it to a 2027 shift toward visibly handmade, personal products",
+          "value": "",
+          "source_url": "https://help.erank.com/blog/etsy-trends-2027/"
+        },
+        {
+          "metric": "Israel price anchors: an Israeli embroidery shop sells embroidered robes with a name from ₪149 to ₪275; a print shop sells custom printed (not embroidered) sweatshirts at ₪99 each, ₪85 for 11-50 (pages opened 15 Dec 2026). No Hebrew 'names on the sleeve' sweatshirt seller was found in search",
+          "value": "",
+          "source_url": "https://one-hour-embroidery.co.il/"
+        }
+      ],
+      "trend_data": [
+        {
+          "date": "2025-11",
+          "value": 18100
+        },
+        {
+          "date": "2025-12",
+          "value": 22200
+        },
+        {
+          "date": "2026-01",
+          "value": 14800
+        },
+        {
+          "date": "2026-02",
+          "value": 12100
+        },
+        {
+          "date": "2026-03",
+          "value": 9900
+        },
+        {
+          "date": "2026-04",
+          "value": 8100
+        },
+        {
+          "date": "2026-05",
+          "value": 8100
+        },
+        {
+          "date": "2026-06",
+          "value": 5400
+        },
+        {
+          "date": "2026-07",
+          "value": 5400
+        },
+        {
+          "date": "2026-08",
+          "value": 8100
+        },
+        {
+          "date": "2026-09",
+          "value": 9900
+        },
+        {
+          "date": "2026-10",
+          "value": 14800
+        }
+      ],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote yet. Known: Printful adds nothing for designs under 15,000 stitches and USD 3.95 to 19.95 above that, plus a one-time digitisation fee (Printful help page); an Israeli printed sweatshirt sells at ₪99. A local embroidery quote for one sample is the first step.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US",
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP or licensing: the format (names on a sleeve) is free to use, but no brand logos, team crests or character art on the garment, and no copying another seller's photos or exact layout. Fonts must be licensed for commercial embroidery.",
+        "Israel: selling to US buyers from Israel falls under Etsy's duty-paid (DDP) rule since 9 Jul 2026, so start with local sales in Israel; Printful's shipping of embroidered items to Israel was not checked. Consumer-protection rules on returns for personalised goods were not checked.",
+        "Crowded in English: 413,379 Etsy listings target 'embroidered sweatshirt' and ad clicks cost about $2.36 (RankHero), so the Hebrew version is the only real edge.",
+        "Spelling mistakes are costly: one wrong letter ruins a garment, so every order needs a written proof the buyer approves."
+      ],
+      "how_to_launch": [
+        "Quote: Valentin asks one local embroidery shop for the price of one sample and of a run of 10, with a Hebrew name layout he supplies.",
+        "Sample and Reel: make one 'Savta' sample and a short funny Reel of the reveal; post it on his own account.",
+        "Pre-orders: show the photo and price in two family or parents' groups himself; take ten paid pre-orders before ordering more.",
+        "Proofs: send every buyer a written mock-up to approve before stitching.",
+        "Measure: time from order to delivery, cost per piece, and how many buyers order a second one for another family member."
+      ]
+    },
+    {
       "id": "soft-toy-cleaning-repair-service",
       "title": "Soft-toy 'hospital': cleaning and repair of loved plush toys",
       "one_line_pitch": "Parents and adult collectors hand over a worn soft toy and get it back washed, restuffed and mended.",
@@ -6941,7 +7113,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 56,
+      "rank": 57,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7050,7 +7222,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 57,
+      "rank": 58,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7168,7 +7340,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 58,
+      "rank": 59,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7251,7 +7423,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 59,
+      "rank": 60,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7438,7 +7610,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 60,
+      "rank": 61,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7541,7 +7713,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 61,
+      "rank": 62,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7676,7 +7848,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 62,
+      "rank": 63,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7821,7 +7993,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 63,
+      "rank": 64,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7913,7 +8085,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 64,
+      "rank": 65,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8004,7 +8176,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 65,
+      "rank": 66,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8152,7 +8324,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 66,
+      "rank": 67,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8283,7 +8455,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 67,
+      "rank": 68,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8370,7 +8542,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 68,
+      "rank": 69,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8461,7 +8633,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 69,
+      "rank": 70,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8530,7 +8702,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 70,
+      "rank": 71,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8599,7 +8771,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 71,
+      "rank": 72,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8673,7 +8845,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 72,
+      "rank": 73,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8742,7 +8914,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 73,
+      "rank": 74,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8798,7 +8970,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 74,
+      "rank": 75,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8867,7 +9039,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 75,
+      "rank": 76,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8930,7 +9102,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 76,
+      "rank": 77,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8998,7 +9170,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 77,
+      "rank": 78,
       "rank_change": -1,
       "status": "fading",
       "verdict": "skip",
@@ -9083,7 +9255,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 78,
+      "rank": 79,
       "rank_change": -1,
       "status": "fading",
       "verdict": "skip",
