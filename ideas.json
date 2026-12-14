@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-14T19:51:06Z",
-  "previous_scan_at": "2026-12-14T18:45:17Z",
-  "scan_id": "scan_20261214_1951_claude",
+  "generated_at": "2026-12-14T19:53:10Z",
+  "previous_scan_at": "2026-12-14T19:51:06Z",
+  "scan_id": "scan_20261214_1953_claude",
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
@@ -423,8 +423,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 4,
-      "rank_change": 1,
-      "status": "rising",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Verified revenue for a young, narrow app, but it needs coding, Apple rejects copycats, and without a real trade niche it is just another AI wrapper.",
       "take": [
@@ -609,8 +609,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 5,
-      "rank_change": 1,
-      "status": "rising",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "An app doing exactly this for one small country took a verified $37,609 in 30 days and Waze does not show average speed, but Israel's sections are not live, the date has already slipped once, and Waze could add the feature at any time.",
       "take": [
@@ -738,8 +738,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 6,
-      "rank_change": 1,
-      "status": "rising",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Two connectors show payment-verified revenue of about $14,000 to $15,000 a month within their first year, one of them built by a single founder in Israel, but both sit on a feature the assistant makers could ship themselves, the proof is two young products, and no Israeli or Hebrew paid connector was searched for.",
       "take": [
@@ -864,8 +864,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 7,
-      "rank_change": 1,
-      "status": "rising",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Cheap, home-based, and no Israeli provider turned up, but every number is the franchisor's own and the job is pure advertising sales.",
       "take": [
@@ -953,8 +953,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 8,
-      "rank_change": 1,
-      "status": "rising",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Verified revenue and nothing to ship, but the sums are small, growth depends on Google ranking and English competitors already exist.",
       "take": [
@@ -1042,8 +1042,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 9,
-      "rank_change": 1,
-      "status": "rising",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Paid clipping tools prove the demand and the open-source tools are weak in Hebrew, but Israeli demand and prices were not checked, and phone apps with Hebrew captions may be good enough for many buyers.",
       "take": [
@@ -1139,8 +1139,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 10,
-      "rank_change": 1,
-      "status": "rising",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "One person's Stripe-verified sales within a month of launch, but it is a single seller, purely seasonal, and this season ends in three weeks.",
       "take": [
@@ -1257,8 +1257,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 11,
-      "rank_change": 1,
-      "status": "rising",
+      "rank_change": 0,
+      "status": "stable",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-10T15:29:48Z",
       "hero_image_url": "images/coloring-blanket.jpg",
@@ -1377,8 +1377,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 12,
-      "rank_change": 1,
-      "status": "rising",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Israelis are ordering more event merchandise from abroad and the local sellers checked take 8 to 14 business days, so speed is a real gap, but kippot sell for about ₪5 each and AliExpress and SHEIN win on price, leaving little margin outside kits and rush orders.",
       "take": [
@@ -1400,7 +1400,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-13T18:44:59Z",
+      "last_updated": "2026-12-14T19:53:10Z",
       "hero_image_url": "images/hebrew-event-merch-fast-concept.jpg",
       "image_credit": "Concept illustration drawn by Claude on 12 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
       "extra_images": [],
@@ -1436,6 +1436,18 @@
         {
           "label": "The Knot: custom pet-portrait cocktail napkins, $39.50 for 50",
           "url": "https://theknot.com/paper/product/custom-pet-portrait-cocktail-napkins"
+        },
+        {
+          "label": "FindNiche: BoutiqueByJyce pet wedding napkins, estimated Etsy sales",
+          "url": "https://findniche.com/etsy-product/custom-pet-wedding-cocktail-napkins-pers-4454846802"
+        },
+        {
+          "label": "Zazzle UK: custom dog wedding napkins, £45.80 for 50",
+          "url": "https://www.zazzle.co.uk/custom_dog_wedding_napkin-256198666886454833"
+        },
+        {
+          "label": "eRank: the UK's top Etsy keywords, November 2026 (7 Dec 2026)",
+          "url": "https://help.erank.com/blog/the-uks-top-etsy-keywords-latest-updates/"
         }
       ],
       "demand_evidence": [
@@ -1483,6 +1495,26 @@
           "metric": "A large seller's price for the same product: The Knot lists 'Custom Pet Portrait Cocktail Napkins' at $39.50 for 50, which is $0.79 each (opened 13 Dec 2026). Whether any Israeli seller offers printed pet-portrait napkins was not checked",
           "value": "",
           "source_url": "https://theknot.com/paper/product/custom-pet-portrait-cocktail-napkins"
+        },
+        {
+          "metric": "A second pet-napkin seller, larger: FindNiche shows the Etsy shop BoutiqueByJyce's custom pet wedding cocktail napkins at $5.49, released 9 Feb 2026, with 7,425 total sales, 329 in the last 30 days and 1,546 reviews (stored copy of 9 Dec 2026). FindNiche calls its sales figures 'directional signals', so treat them as estimates",
+          "value": "",
+          "source_url": "https://findniche.com/etsy-product/custom-pet-wedding-cocktail-napkins-pers-4454846802"
+        },
+        {
+          "metric": "Price anchor in the UK: Zazzle sells a 'Custom Dog Wedding Napkin' at £45.80 for a set of 50 (£41.22 on sale), with 4.6 stars from 1,496 reviews (opened 14 Dec 2026)",
+          "value": "",
+          "source_url": "https://www.zazzle.co.uk/custom_dog_wedding_napkin-256198666886454833"
+        },
+        {
+          "metric": "eRank's UK Etsy keyword report (7 Dec 2026): 'wedding' rose to 18th in November from 99th in October, with search volume up 30% year on year (eRank's own data)",
+          "value": "",
+          "source_url": "https://help.erank.com/blog/the-uks-top-etsy-keywords-latest-updates/"
+        },
+        {
+          "metric": "Israel: one Hebrew search by a research agent on 14 Dec 2026 for printed wedding napkins with the couple's dog found only Zazzle and generic custom items on Shein; Israeli napkin printers' prices could not be opened. A search result, not proof that none exists",
+          "value": "",
+          "source_url": null
         }
       ],
       "trend_data": [],
@@ -1500,7 +1532,8 @@
         "Israel: AliExpress and SHEIN are cheaper, the market is small, and local competitors and their prices were not checked.",
         "Deadline risk: a misprint or a late delivery cannot be fixed after the event, and the refund is yours.",
         "The demand signal is a statement without a number: Israel Post gave no figure for the event category.",
-        "Established local sellers exist and kippot sell for about ₪5 each, so the margin is in kits and rush orders, not in kippot."
+        "Established local sellers exist and kippot sell for about ₪5 each, so the margin is in kits and rush orders, not in kippot.",
+        "Napkins touch food: use a printer whose inks are suitable for food contact (Israeli rules not checked). Added 14 Dec 2026."
       ],
       "how_to_launch": [
         "Get one price this week: Valentin asks one Israeli print shop himself for 30 and 100 pieces of two items, with turnaround time.",
@@ -1520,8 +1553,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 13,
-      "rank_change": 1,
-      "status": "rising",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Europe's shops ran out of these before the August 2026 eclipse and the next one covers about 80% of the sun over Israel on a known date, but nobody has shown Israelis will pay for a partial eclipse, the import rule is not checked and unsold stock is worthless a day later.",
       "take": [
@@ -1648,8 +1681,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 14,
-      "rank_change": 1,
-      "status": "rising",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "One US company shows couples pay $729 and up for a film their guests shot, and it began with a single $680 camcorder, but that is one company's story, every film is hours of editing, and Israeli on-site wedding content creators already sell from ₪1,300.",
       "take": [
@@ -1758,8 +1791,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 15,
-      "rank_change": 1,
-      "status": "rising",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "People keep building this for themselves and no product turned up, but the evidence is hobby projects with single-digit stars, demand rises and falls with the war, and a missed alert is a serious liability.",
       "take": [
@@ -1999,8 +2032,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 17,
-      "rank_change": 1,
-      "status": "rising",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Interest in running is at a record, the product is one design file printed per order and Tel Aviv's marathon is on 26 Feb 2027, but the UK shelf is crowded, one Etsy shop shows 34 sales in four years and there is no Israeli sales figure.",
       "take": [
@@ -2144,8 +2177,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 18,
-      "rank_change": 1,
-      "status": "rising",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A small, light, personalised gift with real sales abroad and no Hebrew seller found, but Etsy prices have fallen to $7 to $9, Shein's Israel site has a category for custom embossers, and nobody has shown that Israelis buy one.",
       "take": [
@@ -2167,7 +2200,7 @@
         }
       ],
       "first_seen": "2026-12-13",
-      "last_updated": "2026-12-13T12:45:16Z",
+      "last_updated": "2026-12-14T19:53:10Z",
       "hero_image_url": "images/hebrew-book-embosser-personalised-concept.jpg",
       "image_credit": "Concept illustration drawn by Claude on 13 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
       "extra_images": [],
@@ -2195,6 +2228,10 @@
         {
           "label": "Zap (Hebrew): stamps category, 359 stamps",
           "url": "https://www.zap.co.il/models.aspx?sog=h-stamp"
+        },
+        {
+          "label": "eRank: the UK's top Etsy keywords, November 2026 (7 Dec 2026)",
+          "url": "https://help.erank.com/blog/the-uks-top-etsy-keywords-latest-updates/"
         }
       ],
       "demand_evidence": [
@@ -2232,6 +2269,11 @@
           "metric": "Cheap imports: a search result shows a category on Shein's Israel site titled 'מכונות הבלטות מותאמות אישית' (custom embossing machines). The page would not load, so its products, prices and whether Hebrew is offered are not checked",
           "value": "",
           "source_url": "https://m.shein.com/il/Customized-Embossing-Machines-c-9812.html"
+        },
+        {
+          "metric": "Related reading gift: in eRank's UK Etsy keyword report (7 Dec 2026), 'bookmark' rose to 13th in November from 32nd. A keyword rank, not sales; personalised bookmarks with a Hebrew name could be a cheap add-on to the embosser (opinion, untested)",
+          "value": "",
+          "source_url": "https://help.erank.com/blog/the-uks-top-etsy-keywords-latest-updates/"
         }
       ],
       "trend_data": [],
@@ -2270,8 +2312,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 19,
-      "rank_change": 1,
-      "status": "rising",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "One US shop has sold it for years and a Hebrew-letter mould costs about $22, with no Hebrew seller found, but every set is made by hand, Israel's safety rules for children's crayons are not checked, and nobody has shown that Israelis buy it.",
       "take": [
@@ -2384,8 +2426,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 20,
-      "rank_change": -16,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Entry is cheap and Shopify bills merchants for you, but revenue is concentrated: the youngest fifth of apps has a median of about $190 a month (Barn2 estimate).",
       "take": [
@@ -2635,8 +2677,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 22,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Demand for fixing AI-built work is rising on three freelance platforms and Israeli builders have a specific payments gap, but the evidence is job-post and search growth rather than sales, it needs real coding skill, and Fiverr already has similar gigs.",
       "take": [
@@ -2783,8 +2825,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 23,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A dated legal duty forces covered businesses to act and the tooling is cheap, but phone-system providers already market their own systems for the law, its scope is a closed list of transactions, and the number of small businesses covered is unknown.",
       "take": [
@@ -2929,8 +2971,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 24,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A one-person maker shows fast, payment-verified sales, but it is real hardware plus an app to keep running, and shipping devices from Israel is costly.",
       "take": [
@@ -3012,8 +3054,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 25,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Israel's standard pre-purchase check leaves the battery out and Hebrew searches found no independent certificate provider, but whether a paid battery-only report needs the Transport Ministry's 'profession 180' licence and what the test equipment costs are both unchecked.",
       "take": [
@@ -3165,8 +3207,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 26,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "The machines are spreading across South-East Asia and no Israeli operator turned up, but the sales figures are founders' claims, Taiwanese riders say the effect fades within half an hour, and import approvals are not checked.",
       "take": [
@@ -3311,8 +3353,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 27,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "One list seller shows revenue recorded by its payment provider and the product costs almost nothing to build, but lists with personal contact details bring privacy and scraping problems, and which niche is still unserved was not checked.",
       "take": [
@@ -3409,8 +3451,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 28,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A one-person tool has Stripe-verified sales and neither tool found works in Hebrew, but the sales are small and WhatsApp now transcribes voice messages itself, so only the single dated record is left to sell.",
       "take": [
@@ -3524,8 +3566,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 29,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/gacha-japan.jpg",
@@ -3628,8 +3670,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 30,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A puzzle format that sells six figures in Spain and is out in 15 languages with no Hebrew edition listed or announced, but it means writing dozens of original puzzles, Hebrew book sales are small and a licensed Hebrew edition could appear at any time.",
       "take": [
@@ -3759,8 +3801,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 31,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Israelis are buying party games in volume and a reservist's home-made card game reached stores through crowdfunding, but the shelf is crowded, a print run costs money up front and a Hebrew-only game cannot be exported.",
       "take": [
@@ -3900,8 +3942,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 32,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A German firm has a price model that costs the club nothing and no Israeli provider turned up, but there is no sales figure for an amateur club's album, each project takes months, print is paid before sales and it uses children's photos.",
       "take": [
@@ -4015,8 +4057,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 33,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A ¥572 paperback with only dates in it has sold over 3 million copies in Japan and now sells in Korea and China, but every figure is the publisher's own, the January 2027 start is already missed and Israel's diary shelf is crowded.",
       "take": [
@@ -4229,8 +4271,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 35,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-10T12:43:39Z",
       "hero_image_url": "images/printable-elf-trend.png",
@@ -4342,8 +4384,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 36,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "first_seen": "2026-12-09",
       "hero_image_url": "images/meme-shirts-riveroftees.jpg",
       "image_credit": "Product images from riveroftees.com: 'Beer calling...' and 'LOCK IN LIVER DADDY HAD A TOUGH WEEK', two designs the store published on 7 Dec 2026.",
@@ -4440,8 +4482,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 37,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "The format has real reach (5.7M, 4.3M and 1.4M-view reels on one account) and Valentin can make it with tools he already pays for, but Fiverr sellers start at $15 to $125, Israeli studios already list prices, and no revenue for the 'app call-to-action' model was verified.",
       "take": [
@@ -4571,8 +4613,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 38,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "It costs almost nothing to start and public retainers run from hundreds to thousands of dollars a month, but the only income figure is one writer's own claim, no Israeli demand signal was found, and AI writing tools squeeze the low end.",
       "take": [
@@ -4665,8 +4707,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 39,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Proven in the UK since 1994 and no specialist turned up in a Hebrew search, but it is physical work that sells your own hours.",
       "take": [
@@ -4841,7 +4883,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 40,
+      "rank": 41,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -4986,7 +5028,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 41,
+      "rank": 42,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -5087,7 +5129,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 42,
+      "rank": 43,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -5236,7 +5278,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 43,
+      "rank": 44,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -5358,7 +5400,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 44,
+      "rank": 45,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -5459,7 +5501,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 45,
+      "rank": 46,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-10",
@@ -5676,11 +5718,11 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 46,
+      "rank": 47,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-14T18:45:17Z",
+      "last_updated": "2026-12-14T19:53:10Z",
       "hero_image_url": "images/app-clone-peak-games-stats.png",
       "image_credit": "Image from @peekly_app's X post of 9 Dec 2026: Peekly's App Store estimates for Peak Games (Toon Blast, Match Factory!, Toy Blast). Peekly estimates, not company figures.",
       "extra_images": [
@@ -5774,6 +5816,14 @@
         {
           "label": "TrustMRR: Knoott, wedding gift lists in Mexico, revenue verified through Stripe",
           "url": "https://trustmrr.com/startup/knoott"
+        },
+        {
+          "label": "TrustMRR: 3AK track and field app, RevenueCat-verified, for sale",
+          "url": "https://trustmrr.com/startup/3ak-track-field"
+        },
+        {
+          "label": "Rork (vendor): 3AK case study, 9 Mar 2026",
+          "url": "https://rork.com/blog/3ak-case-study"
         }
       ],
       "demand_evidence": [
@@ -5871,6 +5921,11 @@
           "metric": "Another copyable niche, with a catch: Knoott (Mexico, founded March 2025, one founder listed), a platform for wedding gift lists, shows $30,539 in the last 30 days (page title) and $95,001 in total, verified through a Stripe API key, with no subscriptions (TrustMRR, page updated 13 Dec 2026). The page does not say how it earns, and a registry that takes guests' money is a payments business, not a simple app. Added by Claude, 14 Dec 2026",
           "value": "",
           "source_url": "https://trustmrr.com/startup/knoott"
+        },
+        {
+          "metric": "A sport app sold through its founders' audience: 3AK (sprint and track training, US, founded December 2025) shows $12,131 monthly recurring revenue from 3,508 active subscriptions and $135,433 in total, verified through RevenueCat, but its data was last updated on 18 Sep 2026 and the page marks the business for sale (TrustMRR). The App Store lists it as '3AK Sprinting', 4.8 from 2.4K ratings, at $6.99 a week to $49.99 a year (copy of 28 Nov 2026). Rork, the no-code builder it was made with, says the founders have about 112K and 42.5K Instagram followers (vendor case study, 9 Mar 2026). The audience did the selling. Added by Claude, 14 Dec 2026",
+          "value": "",
+          "source_url": "https://trustmrr.com/startup/3ak-track-field"
         }
       ],
       "trend_data": [],
@@ -5895,7 +5950,8 @@
         "Language apps: both examples that earn serve a language pair the big apps skip, and Hebrew is not one (large apps and Israeli courses already teach it). Which pair is still open, and what the lessons and voices cost to produce, were not checked. Added by Claude, 12 Dec 2026.",
         "Collector trackers (the PokeItem model) rest on other companies' trademarks, card images and price data; the terms for using them were not checked. Added by Claude, 12 Dec 2026",
         "Browser extensions that sit on top of streaming sites (the Sublo model) depend on those sites' terms and page layouts, which were not checked, and at €2.89 a month it takes hundreds of subscribers to matter. Added by Claude, 13 Dec 2026",
-        "Gift registries (the Knoott model): holding or passing on guests' money may need a payment-services licence in Israel, and Israeli apps for wedding gifts were not checked. Added by Claude, 14 Dec 2026."
+        "Gift registries (the Knoott model): holding or passing on guests' money may need a payment-services licence in Israel, and Israeli apps for wedding gifts were not checked. Added by Claude, 14 Dec 2026.",
+        "Creator-led apps (the 3AK model): the revenue rides on the founders' 150K-plus followers. Without an athlete or creator partner and a written revenue split, the app alone is not shown to sell. Added by Claude, 14 Dec 2026."
       ],
       "how_to_launch": [
         "Idea Hunter's take: Sharper angle (opinion): copy the distribution, not the app. STOPPR and Stacker grew on TikTok content, so pick a niche where Valentin can make funny short videos every day, and test the content before building anything.",
@@ -5921,7 +5977,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 47,
+      "rank": 48,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -6015,7 +6071,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 48,
+      "rank": 49,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -6112,7 +6168,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 49,
+      "rank": 50,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -6195,7 +6251,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 50,
+      "rank": 51,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -6304,7 +6360,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 51,
+      "rank": 52,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -6404,7 +6460,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 52,
+      "rank": 53,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -6512,7 +6568,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 53,
+      "rank": 54,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -6628,7 +6684,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 54,
+      "rank": 55,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -6737,7 +6793,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 55,
+      "rank": 56,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -6855,7 +6911,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 56,
+      "rank": 57,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -6938,7 +6994,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 57,
+      "rank": 58,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7125,7 +7181,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 58,
+      "rank": 59,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7228,7 +7284,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 59,
+      "rank": 60,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7363,7 +7419,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 60,
+      "rank": 61,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7508,7 +7564,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 61,
+      "rank": 62,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7600,7 +7656,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 62,
+      "rank": 63,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7691,7 +7747,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 63,
+      "rank": 64,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7839,7 +7895,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 64,
+      "rank": 65,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7970,7 +8026,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 65,
+      "rank": 66,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8057,7 +8113,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 66,
+      "rank": 67,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8148,7 +8204,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 67,
+      "rank": 68,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8217,7 +8273,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 68,
+      "rank": 69,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8286,7 +8342,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 69,
+      "rank": 70,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8360,7 +8416,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 70,
+      "rank": 71,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8429,7 +8485,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 71,
+      "rank": 72,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8485,7 +8541,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 72,
+      "rank": 73,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8554,7 +8610,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 73,
+      "rank": 74,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8617,7 +8673,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 74,
+      "rank": 75,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8685,7 +8741,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 75,
+      "rank": 76,
       "rank_change": -1,
       "status": "fading",
       "verdict": "skip",
@@ -8770,7 +8826,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 76,
+      "rank": 77,
       "rank_change": -1,
       "status": "fading",
       "verdict": "skip",
@@ -8844,6 +8900,115 @@
         "Do not launch the faceless version.",
         "Use video as marketing instead: one original short a day for the idea Valentin picks.",
         "Measure link clicks and orders, not views."
+      ]
+    },
+    {
+      "id": "anti-shatter-window-film-fitting",
+      "title": "Anti-shatter window film fitted in flats",
+      "one_line_pitch": "Clear safety film fitted to existing windows, so glass holds together instead of flying, for flats and offices.",
+      "why_its_hot": "An Israeli fitter prices anti-shatter film from ₪180 to ₪400 a square metre fitted, while 100 to 200 micron film sells from ₪102 to ₪156 (handymann.co.il; Reflective)",
+      "category": "local",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 40,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Israelis already pay for it at public prices and the kit is a squeegee, a knife and film, but fitters already sell it, demand rises and falls with the war, and the margin per metre is not confirmed.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: do not sell 'protection'. Sell one fixed package for the room a family shelters in when there is no mamad: 'stairwell or inner-room windows, done in one visit, fixed price'. A fixed price per window size is easier to buy than a price per square metre."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: sell building by building. One post in a building's WhatsApp group, a price for the stairwell glass paid by the house committee, then the flats one by one on the same day. Older buildings without a mamad are the buyers. Untested: whether house committees pay for shared glass."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Valentin buys one roll of film, fits it on one window at home and times it, then on a friend's window, and photographs the result. If he can do a window neatly in under an hour, he asks five neighbours himself what they would pay for a fixed-price window and counts the yeses."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: make it a 'safe-corner kit' with other ideas on this dashboard: film on the window, the red-alert lamp by the door and a checklist card for the shelter corner, sold to landlords as a feature for rental listings or to companies for staff who work from home. Untested: whether landlords pay for it and whether insurers count it for anything."
+        }
+      ],
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14T19:53:10Z",
+      "hero_image_url": "images/anti-shatter-window-film-fitting-concept.jpg",
+      "image_credit": "Concept illustration drawn by Claude on 14 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "handymann.co.il (Hebrew): anti-shatter window film, fitted prices per square metre",
+          "url": "https://www.handymann.co.il/%D7%9E%D7%99%D7%92%D7%95%D7%9F-%D7%97%D7%9C%D7%95%D7%A0%D7%95%D7%AA-%D7%A0%D7%92%D7%93-%D7%94%D7%93%D7%A3/"
+        },
+        {
+          "label": "Reflective (Hebrew): do-it-yourself anti-shatter film, 100 and 200 micron, with prices",
+          "url": "https://www.reflective.co.il/diywindowsfilms"
+        },
+        {
+          "label": "MyBuilder (UK): price guide for safety and security window film",
+          "url": "https://www.mybuilder.com/windows-door-fitting/price-guides/home-window-tinting-cost"
+        },
+        {
+          "label": "Globes via mako (Hebrew, Nov 2023): alternatives to a mamad and what the Home Front Command approves",
+          "url": "https://www.mako.co.il/news-money/real_estate/Article-3892cdde5f3ab81027.htm"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "An Israeli fitter, Avni Holdings (handymann.co.il), sells anti-shatter and blast film for windows in the Tel Aviv area: fitted price 'starts at ₪180 a square metre' and 'may reach ₪200 to ₪400', by area, thickness and cuts, in 100, 200 and 350 micron (page modified 28 Sep 2026). The prices were read from a summary of a truncated page, so treat them as approximate",
+          "value": "",
+          "source_url": "https://www.handymann.co.il/%D7%9E%D7%99%D7%92%D7%95%D7%9F-%D7%97%D7%9C%D7%95%D7%A0%D7%95%D7%AA-%D7%A0%D7%92%D7%93-%D7%94%D7%93%D7%A3/"
+        },
+        {
+          "metric": "Material in Israel: Reflective sells clear anti-shatter window film at ₪102 (100 micron) and ₪156 (200 micron, roll width 152 cm) for do-it-yourself fitting. The page does not say how many metres the price buys, so the cost per square metre and the fitter's margin are not known (opened 14 Dec 2026, undated)",
+          "value": "",
+          "source_url": "https://www.reflective.co.il/diywindowsfilms"
+        },
+        {
+          "metric": "The same service in the UK: MyBuilder's price guide puts fitted safety and security film at £90 to £150 a square metre and labour at £50 to £100 an hour (updated 21 Aug 2026)",
+          "value": "",
+          "source_url": "https://www.mybuilder.com/windows-door-fitting/price-guides/home-window-tinting-cost"
+        },
+        {
+          "metric": "Why people want it, and the limit: a Globes article (Nov 2023, republished on mako) on alternatives for homes without a mamad covers steel and concrete room systems tested by the Home Front Command and does not mention window film at all. So film has no Home Front Command standing that was found",
+          "value": "",
+          "source_url": "https://www.mako.co.il/news-money/real_estate/Article-3892cdde5f3ab81027.htm"
+        },
+        {
+          "metric": "No search-volume figure was found for the Hebrew terms, and no count of Israeli fitters was made; demand here rests on fitters and film sellers publishing prices",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote for a starter kit. Film rolls from ₪102 to ₪156 each at Reflective (length per roll not stated), plus a squeegee, a cutter and a ladder; none of the tools priced here.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "IL",
+        "GB"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "Claims: never call film 'protection' or 'approved'. No Home Front Command standing for window film was found; sell it as holding glass together and reducing flying shards, and send people to the Home Front Command's own guidance for shelter. A false safety claim is a consumer-law problem and a moral one.",
+        "Israel: no licence requirement for fitting film was found, but this was not checked against any regulation. The fitter's claim that insurers require 350 micron film instead of window bars is the seller's own and was not checked with any insurer.",
+        "Competition: fitters and do-it-yourself film sellers already advertise in Hebrew, so this is joining a trade, not filling a gap.",
+        "Demand follows the war: enquiries rise in escalations and fall in quiet months, and work during alerts is limited.",
+        "Work at height: upper-floor windows need care and maybe a second person; a bad fit with bubbles is visible and brings refunds.",
+        "IP: none found; do not copy a film maker's brand or product names in adverts."
+      ],
+      "how_to_launch": [
+        "One window this week: Valentin buys one roll of 100 or 200 micron film, fits one window at home, times it and checks the finish.",
+        "Price per window: from that time and the roll cost, set a fixed price for a standard window and compare it with ₪180 to ₪400 a square metre fitted.",
+        "Three friendly jobs: Valentin fits windows for three friends or neighbours at cost, with before-and-after photos taken with their permission.",
+        "One building day: Valentin offers the fixed price himself in his own building or one friend's, stairwell first, flats after.",
+        "Measure before buying more film: paid windows a week, time per window, and how many jobs come from neighbours who saw it."
       ]
     }
   ]
