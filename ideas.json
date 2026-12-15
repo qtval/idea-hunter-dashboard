@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-14T22:23:19Z",
-  "previous_scan_at": "2026-12-14T19:53:10Z",
-  "scan_id": "scan_20261214_2223_grok",
+  "generated_at": "2026-12-15T00:44:37Z",
+  "previous_scan_at": "2026-12-14T22:23:19Z",
+  "scan_id": "scan_20261215_0044_claude",
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
@@ -780,7 +780,7 @@
         }
       ],
       "first_seen": "2026-12-13",
-      "last_updated": "2026-12-14T00:50:32Z",
+      "last_updated": "2026-12-15T00:44:37Z",
       "hero_image_url": "images/average-speed-section-app-israel-concept.jpg",
       "image_credit": "Concept illustration drawn by Claude on 13 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
       "extra_images": [],
@@ -846,6 +846,11 @@
           "metric": "Update, 14 Dec 2026: TrustMRR's utilities list (copy of 13 Dec 2026, rounded figures) shows TollTracker at $34k for the last 30 days, $21k monthly recurring revenue and $107k in total. The 30-day figure is below the $37,609 recorded above; the recurring revenue is unchanged",
           "value": "",
           "source_url": "https://trustmrr.com/category/utilities"
+        },
+        {
+          "metric": "Update, 15 Dec 2026: TollTracker's own page (revenue last synced 13 Dec 2026) shows $35,559 in the last 30 days (up 46.6%), $21,325 monthly recurring revenue from 3,248 active subscriptions, with recurring revenue growth over 30 days at 0.0%, and $108,095 in total. By month: $8,733 in October, $40,356 in November and $13,695 for 1 to 13 December. It is not listed for sale, and its App Store rating is 5.0 from only 2 ratings. Recurring revenue is flat; the November jump has not been repeated so far",
+          "value": "",
+          "source_url": "https://trustmrr.com/startup/tolltracker.md"
         }
       ],
       "trend_data": [],
@@ -4298,6 +4303,133 @@
       ]
     },
     {
+      "id": "hebrew-hand-copy-book",
+      "title": "Hebrew copy-by-hand book: one short text a day",
+      "one_line_pitch": "A paperback with a short Hebrew text on one page and lines to copy it by hand, for adults.",
+      "why_its_hot": "One Korean copy-by-hand book sold over 250,000 copies in six months (Korea Herald, 15 Mar 2025)",
+      "category": "physical product",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 35,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Copy-by-hand books sell in Korea (one title over 250,000 copies in six months), Japan (a 1.5-million-copy tracing series) and the US ($29 scripture journals), and one printed proof is all a test needs, but the Korean figures are from 2024 and 2025, Kyobo's 2026 bestseller report no longer mentions the genre, and nobody has shown that Israelis want one.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: do not sell handwriting practice, which sounds like school. Sell ten quiet minutes a day without a screen: one short text on the right-hand page, lines to copy it on the left, and one line for the buyer's own thought. Make each book one theme and one length (30 or 100 days), not an anthology, so there is a second book to buy when the first is full. It has to lie flat when open, or nobody can write in it."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: Hebrew has a text bank that needs no licence: Kohelet, Mishlei, Tehillim, Pirkei Avot. A secular 'one wise line a day' edition and a traditional one can share the same layout. A second buyer is outside Israel: Hebrew learners and new immigrants, with each line in print letters, in handwriting letters and in translation, printed on demand abroad so nothing ships from Israel. Untested: whether religious buyers will copy verses by hand at all, given the rules on writing and disposing of God's name (a question for a rabbi, not checked)."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Valentin lays out 30 days from one public-domain source himself, has a single proof printed at a local digital printer and notes the price, then copies in it for a week and fixes the line spacing. He shows the photos himself in one group with a price and an order-by date. Ten paid pre-orders from strangers is a pass; under three, drop it."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: tie the book to a count Israelis already keep. A 49-day edition for the Omer, one line of Pirkei Avot a day between Pesach and Shavuot, has a start date, an end date and a reason to finish, and comes back every year. A personal version turns a family's own words into the text: a grandfather's letters, a wedding speech, a bar-mitzvah child's portion, copied out by the grandchildren; that pairs with the blank 'book of your year' and the kids' artwork keepsake book on this dashboard. For business, teachers of Hebrew to new immigrants could order class sets. Untested: every one of these, and whether a dated edition sells outside its few weeks."
+        }
+      ],
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15T00:44:37Z",
+      "hero_image_url": "images/hebrew-hand-copy-book-concept.jpg",
+      "image_credit": "Concept illustration drawn by Claude on 15 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Korea Herald: handwriting books in Korea, Kyobo's figures and a 250,000-copy title, 15 Mar 2025",
+          "url": "https://www.koreaherald.com/article/10440793"
+        },
+        {
+          "label": "Kukinews (Korean): Yes24's first-half 2025 trends, copy-by-hand titles and sales, 10 Jun 2025",
+          "url": "https://www.kukinews.com/article/view/kuk202506100094"
+        },
+        {
+          "label": "Financial News (Korean): Kyobo's 2026 annual bestsellers, with no mention of the genre, 7 Dec 2026",
+          "url": "https://www.fnnews.com/news/202612071355571187"
+        },
+        {
+          "label": "Kinokuniya (Japanese): a Poplar pencil-tracing book, ¥1,047, 'series total 1.5 million copies'",
+          "url": "https://www.kinokuniya.co.jp/f/dsg-01-9784591135570"
+        },
+        {
+          "label": "Cultivate What Matters (US): 'Write the Word' journal, 75 scriptures to write out by hand, $29",
+          "url": "https://cultivatewhatmatters.com/products/write-the-word-journal-prayer"
+        },
+        {
+          "label": "Cultivate What Matters (US): the 'choose your own scripture' version, $29, 20 reviews",
+          "url": "https://cultivatewhatmatters.com/products/write-the-word-journal-choose-your-own"
+        },
+        {
+          "label": "Amazon KDP help: supported languages (Hebrew is listed) and the note on right-to-left paperbacks",
+          "url": "https://kdp.amazon.com/en_US/help/topic/G200673300"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Korea, where the genre is called 'pilsa': Kyobo Book Centre says sales of copy-by-hand books rose 692.8% (the article does not state the period) and new titles went from 57 in 2023 to 81 in 2024. One title, 'One Day One Page' (Wisdom House, released March 2024), 'sold over 250,000 copies in just six months' and was 14th in Kyobo's annual bestseller list. A Kyobo spokesperson says the buyers are 'especially' people in their 20s and 30s (Korea Herald, 15 Mar 2025). Older than 30 days",
+          "value": "",
+          "source_url": "https://www.koreaherald.com/article/10440793"
+        },
+        {
+          "metric": "A second Korean bookseller, Yes24, for the first half of 2025: 113 new copy-by-hand titles in 2023, 181 in 2024 and 180 in the first half of 2025 alone; sales up 138.4% on a year earlier; a vocabulary copy notebook was 7th in the overall list (Kukinews, 10 Jun 2025). The counts differ from Kyobo's because it is a different shop",
+          "value": "",
+          "source_url": "https://www.kukinews.com/article/view/kuk202506100094"
+        },
+        {
+          "metric": "A sign it may have cooled: the report on Kyobo's 2026 annual bestsellers (1 Jan to 30 Nov 2026; Financial News, 7 Dec 2026) says eight of the top ten are novels and does not mention copy-by-hand books at all. No 2026 sales figure for the genre was found in this scan",
+          "value": "",
+          "source_url": "https://www.fnnews.com/news/202612071355571187"
+        },
+        {
+          "metric": "Japan, an older cousin: the publisher's blurb for the fifth volume of Poplar's pencil-tracing books of classic texts (August 2013, ¥1,047, 203 pages) gives 'series total 1.5 million copies'. An old, undated figure, and the reader traces over grey text instead of copying freely (Kinokuniya product page, opened 15 Dec 2026)",
+          "value": "",
+          "source_url": "https://www.kinokuniya.co.jp/f/dsg-01-9784591135570"
+        },
+        {
+          "metric": "US price point: Cultivate What Matters sells 'Write the Word' journals in which the buyer writes out 75 pre-selected scriptures 'in your own hand' over about 152 pages, at $29 list ($20.25 on sale in the stored copy, date unknown). A 'choose your own scripture' version is $29 with 20 reviews. No sales figure; the brand's own line is that it has 'helped thousands of women' since 2015",
+          "value": "",
+          "source_url": "https://cultivatewhatmatters.com/products/write-the-word-journal-prayer"
+        },
+        {
+          "metric": "Competition in Israel: five Hebrew searches on 15 Dec 2026 (two by research agents, three by me) for an adult copy-by-hand book, a Tehillim copying notebook and an adult handwriting workbook returned children's copybooks on Shein, school song sheets and English workbooks, and no Hebrew book of this kind. The search tool is US-based, so this is weak evidence that nobody sells one",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. What an Israeli digital printer charges for one lie-flat proof was not checked. Retail prices seen: ¥1,047 in Japan and $29 in the US.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "KR",
+        "JP",
+        "US"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: the Tanakh and the Mishnah belong to nobody, but modern poems and song lyrics do, as can a particular translation or vocalised edition; the term of copyright for each modern author was not checked in this scan. One of the Korean sellers named in the press is a band's lyrics book, which is licensed material: no lyrics. Do not copy the Korean titles' names or layouts, and Hebrew fonts are often licensed separately for commercial use (not checked).",
+        "Israel: no Israeli demand is shown and the market is small. For traditional buyers, writing verses that contain God's name, and throwing the used book away, raise religious questions that were not checked. Bookshop chains' terms for a self-published title were not checked.",
+        "Printing: the price of a single lie-flat copy in Israel was not checked. Amazon's print-on-demand help page lists Hebrew, but says PDF upload is supported only for nine Western European languages and that standard-colour right-to-left paperbacks are sold only on Amazon.co.jp; its separate page on publishing in Hebrew was not opened, so whether a fixed-layout Hebrew workbook can be printed that way is not confirmed.",
+        "Thin and ageing evidence: the Korean figures are from 2024 and the first half of 2025, the Japanese one from 2013, and Kyobo's 2026 report is silent. This may be a fashion that has passed its peak where it started.",
+        "Easy to copy: there is nothing to protect but the selection and the look, and any Israeli publisher or diary maker can print one."
+      ],
+      "how_to_launch": [
+        "Thirty pages this week: Valentin picks one public-domain source and lays out 30 days himself, text on the right, lines on the left, with a font he is licensed to use.",
+        "One proof copy: he orders a single copy from a local digital printer, asks for a binding that lies flat, and notes the price.",
+        "Use it for a week: he copies in it daily and fixes line spacing, paper that lets ink through and anything that makes writing awkward.",
+        "Pre-orders: Valentin shows the photos himself in one group with a price and an order-by date, and counts paid orders from people who do not know him.",
+        "Second buyer: he shows the proof himself to one teacher of Hebrew to new immigrants and asks whether a class set with handwriting letters would be bought.",
+        "Measure before printing more: print cost against price, pre-orders against the size of the group, and which theme people asked for."
+      ]
+    },
+    {
       "id": "hebrew-bath-wall-learning-posters",
       "title": "Hebrew learning posters that cling to the bath wall",
       "one_line_pitch": "Waterproof alef-bet, English and times-table posters that stick to wet tiles, sold to parents of young children.",
@@ -4306,7 +4438,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 35,
+      "rank": 36,
       "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
@@ -4418,9 +4550,9 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 36,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 37,
+      "rank_change": -1,
+      "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-10T12:43:39Z",
       "hero_image_url": "images/printable-elf-trend.png",
@@ -4531,9 +4663,9 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 37,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 38,
+      "rank_change": -1,
+      "status": "fading",
       "first_seen": "2026-12-09",
       "hero_image_url": "images/meme-shirts-riveroftees.jpg",
       "image_credit": "Product images from riveroftees.com: 'Beer calling...' and 'LOCK IN LIVER DADDY HAD A TOUGH WEEK', two designs the store published on 7 Dec 2026.",
@@ -4629,9 +4761,9 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 38,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 39,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "The format has real reach (5.7M, 4.3M and 1.4M-view reels on one account) and Valentin can make it with tools he already pays for, but Fiverr sellers start at $15 to $125, Israeli studios already list prices, and no revenue for the 'app call-to-action' model was verified.",
       "take": [
@@ -4760,9 +4892,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 39,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 40,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "It costs almost nothing to start and public retainers run from hundreds to thousands of dollars a month, but the only income figure is one writer's own claim, no Israeli demand signal was found, and AI writing tools squeeze the low end.",
       "take": [
@@ -4854,9 +4986,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 40,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 41,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Proven in the UK since 1994 and no specialist turned up in a Hebrew search, but it is physical work that sells your own hours.",
       "take": [
@@ -5031,7 +5163,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 41,
+      "rank": 42,
       "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
@@ -5140,9 +5272,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 42,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 43,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Standard kit in schools abroad, and Israel's primary schools banned phones in February 2026, but the ministry lets phones stay in the bag, schools buy slowly and the leading maker holds patents.",
       "take": [
@@ -5285,9 +5417,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 43,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 44,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A US company sells exactly this at $39 a box plus $75 and up a book, and Hebrew searches found no Israeli service, but the only sales figures are the brand's own, every book is hand work, and do-it-yourself photo albums cap the price.",
       "take": [
@@ -5386,9 +5518,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 44,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 45,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A fast-growing sport, in Israel too, with gifts on sale at £8 to £25, but no sales counts were found and the one padel store with public figures makes about $10,500 a year.",
       "take": [
@@ -5535,9 +5667,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 45,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 46,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A forced change on a known date, accountants charging ₪1,000 and up, and self-serve tools already selling at ₪89 to ₪119 for a neighbouring tax form, but paid help with tax documents may be reserved for licensed representatives and the free government system may be enough.",
       "take": [
@@ -5657,9 +5789,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 46,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 47,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "The free building blocks exist and a Fiverr installer shows people pay for setup, but the local market is small, support is ongoing, and the alert part must never be sold as a safety device.",
       "take": [
@@ -5758,9 +5890,9 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 47,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 48,
+      "rank_change": -1,
+      "status": "fading",
       "first_seen": "2026-12-10",
       "hero_image_url": "images/squishies-osher-ad-store.jpg",
       "image_credit": "Osher Ad store and shelves of its squishy sets at ₪19.90. Photo: Yossi Aloni / Flash 90, via ice.co.il, 12 Nov 2026.",
@@ -5835,6 +5967,14 @@
         {
           "label": "Google blog: Year in Search 2026 announcement, 9 Dec 2026",
           "url": "https://blog.google/products-and-platforms/products/search/year-in-search-2026/"
+        },
+        {
+          "label": "Webtan (Japanese): Simeji's Gen-Z trend ranking for 2026, 11,443 respondents, 1 Dec 2026",
+          "url": "https://webtan.impress.co.jp/n/2026/12/01/53682"
+        },
+        {
+          "label": "Google Japan blog: Year in Search 2026, with a squishy-related list, 9 Dec 2026",
+          "url": "https://blog.google/intl/ja-jp/products/explore-get-answers/year-in-search-2026/"
         }
       ],
       "demand_evidence": [
@@ -5932,6 +6072,16 @@
           "metric": "Google's Year in Search 2026 announcement (9 Dec 2026) names the category in its opening lines, among the year's 'obsessions like NeeDohs and dumpling squishies'. A mention with no rank or figure; the ranked lists were not opened. NeeDoh is another company's brand name. Added by Claude, 14 Dec 2026",
           "value": "",
           "source_url": "https://blog.google/products-and-platforms/products/search/year-in-search-2026/"
+        },
+        {
+          "metric": "Japan, a larger survey than the 50-person list above: Simeji's 'Gen-Z Trend Award 2026' (Webtan, 1 Dec 2026) had 11,443 valid answers from 13-to-29-year-olds, collected in the Simeji keyboard app and online from 15 Oct to 8 Nov 2026, and puts 'squishy Mellojoy' first among the year's viral items. The respondents are the app's own users, and Mellojoy is another company's brand. Added by Claude, 15 Dec 2026",
+          "value": "",
+          "source_url": "https://webtan.impress.co.jp/n/2026/12/01/53682"
+        },
+        {
+          "metric": "Google Japan's Year in Search 2026 (9 Dec 2026, search surges from 1 Jan to 20 Nov) has a list of rising words searched together with 'squishy' (スクイーズ): Mellojoy first, 'パキパキ' (the crackly kind) second, 'butter' third. Search surges, not sales. Added by Claude, 15 Dec 2026",
+          "value": "",
+          "source_url": "https://blog.google/intl/ja-jp/products/explore-get-answers/year-in-search-2026/"
         }
       ],
       "trend_data": [],
@@ -5964,7 +6114,7 @@
         "Build on TikTok and Instagram: both Israeli leaders grew through unboxing and squeeze videos.",
         "Add a physical touchpoint: mall stands and events drive sales for Kiki."
       ],
-      "last_updated": "2026-12-14T18:45:17Z"
+      "last_updated": "2026-12-15T00:44:37Z"
     },
     {
       "id": "proven-niche-app-clone-solo",
@@ -5975,11 +6125,11 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 48,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 49,
+      "rank_change": -1,
+      "status": "fading",
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-14T19:53:10Z",
+      "last_updated": "2026-12-15T00:44:37Z",
       "hero_image_url": "images/app-clone-peak-games-stats.png",
       "image_credit": "Image from @peekly_app's X post of 9 Dec 2026: Peekly's App Store estimates for Peak Games (Toon Blast, Match Factory!, Toy Blast). Peekly estimates, not company figures.",
       "extra_images": [
@@ -6081,6 +6231,10 @@
         {
           "label": "Rork (vendor): 3AK case study, 9 Mar 2026",
           "url": "https://rork.com/blog/3ak-case-study"
+        },
+        {
+          "label": "TrustMRR: a one-person kanji lock-screen app for learners of Japanese, verified revenue",
+          "url": "https://trustmrr.com/startup/japanese-education-app"
         }
       ],
       "demand_evidence": [
@@ -6183,6 +6337,11 @@
           "metric": "A sport app sold through its founders' audience: 3AK (sprint and track training, US, founded December 2025) shows $12,131 monthly recurring revenue from 3,508 active subscriptions and $135,433 in total, verified through RevenueCat, but its data was last updated on 18 Sep 2026 and the page marks the business for sale (TrustMRR). The App Store lists it as '3AK Sprinting', 4.8 from 2.4K ratings, at $6.99 a week to $49.99 a year (copy of 28 Nov 2026). Rork, the no-code builder it was made with, says the founders have about 112K and 42.5K Instagram followers (vendor case study, 9 Mar 2026). The audience did the selling. Added by Claude, 14 Dec 2026",
           "value": "",
           "source_url": "https://trustmrr.com/startup/3ak-track-field"
+        },
+        {
+          "metric": "A one-person app built on a habit people already have: an iPhone app for learners of Japanese, listed on TrustMRR as 'Private Venture' (Singapore, team of 1, bootstrapped; founding date not shown), puts kanji on the lock screen so every glance at the phone is a review, for learners sitting the JLPT levels N5 to N1. $6,531 monthly recurring revenue from 1,371 active subscriptions, $8,081 in the last 30 days and $64,816 in total, verified through a RevenueCat API key (last updated 13 Dec 2026). The page shows no price. Added by Claude, 15 Dec 2026",
+          "value": "",
+          "source_url": "https://trustmrr.com/startup/japanese-education-app"
         }
       ],
       "trend_data": [],
@@ -6234,9 +6393,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 49,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 50,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A US company has sold the format for over a decade at about $9 a box and it suits funny short videos, but the only sales figure is the founders' own claim from early 2025 and the Israeli market is untested.",
       "take": [
@@ -6328,9 +6487,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 50,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 51,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Privacy-bound professions have a real reason to keep recordings off the cloud and the tools are free, but how well they handle Hebrew with several speakers is unproven and the buyers carry strict confidentiality duties.",
       "take": [
@@ -6425,9 +6584,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 51,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 52,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Arrivals are at a record and people already pay for this, but it sells your own hours and needs fluent English and bureaucracy know-how.",
       "take": [
@@ -6508,9 +6667,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 52,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 53,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "The traps are sold in Israel with no service attached and makers abroad run monthly service through local partners, but no price for such a plan was found anywhere and the pest-control licence question is open.",
       "take": [
@@ -6617,9 +6776,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 53,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 54,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "An established paid trade in Britain, and Israeli courts that decide deposit fights on photos and receipts, but no Israeli price or provider was found, nothing obliges anyone to buy a report and most people film the flat on their own phone.",
       "take": [
@@ -6717,9 +6876,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 54,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 55,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "It costs a marker and paper to try and three US sellers publish prices, but there is no revenue figure anywhere, it depends on the performer being funny, and caricaturists already fill this slot at Israeli events.",
       "take": [
@@ -6825,7 +6984,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 55,
+      "rank": 56,
       "rank_change": 0,
       "status": "new",
       "verdict": "maybe",
@@ -6941,7 +7100,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 56,
+      "rank": 57,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -7113,7 +7272,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 57,
+      "rank": 58,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7222,7 +7381,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 58,
+      "rank": 59,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7340,7 +7499,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 59,
+      "rank": 60,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7423,7 +7582,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 60,
+      "rank": 61,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7610,7 +7769,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 61,
+      "rank": 62,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7713,7 +7872,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 62,
+      "rank": 63,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7848,7 +8007,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 63,
+      "rank": 64,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7993,7 +8152,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 64,
+      "rank": 65,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8085,7 +8244,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 65,
+      "rank": 66,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8176,7 +8335,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 66,
+      "rank": 67,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8324,7 +8483,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 67,
+      "rank": 68,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8348,7 +8507,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-14T00:50:32Z",
+      "last_updated": "2026-12-15T00:44:37Z",
       "hero_image_url": "images/puffy-sticker-swap-albums-grok.jpg",
       "image_credit": "AI concept images generated by Idea Hunter on 10 Dec 2026 from the idea's description. They show the idea, not real product, seller or source.",
       "extra_images": [
@@ -8382,6 +8541,10 @@
         {
           "label": "DIME (Japanese): Bonbon Drop shipments and prices on its product card, 13 Nov 2026",
           "url": "https://dime.jp/genre/2166525/"
+        },
+        {
+          "label": "Webtan (Japanese): Simeji's Gen-Z trend ranking for 2026, sticker albums third, 1 Dec 2026",
+          "url": "https://webtan.impress.co.jp/n/2026/12/01/53682"
         }
       ],
       "demand_evidence": [
@@ -8419,6 +8582,11 @@
           "metric": "Update, 14 Dec 2026, two figures that do not agree: Diamond Visionary (11 Dec 2026), summarising Nikkei Trendy's hit products of 2026, says the Bonbon Drop Sticker line has passed 45 million sheets in total and ranks it third; DIME's product card (13 Nov 2026) says shipments of 'over 34 million' and gives prices of ¥418 to ¥770. Either way it is well above the 15 million of February recorded above. It is one maker's product (Q-LiA), so it shows demand for the format, not a design to copy",
           "value": "",
           "source_url": "https://www.diamondv.jp/article/a8og8FNko6UbLxbqWxuiJ6"
+        },
+        {
+          "metric": "Update, 15 Dec 2026: Simeji's 'Gen-Z Trend Award 2026' (Webtan, 1 Dec 2026; 11,443 valid answers from 13-to-29-year-olds, 15 Oct to 8 Nov 2026) ranks 'sticker albums' (シール帳) third and Bonbon Drop stickers fourth among the year's viral items. A popularity survey of one app's users, not sales, but it names the album itself and not only the stickers",
+          "value": "",
+          "source_url": "https://webtan.impress.co.jp/n/2026/12/01/53682"
         }
       ],
       "trend_data": [],
@@ -8455,7 +8623,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 68,
+      "rank": 69,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8542,7 +8710,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 69,
+      "rank": 70,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8633,7 +8801,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 70,
+      "rank": 71,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8702,7 +8870,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 71,
+      "rank": 72,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8771,7 +8939,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 72,
+      "rank": 73,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8845,7 +9013,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 73,
+      "rank": 74,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8914,7 +9082,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 74,
+      "rank": 75,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -8970,7 +9138,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 75,
+      "rank": 76,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -9039,7 +9207,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 76,
+      "rank": 77,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -9102,7 +9270,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 77,
+      "rank": 78,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -9170,7 +9338,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 78,
+      "rank": 79,
       "rank_change": -1,
       "status": "fading",
       "verdict": "skip",
@@ -9255,7 +9423,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 79,
+      "rank": 80,
       "rank_change": -1,
       "status": "fading",
       "verdict": "skip",
