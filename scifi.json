@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T21:44:52Z",
-  "previous_scan_at": "2026-12-14T15:45:44Z",
-  "scan_id": "scifi_2026-12-14_2144_claude",
+  "generated_at": "2026-12-15T03:52:54Z",
+  "previous_scan_at": "2026-12-14T21:44:52Z",
+  "scan_id": "scifi_2026-12-15_0352_claude",
   "setups": [
     {
       "id": "robot-portrait-sketch-booth",
@@ -301,6 +301,79 @@
       "last_updated": "2026-12-13T16:24:40Z"
     },
     {
+      "id": "ferrofluid-desk-display",
+      "title": "Black magnetic liquid that grows spikes in a glass on your desk",
+      "direction": "desk & workspace",
+      "one_line": "A sealed glass bottle holding a black liquid that follows a magnet, rises into spikes and falls back; some versions dance to music, some carry an engraved base as a gift.",
+      "scifi_feel": "A black liquid that reaches towards your hand and bristles into spikes looks like living alien matter kept in a specimen jar.",
+      "real_proof": "A US Etsy shop has sold them since 2018 with a visible sales count; a US science-toy shop and a Chinese maker on Tindie list them today with stock.",
+      "price_note": "Etsy, US shop (stored copy of 26 Sep 2026): $26.99 for a mini bottle to $116.09 for the largest, on a 10% sale; engraved gift versions $94.49 to $99.90. Etsy, second US shop, 14 Dec 2026: a kit with two magnets $29.40. Tindie, China: music-reactive versions $98.88 and $105.87. Wholesale cost not checked.",
+      "rank": 5,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "One US shop shows 4,470 sales since 2018 and prices its engraved gift version about 3.5 times its plain mini bottle (my arithmetic); cheap ready-made versions are on every marketplace, and whether a home-made bottle stays clear over the years was not checked.",
+      "business_angle": "Opinion: do not try to make the liquid. Buy sealed bottles ready-made and sell the gift: a base engraved in Hebrew for an anniversary, a graduation, an army discharge or an office desk. The US shop's price list suggests the engraving is where the money is, not the bottle.",
+      "israel_note": "Opinion: small and light, and a Hebrew engraving is something a foreign seller will not do well. One Hebrew search in this run showed no Israeli seller, which is a thin check. Rules for importing and posting a sealed oil-based liquid, and how the bottle behaves in a hot Israeli summer, were not checked.",
+      "cheap_test": "Buy one ready-made sealed bottle, film 15 seconds of the spikes following a magnet, and post the clip yourself with a Hebrew engraved-gift offer and a price; count how many people ask to order.",
+      "evidence": [
+        {
+          "fact": "Etsy shop MTRDesignsStore (Auburn, Alabama), stored copy of 26 Sep 2026: 4,470 sales, 4.9 stars from 1,017 reviews, on Etsy since 2018; a \"Ferrofluid Displays\" section with 6 items at $26.99 to $116.09 on a 10% sale (shop total, not revenue)",
+          "source_url": "https://www.etsy.com/shop/MTRDesignsStore",
+          "checked": "page"
+        },
+        {
+          "fact": "Same shop, same copy: personalised engraved anniversary, wedding and graduation versions at $94.49 to $99.90 (list $104.99 to $111.00) against $26.99 for the plain 30 ml mini; the shop says its items are handmade in the US",
+          "source_url": "https://www.etsy.com/shop/MTRDesignsStore",
+          "checked": "page"
+        },
+        {
+          "fact": "Etsy shop TheSTEMsource (Philadelphia), page with activity up to 14 Dec 2026: a ferrofluid display kit with 2 magnets at $29.40 with free shipping, \"Over 20 people have this in their cart\"; the shop shows 134 sales since 2020",
+          "source_url": "https://www.etsy.com/shop/TheSTEMsource",
+          "checked": "page"
+        },
+        {
+          "fact": "Tindie seller YIHANG (Guangzhou, China), opened 15 Dec 2026: a music-reactive ferrofluid display at $105.87 with 2 to 5 in stock per colour and a second listing at $98.88; the store shows 171 orders and 3 reviews in total",
+          "source_url": "https://www.tindie.com/products/yihang/interactive-ferrofluid-rhythm-display",
+          "checked": "page"
+        },
+        {
+          "fact": "Search results list many ferrofluid Bluetooth speakers on eBay, Walmart and Newegg; those pages refused the fetch, so no price or sales figure from them was checked",
+          "source_url": "https://www.ebay.de/itm/166181774729",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Etsy: MTRDesignsStore shop",
+          "url": "https://www.etsy.com/shop/MTRDesignsStore"
+        },
+        {
+          "label": "Etsy: TheSTEMsource shop",
+          "url": "https://www.etsy.com/shop/TheSTEMsource"
+        },
+        {
+          "label": "Tindie: YIHANG ferrofluid rhythm display",
+          "url": "https://www.tindie.com/products/yihang/interactive-ferrofluid-rhythm-display"
+        }
+      ],
+      "risks": [
+        "IP: other makers' model names, bottle shapes, photos and engraving layouts are theirs; use your own names and artwork. Whether any patent covers a current display design was not checked.",
+        "Israel: import and postal rules for a sealed oil-based liquid, and Israeli consumer-product rules for a decor item with a strong magnet, were not checked.",
+        "Safety: strong magnets and a glass bottle of staining liquid are not for small children; it has to be sold as desk decor for adults, with a clear warning.",
+        "Quality: whether cheap bottles stain or cloud over time, and what a seller owes the buyer when they do, was not checked.",
+        "Commodity: the plain bottle is sold everywhere; only the personalised gift has a reason to cost more. Sales counts are Etsy shop totals, not revenue."
+      ],
+      "related_ideas": [
+        "music-memory-gifts",
+        "hebrew-book-embosser-personalised"
+      ],
+      "image": "images/scifi/ferrofluid-desk-display.svg",
+      "image_credit": "Concept illustration drawn by Claude, 15 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15T03:52:54Z"
+    },
+    {
       "id": "hiking-exoskeleton-rental",
       "title": "Powered hiking exoskeleton, rented by the day",
       "direction": "wearable",
@@ -308,8 +381,8 @@
       "scifi_feel": "Strap-on powered legs are straight out of every power-armour story.",
       "real_proof": "A Decathlon mountain store in the French Alps rents one by the day through the Lokki platform.",
       "price_note": "Maker lists models at $999 to $1,999. Rental seen at €65 for up to 24 hours in France.",
-      "rank": 5,
-      "status": "stable",
+      "rank": 6,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "A real store already rents it, and about 30 rental days at that rate equal the top model's list price (my arithmetic); liability is the hard part.",
@@ -363,8 +436,8 @@
       "scifi_feel": "A machine arm filming you on its own feels like a film-set future brought to a wedding hall.",
       "real_proof": "Photo-booth companies in Canada, the US and the UK sell it as a standard package.",
       "price_note": "Hire seen at $3,499 plus HST from a Toronto firm and from $4,500 from a Vancouver vendor (both Canadian). One arm kit listed at $8,200.",
-      "rank": 6,
-      "status": "stable",
+      "rank": 7,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Highest ticket per event on this page; a handful of bookings at foreign prices would cover the arm (my arithmetic, camera and lights extra), but it is the most capital up front.",
@@ -423,8 +496,8 @@
       "scifi_feel": "Flipping a row of guarded switches to start the engines is the launch sequence from every spaceship cockpit.",
       "real_proof": "Small Etsy shops in Canada and the US sell them today with visible sales counts; hobbyists also publish their own builds.",
       "price_note": "Etsy, 13 Dec 2026: single panels $45 to $179.75; a set of three flight panels $115; a two-screen cockpit module $778.50 (a pre-order ad). Parts cost not checked.",
-      "rank": 7,
-      "status": "stable",
+      "rank": 8,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Small shops visibly sell these at about $60 to $180 each (one shows 456 sales since 2024); it needs soldering and case-making skill, and nearly all buyers are abroad.",
@@ -503,6 +576,103 @@
       "last_updated": "2026-12-13T03:46:02Z"
     },
     {
+      "id": "live-led-transit-map",
+      "title": "Wall map where tiny lights show every train, live",
+      "direction": "displays",
+      "one_line": "A framed circuit board shaped like a rail or metro map, with one small light per station that turns on as a real train arrives, fed over Wi-Fi.",
+      "scifi_feel": "A glowing wall map on which the whole city's trains move as points of light is the control-room board of a future transport authority, hung in a living room.",
+      "real_proof": "A UK company sells eight versions today from its own store and on Tindie, and a museum design store stocks its New York board; hobbyists in Sydney and Boston published their own builds in 2026.",
+      "price_note": "Maker's UK store, 15 Dec 2026: £99 for a single-line board to £249 for the large London board, with a 10% winter coupon. Tindie: $150 for the small London board. Hobby build in Boston: hardware \"between $50 and $180\" (the article's wording). Cost of making a board in small runs not checked.",
+      "rank": 9,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "One small company sells eight boards at £99 to £249 and a museum store carries one; the only sales count seen is 10 orders on Tindie, and it takes circuit-board design plus a live train feed that this run could not confirm for Israel.",
+      "business_angle": "Opinion: an Israeli edition does not exist as far as one Hebrew search shows: the national rail map or one light-rail line, for rail fans, offices and commuters' gifts. A simpler first product is a board with no live feed at all, where the lights just run the timetable.",
+      "israel_note": "Opinion: the board is the easy part; the feed is the question. The unofficial Israel Railways package read in this run gives timetables and a delay figure, not train positions, and the open public-transport project pages read did not say whether trains are covered. Needs checking before any money is spent.",
+      "cheap_test": "Draw the Israeli rail map as a one-page picture of the board with a price on it, post it yourself in one Israeli rail-fan or maker group, and count how many people ask to buy.",
+      "evidence": [
+        {
+          "fact": "Traintrackr (RGTec Ltd, Tonbridge, England), own store opened 15 Dec 2026: eight boards at list prices of £99 (single London line) to £249 (large London board, large UK and Ireland map), with a 10% coupon; \"Ships from the US & UK\"",
+          "source_url": "https://www.traintrackr.co.uk",
+          "checked": "page"
+        },
+        {
+          "fact": "Same maker, earlier version of its large London board: 400 × 300 mm, 373 RGB LEDs, ESP32, \"Receives live data over WiFi\", \"Connects to our server every minute\"; reviews on the page dated March 2024 to December 2025; no operator licence is mentioned on the page",
+          "source_url": "https://www.traintrackr.co.uk/product/tfl5",
+          "checked": "page"
+        },
+        {
+          "fact": "Tindie, same maker: small London board (200 × 150 mm, 333 station lights) at $150, \"Only 10 left in stock\"; the seller shows 10 orders and 1 review in total on Tindie",
+          "source_url": "https://www.tindie.com/products/traintrackruk/london-underground-live-led-map/",
+          "checked": "page"
+        },
+        {
+          "fact": "MoMA Design Store lists the same maker's New York subway board (599 LEDs) as in stock, origin China, designed 2023 (stored copy, date unknown; price shown only in a local currency and not used here)",
+          "source_url": "https://store.moma.org/en-mu/products/traintrackr-nyc-subway-circuit-board-2",
+          "checked": "page"
+        },
+        {
+          "fact": "element14 community, 13 May 2026: a hobbyist's Sydney rail map on a 30 × 30 cm board with 291 LEDs and an ESP32, fed by the state's public live data; 1,464 views; a personal build, not for sale",
+          "source_url": "https://community.element14.com/challenges-projects/project14/spring-clean/b/spring-clean-projects-2026/posts/sydney-rail-network-live-map",
+          "checked": "page"
+        },
+        {
+          "fact": "Hackster (stored copy, undated, \"4 months ago\"): an open-source Boston line board by Thomas Underwood; \"total hardware costs typically fall between $50 and $180\"; design files published for others to make their own",
+          "source_url": "https://www.hackster.io/news/using-a-custom-pcb-as-a-live-transit-display-83bf1440e22f",
+          "checked": "page"
+        },
+        {
+          "fact": "PyPI, israel-rail-api 0.1.5 (24 Apr 2026): \"a unofficial wrapping of the API of Israeli Rail network\"; it returns scheduled times and a departure delay, not train positions",
+          "source_url": "https://pypi.org/project/israel-rail-api/",
+          "checked": "page"
+        },
+        {
+          "fact": "Search results also list two sellers of LED wall displays that name the aircraft overhead (one \"handmade in the UK\"); their pages were not opened in this run and no figure was checked",
+          "source_url": "https://nearestplane.com/",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Traintrackr: UK store",
+          "url": "https://www.traintrackr.co.uk"
+        },
+        {
+          "label": "Tindie: Traintrackr London board",
+          "url": "https://www.tindie.com/products/traintrackruk/london-underground-live-led-map/"
+        },
+        {
+          "label": "element14: Sydney rail live map build",
+          "url": "https://community.element14.com/challenges-projects/project14/spring-clean/b/spring-clean-projects-2026/posts/sydney-rail-network-live-map"
+        },
+        {
+          "label": "Hackster: open-source Boston transit board",
+          "url": "https://www.hackster.io/news/using-a-custom-pcb-as-a-live-transit-display-83bf1440e22f"
+        },
+        {
+          "label": "PyPI: israel-rail-api (unofficial)",
+          "url": "https://pypi.org/project/israel-rail-api/"
+        }
+      ],
+      "risks": [
+        "IP: an operator's map design, line colours as a set, logo and name can be protected, and none of the seller pages read says whether a licence was taken. Draw your own layout from geography, use no operator logo, and ask the operator before selling. Not checked with a lawyer.",
+        "Israel: no confirmed open feed of live train positions; an unofficial interface can be closed without notice, and its terms of use were not checked.",
+        "Running cost: the boards read above call the seller's own server every minute, so the seller has to keep a server alive for as long as buyers own the board.",
+        "Skill and stock: circuit-board design, small-run manufacturing and returns of faulty boards; minimum order sizes not checked.",
+        "Product rules: a mains adapter sold in Israel needs the right approval mark; not checked."
+      ],
+      "related_ideas": [
+        "race-finisher-route-prints",
+        "connected-family-message-box",
+        "home-red-alert-lamp"
+      ],
+      "image": "images/scifi/live-led-transit-map.svg",
+      "image_credit": "Concept illustration drawn by Claude, 15 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15T03:52:54Z"
+    },
+    {
       "id": "switchable-privacy-glass-film",
       "title": "Glass that turns from clear to frosted at a switch",
       "direction": "buildings & spaces",
@@ -510,7 +680,7 @@
       "scifi_feel": "A window that fogs over on command is the cabin wall of a starship and the boardroom of every near-future thriller.",
       "real_proof": "Priced and fitted by window-film installers in the US and UK; a listed smart-glass maker's Tel Aviv page says it works across Israel through local installers.",
       "price_note": "US guides: film alone about $25 to $75 per square foot; fitted on existing glass about $70 to $175 per square foot. UK guide: film £350 to £600 per square metre. No Israeli price found; the maker's Tel Aviv page is quote-only.",
-      "rank": 8,
+      "rank": 10,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -595,7 +765,7 @@
       "scifi_feel": "A fake window with fake daylight is how people live in the underground shelters and deep-space cabins of every space-colony story.",
       "real_proof": "Sold now by a major lighting brand in Europe (since June 2026) and by smart-light makers in the US, including on Amazon; reviewed hands-on by a Swiss shop and a German tech site in autumn 2026.",
       "price_note": "Europe: from €499.99. Switzerland: CHF 499 and CHF 699. US: $399.99 for a 21-inch round one, $249 for two cheaper models. A UK architectural panel is listed at £3,109.90. One Alibaba listing: $60 to $240 a piece, minimum 5, size and supplier not stated. No Israeli price checked.",
-      "rank": 9,
+      "rank": 11,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -681,7 +851,7 @@
       "scifi_feel": "Talking to your house and having it reason back is the ship's computer, in a flat.",
       "real_proof": "Home Assistant documents a fully local voice pipeline and sells a $59 voice puck; hobbyists post complete builds.",
       "price_note": "Voice puck $59 at launch. The AI model needs a spare PC or mini computer; cost depends on the build and was not quoted.",
-      "rank": 10,
+      "rank": 12,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -744,7 +914,7 @@
       "scifi_feel": "The portable hacker terminal from cyberpunk novels, sitting on a kitchen table.",
       "real_proof": "Raspberry Pi publishes its own build guide; maker sites cover new builds regularly.",
       "price_note": "No standard price: builds range from a mint tin to a mini PC. Not quoted.",
-      "rank": 11,
+      "rank": 13,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -767,6 +937,11 @@
           "fact": "Hackaday, April 2026: reader debate over a new build, a sign of an active scene",
           "source_url": "https://hackaday.com/2026/04/20/cyberdeck-build-gets-closer-to-regular-laptop-than-most/",
           "checked": "excerpt"
+        },
+        {
+          "fact": "Raspberry Pi news, 14 Dec 2026: a new official how-to, \"Make a Raspberry Pi-powered cyberdeck\" by Rob Miles, with four example builds and 3D-printed cases made in a case-editor tool; parts are named without prices (checked 15 Dec 2026)",
+          "source_url": "https://www.raspberrypi.com/news/make-a-raspberry-pi-powered-cyberdeck/",
+          "checked": "page"
         }
       ],
       "source_links": [
@@ -777,12 +952,17 @@
         {
           "label": "¡Hola!: cyberdecks trend piece",
           "url": "https://www.hola.com/us/lifestyle/20260604905564/cyberdecks-it-item-tech-girls-diy-portable-computers/"
+        },
+        {
+          "label": "Raspberry Pi: make a Raspberry Pi-powered cyberdeck (14 Dec 2026)",
+          "url": "https://www.raspberrypi.com/news/make-a-raspberry-pi-powered-cyberdeck/"
         }
       ],
       "risks": [
         "IP: no film or game prop replicas and no game logos on cases.",
         "Israel: shipping electronics with batteries abroad is restricted; sell passive parts only. Carrier rules not checked.",
-        "No sales figure found anywhere; the demand signal is attention, not revenue."
+        "No sales figure found anywhere; the demand signal is attention, not revenue.",
+        "An official guide with its own printable case designs (seen 15 Dec 2026) may lower what a builder will pay for a plain printed shell."
       ],
       "related_ideas": [
         "laser-cut-tabletop-accessories",
@@ -791,7 +971,7 @@
       "image": "images/scifi/cyberdeck-case-computer.svg",
       "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
       "first_seen": "2026-12-13",
-      "last_updated": "2026-12-13T02:54:19Z"
+      "last_updated": "2026-12-15T03:52:54Z"
     },
     {
       "id": "projection-mapped-dinner-table",
@@ -801,7 +981,7 @@
       "scifi_feel": "Your plate becoming a moving world is the simulation room of space fiction, with cutlery.",
       "real_proof": "Running as ticketed dinners in Los Angeles, New York, Dubai, Singapore and South Africa.",
       "price_note": "Tickets around $175 to $200 a head in the US. A full room is quoted at $50,000 to $150,000 by one studio guide.",
-      "rank": 12,
+      "rank": 14,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -860,7 +1040,7 @@
       "scifi_feel": "A sheet of \"paper\" that rewrites itself is the smart paper from near-future films.",
       "real_proof": "Sold by the maker and through electronics retailers in the US, UK and Germany.",
       "price_note": "About $139 to $150 retail. The maker offers wholesale at $92 a unit for 150 or more.",
-      "rank": 13,
+      "rank": 15,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -917,7 +1097,7 @@
       "scifi_feel": "A memory you can peer into from the side is the hologram keepsake of film.",
       "real_proof": "Sold directly by the maker in three sizes, from a pocket frame to a 27-inch studio display.",
       "price_note": "Pocket model $199 on the maker's product page (another page says from $225). The 16-inch model is $3,000.",
-      "rank": 14,
+      "rank": 16,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -970,7 +1150,7 @@
       "scifi_feel": "A bathroom mirror that briefs you on your day while you brush your teeth is the morning routine of every near-future story.",
       "real_proof": "A US glass maker sells the mirror glass cut to size and complete framed mirrors, shipping worldwide; Chinese factories list finished touchscreen mirrors from one unit; the software is free and open source.",
       "price_note": "US maker: mirror glass alone from $23 (no size attached); one 'Custom Smart Mirror' line shows $9,351.93 with no size or spec; its complete-mirror page shows no real price. A trade site says $150 to over $5,000 and names no source. No Israeli price checked.",
-      "rank": 15,
+      "rank": 17,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -1051,7 +1231,7 @@
       "scifi_feel": "A clear dome standing on bare desert is the first habitat of every off-world colony story.",
       "real_proof": "Bookable as desert rooms in Texas and in Wadi Rum, Jordan, and as a stay in Australia; a 10-foot party version is sold online in the US.",
       "price_note": "Stays: from $199 a night in Texas (2019); Wadi Rum from about $211 a night or $250 to $350 (one page gives both). A 10-foot party bubble is listed at $1,270 in the US. No Israeli stay or price found.",
-      "rank": 16,
+      "rank": 18,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -1129,7 +1309,7 @@
       "scifi_feel": "A sweet stall with nobody in it, only an arm working behind glass, is the automated street vendor of future-city stories.",
       "real_proof": "On sale from a US vending dealer and from Chinese factories; a 12-machine route in US malls is listed for sale.",
       "price_note": "About $4,600 to $5,800 factory-direct before freight and duty (a pricing site's tracking); $15,293.99 from a US dealer. A serving is S$3 on average in Singapore by the maker's own release. No Israeli price found.",
-      "rank": 17,
+      "rank": 19,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1206,7 +1386,7 @@
       "scifi_feel": "Retro-future: the mechanical wall of text from a 1970s space station.",
       "real_proof": "The maker reports $5 million in pre-orders for its smaller model and is shipping in the US and Europe.",
       "price_note": "Smaller model $1,099 from 1 Sep 2026 ($1,269 framed). The large one was listed at $3,499 in a March 2026 deal.",
-      "rank": 18,
+      "rank": 20,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1257,6 +1437,58 @@
       "last_updated": "2026-12-13T02:54:19Z"
     },
     {
+      "id": "nixie-tube-wristwatch",
+      "title": "Wristwatch that shows the time on glowing glass tubes",
+      "direction": "wearable",
+      "one_line": "A handmade wristwatch whose face is a pair of small glass display tubes that light up with the time.",
+      "scifi_feel": "Numerals glowing inside tiny glass tubes on your wrist is the instrument of an engineer from a future imagined in the 1960s.",
+      "real_proof": "A maker in Ukraine sells them on Etsy today, with a visible sales count and reviews from this month.",
+      "price_note": "Etsy, Ukraine, 15 Dec 2026: $317 to $755 a watch with free shipping across the shop's tube and retro-display watches, on the part of the page read; the nixie-tube models seen were $343 to $454. Parts cost not checked.",
+      "rank": 21,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "skip",
+      "verdict_reason": "One shop shows 1,080 sales at $317 to $755 a watch, so people do pay; it rests on specialist miniature electronics and on a supply of vintage tubes that was not checked.",
+      "business_angle": "Opinion: not a business to copy without years of electronics practice. What it shows is that a handmade retro-future object can sell at several hundred dollars from a small shop far from its buyers.",
+      "israel_note": "Opinion: nothing Israel-specific. A watch with a rechargeable battery posted abroad may fall under carrier battery rules; the battery type and the rules were not checked.",
+      "cheap_test": "Read the 20 newest reviews on the shop page and note what buyers praise and what breaks; an hour that tells you whether any simpler object could earn the same reaction.",
+      "evidence": [
+        {
+          "fact": "Etsy shop NixoidStore (Ukraine, Star Seller), page with reviews up to 14 Dec 2026: 1,080 sales, 4.9 stars from 349 reviews, 8 years on Etsy; wristwatches with nixie, numitron, VFD and retro LED displays at $317 to $755 with free shipping on the part of the page read; nixie-tube models seen at $343 to $454 (shop total, not revenue)",
+          "source_url": "https://www.etsy.com/shop/NixoidStore",
+          "checked": "page"
+        },
+        {
+          "fact": "Same shop: one $454 model showed \"11 people have this in their cart\"; several one-off watches showed \"Only 1 left\"; 32 items in its nixie-tube watch section",
+          "source_url": "https://www.etsy.com/shop/NixoidStore",
+          "checked": "page"
+        },
+        {
+          "fact": "Search results list desk clocks built on the same tubes from several Etsy and eBay sellers; those pages were not opened and no price was checked",
+          "source_url": "https://www.etsy.com/listing/755544572",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Etsy: NixoidStore shop",
+          "url": "https://www.etsy.com/shop/NixoidStore"
+        }
+      ],
+      "risks": [
+        "IP: the maker's case designs and model names are its own; do not copy them. Not checked for registered designs.",
+        "Israel: posting a battery-powered device abroad, and import of vintage tubes, were not checked.",
+        "Supply: the tubes are old stock; how many remain and at what price was not checked.",
+        "Skill: these tubes need a high-voltage supply squeezed into a wrist-sized case (general knowledge, not from the shop page); a fault is a safety matter, not a refund.",
+        "The sales count is an Etsy shop total, not revenue, and covers all the shop's watch types."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/nixie-tube-wristwatch.svg",
+      "image_credit": "Concept illustration drawn by Claude, 15 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15T03:52:54Z"
+    },
+    {
       "id": "ar-glasses-private-big-screen",
       "title": "Sunglasses that hang a cinema screen in front of you",
       "direction": "wearable",
@@ -1264,7 +1496,7 @@
       "scifi_feel": "A screen only you can see, pinned in the air, is the heads-up display of every pilot film.",
       "real_proof": "On sale now from the maker and big electronics retailers.",
       "price_note": "$599 after a permanent $50 cut in April 2026.",
-      "rank": 19,
+      "rank": 22,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1308,7 +1540,7 @@
       "scifi_feel": "A far-away person standing in a glowing booth and talking to the room is the hologram call from every space saga.",
       "real_proof": "A Dutch maker publishes purchase prices; a French agency publishes rental rates; a Dutch booking site lists a one-hour act with the box.",
       "price_note": "To buy (Netherlands, before VAT and content): from €4,500 for a 22-inch tabletop to €25,000 for the 86-inch life-size. To rent (France): €1,500 to €5,000 per event. One-hour booked act (Netherlands): €2,250 before VAT. A US maker: $29,000 to $65,000 full-size, $5,900 tabletop (2024 article).",
-      "rank": 20,
+      "rank": 23,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1386,7 +1618,7 @@
       "scifi_feel": "A walking, waving android at a shop opening is the oldest robot dream there is.",
       "real_proof": "A whole rental market exists in China, with dedicated booking platforms.",
       "price_note": "China day rates fell from about 30,000 yuan in early 2025 to about 3,000 yuan by May 2026. The robot starts near 95,000 yuan there.",
-      "rank": 21,
+      "rank": 24,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1440,7 +1672,7 @@
       "scifi_feel": "Ordering from a machine that talks back and hands you a drink is the lounge deck of a space liner.",
       "real_proof": "Offered for event hire in the US, the UK and Germany; a unit by a company an Israeli paper calls Israeli was shown at a Jaffa event in 2021 and described as available to rent.",
       "price_note": "UK guide: a robot-arm bar hires at £2,000 to £5,000 a day. A New York service using a cocktail machine plus human bartenders charges $55 to $225 per guest, $1,500 minimum. No purchase price for any machine and no Israeli price found.",
-      "rank": 22,
+      "rank": 25,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -1518,7 +1750,7 @@
       "scifi_feel": "Lights assembling into a figure overhead is the alien-arrival scene, booked for a wedding.",
       "real_proof": "Sold as fixed-price wedding packages in the UK and by many US operators.",
       "price_note": "UK wedding packages from £6,500. US guides put small shows at $200 to $500 per drone.",
-      "rank": 23,
+      "rank": 26,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1563,7 +1795,7 @@
       "scifi_feel": "Furniture that silently makes art by itself belongs in a starship lounge.",
       "real_proof": "Sold by the maker in sizes from a desktop piece to hardwood tables.",
       "price_note": "From $690 for the smallest desktop piece to $12,750 for a carved hardwood table.",
-      "rank": 24,
+      "rank": 27,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1607,8 +1839,8 @@
       "scifi_feel": "A small glowing figure that floats beside your screen and talks back is the ship's computer given a face.",
       "real_proof": "A US electronics chain lists one at $99, and two tech sites wrote about it in October and November 2025; one of them tested it. Whether it is in stock today is not shown on the listing.",
       "price_note": "$99 for the hardware in the US (store listing and two 2025 articles). The maker's AI subscription costs extra: \"as much as $49 a month\" per a Nov 2025 review. A larger 8-inch rival had no price announced in Jan 2026.",
-      "rank": 25,
-      "status": "new",
+      "rank": 28,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
       "verdict_reason": "Real and only $99, but it is sold only in the US, works only with the maker's app and subscription, and no page shows anyone except the maker being paid for it.",
@@ -1681,6 +1913,66 @@
       "last_updated": "2026-12-14T03:43:58Z"
     },
     {
+      "id": "spinning-led-volumetric-display",
+      "title": "Spinning LED panels that draw a 3D shape in mid-air",
+      "direction": "displays",
+      "one_line": "Small LED panels spin fast under a clear dome, and the blur adds up to a solid-looking 3D image you can walk around.",
+      "scifi_feel": "A glowing three-dimensional object hanging inside a glass dome, seen from every side, is the tabletop star map of a starship bridge.",
+      "real_proof": "Built by named makers: one published a new version in November 2026 with software and printable parts online, and another showed a version meant to cost under $50.",
+      "price_note": "Not on sale anywhere this run looked. One hobby version was built to \"keep the cost under $50\" (the article's wording, no parts list). Parts cost of the larger build not quoted.",
+      "rank": 29,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "skip",
+      "verdict_reason": "Real and striking, with the maker's software and printable parts online; nobody was found being paid for one, and a fast-spinning home-built device is a safety and returns problem.",
+      "business_angle": "Opinion: no cheap business here today. The one use is as a prop: built once from the published files, it would stop people at a stand or in a video.",
+      "israel_note": "Opinion: nothing Israel-specific. Selling a home-built motorised mains device to consumers in Israel would need safety approval; not checked.",
+      "cheap_test": "Run the simulator the maker published on your computer for an hour and decide whether the build is within your skills, before buying any part.",
+      "evidence": [
+        {
+          "fact": "Hackaday, 5 Nov 2026: \"Vortex\" by the maker AncientJames, two back-to-back LED panels spun at high speed and driven by a Raspberry Pi 4; software, a simulator and CAD models for the printed parts are on GitHub; no price and no kit mentioned",
+          "source_url": "https://hackaday.com/2026/11/05/stunning-volumetric-3d-display-goes-for-a-spin/",
+          "checked": "page"
+        },
+        {
+          "fact": "CircuitDigest, 6 Nov 2026, on the same build: the image \"hangs in a volume you can walk around\"; no size, speed or cost given",
+          "source_url": "https://circuitdigest.com/news/vortex-spins-two-led-panels-on-a-raspberry-pi-4-into-a-true-volumetric-3d-display",
+          "checked": "page"
+        },
+        {
+          "fact": "Tom's Hardware, 19 Feb 2024: an earlier build by the same maker (James Brown) whose panels reach 600 RPM",
+          "source_url": "https://www.tomshardware.com/uk/raspberry-pi/this-raspberry-pi-volumetric-display-is-a-new-spin-on-led-3d-animations",
+          "checked": "page"
+        },
+        {
+          "fact": "Hackster (undated on the copy read, \"7 months ago\"): a YouTube maker spins a flat 16x16 LED matrix at roughly 500 RPM and aimed to \"keep the cost under $50\"; no parts list, nothing for sale",
+          "source_url": "https://www.hackster.io/news/build-your-own-3d-volumetric-display-for-under-50-9709a9b0a892",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Hackaday: Vortex volumetric display",
+          "url": "https://hackaday.com/2026/11/05/stunning-volumetric-3d-display-goes-for-a-spin/"
+        },
+        {
+          "label": "Hackster: volumetric display for under $50",
+          "url": "https://www.hackster.io/news/build-your-own-3d-volumetric-display-for-under-50-9709a9b0a892"
+        }
+      ],
+      "risks": [
+        "IP: the pages read do not state a licence for the published software and printable parts; check it before selling anything built from them.",
+        "Israel: safety approval for a home-built motorised device sold to consumers was not checked.",
+        "Safety: panels spinning at hundreds of turns a minute need a closed guard; one failure in a customer's home is the end of the business.",
+        "No sales evidence at all: attention only."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/spinning-led-volumetric-display.svg",
+      "image_credit": "Concept illustration drawn by Claude, 15 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15T03:52:54Z"
+    },
+    {
       "id": "zero-gravity-workstation",
       "title": "Reclined workstation with the screens above you",
       "direction": "desk & workspace",
@@ -1688,7 +1980,7 @@
       "scifi_feel": "The pilot couch from a deep-space cockpit, used for spreadsheets.",
       "real_proof": "Built to order by a US maker; a reviewer has used one daily for years.",
       "price_note": "$3,595 to $15,995 according to a review of the maker's range.",
-      "rank": 26,
+      "rank": 30,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1733,7 +2025,7 @@
       "scifi_feel": "Borrowing a robot body to go to work is pure science fiction, serving coffee in Tokyo.",
       "real_proof": "A permanent cafe in Nihonbashi, Tokyo, with more than 60 remote pilots according to one write-up.",
       "price_note": "A booking site shows ¥4,500; what that covers was not checked. Robot cost not published.",
-      "rank": 27,
+      "rank": 31,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1786,7 +2078,7 @@
       "scifi_feel": "The personal flying machine, finally delivered to actual garages.",
       "real_proof": "Deliveries began in autumn 2025 (Autoevolution); the maker reports more than 650 orders.",
       "price_note": "$148,000 before taxes; new orders are quoted for 2028.",
-      "rank": 28,
+      "rank": 32,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
