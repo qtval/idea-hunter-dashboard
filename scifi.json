@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-15T03:52:54Z",
-  "previous_scan_at": "2026-12-14T21:44:52Z",
-  "scan_id": "scifi_2026-12-15_0352_claude",
+  "generated_at": "2026-12-15T09:53:54Z",
+  "previous_scan_at": "2026-12-15T03:52:54Z",
+  "scan_id": "scifi_2026-12-15_0953_claude",
   "setups": [
     {
       "id": "robot-portrait-sketch-booth",
@@ -124,6 +124,11 @@
           "fact": "China Daily, 13 May 2026: Unitree robot dogs rent for 400 to 500 yuan a day in China",
           "source_url": "https://epaper.chinadaily.com.cn/a/202605/13/WS6a03d654a310ec22b1fd473f.html",
           "checked": "page"
+        },
+        {
+          "fact": "TechNode, 15 Dec 2026: Chinese carmaker Seres introduced a robotics brand, AIROB, and says its first consumer robot dog is scheduled to launch on 17 Dec 2026; no name, price or sales channel on the page, and nothing on sale yet",
+          "source_url": "https://technode.com/2026/12/15/seres-launches-airob-robotics-brand-with-consumer-robot-dog-due-december-17",
+          "checked": "page"
         }
       ],
       "source_links": [
@@ -138,6 +143,10 @@
         {
           "label": "China Daily: robot rental prices",
           "url": "https://epaper.chinadaily.com.cn/a/202605/13/WS6a03d654a310ec22b1fd473f.html"
+        },
+        {
+          "label": "TechNode: carmaker's consumer robot dog due 17 Dec 2026",
+          "url": "https://technode.com/2026/12/15/seres-launches-airob-robotics-brand-with-consumer-robot-dog-due-december-17"
         }
       ],
       "risks": [
@@ -145,13 +154,128 @@
         "Israel: customs, VAT and Ministry of Communications approval for a Wi-Fi and Bluetooth device were not checked.",
         "Liability: a walking machine near children and drinks needs event insurance. Not quoted.",
         "Battery runs about 1 to 2 hours (reseller spec), so a long event needs spare batteries.",
-        "Novelty fades: Chinese day rates fell hard within a year as supply grew."
+        "Novelty fades: Chinese day rates fell hard within a year as supply grew.",
+        "Supply: a carmaker announced a consumer robot dog on 15 Dec 2026; more makers usually means cheaper units and more renters. No price yet."
       ],
       "related_ideas": [],
       "image": "images/scifi/robot-dog-event-guest.svg",
       "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
       "first_seen": "2026-12-13",
-      "last_updated": "2026-12-13T02:54:19Z"
+      "last_updated": "2026-12-15T09:53:54Z"
+    },
+    {
+      "id": "led-robot-stilt-performer",
+      "title": "Three-metre LED robot that walks onto the dance floor",
+      "direction": "wearable",
+      "one_line": "A performer on stilts inside a light-up robot suit about three metres tall walks into the party, often firing a cold-fog gun, for a set of about half an hour.",
+      "scifi_feel": "A glowing giant machine striding through a crowd of dancers is the friendly battle robot of every space adventure, come to the party.",
+      "real_proof": "Israeli event suppliers list it today with public shekel prices, and US booking sites show dated paid bookings from October and November 2026.",
+      "price_note": "Israel: ₪1,799 with delivery and setup (one supplier), ₪1,920 for about 30 minutes and ₪2,999 on a deal site, plus area surcharges; none says whether VAT is included. US: about $500 an hour on average, one act from $350 an hour. UK: from £732. Suits: $729 to $894 at one seller, $885 at another, $2,706 at a third; whether stilts and batteries are included is mostly not stated.",
+      "rank": 3,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "Israeli suppliers publish ₪1,799 to ₪2,999 for a set of about half an hour and a suit lists under $900 (exchange rate, shipping and import tax not checked); but at least four Israeli suppliers already sell it, two through a discount deal site, and someone has to dance on stilts.",
+      "business_angle": "Opinion: the proven version is crowded, so do not open as supplier number five with the same robot. What one person could test is booking, not hardware: agree a rate with a stilt dancer who already owns a suit and sell the robot as an add-on to another act on this page (portrait robot, robot dog), keeping the booking margin.",
+      "israel_note": "Opinion: this is one of the few setups on this page with public shekel prices from several Israeli suppliers, so demand at bar and bat mitzvahs is real, and so is the price competition. The Hebrew search ran through a US-based tool, so there are probably more suppliers than the four seen.",
+      "cheap_test": "Ask three bar-mitzvah DJs or hall managers you can reach this week how often clients ask for the LED robot, what they pay and which supplier they call; if all three name the same suppliers, the slot is taken.",
+      "evidence": [
+        {
+          "fact": "ShowEvents (Israel): LED-robot entrance for a bar mitzvah with a cold-fog cannon at ₪1,799, including delivery, assembly and dismantling; no deposit taken; duration and date not on the page",
+          "source_url": "https://show-events.co.il/product/%D7%9B%D7%A0%D7%99%D7%A1%D7%94-%D7%9C%D7%91%D7%A8-%D7%9E%D7%A6%D7%95%D7%95%D7%94-%D7%A8%D7%95%D7%91%D7%95%D7%98-%D7%9C%D7%93/",
+          "checked": "page"
+        },
+        {
+          "fact": "Adamidan deal site (Israel), supplier from Rishon LeZion: one LED robot about 3 m tall with cold-fog cannon and lasers for about 30 minutes at ₪1,920 (regular price ₪2,400); second robot ₪1,250 more; area surcharges up to ₪250; private events only, not on holidays",
+          "source_url": "https://www.adamidan.co.il/items/3312103-%D7%A8%D7%95%D7%91%D7%95%D7%98-%D7%9C%D7%93%D7%99%D7%9D",
+          "checked": "page"
+        },
+        {
+          "fact": "Adamidan deal site (Israel), supplier from Kiryat Haim: giant LED robot at ₪2,999 (regular price ₪3,300); surcharges from ₪300 (Tel Aviv) to ₪1,200 (Jerusalem, Be'er Sheva); the set length (about 40 minutes) and height (about 2.8 m) came from a summarised part of the page, not read word for word",
+          "source_url": "https://www.adamidan.co.il/items/6889676-%D7%A8%D7%95%D7%91%D7%95%D7%98-%D7%9C%D7%93-%D7%A2%D7%A0%D7%A7",
+          "checked": "page"
+        },
+        {
+          "fact": "Triple Attractions (Israel): LED robot 3 metres tall with cold-fog gun and laser gloves, option of two robots; no price; page last modified in 2021",
+          "source_url": "https://www.33ple.co.il/%D7%A8%D7%95%D7%91%D7%95%D7%98-%D7%9C%D7%93-%D7%9C%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D/",
+          "checked": "page"
+        },
+        {
+          "fact": "GigSalad US price guide, \"Updated December 2, 2026\": LED performers (all kinds, not only robots) cost $250 low, $500 average, $950 high for 1 hour; sample bookings shown: $500 for 45 minutes on 8 Nov 2026, $600 for 1 hour on 31 Oct 2026, $400 for 1 hour on 22 Oct 2026",
+          "source_url": "https://www.gigsalad.com/pricing/Variety/LED-Performer",
+          "checked": "page"
+        },
+        {
+          "fact": "The Bash: a Los Angeles act of 10-foot LED robots on stilts, \"Starting at $350 per hour\", 22 verified bookings, 8 reviews averaging 5.0, latest review 22 Oct 2026",
+          "source_url": "https://www.thebash.com/party-robot/the-mega-mechs-giant-led-party-robots",
+          "checked": "page"
+        },
+        {
+          "fact": "Entertainment Nation (UK): one walkabout LED robot \"From £732\" for three 30-minute sets, a second robot from £599, stilt-walking robot price on request; no date on the page",
+          "source_url": "https://www.entertainment-nation.co.uk/led-robots",
+          "checked": "page"
+        },
+        {
+          "fact": "LED Robot Suit (web shop): stilt-walker LED robot suits at $729.00 to $894.20, sale prices; the page does not say whether stilts are included",
+          "source_url": "https://www.ledrobotsuit.com/collections/led-robot-costumes",
+          "checked": "page"
+        },
+        {
+          "fact": "Alexander Robot (web shop): tall LED robot stilt-walker suit at US$885.00, weight 8 kg; contents, height, battery life and shipping cost not on the page",
+          "source_url": "https://www.alexanderrobot.com/Big-Shoulders-Tall-Giant-LED-Robot-Suit-Costume-Clothes-Stilts-Walker-Costume-LED-Lights-Luminous-Jacket-Stage-Dance-Performance-p1634455.html",
+          "checked": "page"
+        },
+        {
+          "fact": "Etereshop: LED robot-on-stilts suit at $2,706.00, batteries and chargers not included, 30-day warranty; the seller's own page calls it a reproduction of a named DJ's stage-robot costume (stored copy of the page, date unknown)",
+          "source_url": "https://www.etereshop.com/product/led-light-up-rgb-stiltman-guetta-style/",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "ShowEvents: LED robot entrance, ₪1,799 (Hebrew)",
+          "url": "https://show-events.co.il/product/%D7%9B%D7%A0%D7%99%D7%A1%D7%94-%D7%9C%D7%91%D7%A8-%D7%9E%D7%A6%D7%95%D7%95%D7%94-%D7%A8%D7%95%D7%91%D7%95%D7%98-%D7%9C%D7%93/"
+        },
+        {
+          "label": "Adamidan: LED robot deal, ₪1,920 (Hebrew)",
+          "url": "https://www.adamidan.co.il/items/3312103-%D7%A8%D7%95%D7%91%D7%95%D7%98-%D7%9C%D7%93%D7%99%D7%9D"
+        },
+        {
+          "label": "Adamidan: giant LED robot deal, ₪2,999 (Hebrew)",
+          "url": "https://www.adamidan.co.il/items/6889676-%D7%A8%D7%95%D7%91%D7%95%D7%98-%D7%9C%D7%93-%D7%A2%D7%A0%D7%A7"
+        },
+        {
+          "label": "GigSalad: LED performer price guide",
+          "url": "https://www.gigsalad.com/pricing/Variety/LED-Performer"
+        },
+        {
+          "label": "The Bash: 10-foot LED party robots, Los Angeles",
+          "url": "https://www.thebash.com/party-robot/the-mega-mechs-giant-led-party-robots"
+        },
+        {
+          "label": "Entertainment Nation: LED robots, UK",
+          "url": "https://www.entertainment-nation.co.uk/led-robots"
+        },
+        {
+          "label": "LED Robot Suit: suit prices",
+          "url": "https://www.ledrobotsuit.com/collections/led-robot-costumes"
+        }
+      ],
+      "risks": [
+        "IP: several sellers name their suits after a well-known DJ's stage robots, and one calls its suit a reproduction of that costume. Buy a generic design and never advertise it under anyone's name. Registered designs not checked.",
+        "Israel: at least four suppliers already list it, two of them through a discount deal site. Insurance for a stilt performer in a crowd, and import tax and standards for a battery-powered suit, were not checked.",
+        "Safety: a person on stilts on a dark, crowded dance floor with a cold-fog gun; a fall is the operator's liability. What halls require was not checked.",
+        "The suit pages mostly do not say whether stilts, helmet or batteries are included; one suit weighs 8 kg.",
+        "The US average covers all LED performers, not only robots, and listed prices are asking prices: only the US sites show actual bookings."
+      ],
+      "related_ideas": [
+        "hebrew-event-merch-fast",
+        "bad-portrait-event-booth"
+      ],
+      "image": "images/scifi/led-robot-stilt-performer.svg",
+      "image_credit": "Concept illustration drawn by Claude, 15 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15T09:53:54Z"
     },
     {
       "id": "hologram-fan-floating-ads",
@@ -161,8 +285,8 @@
       "scifi_feel": "A glowing object floating with nothing behind it is the hologram from every space opera.",
       "real_proof": "A French rental firm publishes day rates; marketplaces list the fans as ordinary stock items.",
       "price_note": "Fans listed from about $120 to $900 on Newegg. Rental seen at €300 to €500 a day in France; turnkey projects from €2,000.",
-      "rank": 3,
-      "status": "stable",
+      "rank": 4,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "A fan costs about what one or two rental days bring in abroad (my arithmetic); anyone can buy the same fan, so content and service are the only edge.",
@@ -230,8 +354,8 @@
       "scifi_feel": "A machine that hands you a drink with your own face on it is the food dispenser of starship fiction, the one that knows who ordered.",
       "real_proof": "On sale as a catering package from the maker's own online shop, and rented by the day inside the EU by a German firm.",
       "price_note": "Maker's catering package from $2,785, plus a design plan at $360 a year; ink pods cost extra and their price is not shown. Day rental in Germany from €199, EU only. No Israeli price found.",
-      "rank": 4,
-      "status": "stable",
+      "rank": 5,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "A German renter says its machine was booked more than 438 times in two months and a machine costs under $3,000; every demand figure comes from a seller, and no Israeli price or buyer was checked.",
@@ -308,7 +432,7 @@
       "scifi_feel": "A black liquid that reaches towards your hand and bristles into spikes looks like living alien matter kept in a specimen jar.",
       "real_proof": "A US Etsy shop has sold them since 2018 with a visible sales count; a US science-toy shop and a Chinese maker on Tindie list them today with stock.",
       "price_note": "Etsy, US shop (stored copy of 26 Sep 2026): $26.99 for a mini bottle to $116.09 for the largest, on a 10% sale; engraved gift versions $94.49 to $99.90. Etsy, second US shop, 14 Dec 2026: a kit with two magnets $29.40. Tindie, China: music-reactive versions $98.88 and $105.87. Wholesale cost not checked.",
-      "rank": 5,
+      "rank": 6,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -381,7 +505,7 @@
       "scifi_feel": "Strap-on powered legs are straight out of every power-armour story.",
       "real_proof": "A Decathlon mountain store in the French Alps rents one by the day through the Lokki platform.",
       "price_note": "Maker lists models at $999 to $1,999. Rental seen at €65 for up to 24 hours in France.",
-      "rank": 6,
+      "rank": 7,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -404,6 +528,11 @@
           "fact": "Gizmodo: the mid-range X Pro was $699 on Amazon, down from a $1,099 list price",
           "source_url": "https://gizmodo.com/let-ai-do-the-heavy-lifting-with-the-400-off-hypershell-x-pro-exoskeleton-hiking-just-got-easier-and-cheaper-2000776453",
           "checked": "excerpt"
+        },
+        {
+          "fact": "WIRobotics press release, 1 Dec 2026: a second maker announced a trekking exoskeleton of about 1.7 kg for CES 2027 (6 to 9 Jan), with launch planned for the second half of 2027 in South Korea and the US; no price, not on sale",
+          "source_url": "https://technode.global/prnasia/wirobotics-unveils-wim-ex-wearable-robots-for-long-treks-and-demanding-work/",
+          "checked": "page"
         }
       ],
       "source_links": [
@@ -414,6 +543,10 @@
         {
           "label": "Hypershell: price list",
           "url": "https://hypershell.tech/a/omnitrack/2ddbb494"
+        },
+        {
+          "label": "WIRobotics: trekking exoskeleton announced (press release)",
+          "url": "https://technode.global/prnasia/wirobotics-unveils-wim-ex-wearable-robots-for-long-treks-and-demanding-work/"
         }
       ],
       "risks": [
@@ -426,7 +559,7 @@
       "image": "images/scifi/hiking-exoskeleton-rental.svg",
       "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
       "first_seen": "2026-12-13",
-      "last_updated": "2026-12-13T02:54:19Z"
+      "last_updated": "2026-12-15T09:53:54Z"
     },
     {
       "id": "robot-arm-slow-motion-booth",
@@ -436,7 +569,7 @@
       "scifi_feel": "A machine arm filming you on its own feels like a film-set future brought to a wedding hall.",
       "real_proof": "Photo-booth companies in Canada, the US and the UK sell it as a standard package.",
       "price_note": "Hire seen at $3,499 plus HST from a Toronto firm and from $4,500 from a Vancouver vendor (both Canadian). One arm kit listed at $8,200.",
-      "rank": 7,
+      "rank": 8,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -496,7 +629,7 @@
       "scifi_feel": "Flipping a row of guarded switches to start the engines is the launch sequence from every spaceship cockpit.",
       "real_proof": "Small Etsy shops in Canada and the US sell them today with visible sales counts; hobbyists also publish their own builds.",
       "price_note": "Etsy, 13 Dec 2026: single panels $45 to $179.75; a set of three flight panels $115; a two-screen cockpit module $778.50 (a pre-order ad). Parts cost not checked.",
-      "rank": 8,
+      "rank": 9,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -583,7 +716,7 @@
       "scifi_feel": "A glowing wall map on which the whole city's trains move as points of light is the control-room board of a future transport authority, hung in a living room.",
       "real_proof": "A UK company sells eight versions today from its own store and on Tindie, and a museum design store stocks its New York board; hobbyists in Sydney and Boston published their own builds in 2026.",
       "price_note": "Maker's UK store, 15 Dec 2026: £99 for a single-line board to £249 for the large London board, with a 10% winter coupon. Tindie: $150 for the small London board. Hobby build in Boston: hardware \"between $50 and $180\" (the article's wording). Cost of making a board in small runs not checked.",
-      "rank": 9,
+      "rank": 10,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -680,7 +813,7 @@
       "scifi_feel": "A window that fogs over on command is the cabin wall of a starship and the boardroom of every near-future thriller.",
       "real_proof": "Priced and fitted by window-film installers in the US and UK; a listed smart-glass maker's Tel Aviv page says it works across Israel through local installers.",
       "price_note": "US guides: film alone about $25 to $75 per square foot; fitted on existing glass about $70 to $175 per square foot. UK guide: film £350 to £600 per square metre. No Israeli price found; the maker's Tel Aviv page is quote-only.",
-      "rank": 10,
+      "rank": 11,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -765,7 +898,7 @@
       "scifi_feel": "A fake window with fake daylight is how people live in the underground shelters and deep-space cabins of every space-colony story.",
       "real_proof": "Sold now by a major lighting brand in Europe (since June 2026) and by smart-light makers in the US, including on Amazon; reviewed hands-on by a Swiss shop and a German tech site in autumn 2026.",
       "price_note": "Europe: from €499.99. Switzerland: CHF 499 and CHF 699. US: $399.99 for a 21-inch round one, $249 for two cheaper models. A UK architectural panel is listed at £3,109.90. One Alibaba listing: $60 to $240 a piece, minimum 5, size and supplier not stated. No Israeli price checked.",
-      "rank": 11,
+      "rank": 12,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -851,7 +984,7 @@
       "scifi_feel": "Talking to your house and having it reason back is the ship's computer, in a flat.",
       "real_proof": "Home Assistant documents a fully local voice pipeline and sells a $59 voice puck; hobbyists post complete builds.",
       "price_note": "Voice puck $59 at launch. The AI model needs a spare PC or mini computer; cost depends on the build and was not quoted.",
-      "rank": 12,
+      "rank": 13,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -914,7 +1047,7 @@
       "scifi_feel": "The portable hacker terminal from cyberpunk novels, sitting on a kitchen table.",
       "real_proof": "Raspberry Pi publishes its own build guide; maker sites cover new builds regularly.",
       "price_note": "No standard price: builds range from a mint tin to a mini PC. Not quoted.",
-      "rank": 13,
+      "rank": 14,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -981,7 +1114,7 @@
       "scifi_feel": "Your plate becoming a moving world is the simulation room of space fiction, with cutlery.",
       "real_proof": "Running as ticketed dinners in Los Angeles, New York, Dubai, Singapore and South Africa.",
       "price_note": "Tickets around $175 to $200 a head in the US. A full room is quoted at $50,000 to $150,000 by one studio guide.",
-      "rank": 14,
+      "rank": 15,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -1040,7 +1173,7 @@
       "scifi_feel": "A sheet of \"paper\" that rewrites itself is the smart paper from near-future films.",
       "real_proof": "Sold by the maker and through electronics retailers in the US, UK and Germany.",
       "price_note": "About $139 to $150 retail. The maker offers wholesale at $92 a unit for 150 or more.",
-      "rank": 15,
+      "rank": 16,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -1097,7 +1230,7 @@
       "scifi_feel": "A memory you can peer into from the side is the hologram keepsake of film.",
       "real_proof": "Sold directly by the maker in three sizes, from a pocket frame to a 27-inch studio display.",
       "price_note": "Pocket model $199 on the maker's product page (another page says from $225). The 16-inch model is $3,000.",
-      "rank": 16,
+      "rank": 17,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -1150,7 +1283,7 @@
       "scifi_feel": "A bathroom mirror that briefs you on your day while you brush your teeth is the morning routine of every near-future story.",
       "real_proof": "A US glass maker sells the mirror glass cut to size and complete framed mirrors, shipping worldwide; Chinese factories list finished touchscreen mirrors from one unit; the software is free and open source.",
       "price_note": "US maker: mirror glass alone from $23 (no size attached); one 'Custom Smart Mirror' line shows $9,351.93 with no size or spec; its complete-mirror page shows no real price. A trade site says $150 to over $5,000 and names no source. No Israeli price checked.",
-      "rank": 17,
+      "rank": 18,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -1231,7 +1364,7 @@
       "scifi_feel": "A clear dome standing on bare desert is the first habitat of every off-world colony story.",
       "real_proof": "Bookable as desert rooms in Texas and in Wadi Rum, Jordan, and as a stay in Australia; a 10-foot party version is sold online in the US.",
       "price_note": "Stays: from $199 a night in Texas (2019); Wadi Rum from about $211 a night or $250 to $350 (one page gives both). A 10-foot party bubble is listed at $1,270 in the US. No Israeli stay or price found.",
-      "rank": 18,
+      "rank": 19,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -1309,7 +1442,7 @@
       "scifi_feel": "A sweet stall with nobody in it, only an arm working behind glass, is the automated street vendor of future-city stories.",
       "real_proof": "On sale from a US vending dealer and from Chinese factories; a 12-machine route in US malls is listed for sale.",
       "price_note": "About $4,600 to $5,800 factory-direct before freight and duty (a pricing site's tracking); $15,293.99 from a US dealer. A serving is S$3 on average in Singapore by the maker's own release. No Israeli price found.",
-      "rank": 19,
+      "rank": 20,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1386,7 +1519,7 @@
       "scifi_feel": "Retro-future: the mechanical wall of text from a 1970s space station.",
       "real_proof": "The maker reports $5 million in pre-orders for its smaller model and is shipping in the US and Europe.",
       "price_note": "Smaller model $1,099 from 1 Sep 2026 ($1,269 framed). The large one was listed at $3,499 in a March 2026 deal.",
-      "rank": 20,
+      "rank": 21,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1444,7 +1577,7 @@
       "scifi_feel": "Numerals glowing inside tiny glass tubes on your wrist is the instrument of an engineer from a future imagined in the 1960s.",
       "real_proof": "A maker in Ukraine sells them on Etsy today, with a visible sales count and reviews from this month.",
       "price_note": "Etsy, Ukraine, 15 Dec 2026: $317 to $755 a watch with free shipping across the shop's tube and retro-display watches, on the part of the page read; the nixie-tube models seen were $343 to $454. Parts cost not checked.",
-      "rank": 21,
+      "rank": 22,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -1496,7 +1629,7 @@
       "scifi_feel": "A screen only you can see, pinned in the air, is the heads-up display of every pilot film.",
       "real_proof": "On sale now from the maker and big electronics retailers.",
       "price_note": "$599 after a permanent $50 cut in April 2026.",
-      "rank": 22,
+      "rank": 23,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1533,6 +1666,171 @@
       "last_updated": "2026-12-13T02:54:19Z"
     },
     {
+      "id": "self-moving-chess-board",
+      "title": "Chessboard whose pieces move by themselves",
+      "direction": "robots",
+      "one_line": "A chessboard where every piece rides its own small motorised base and drives to its square, so an online or computer opponent plays on your real board.",
+      "scifi_feel": "Pieces gliding across the board with no hand touching them is the game table of every story about an invisible opponent.",
+      "real_proof": "A maker sells it from its own web store today, with an add-to-cart button and 251 reviews.",
+      "price_note": "Maker's store, read 15 Dec 2026: the wooden-piece version showed both $799.00 (sale) and $1,099.00 (regular), with a 15% storewide code and shipping worked out at checkout. A 2025 review quoted pre-order prices of $608 (wood) and $504 (plastic). No Israeli price checked.",
+      "rank": 24,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "skip",
+      "verdict_reason": "Real and reviewed, but it is a finished retail gadget at $799 to $1,099 sold by its maker worldwide, so a solo reseller has nothing to add and no Israeli demand was checked.",
+      "business_angle": "Opinion: no resale business here. Its only use is as a prop: one board as a \"play the invisible opponent\" table at an event stand or a cafe, which draws a crowd but is not an income line on its own.",
+      "israel_note": "Opinion: Israel has many keen chess players, so one board would turn heads at a club or cafe. Whether the maker ships to Israel, and the VAT and import tax, were not checked.",
+      "cheap_test": "Search Israeli chess shops and Yad2 for a self-moving board and note any shekel price; if there is none, you know it is unsold here, not that it is wanted.",
+      "evidence": [
+        {
+          "fact": "Chessnut (maker's store): robotic self-moving chessboard with wooden pieces, \"Sale price $799.00\" and \"Regular price $1,099.00\" both shown, banner \"15% OFF Storewide\", add-to-cart button, 251 reviews; 34 pieces on wheeled bases, board 630 x 520 mm, 6.5 kg; part of the page was read through a summary",
+          "source_url": "https://www.chessnutech.com/products/chessnut-move-advanced-robotic-chessboard-with-wooden-pieces",
+          "checked": "page"
+        },
+        {
+          "fact": "Chess.com blog review, updated 8 Jul 2025, by a reviewer who got a free unit: works reliably in online games; complaints are that moves take about 1 to 3 seconds, 34 pieces need charging, pieces feel light and the price is high; pre-order prices then were $608 (wood) and $504 (plastic)",
+          "source_url": "https://www.chess.com/blog/vitualis/chessnut-move-review-are-you-ready-for-robot-chess",
+          "checked": "page"
+        },
+        {
+          "fact": "Best Buy listing for a second maker's self-moving chess board (Miko Chess Grand): \"no longer available in new condition\", no price or reviews shown; stored copy of 24 Nov 2026",
+          "source_url": "https://www.bestbuy.com/product/miko-your-ultimate-ai-chess-companion--worlds-smartest-electronic-chess-board-with-self-moving-pieces-rosewood/BLY93T899V",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Chessnut: self-moving chessboard, maker's store",
+          "url": "https://www.chessnutech.com/products/chessnut-move-advanced-robotic-chessboard-with-wooden-pieces"
+        },
+        {
+          "label": "Chess.com blog: review of the self-moving board",
+          "url": "https://www.chess.com/blog/vitualis/chessnut-move-review-are-you-ready-for-robot-chess"
+        }
+      ],
+      "risks": [
+        "IP: the self-moving mechanism and product names belong to their makers; this could only ever be reselling. Patents not checked.",
+        "Israel: shipping to Israel, VAT and import tax at this price, and any local seller, were not checked.",
+        "The maker's page showed two different prices at once, so the real price is whatever checkout says.",
+        "A second maker's board was already off sale at a big US retailer, which is a hint about demand, not proof."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/self-moving-chess-board.svg",
+      "image_credit": "Concept illustration drawn by Claude, 15 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15T09:53:54Z"
+    },
+    {
+      "id": "ride-on-electric-suitcase",
+      "title": "Carry-on suitcase you sit on and ride through the airport",
+      "direction": "vehicles",
+      "one_line": "A cabin-size suitcase with a motor, a fold-out handlebar and a removable battery that carries its owner at up to 8 mph.",
+      "scifi_feel": "Luggage that carries its owner, instead of the other way round, belongs in the spaceport concourse of a commuter future.",
+      "real_proof": "A large US electronics retailer lists one in stock today with full specifications.",
+      "price_note": "US (B&H), read 15 Dec 2026: $479.00, marked down from $879.00, in stock. Other US retailers list similar models; their pages were not opened. No Israeli price found.",
+      "rank": 25,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "skip",
+      "verdict_reason": "In stock at $479 from a big retailer, so it is real, but it is a commodity import with nothing for a solo seller to add, and airline and airport rules for riding it were not checked.",
+      "business_angle": "Opinion: reselling it is a price fight with big retailers, and a rental stand inside an airport needs a concession. The only cheap use is as one premium item inside a suitcase-rental business, if that idea is ever started.",
+      "israel_note": "Opinion: a Hebrew search found only ordinary electric scooters and no ride-on suitcase seller, but it ran through a US-based tool, so that is weak. Israeli rules for small motorised riding devices and the airport's own rules were not checked.",
+      "cheap_test": "Search Zap, KSP and AliExpress for a ride-on suitcase in Hebrew and English and write down every price that ships to Israel.",
+      "evidence": [
+        {
+          "fact": "B&H (US), page stamped about 13 Dec 2026: Airwheel SE3S electric ride-on carry-on, 20 litres, $479.00 (was $879.00), \"In Stock\"; top speed 8 mph, up to 6 miles, rider up to 242.5 lb, removable 73.26 Wh battery, weight 9.4 kg, 1-year warranty",
+          "source_url": "https://www.bhphotovideo.com/c/product/1859475-REG/airwheel_se3s_smart_riding_suitcase.html",
+          "checked": "page"
+        },
+        {
+          "fact": "Same page contradicts itself: the description says waterproof, the specification table says \"Water Resistance: No\"",
+          "source_url": "https://www.bhphotovideo.com/c/product/1859475-REG/airwheel_se3s_smart_riding_suitcase.html",
+          "checked": "page"
+        },
+        {
+          "fact": "Search results show ride-on suitcases from other makers listed at Best Buy, Target, Walmart, Kohl's and Sharper Image; those pages were not opened and no price was checked",
+          "source_url": "https://www.bestbuy.com/product/pursonic-electric-ride-on-luggage-smart-travel-with-speed-storage-style-black/J3GWL47QPT",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "B&H: electric ride-on carry-on suitcase",
+          "url": "https://www.bhphotovideo.com/c/product/1859475-REG/airwheel_se3s_smart_riding_suitcase.html"
+        }
+      ],
+      "risks": [
+        "IP: several makers sell the same idea; whether the ride-on suitcase design is patented was not checked.",
+        "Israel: importing a lithium-battery riding device needs a standards check, and the rules for riding one in a terminal or on a pavement were not checked.",
+        "Airlines: the battery is removable and stated as 73.26 Wh; each airline's rule for smart luggage was not checked.",
+        "The suitcase holds only 20 litres, so a renter gives up packing space for the ride."
+      ],
+      "related_ideas": [
+        "suitcase-rental-home-delivery"
+      ],
+      "image": "images/scifi/ride-on-electric-suitcase.svg",
+      "image_credit": "Concept illustration drawn by Claude, 15 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15T09:53:54Z"
+    },
+    {
+      "id": "live-translation-earbuds",
+      "title": "Earbuds that translate a conversation as you listen",
+      "direction": "wearable",
+      "one_line": "Wireless earbuds that listen to someone speaking another language and say the translation in your ear a moment later.",
+      "scifi_feel": "A translator worn in the ear, so that two strangers simply talk, is the universal translator every starship crew takes for granted.",
+      "real_proof": "A gift guide published on 7 Dec 2026 lists three earbud models with prices, from specialist makers and a major phone maker.",
+      "price_note": "US, Dec 2026 (Android Authority gift guide): earbuds at $210, $279 and $359 (the last a holiday deal on a $449 model, in a sponsored slot); handheld translators $349 and $549. Israeli prices and Hebrew support not checked.",
+      "rank": 26,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "skip",
+      "verdict_reason": "On sale from $210 from big brands, so the future has arrived, but it is a finished retail gadget, and no page read tested how well it works or said whether Hebrew is supported.",
+      "business_angle": "Opinion: nothing to resell. If Hebrew works well, the sellable thing would be a service around it, such as lending sets to tour guides or hotel front desks, and that needs the Hebrew test first.",
+      "israel_note": "Opinion: Israeli counters run on Hebrew, Russian, Arabic, English, French and Amharic, so the need is real. Hebrew was not mentioned on any page read, and that is the whole question.",
+      "cheap_test": "Read the supported-language lists on two makers' sites and check whether Hebrew, Arabic and Russian are there in both directions; no purchase needed.",
+      "evidence": [
+        {
+          "fact": "Android Authority gift guide, published 7 Dec 2026: translation earbuds from Timekettle at $359 (usually $449, marked sponsored), iFLYTEK at $279 and Samsung at $210 (translation only with the maker's own phone, 22 languages); handheld translators at $349 and $549; the guide reports no hands-on testing",
+          "source_url": "https://www.androidauthority.com/best-voice-translators-2026-3743264/",
+          "checked": "page"
+        },
+        {
+          "fact": "Notebookcheck, 23 Mar 2026, a paid placement with all content from the advertiser: iFLYTEK translation earbuds at $299 against a regular $349; advertiser's claims are 60 languages and a delay of roughly two seconds; Hebrew is not mentioned",
+          "source_url": "https://www.notebookcheck.net/iFLYTEK-AI-Translation-Earbuds-support-60-languages-and-just-got-a-big-price-cut.1255711.0.html",
+          "checked": "page"
+        },
+        {
+          "fact": "Gizmodo headline in search results: a major phone maker's earbuds with live translation dropped to an all-time low price; page not opened, no price checked",
+          "source_url": "https://gizmodo.com/samsung-goes-all-in-on-ai-earbuds-galaxy-buds4-pro-drop-to-an-all-time-low-with-live-translation-2000776010",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Android Authority: best voice translators of 2026",
+          "url": "https://www.androidauthority.com/best-voice-translators-2026-3743264/"
+        },
+        {
+          "label": "Notebookcheck: translation earbuds price cut (paid placement)",
+          "url": "https://www.notebookcheck.net/iFLYTEK-AI-Translation-Earbuds-support-60-languages-and-just-got-a-big-price-cut.1255711.0.html"
+        }
+      ],
+      "risks": [
+        "IP: these are finished branded products; reselling or renting them commercially needs each maker's terms. Not checked.",
+        "Israel: Hebrew, Arabic and Russian support, and whether the makers sell or ship to Israel, were not checked.",
+        "No page read reported an independent accuracy test; one source is a sponsored slot and another a paid placement.",
+        "Privacy: the pages read did not say where the speech is processed. Not checked."
+      ],
+      "related_ideas": [
+        "anglo-olim-concierge"
+      ],
+      "image": "images/scifi/live-translation-earbuds.svg",
+      "image_credit": "Concept illustration drawn by Claude, 15 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15T09:53:54Z"
+    },
+    {
       "id": "life-size-hologram-box",
       "title": "Life-size hologram box that puts a person in the room",
       "direction": "displays",
@@ -1540,7 +1838,7 @@
       "scifi_feel": "A far-away person standing in a glowing booth and talking to the room is the hologram call from every space saga.",
       "real_proof": "A Dutch maker publishes purchase prices; a French agency publishes rental rates; a Dutch booking site lists a one-hour act with the box.",
       "price_note": "To buy (Netherlands, before VAT and content): from €4,500 for a 22-inch tabletop to €25,000 for the 86-inch life-size. To rent (France): €1,500 to €5,000 per event. One-hour booked act (Netherlands): €2,250 before VAT. A US maker: $29,000 to $65,000 full-size, $5,900 tabletop (2024 article).",
-      "rank": 23,
+      "rank": 27,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1618,7 +1916,7 @@
       "scifi_feel": "A walking, waving android at a shop opening is the oldest robot dream there is.",
       "real_proof": "A whole rental market exists in China, with dedicated booking platforms.",
       "price_note": "China day rates fell from about 30,000 yuan in early 2025 to about 3,000 yuan by May 2026. The robot starts near 95,000 yuan there.",
-      "rank": 24,
+      "rank": 28,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1641,6 +1939,16 @@
           "fact": "Humanoid.guide, citing Notebookcheck: some listings as low as 289 yuan a day; reported starting purchase price 95,000 yuan",
           "source_url": "https://humanoid.guide/humanoid-robot-rental-prices-fall-as-chinese-supply-grows/",
           "checked": "excerpt"
+        },
+        {
+          "fact": "Antarum, a booking middleman that earns commission (page says prices were checked September to November 2026; its dates do not agree with each other): humanoid hire from $3,000 per robot per event day in the US, €2,400 net per day with operator in Germany, £1,500 for up to 6 hours with operator in the UK; Israel is not on its list",
+          "source_url": "https://www.antarum.ai/robot-rental/prices/",
+          "checked": "page"
+        },
+        {
+          "fact": "ZMProbots, a rental platform, its own claim, 17 May 2026: self-service rental \"from $299 per day\", and a buyer paying about $70,000 would need about 234 event days to break even; Antarum's page gives the same robot from about $13,500, so the purchase price conflicts and was not checked",
+          "source_url": "https://www.zmprobots.com/blog/humanoid-robot-payback-period/",
+          "checked": "page"
         }
       ],
       "source_links": [
@@ -1651,18 +1959,27 @@
         {
           "label": "Humanoid.guide: rental prices fall",
           "url": "https://humanoid.guide/humanoid-robot-rental-prices-fall-as-chinese-supply-grows/"
+        },
+        {
+          "label": "Antarum: humanoid robot rental prices by country",
+          "url": "https://www.antarum.ai/robot-rental/prices/"
+        },
+        {
+          "label": "ZMProbots: payback arithmetic for buying a humanoid",
+          "url": "https://www.zmprobots.com/blog/humanoid-robot-payback-period/"
         }
       ],
       "risks": [
         "IP: none specific.",
         "Israel: import, insurance and operator training not checked.",
-        "Capital: far above a cheap solo launch."
+        "Capital: far above a cheap solo launch.",
+        "Day rates seen outside China on 15 Dec 2026 run from $299 to $3,000, a tenfold spread between sellers; the purchase price also conflicts between sources. Neither was checked at a primary source."
       ],
       "related_ideas": [],
       "image": "images/scifi/humanoid-robot-event-host.svg",
       "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
       "first_seen": "2026-12-13",
-      "last_updated": "2026-12-13T02:54:19Z"
+      "last_updated": "2026-12-15T09:53:54Z"
     },
     {
       "id": "robot-bartender-cocktail-bar",
@@ -1672,7 +1989,7 @@
       "scifi_feel": "Ordering from a machine that talks back and hands you a drink is the lounge deck of a space liner.",
       "real_proof": "Offered for event hire in the US, the UK and Germany; a unit by a company an Israeli paper calls Israeli was shown at a Jaffa event in 2021 and described as available to rent.",
       "price_note": "UK guide: a robot-arm bar hires at £2,000 to £5,000 a day. A New York service using a cocktail machine plus human bartenders charges $55 to $225 per guest, $1,500 minimum. No purchase price for any machine and no Israeli price found.",
-      "rank": 25,
+      "rank": 29,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -1750,7 +2067,7 @@
       "scifi_feel": "Lights assembling into a figure overhead is the alien-arrival scene, booked for a wedding.",
       "real_proof": "Sold as fixed-price wedding packages in the UK and by many US operators.",
       "price_note": "UK wedding packages from £6,500. US guides put small shows at $200 to $500 per drone.",
-      "rank": 26,
+      "rank": 30,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1795,7 +2112,7 @@
       "scifi_feel": "Furniture that silently makes art by itself belongs in a starship lounge.",
       "real_proof": "Sold by the maker in sizes from a desktop piece to hardwood tables.",
       "price_note": "From $690 for the smallest desktop piece to $12,750 for a carved hardwood table.",
-      "rank": 27,
+      "rank": 31,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1839,7 +2156,7 @@
       "scifi_feel": "A small glowing figure that floats beside your screen and talks back is the ship's computer given a face.",
       "real_proof": "A US electronics chain lists one at $99, and two tech sites wrote about it in October and November 2025; one of them tested it. Whether it is in stock today is not shown on the listing.",
       "price_note": "$99 for the hardware in the US (store listing and two 2025 articles). The maker's AI subscription costs extra: \"as much as $49 a month\" per a Nov 2025 review. A larger 8-inch rival had no price announced in Jan 2026.",
-      "rank": 28,
+      "rank": 32,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1920,7 +2237,7 @@
       "scifi_feel": "A glowing three-dimensional object hanging inside a glass dome, seen from every side, is the tabletop star map of a starship bridge.",
       "real_proof": "Built by named makers: one published a new version in November 2026 with software and printable parts online, and another showed a version meant to cost under $50.",
       "price_note": "Not on sale anywhere this run looked. One hobby version was built to \"keep the cost under $50\" (the article's wording, no parts list). Parts cost of the larger build not quoted.",
-      "rank": 29,
+      "rank": 33,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -1980,7 +2297,7 @@
       "scifi_feel": "The pilot couch from a deep-space cockpit, used for spreadsheets.",
       "real_proof": "Built to order by a US maker; a reviewer has used one daily for years.",
       "price_note": "$3,595 to $15,995 according to a review of the maker's range.",
-      "rank": 30,
+      "rank": 34,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2025,7 +2342,7 @@
       "scifi_feel": "Borrowing a robot body to go to work is pure science fiction, serving coffee in Tokyo.",
       "real_proof": "A permanent cafe in Nihonbashi, Tokyo, with more than 60 remote pilots according to one write-up.",
       "price_note": "A booking site shows ¥4,500; what that covers was not checked. Robot cost not published.",
-      "rank": 31,
+      "rank": 35,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2078,7 +2395,7 @@
       "scifi_feel": "The personal flying machine, finally delivered to actual garages.",
       "real_proof": "Deliveries began in autumn 2025 (Autoevolution); the maker reports more than 650 orders.",
       "price_note": "$148,000 before taxes; new orders are quoted for 2028.",
-      "rank": 32,
+      "rank": 36,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
