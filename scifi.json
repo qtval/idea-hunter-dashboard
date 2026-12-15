@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-15T09:53:54Z",
-  "previous_scan_at": "2026-12-15T03:52:54Z",
-  "scan_id": "scifi_2026-12-15_0953_claude",
+  "generated_at": "2026-12-15T15:47:24Z",
+  "previous_scan_at": "2026-12-15T09:53:54Z",
+  "scan_id": "scifi_2026-12-15_1547_claude",
   "setups": [
     {
       "id": "robot-portrait-sketch-booth",
@@ -164,6 +164,86 @@
       "last_updated": "2026-12-15T09:53:54Z"
     },
     {
+      "id": "mobile-inflatable-planetarium",
+      "title": "Inflatable star dome that comes to the school gym",
+      "direction": "events & venues",
+      "one_line": "A blow-up dome of about 6 to 7 metres is set up in a hall in minutes, and a fisheye projector fills its inside with a 360-degree sky for a class of up to about 25 to 30 children.",
+      "scifi_feel": "Children lie under a curved screen where the stars wheel overhead, like the observation deck of a starship.",
+      "real_proof": "Two Israeli operators sell it to schools, camps and community centres today, one with a public shekel price list; a UK operator gives a per-child school price.",
+      "price_note": "Israel: ₪5,900 including VAT for a minimum of four lessons of about 45 minutes, ₪900 per extra hour, or ₪5,900 for eight rounds of 15 to 20 minutes and ₪450 per extra round (one operator). UK: around £2 per child for a school visit (one operator's own figure). Buying a dome and projector: not quoted; an Israeli shop lists 5, 6 and 7 m portable domes without prices.",
+      "rank": 3,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "An Israeli operator publishes ₪5,900 including VAT for a minimum school day of four lessons, paid by schools, camps and councils; but the cost of a dome plus fulldome projector was not checked, and at least two Israeli operators already sell it.",
+      "business_angle": "Opinion: this is a B2B day-rate service with a buyer who books every year (schools, summer camps, community centres, company family days), not a one-off wow act. One person can run it with a van. The open question is hardware cost and content licensing: a 360-degree show needs fulldome films you are allowed to screen commercially.",
+      "israel_note": "Opinion: the public ₪5,900-a-day price list is the strongest Israeli price on this page so far, and the operator's page still advertises summer 2025, which may mean the market is thinly served or that the page is stale. Not checked: how many operators exist beyond the two seen, and whether Ministry of Education approval matters for school bookings (one operator says its programme is approved).",
+      "cheap_test": "Phone two school principals or community-centre activity managers you know and ask whether they have booked a mobile planetarium in the last two years, from whom and at what price; then ask one fulldome film distributor for its licence price for one school year.",
+      "evidence": [
+        {
+          "fact": "The Mobile Planetarium (spacemind.co.il), Israel, price list: minimum order of 4 lessons of about 45 minutes at ₪5900, each additional hour ₪900; 10% off for 2 to 3 activity days, 15% off for more than 4; \"the prices include VAT\"; no date on the page",
+          "source_url": "https://spacemind.co.il/priceList",
+          "checked": "page"
+        },
+        {
+          "fact": "The Mobile Planetarium, Israel, second price list: minimum 8 rounds of 15 to 20 minutes at ₪5900, each additional round ₪450; the page does not say how many children a round or lesson takes",
+          "source_url": "https://spacemind.co.il/priceList",
+          "checked": "page"
+        },
+        {
+          "fact": "The Mobile Planetarium, Israel: an inflatable planetarium for schools, summer camps and community centres across the country, for groups of up to 30 children; it needs an indoor space 4 m high and 6.5 m across with power; the page still says bookings for summer 2025 are open",
+          "source_url": "https://spacemind.co.il/camp",
+          "checked": "page"
+        },
+        {
+          "fact": "Bareket Observatory, Israel, its own claims: an inflatable planetarium with 360-degree digital projection, dome up to 7 m across, up to 25 people optimally, for school classes in three age bands, needs a sports hall or high ceiling; it also sells HD planetarium systems; no price on the page",
+          "source_url": "https://bareket-astro.com/%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%99%D7%95%D7%AA/%D7%A4%D7%9C%D7%A0%D7%98%D7%A8%D7%99%D7%95%D7%9D-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%AA%D7%A0%D7%A4%D7%97",
+          "checked": "page"
+        },
+        {
+          "fact": "Telescope-shop (Bareket's Israeli shop) lists portable planetarium domes of 5, 6 and 7 metres and a fixed 3 m fibreglass dome; no prices shown on the page (footer ©2026)",
+          "source_url": "https://www.telescope-shop.com/planetarium/planetarium-domes",
+          "checked": "page"
+        },
+        {
+          "fact": "Wonderdome (UK), its own figure: \"The price per child for a mobile planetarium visiting a school is around £2\", against £10 to £15 per child for a coach trip to a fixed planetarium; page last modified 2018 by its metadata",
+          "source_url": "https://wonderdome.co.uk/?p=191",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "The Mobile Planetarium: price list, ₪5,900 a day (Hebrew)",
+          "url": "https://spacemind.co.il/priceList"
+        },
+        {
+          "label": "The Mobile Planetarium: service page (Hebrew)",
+          "url": "https://spacemind.co.il/camp"
+        },
+        {
+          "label": "Bareket Observatory: inflatable planetarium (Hebrew)",
+          "url": "https://bareket-astro.com/%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%99%D7%95%D7%AA/%D7%A4%D7%9C%D7%A0%D7%98%D7%A8%D7%99%D7%95%D7%9D-%D7%A0%D7%99%D7%99%D7%93-%D7%9E%D7%AA%D7%A0%D7%A4%D7%97"
+        },
+        {
+          "label": "Wonderdome: mobile planetarium, UK",
+          "url": "https://wonderdome.co.uk/?p=191"
+        }
+      ],
+      "risks": [
+        "IP: the dome and projector are generic, but fulldome films and planetarium software are licensed works; screening them to paying groups needs a commercial licence. Licence prices not checked.",
+        "Israel: at least two operators already sell to schools, one of them an established observatory that also sells the equipment. Ministry of Education approval, fire rules for an inflated dome in a school hall, and insurance were not checked.",
+        "Hardware cost not checked: a marketplace listing for a 3 m dome could not be opened, and the Israeli shop shows no prices.",
+        "Demand is seasonal and tied to the school calendar and summer camps; one operator's page still advertises summer 2025."
+      ],
+      "related_ideas": [
+        "eclipse-glasses-israel-2027"
+      ],
+      "image": "images/scifi/mobile-inflatable-planetarium.svg",
+      "image_credit": "Concept illustration drawn by Claude, 15 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15T15:47:24Z"
+    },
+    {
       "id": "led-robot-stilt-performer",
       "title": "Three-metre LED robot that walks onto the dance floor",
       "direction": "wearable",
@@ -171,7 +251,7 @@
       "scifi_feel": "A glowing giant machine striding through a crowd of dancers is the friendly battle robot of every space adventure, come to the party.",
       "real_proof": "Israeli event suppliers list it today with public shekel prices, and US booking sites show dated paid bookings from October and November 2026.",
       "price_note": "Israel: ₪1,799 with delivery and setup (one supplier), ₪1,920 for about 30 minutes and ₪2,999 on a deal site, plus area surcharges; none says whether VAT is included. US: about $500 an hour on average, one act from $350 an hour. UK: from £732. Suits: $729 to $894 at one seller, $885 at another, $2,706 at a third; whether stilts and batteries are included is mostly not stated.",
-      "rank": 3,
+      "rank": 4,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -278,6 +358,87 @@
       "last_updated": "2026-12-15T09:53:54Z"
     },
     {
+      "id": "synced-led-guest-wristbands",
+      "title": "Wristbands that light every guest up together on cue",
+      "direction": "events & venues",
+      "one_line": "Each guest gets an LED wristband, and a radio or DMX controller run by the DJ makes the whole room flash, change colour or pulse in sync on the first dance or the cake.",
+      "scifi_feel": "A crowd whose wrists all glow the same colour at the same instant looks like a networked colony obeying one signal.",
+      "real_proof": "Sold as wholesale kits with controllers by Chinese and Australian sellers today, and offered for weddings by several Israeli event suppliers (Israeli prices seen only in search results).",
+      "price_note": "Hardware: $1.28 a band for 200 to 2,999 bands, $0.85 from 15,000 (one Alibaba listing; controller not stated); $0.69 to $0.89 a band, minimum 500 (a second listing). Australia: retail bands from A$11 down to A$1.93 a band in bulk, a 400 m DMX control panel A$495. Israel: a deal site's category title says LED bracelets for a wedding \"from ₪1,399\" (search result only, page not opened).",
+      "rank": 5,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "Bands cost about $256 for 200 at one listed price (my arithmetic, controller and shipping not included) against an Israeli wedding package seen at from ₪1,399; but at least five Israeli suppliers already appear in a Hebrew search, and none of their pages was opened in this run.",
+      "business_angle": "Opinion: cheap kit, real event demand, and it rides on DJs who already own DMX consoles. The proven version is crowded, so the angle for one person is a reusable rental kit sold through DJs and halls as an add-on, or bands that guests keep with the couple's names printed on them.",
+      "israel_note": "Opinion: the Hebrew search shows a deal-site category and four or more supplier sites for wedding LED bracelets, so the market exists and is contested. Not checked: their prices beyond the ₪1,399 headline, whether bands are rented back or kept, and whether import of radio-controlled devices needs Ministry of Communications approval.",
+      "cheap_test": "Ask two wedding DJs you can reach this week whether couples ask for synced LED bracelets, what they pay and which supplier they call; if they already have a supplier, ask what that supplier does badly.",
+      "evidence": [
+        {
+          "fact": "Alibaba listing \"LED Control Cloth Wristband with DMX Geofencing for Weddings...\": $1.28 a piece for 200 to 2,999, $1.17 for 3,000 to 4,999, $1.06 for 5,000 to 14,999, $0.85 from 15,000; range 50 m to 150 m by model; whether a controller is included is not stated; the page says its description is third-party",
+          "source_url": "https://www.alibaba.com/product-introduction/Led-Bracelet-Control-Led-Wristband-Led_1601150257032.html",
+          "checked": "page"
+        },
+        {
+          "fact": "Alibaba listing (stored copy, date unknown) for RFID/DMX remote-controlled LED bracelets: $0.69 to $0.89 a piece, minimum order 500, sync range 50 to 200 m by model; controller not stated",
+          "source_url": "https://www.alibaba.com/product-introduction/LINLI-RFID-DMX-Remote-Controlled-Led_1601055105253.html",
+          "checked": "page"
+        },
+        {
+          "fact": "Syncee wholesale listing: a 200-pack of DMX LED wristbands with one DMX512 transmitter, 2 × CR2032 batteries per band, about 8 to 10 hours of battery, works with a standard DMX lighting console; the price is behind a login",
+          "source_url": "https://syncee.com/product/221318_64603_15425857290398/200-pack-dmx-led-wristbands-with-gfc005-controller",
+          "checked": "page"
+        },
+        {
+          "fact": "Handband (Sydney): custom LED wristbands from $11.00 each down to $1.93 each from 15,000; remote/DMX-controlled bands with up to 20 zones and 400 m range; control panels $330, $495 (400 m + DMX) and $902; lists weddings among private events; RF bands priced on request",
+          "source_url": "https://www.handband.com.au/au/custom-led-wristbands/",
+          "checked": "page"
+        },
+        {
+          "fact": "Adamidan deal site (Israel): category titled \"LED bracelets for a wedding from ₪1,399\"; seen in search results only, page not opened, so what the price buys is not checked",
+          "source_url": "https://www.adamidan.co.il/צמידי-לד/",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "A Hebrew search also returns Israeli pages offering LED bracelets for events and weddings from LedMyHand (rental), First Magnet, WI:PARTY and LED-STARS; none of these pages was opened in this run",
+          "source_url": "https://www.ledmyhand.com/",
+          "checked": "excerpt"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Alibaba: DMX LED wristbands from $0.85 a piece",
+          "url": "https://www.alibaba.com/product-introduction/Led-Bracelet-Control-Led-Wristband-Led_1601150257032.html"
+        },
+        {
+          "label": "Handband: LED wristband prices and control panels, Australia",
+          "url": "https://www.handband.com.au/au/custom-led-wristbands/"
+        },
+        {
+          "label": "Adamidan: LED bracelets for weddings (Hebrew)",
+          "url": "https://www.adamidan.co.il/צמידי-לד/"
+        },
+        {
+          "label": "LedMyHand: LED bracelet rental (Hebrew)",
+          "url": "https://www.ledmyhand.com/"
+        }
+      ],
+      "risks": [
+        "IP: the best-known brand of synced wristbands is marketed on a famous band's concerts; buy generic bands and never use that brand or band in adverts. Patents on the radio-sync method not checked.",
+        "Israel: at least five Israeli suppliers appear in a Hebrew search, one on a discount deal site. Import rules for radio-controlled devices (Ministry of Communications approval) and for coin-cell batteries were not checked.",
+        "Single-use bands become e-waste with button batteries in them; halls or couples may object, and reusable bands need collecting, cleaning and charging.",
+        "The listings' battery life and range figures are the sellers' own and contradict each other on one page."
+      ],
+      "related_ideas": [
+        "hebrew-event-merch-fast",
+        "bad-portrait-event-booth"
+      ],
+      "image": "images/scifi/synced-led-guest-wristbands.svg",
+      "image_credit": "Concept illustration drawn by Claude, 15 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15T15:47:24Z"
+    },
+    {
       "id": "hologram-fan-floating-ads",
       "title": "Floating \"hologram\" signs from spinning LED fans",
       "direction": "displays",
@@ -285,7 +446,7 @@
       "scifi_feel": "A glowing object floating with nothing behind it is the hologram from every space opera.",
       "real_proof": "A French rental firm publishes day rates; marketplaces list the fans as ordinary stock items.",
       "price_note": "Fans listed from about $120 to $900 on Newegg. Rental seen at €300 to €500 a day in France; turnkey projects from €2,000.",
-      "rank": 4,
+      "rank": 6,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -354,7 +515,7 @@
       "scifi_feel": "A machine that hands you a drink with your own face on it is the food dispenser of starship fiction, the one that knows who ordered.",
       "real_proof": "On sale as a catering package from the maker's own online shop, and rented by the day inside the EU by a German firm.",
       "price_note": "Maker's catering package from $2,785, plus a design plan at $360 a year; ink pods cost extra and their price is not shown. Day rental in Germany from €199, EU only. No Israeli price found.",
-      "rank": 5,
+      "rank": 7,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -432,7 +593,7 @@
       "scifi_feel": "A black liquid that reaches towards your hand and bristles into spikes looks like living alien matter kept in a specimen jar.",
       "real_proof": "A US Etsy shop has sold them since 2018 with a visible sales count; a US science-toy shop and a Chinese maker on Tindie list them today with stock.",
       "price_note": "Etsy, US shop (stored copy of 26 Sep 2026): $26.99 for a mini bottle to $116.09 for the largest, on a 10% sale; engraved gift versions $94.49 to $99.90. Etsy, second US shop, 14 Dec 2026: a kit with two magnets $29.40. Tindie, China: music-reactive versions $98.88 and $105.87. Wholesale cost not checked.",
-      "rank": 6,
+      "rank": 8,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -505,7 +666,7 @@
       "scifi_feel": "Strap-on powered legs are straight out of every power-armour story.",
       "real_proof": "A Decathlon mountain store in the French Alps rents one by the day through the Lokki platform.",
       "price_note": "Maker lists models at $999 to $1,999. Rental seen at €65 for up to 24 hours in France.",
-      "rank": 7,
+      "rank": 9,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -569,7 +730,7 @@
       "scifi_feel": "A machine arm filming you on its own feels like a film-set future brought to a wedding hall.",
       "real_proof": "Photo-booth companies in Canada, the US and the UK sell it as a standard package.",
       "price_note": "Hire seen at $3,499 plus HST from a Toronto firm and from $4,500 from a Vancouver vendor (both Canadian). One arm kit listed at $8,200.",
-      "rank": 8,
+      "rank": 10,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -629,7 +790,7 @@
       "scifi_feel": "Flipping a row of guarded switches to start the engines is the launch sequence from every spaceship cockpit.",
       "real_proof": "Small Etsy shops in Canada and the US sell them today with visible sales counts; hobbyists also publish their own builds.",
       "price_note": "Etsy, 13 Dec 2026: single panels $45 to $179.75; a set of three flight panels $115; a two-screen cockpit module $778.50 (a pre-order ad). Parts cost not checked.",
-      "rank": 9,
+      "rank": 11,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -716,7 +877,7 @@
       "scifi_feel": "A glowing wall map on which the whole city's trains move as points of light is the control-room board of a future transport authority, hung in a living room.",
       "real_proof": "A UK company sells eight versions today from its own store and on Tindie, and a museum design store stocks its New York board; hobbyists in Sydney and Boston published their own builds in 2026.",
       "price_note": "Maker's UK store, 15 Dec 2026: £99 for a single-line board to £249 for the large London board, with a 10% winter coupon. Tindie: $150 for the small London board. Hobby build in Boston: hardware \"between $50 and $180\" (the article's wording). Cost of making a board in small runs not checked.",
-      "rank": 10,
+      "rank": 12,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -813,8 +974,8 @@
       "scifi_feel": "A window that fogs over on command is the cabin wall of a starship and the boardroom of every near-future thriller.",
       "real_proof": "Priced and fitted by window-film installers in the US and UK; a listed smart-glass maker's Tel Aviv page says it works across Israel through local installers.",
       "price_note": "US guides: film alone about $25 to $75 per square foot; fitted on existing glass about $70 to $175 per square foot. UK guide: film £350 to £600 per square metre. No Israeli price found; the maker's Tel Aviv page is quote-only.",
-      "rank": 11,
-      "status": "new",
+      "rank": 13,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "US pages price the film at $25 to $75 a square foot and the fitted job at $70 to $175, so the money is in the fitting; a maker already covers Israel through installers, and no Israeli price, factory film cost or paying customer was checked.",
@@ -898,7 +1059,7 @@
       "scifi_feel": "A fake window with fake daylight is how people live in the underground shelters and deep-space cabins of every space-colony story.",
       "real_proof": "Sold now by a major lighting brand in Europe (since June 2026) and by smart-light makers in the US, including on Amazon; reviewed hands-on by a Swiss shop and a German tech site in autumn 2026.",
       "price_note": "Europe: from €499.99. Switzerland: CHF 499 and CHF 699. US: $399.99 for a 21-inch round one, $249 for two cheaper models. A UK architectural panel is listed at £3,109.90. One Alibaba listing: $60 to $240 a piece, minimum 5, size and supplier not stated. No Israeli price checked.",
-      "rank": 12,
+      "rank": 14,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -984,7 +1145,7 @@
       "scifi_feel": "Talking to your house and having it reason back is the ship's computer, in a flat.",
       "real_proof": "Home Assistant documents a fully local voice pipeline and sells a $59 voice puck; hobbyists post complete builds.",
       "price_note": "Voice puck $59 at launch. The AI model needs a spare PC or mini computer; cost depends on the build and was not quoted.",
-      "rank": 13,
+      "rank": 15,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -1047,7 +1208,7 @@
       "scifi_feel": "The portable hacker terminal from cyberpunk novels, sitting on a kitchen table.",
       "real_proof": "Raspberry Pi publishes its own build guide; maker sites cover new builds regularly.",
       "price_note": "No standard price: builds range from a mint tin to a mini PC. Not quoted.",
-      "rank": 14,
+      "rank": 16,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -1114,7 +1275,7 @@
       "scifi_feel": "Your plate becoming a moving world is the simulation room of space fiction, with cutlery.",
       "real_proof": "Running as ticketed dinners in Los Angeles, New York, Dubai, Singapore and South Africa.",
       "price_note": "Tickets around $175 to $200 a head in the US. A full room is quoted at $50,000 to $150,000 by one studio guide.",
-      "rank": 15,
+      "rank": 17,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -1142,6 +1303,11 @@
           "fact": "Studio guide (a vendor's own estimate): a full dining room with several projected surfaces costs $50,000 to $150,000",
           "source_url": "https://www.utsubo.com/blog/immersive-dining-interactive-restaurant-installations-guide",
           "checked": "excerpt"
+        },
+        {
+          "fact": "Maariv (27 Sep 2024), Israeli concept restaurants: wine evenings in Rehovot at 500 shekels for ten tastings, said by the owner to sell out before being advertised; a 13 to 17-course chef's night in Petah Tikva at 400 shekels all-in; a concept evening in Ra'anana at 279 shekels; none of them projects onto the table",
+          "source_url": "https://www.maariv.co.il/food/article-1135608",
+          "checked": "page"
         }
       ],
       "source_links": [
@@ -1152,18 +1318,23 @@
         {
           "label": "Utsubo: immersive dining guide",
           "url": "https://www.utsubo.com/blog/immersive-dining-interactive-restaurant-installations-guide"
+        },
+        {
+          "label": "Maariv: Israeli concept-dinner prices, 2024 (Hebrew)",
+          "url": "https://www.maariv.co.il/food/article-1135608"
         }
       ],
       "risks": [
         "IP: the best-known tiny-chef show is a licensed format. Make original stories and characters only.",
         "Israel: kosher kitchens and venue licences sit with the chef or hall, not with you. Not checked.",
-        "Animation is slow to produce; one show gets old after each guest has seen it once."
+        "Animation is slow to produce; one show gets old after each guest has seen it once.",
+        "Israel: a December 2026 Hebrew search found no projection-mapped dinner running in Israel; Israeli concept dinners seen at 279 to 500 shekels a head (Maariv, 2024) set the price ceiling a projection dinner here would meet. Not checked: whether any event company offers one-table projection."
       ],
       "related_ideas": [],
       "image": "images/scifi/projection-mapped-dinner-table.svg",
       "image_credit": "Concept illustration drawn by Claude, 13 Dec 2026. Not a photo of a real product.",
       "first_seen": "2026-12-13",
-      "last_updated": "2026-12-13T02:54:19Z"
+      "last_updated": "2026-12-15T15:47:24Z"
     },
     {
       "id": "e-ink-calm-dashboard",
@@ -1173,7 +1344,7 @@
       "scifi_feel": "A sheet of \"paper\" that rewrites itself is the smart paper from near-future films.",
       "real_proof": "Sold by the maker and through electronics retailers in the US, UK and Germany.",
       "price_note": "About $139 to $150 retail. The maker offers wholesale at $92 a unit for 150 or more.",
-      "rank": 16,
+      "rank": 18,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -1230,7 +1401,7 @@
       "scifi_feel": "A memory you can peer into from the side is the hologram keepsake of film.",
       "real_proof": "Sold directly by the maker in three sizes, from a pocket frame to a 27-inch studio display.",
       "price_note": "Pocket model $199 on the maker's product page (another page says from $225). The 16-inch model is $3,000.",
-      "rank": 17,
+      "rank": 19,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -1283,7 +1454,7 @@
       "scifi_feel": "A bathroom mirror that briefs you on your day while you brush your teeth is the morning routine of every near-future story.",
       "real_proof": "A US glass maker sells the mirror glass cut to size and complete framed mirrors, shipping worldwide; Chinese factories list finished touchscreen mirrors from one unit; the software is free and open source.",
       "price_note": "US maker: mirror glass alone from $23 (no size attached); one 'Custom Smart Mirror' line shows $9,351.93 with no size or spec; its complete-mirror page shows no real price. A trade site says $150 to over $5,000 and names no source. No Israeli price checked.",
-      "rank": 18,
+      "rank": 20,
       "status": "new",
       "found_by": "claude",
       "verdict": "maybe",
@@ -1364,7 +1535,7 @@
       "scifi_feel": "A clear dome standing on bare desert is the first habitat of every off-world colony story.",
       "real_proof": "Bookable as desert rooms in Texas and in Wadi Rum, Jordan, and as a stay in Australia; a 10-foot party version is sold online in the US.",
       "price_note": "Stays: from $199 a night in Texas (2019); Wadi Rum from about $211 a night or $250 to $350 (one page gives both). A 10-foot party bubble is listed at $1,270 in the US. No Israeli stay or price found.",
-      "rank": 19,
+      "rank": 21,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -1435,6 +1606,75 @@
       "last_updated": "2026-12-13T16:24:40Z"
     },
     {
+      "id": "interactive-led-floor-game-room",
+      "title": "Game room where the glowing floor tiles are the game",
+      "direction": "events & venues",
+      "one_line": "A room floored with pressure-sensing LED tiles runs team games: step on the right colours, dodge the 'lava', beat the clock, with the whole body as the controller.",
+      "scifi_feel": "Players dodging and chasing colours across a glowing grid look like contestants inside a training simulator of the future.",
+      "real_proof": "Running as paid venues in the US and Israel today; one maker claims more than 400 locations in over 45 countries.",
+      "price_note": "US: $29.99 for 2 players for 30 minutes on a Groupon deal (regular $39.98), $64.97 for 5 players. Israel: from ₪80 per player at a Kiryat Ata venue (promoted article). Buying the floor: not quoted. Interactive floor projectors, a cheaper cousin: from $2,888.88 to £8,495 (one vendor's comparison).",
+      "rank": 22,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "skip",
+      "verdict_reason": "Players pay (37 deals bought in 30 days at one US venue, ₪80 a player in Israel), but it needs a leased room and a tile floor whose price no page showed, and an Israeli venue already runs one.",
+      "business_angle": "Opinion: this is a venue business, not a solo cheap one. The only light version is an interactive floor projector rented to kids' parties, which is a different and weaker effect.",
+      "israel_note": "Opinion: an escape-room operator in Kiryat Ata already runs a 200-tile floor from ₪80 a player, so the idea has reached Israel through existing entertainment venues. Not checked: other Israeli venues, and what the tiles cost to import.",
+      "cheap_test": "If you are curious, play one session at the Kiryat Ata venue and count how many groups are booked around you; do not spend more than that.",
+      "evidence": [
+        {
+          "fact": "Groupon deal for LavaQuest, Lexington, South Carolina: 30 minutes for 2 people $29.99 (original $39.98), 4 people $55.97, 5 people $64.97; \"37 bought in the last 30 days\"; rating 4.9 from 65 reviews; games named \"The Floor is Lava\" and \"Level-Up\"",
+          "source_url": "https://www.groupon.com/deals/lavaquest",
+          "checked": "page"
+        },
+        {
+          "fact": "Time Out Israel, promoted article (15 Oct 2026): MIND ATTACK at the Kiryat Ata junction runs an interactive LED floor of 200 colour-changing tiles for 2 to 12 players, up to 40 minutes, from ₪80 per player",
+          "source_url": "https://timeout.co.il/ppost/%D7%94%D7%9E%D7%A7%D7%95%D7%9D-%D7%91%D7%A6%D7%A4%D7%95%D7%9F-%D7%A9%D7%A4%D7%99%D7%A6%D7%97-%D7%90%D7%99%D7%9A-%D7%9C%D7%94%D7%A2%D7%A1%D7%99%D7%A7-%D7%90%D7%AA-%D7%94%D7%99%D7%9C%D7%93%D7%99%D7%9D/",
+          "checked": "page"
+        },
+        {
+          "fact": "Blooloop (9 Nov 2026), an awards entry written by the maker Pixel Games: its LED floor is in \"more than 400 locations in over 45 countries\" (the maker's own claim); a multi-room version for teams of 3 to 5 opened at a test site in Karlsruhe in mid-August 2026; no price on the page",
+          "source_url": "https://blooloop.com/news/pixel-world-the-evolution-of-the-proven-pixel-games-concept",
+          "checked": "page"
+        },
+        {
+          "fact": "RePlay (1 Oct 2024): LED floor set-ups from 96 sq ft (8 x 12 ft) to 520 sq ft (16 x 32 ft), smaller ones installed in a few hours to half a day; no price on the page",
+          "source_url": "https://www.replaymag.com/pixel-games-1024/",
+          "checked": "page"
+        },
+        {
+          "fact": "EyeClick's own blog (prices checked by it in June 2026): interactive floor projector systems from $5,796 (its own), $2,888.88 to $4,388.88, €3,700 to €11,900 excluding VAT, and £8,495 excluding VAT from other vendors",
+          "source_url": "https://eyeclick.com/resources/blog/how-much-is-interactive-floor-projector",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Groupon: LavaQuest LED floor, South Carolina",
+          "url": "https://www.groupon.com/deals/lavaquest"
+        },
+        {
+          "label": "Time Out Israel: Kiryat Ata venue with LED floor (Hebrew, promoted)",
+          "url": "https://timeout.co.il/ppost/%D7%94%D7%9E%D7%A7%D7%95%D7%9D-%D7%91%D7%A6%D7%A4%D7%95%D7%9F-%D7%A9%D7%A4%D7%99%D7%A6%D7%97-%D7%90%D7%99%D7%9A-%D7%9C%D7%94%D7%A2%D7%A1%D7%99%D7%A7-%D7%90%D7%AA-%D7%94%D7%99%D7%9C%D7%93%D7%99%D7%9D/"
+        },
+        {
+          "label": "Blooloop: Pixel Games maker's awards entry",
+          "url": "https://blooloop.com/news/pixel-world-the-evolution-of-the-proven-pixel-games-concept"
+        }
+      ],
+      "risks": [
+        "IP: the game software and tile systems are proprietary; a maker's patent on an LED game floor may exist (a US patent turned up in search, not read). Copying a maker's games is out.",
+        "Israel: an Israeli venue already runs one; a venue needs a business licence, fire approval and a lease. Not checked.",
+        "No price for buying a tile floor was found; it is likely far above a solo budget, but that is not checked.",
+        "The Israeli figures come from a promoted (paid) article."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/interactive-led-floor-game-room.svg",
+      "image_credit": "Concept illustration drawn by Claude, 15 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15T15:47:24Z"
+    },
+    {
       "id": "robot-cotton-candy-kiosk",
       "title": "Robot behind glass that spins cotton candy into shapes",
       "direction": "food & hospitality",
@@ -1442,7 +1682,7 @@
       "scifi_feel": "A sweet stall with nobody in it, only an arm working behind glass, is the automated street vendor of future-city stories.",
       "real_proof": "On sale from a US vending dealer and from Chinese factories; a 12-machine route in US malls is listed for sale.",
       "price_note": "About $4,600 to $5,800 factory-direct before freight and duty (a pricing site's tracking); $15,293.99 from a US dealer. A serving is S$3 on average in Singapore by the maker's own release. No Israeli price found.",
-      "rank": 20,
+      "rank": 23,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1519,7 +1759,7 @@
       "scifi_feel": "Retro-future: the mechanical wall of text from a 1970s space station.",
       "real_proof": "The maker reports $5 million in pre-orders for its smaller model and is shipping in the US and Europe.",
       "price_note": "Smaller model $1,099 from 1 Sep 2026 ($1,269 framed). The large one was listed at $3,499 in a March 2026 deal.",
-      "rank": 21,
+      "rank": 24,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1577,7 +1817,7 @@
       "scifi_feel": "Numerals glowing inside tiny glass tubes on your wrist is the instrument of an engineer from a future imagined in the 1960s.",
       "real_proof": "A maker in Ukraine sells them on Etsy today, with a visible sales count and reviews from this month.",
       "price_note": "Etsy, Ukraine, 15 Dec 2026: $317 to $755 a watch with free shipping across the shop's tube and retro-display watches, on the part of the page read; the nixie-tube models seen were $343 to $454. Parts cost not checked.",
-      "rank": 22,
+      "rank": 25,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -1629,7 +1869,7 @@
       "scifi_feel": "A screen only you can see, pinned in the air, is the heads-up display of every pilot film.",
       "real_proof": "On sale now from the maker and big electronics retailers.",
       "price_note": "$599 after a permanent $50 cut in April 2026.",
-      "rank": 23,
+      "rank": 26,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1673,7 +1913,7 @@
       "scifi_feel": "Pieces gliding across the board with no hand touching them is the game table of every story about an invisible opponent.",
       "real_proof": "A maker sells it from its own web store today, with an add-to-cart button and 251 reviews.",
       "price_note": "Maker's store, read 15 Dec 2026: the wooden-piece version showed both $799.00 (sale) and $1,099.00 (regular), with a 15% storewide code and shipping worked out at checkout. A 2025 review quoted pre-order prices of $608 (wood) and $504 (plastic). No Israeli price checked.",
-      "rank": 24,
+      "rank": 27,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -1728,7 +1968,7 @@
       "scifi_feel": "Luggage that carries its owner, instead of the other way round, belongs in the spaceport concourse of a commuter future.",
       "real_proof": "A large US electronics retailer lists one in stock today with full specifications.",
       "price_note": "US (B&H), read 15 Dec 2026: $479.00, marked down from $879.00, in stock. Other US retailers list similar models; their pages were not opened. No Israeli price found.",
-      "rank": 25,
+      "rank": 28,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -1781,7 +2021,7 @@
       "scifi_feel": "A translator worn in the ear, so that two strangers simply talk, is the universal translator every starship crew takes for granted.",
       "real_proof": "A gift guide published on 7 Dec 2026 lists three earbud models with prices, from specialist makers and a major phone maker.",
       "price_note": "US, Dec 2026 (Android Authority gift guide): earbuds at $210, $279 and $359 (the last a holiday deal on a $449 model, in a sponsored slot); handheld translators $349 and $549. Israeli prices and Hebrew support not checked.",
-      "rank": 26,
+      "rank": 29,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -1838,7 +2078,7 @@
       "scifi_feel": "A far-away person standing in a glowing booth and talking to the room is the hologram call from every space saga.",
       "real_proof": "A Dutch maker publishes purchase prices; a French agency publishes rental rates; a Dutch booking site lists a one-hour act with the box.",
       "price_note": "To buy (Netherlands, before VAT and content): from €4,500 for a 22-inch tabletop to €25,000 for the 86-inch life-size. To rent (France): €1,500 to €5,000 per event. One-hour booked act (Netherlands): €2,250 before VAT. A US maker: $29,000 to $65,000 full-size, $5,900 tabletop (2024 article).",
-      "rank": 27,
+      "rank": 30,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1916,7 +2156,7 @@
       "scifi_feel": "A walking, waving android at a shop opening is the oldest robot dream there is.",
       "real_proof": "A whole rental market exists in China, with dedicated booking platforms.",
       "price_note": "China day rates fell from about 30,000 yuan in early 2025 to about 3,000 yuan by May 2026. The robot starts near 95,000 yuan there.",
-      "rank": 28,
+      "rank": 31,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1989,8 +2229,8 @@
       "scifi_feel": "Ordering from a machine that talks back and hands you a drink is the lounge deck of a space liner.",
       "real_proof": "Offered for event hire in the US, the UK and Germany; a unit by a company an Israeli paper calls Israeli was shown at a Jaffa event in 2021 and described as available to rent.",
       "price_note": "UK guide: a robot-arm bar hires at £2,000 to £5,000 a day. A New York service using a cocktail machine plus human bartenders charges $55 to $225 per guest, $1,500 minimum. No purchase price for any machine and no Israeli price found.",
-      "rank": 29,
-      "status": "new",
+      "rank": 32,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
       "verdict_reason": "Event hire is real and a UK guide puts it at £2,000 to £5,000 a day; the arm version weighs about half a tonne, travels by truck with an operator, shows no purchase price, and an Israeli maker already exists.",
@@ -2067,7 +2307,7 @@
       "scifi_feel": "Lights assembling into a figure overhead is the alien-arrival scene, booked for a wedding.",
       "real_proof": "Sold as fixed-price wedding packages in the UK and by many US operators.",
       "price_note": "UK wedding packages from £6,500. US guides put small shows at $200 to $500 per drone.",
-      "rank": 30,
+      "rank": 33,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2112,7 +2352,7 @@
       "scifi_feel": "Furniture that silently makes art by itself belongs in a starship lounge.",
       "real_proof": "Sold by the maker in sizes from a desktop piece to hardwood tables.",
       "price_note": "From $690 for the smallest desktop piece to $12,750 for a carved hardwood table.",
-      "rank": 31,
+      "rank": 34,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2156,7 +2396,7 @@
       "scifi_feel": "A small glowing figure that floats beside your screen and talks back is the ship's computer given a face.",
       "real_proof": "A US electronics chain lists one at $99, and two tech sites wrote about it in October and November 2025; one of them tested it. Whether it is in stock today is not shown on the listing.",
       "price_note": "$99 for the hardware in the US (store listing and two 2025 articles). The maker's AI subscription costs extra: \"as much as $49 a month\" per a Nov 2025 review. A larger 8-inch rival had no price announced in Jan 2026.",
-      "rank": 32,
+      "rank": 35,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2237,7 +2477,7 @@
       "scifi_feel": "A glowing three-dimensional object hanging inside a glass dome, seen from every side, is the tabletop star map of a starship bridge.",
       "real_proof": "Built by named makers: one published a new version in November 2026 with software and printable parts online, and another showed a version meant to cost under $50.",
       "price_note": "Not on sale anywhere this run looked. One hobby version was built to \"keep the cost under $50\" (the article's wording, no parts list). Parts cost of the larger build not quoted.",
-      "rank": 33,
+      "rank": 36,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -2297,7 +2537,7 @@
       "scifi_feel": "The pilot couch from a deep-space cockpit, used for spreadsheets.",
       "real_proof": "Built to order by a US maker; a reviewer has used one daily for years.",
       "price_note": "$3,595 to $15,995 according to a review of the maker's range.",
-      "rank": 34,
+      "rank": 37,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2342,7 +2582,7 @@
       "scifi_feel": "Borrowing a robot body to go to work is pure science fiction, serving coffee in Tokyo.",
       "real_proof": "A permanent cafe in Nihonbashi, Tokyo, with more than 60 remote pilots according to one write-up.",
       "price_note": "A booking site shows ¥4,500; what that covers was not checked. Robot cost not published.",
-      "rank": 35,
+      "rank": 38,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2395,7 +2635,7 @@
       "scifi_feel": "The personal flying machine, finally delivered to actual garages.",
       "real_proof": "Deliveries began in autumn 2025 (Autoevolution); the maker reports more than 650 orders.",
       "price_note": "$148,000 before taxes; new orders are quoted for 2028.",
-      "rank": 36,
+      "rank": 39,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
