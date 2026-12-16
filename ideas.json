@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-15T22:22:00Z",
-  "previous_scan_at": "2026-12-15T18:44:54Z",
-  "scan_id": "scan_20261215_2222_grok",
+  "generated_at": "2026-12-16T00:43:11Z",
+  "previous_scan_at": "2026-12-15T22:22:00Z",
+  "scan_id": "scan_20261216_0043_claude",
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
@@ -16,7 +16,7 @@
       "score_breakdown": null,
       "rank": 1,
       "rank_change": 0,
-      "status": "new",
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Ranked first by Valentin's choice. For: the English model is proven, paid Hebrew AI courses exist, and every other idea here gets cheaper to sell with an audience. Against: Hebrew AI talk is already crowded with podcasts and courses, no Hebrew creator's revenue was verified, and income takes months.",
       "take": [
@@ -974,7 +974,7 @@
         }
       ],
       "first_seen": "2026-12-13",
-      "last_updated": "2026-12-13T18:44:59Z",
+      "last_updated": "2026-12-16T00:43:11Z",
       "hero_image_url": "images/paid-ai-assistant-connector-concept.jpg",
       "image_credit": "Concept illustration drawn by Claude on 13 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
       "extra_images": [],
@@ -998,6 +998,10 @@
         {
           "label": "TrustMRR: Skillry, a paid library of agent skills, verified revenue",
           "url": "https://trustmrr.com/startup/skillry"
+        },
+        {
+          "label": "TrustMRR: Orion Edits, a video-editing connector for Claude, verified revenue (15 Dec 2026)",
+          "url": "https://trustmrr.com/startup/stealth-startup-10k"
         }
       ],
       "demand_evidence": [
@@ -1040,6 +1044,11 @@
           "metric": "A neighbouring product: Skillry (China, one person, founded August 2026) sells a library of 'Agent Skills' for coding assistants at $9.99 a month, $79 a year or $169 once: $5,641 monthly recurring revenue from 415 active subscriptions and $33,216 in total, verified through a Stripe API key on TrustMRR (updated 13 Dec 2026). The page title says $13,802 in the last 30 days, about 2.4 times the MRR, so part is probably one-off lifetime sales. The founder has 67.5k followers on X, an audience Valentin does not have",
           "value": "",
           "source_url": "https://trustmrr.com/startup/skillry"
+        },
+        {
+          "metric": "Added 16 Dec 2026: Orion Edits (India, one founder, founded November 2026) sells a connector that lets Claude and other coding assistants edit video on the user's own computer. TrustMRR shows $37,249 of revenue verified through a DodoPayment API key, but only $493 of monthly recurring revenue from 17 active subscriptions (page updated 15 Dec 2026). The page calls the $37,249 'all-time' in one place and 'last 30 days' in another; for a product a few weeks old the two are nearly the same. It lists a one-time launch price, so this is a launch spike from one-off payments, not proof of recurring income",
+          "value": "",
+          "source_url": "https://trustmrr.com/startup/stealth-startup-10k"
         }
       ],
       "trend_data": [],
@@ -1498,7 +1507,7 @@
         }
       ],
       "first_seen": "2026-12-15",
-      "last_updated": "2026-12-15T16:30:00Z",
+      "last_updated": "2026-12-16T00:43:11Z",
       "hero_image_url": "images/hebrew-scratch-off-reveal-cards-israeli-cards.jpg",
       "image_credit": "Israeli competitor's product photo: Matchizz Hebrew scratch-off greeting cards (אהבה שלי, גרד כדי לגלות, יום הולדת שמח, מזל טוב), from matchizz.co.il, page opened 15 Dec 2026. Shown as evidence of an existing product; not our design.",
       "extra_images": [],
@@ -1534,6 +1543,14 @@
         {
           "label": "Printfix: price guide for printing branded scratch cards in Israel",
           "url": "https://www.printfix.co.il/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D-%D7%A0%D7%95%D7%A1%D7%A4%D7%99%D7%9D/%D7%94%D7%93%D7%A4%D7%A1%D7%AA-%D7%9B%D7%A8%D7%98%D7%99%D7%A1%D7%99-%D7%92%D7%99%D7%A8%D7%95%D7%93"
+        },
+        {
+          "label": "Funder (Hebrew): Finance Ministry's new general permit for commercial raffles from 1 Jan 2027, 9 Nov 2026",
+          "url": "https://funder.co.il/article/214059"
+        },
+        {
+          "label": "Efraty CPA (Hebrew): business raffles need a Finance Ministry permit, Nov 2024",
+          "url": "https://www.efraty.com/?p=4077"
         }
       ],
       "demand_evidence": [
@@ -1638,7 +1655,8 @@
         "IP or licensing: write your own jokes and draw your own layouts; do not copy Matchizz's heart cards or wording, and keep characters, brands and lottery logos (Mifal HaPais, Lotto) off the cards.",
         "Israel-specific: 'scratch and win' cards with random prizes for businesses may count as a lottery or game of chance under Israeli law, which normally needs a permit (not checked); sell only fixed, non-random reveals until a lawyer confirms. Postage to customers and VAT for a small seller not checked.",
         "Competition: Israeli sellers already offer Hebrew reveal cards (Matchizz at ₪55), so plain sentimental cards are a crowded copy; the edge must be humour, speed or B2B packs.",
-        "Seasonality: the Etsy spike is Christmas-driven; in Israel the reveal moments are year-round, but holiday peaks (Rosh Hashana, Purim) are untested."
+        "Seasonality: the Etsy spike is Christmas-driven; in Israel the reveal moments are year-round, but holiday peaks (Rosh Hashana, Purim) are untested.",
+        "Added by Claude on 16 Dec 2026, on the lottery question: the Finance Ministry has announced a new general permit for commercial raffles, in force from 1 Jan 2027 (Funder, 9 Nov 2026): small businesses that meet its conditions are exempt from reporting and from appointing a supervisor, prize values are capped and some prizes are forbidden (the article gives no amounts), and raffles aimed at minors are banned. An accounting firm's page (Efraty, November 2024) says a business raffle needs a permit from the ministry's director-general. Neither page mentions scratch cards or instant wins, and the permit's text was not opened, so whether a random-prize scratch card fits the general permit is still not checked. Fixed, non-random reveals stay the safe version."
       ],
       "how_to_launch": [
         "Write this week: 40 funny Hebrew reveal lines in five themes (pregnancy, trips, family, army, holidays); Claude can draft them and Valentin keeps the best 15.",
@@ -3422,7 +3440,7 @@
         }
       ],
       "first_seen": "2026-12-15",
-      "last_updated": "2026-12-15T22:22:00Z",
+      "last_updated": "2026-12-16T00:43:11Z",
       "hero_image_url": "images/hebrew-wooden-name-puzzle-etsy-toys-report.jpg",
       "image_credit": "Screenshot of eMarketInsight's 'Best Selling Toys & Games on Etsy (December 2026)' table, data through 13 Dec 2026, taken 16 Dec 2026 (Israel time); 'wooden name puzzle' is row 22 and 'name puzzle' row 24. Third-party estimates, not Etsy's own figures.",
       "extra_images": [],
@@ -3446,6 +3464,10 @@
         {
           "label": "Etsy search page: Hebrew name puzzles",
           "url": "https://www.etsy.com/market/hebrew_name_puzzles"
+        },
+        {
+          "label": "Standards Institution of Israel (Hebrew): toys must meet standard 562",
+          "url": "https://www.sii.org.il/lobby/information/children/toys/"
         }
       ],
       "demand_evidence": [
@@ -3544,7 +3566,8 @@
         "IP or licensing: the name puzzle itself is a generic product, but character themes (Disney, Paw Patrol, Bluey and so on) and copied shop photos or layouts would be infringement; use original animal or vehicle shapes only.",
         "Israel-specific: toys for small children may need to meet an Israeli toy-safety standard and labelling rules before sale, and pieces must not be a choking hazard for under-3s; not checked.",
         "Competition: an Israeli Etsy shop with 4.6k sales already sells Hebrew name puzzles abroad, and US buyers now need duty-paid shipping from outside the US (Etsy rule from 9 Jul 2026, per this dashboard's Findings), so export is hard; the domestic Hebrew market is the opening.",
-        "Demand in Israel not shown: all the volume figures are Etsy (mostly US) estimates; no Hebrew search volume was found."
+        "Demand in Israel not shown: all the volume figures are Etsy (mostly US) estimates; no Hebrew search volume was found.",
+        "Added by Claude on 16 Dec 2026, on the toy-standard question: the Standards Institution of Israel's consumer page says standard 562 for toys is an official standard and that it is 'mandatory by law to import, export and market only toys' that meet it. Toys for under-3s must have no detachable or small parts that fit in the mouth, and the packaging must show the importer's name and address, the country of origin, warnings and the age range. The page says nothing about small local makers, how a product is tested or what a test costs, so those three are still not checked."
       ],
       "how_to_launch": [
         "Quote this week: Valentin asks one Israeli laser shop for a price on 10 small name boards with 3-5 letters, and checks the toy-safety rule for under-3s.",
@@ -3564,8 +3587,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 26,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Entry is cheap and Shopify bills merchants for you, but revenue is concentrated: the youngest fifth of apps has a median of about $190 a month (Barn2 estimate).",
       "take": [
@@ -3716,8 +3739,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 27,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A boxing version earns verified five figures a month within seven months and Krav Maga is an Israeli export with a credibility edge, but a Krav Maga AI app with Hebrew already exists, boxing clones are multiplying, and reliable camera scoring is hard for one person to build.",
       "take": [
@@ -3815,8 +3838,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 28,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Demand for fixing AI-built work is rising on three freelance platforms and Israeli builders have a specific payments gap, but the evidence is job-post and search growth rather than sales, it needs real coding skill, and Fiverr already has similar gigs.",
       "take": [
@@ -3838,7 +3861,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-12T12:45:47Z",
+      "last_updated": "2026-12-16T00:43:11Z",
       "hero_image_url": "images/vibe-coded-app-launch-rescue-concept.jpg",
       "image_credit": "Concept illustration drawn by Claude on 12 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
       "extra_images": [],
@@ -3878,6 +3901,10 @@
         {
           "label": "Gadgety (Hebrew): Google's Year in Search 2026 for Israel, 9 Dec 2026",
           "url": "https://www.gadgety.co.il/374497/google-year-in-search-2026/"
+        },
+        {
+          "label": "Eastmoney / China News Service (Chinese): Xianyu's AI-programming service orders up 17-fold, 9 Sep 2026",
+          "url": "https://finance.eastmoney.com/a/202609093869334143.html"
         }
       ],
       "demand_evidence": [
@@ -3925,6 +3952,11 @@
           "metric": "Google's Year in Search 2026 for Israel: in the technology list Claude Code is 6th and Base44 is 7th (Gadgety, 9 Dec 2026). A ranking of trending searches, which shows interest in AI app-building tools among Israelis and not how many people built or launched an app",
           "value": "",
           "source_url": "https://www.gadgety.co.il/374497/google-year-in-search-2026/"
+        },
+        {
+          "metric": "Added 16 Dec 2026: China: Xianyu, a second-hand and services marketplace, says orders for AI-programming services grew 17-fold year on year and that AI service orders grew 157% in the first half of 2026, the fastest-growing kind of service on the platform (its own '2026 light-entrepreneurship trend data', reported by China News Service and carried by Eastmoney, 9 Sep 2026). Growth rates from the platform itself, with no order counts or prices, and for all paid AI-programming help, not launch fixes in particular",
+          "value": "",
+          "source_url": "https://finance.eastmoney.com/a/202609093869334143.html"
         }
       ],
       "trend_data": [],
@@ -3963,8 +3995,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 29,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A dated legal duty forces covered businesses to act and the tooling is cheap, but phone-system providers already market their own systems for the law, its scope is a closed list of transactions, and the number of small businesses covered is unknown.",
       "take": [
@@ -4118,8 +4150,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 30,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A one-person maker shows fast, payment-verified sales, but it is real hardware plus an app to keep running, and shipping devices from Israel is costly.",
       "take": [
@@ -4201,8 +4233,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 31,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Israel's standard pre-purchase check leaves the battery out and Hebrew searches found no independent certificate provider, but whether a paid battery-only report needs the Transport Ministry's 'profession 180' licence and what the test equipment costs are both unchecked.",
       "take": [
@@ -4354,8 +4386,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 32,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "The machines are spreading across South-East Asia and no Israeli operator turned up, but the sales figures are founders' claims, Taiwanese riders say the effect fades within half an hour, and import approvals are not checked.",
       "take": [
@@ -4500,8 +4532,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 33,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "One list seller shows revenue recorded by its payment provider and the product costs almost nothing to build, but lists with personal contact details bring privacy and scraping problems, and which niche is still unserved was not checked.",
       "take": [
@@ -4598,8 +4630,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 34,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A one-person tool has Stripe-verified sales and neither tool found works in Hebrew, but the sales are small and WhatsApp now transcribes voice messages itself, so only the single dated record is left to sell.",
       "take": [
@@ -4713,8 +4745,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 35,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/gacha-japan.jpg",
@@ -4817,8 +4849,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 36,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A puzzle format that sells six figures in Spain and is out in 15 languages with no Hebrew edition listed or announced, but it means writing dozens of original puzzles, Hebrew book sales are small and a licensed Hebrew edition could appear at any time.",
       "take": [
@@ -4948,8 +4980,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 37,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Israelis are buying party games in volume and a reservist's home-made card game reached stores through crowdfunding, but the shelf is crowded, a print run costs money up front and a Hebrew-only game cannot be exported.",
       "take": [
@@ -5089,8 +5121,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 38,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A German firm has a price model that costs the club nothing and no Israeli provider turned up, but there is no sales figure for an amateur club's album, each project takes months, print is paid before sales and it uses children's photos.",
       "take": [
@@ -5112,7 +5144,7 @@
         }
       ],
       "first_seen": "2026-12-13",
-      "last_updated": "2026-12-13T06:51:41Z",
+      "last_updated": "2026-12-16T00:43:11Z",
       "hero_image_url": "images/club-sticker-album-own-members-concept.jpg",
       "image_credit": "Concept illustration drawn by Claude on 13 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
       "extra_images": [],
@@ -5132,6 +5164,10 @@
         {
           "label": "Kipa (Hebrew): a sponsored guide to school and kindergarten yearbooks, the nearest Israeli product found",
           "url": "https://www.kipa.co.il/כדאי-לדעת/1156369-0/?amp=1"
+        },
+        {
+          "label": "Funder (Hebrew): Finance Ministry's new general permit for commercial raffles from 1 Jan 2027, 9 Nov 2026",
+          "url": "https://funder.co.il/article/214059"
         }
       ],
       "demand_evidence": [
@@ -5183,7 +5219,8 @@
         "Israel: whether a local sponsor pays anything like €500 a page is untested, and a printer that cuts and packs stickers in random fives was not found or priced.",
         "Cash and time: print is paid before a single pack is sold unless the sponsor pays first; the German firm allows up to six months of preparation; unsold stock is waste.",
         "Thin proof: the evidence is a trade article on one firm's price list and a professional club's campaign from 2020. No amateur-club sales figure exists on this card.",
-        "Workload: a photo day and 250 or more portraits, names and permissions is a lot for one person."
+        "Workload: a photo day and 250 or more portraits, names and permissions is a lot for one person.",
+        "Added 16 Dec 2026, on the raffle question: the Finance Ministry has announced a new general permit for commercial raffles, in force from 1 Jan 2027 (Funder, 9 Nov 2026): small businesses that meet its conditions are exempt from reporting and from appointing a supervisor, prize values are capped and some prizes are forbidden (the article gives no amounts), and raffles aimed at minors are banned. An accounting firm's page (Efraty, November 2024) says a business raffle needs a permit from the ministry's director-general. Neither page mentions sticker swaps or prizes for a full album, and the permit's text was not opened, so this is still not checked; note the ban on raffles aimed at minors, since an album's collectors are mostly children."
       ],
       "how_to_launch": [
         "Sample this week: four album pages and one sticker sheet with stand-in pictures, in Hebrew.",
@@ -5204,8 +5241,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 39,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A ¥572 paperback with only dates in it has sold over 3 million copies in Japan and now sells in Korea and China, but every figure is the publisher's own, the January 2027 start is already missed and Israel's diary shelf is crowded.",
       "take": [
@@ -5227,7 +5264,7 @@
         }
       ],
       "first_seen": "2026-12-13",
-      "last_updated": "2026-12-13T00:45:18Z",
+      "last_updated": "2026-12-16T00:43:11Z",
       "hero_image_url": "images/hebrew-blank-year-book-concept.jpg",
       "image_credit": "Concept illustration drawn by Claude on 13 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
       "extra_images": [],
@@ -5239,6 +5276,10 @@
         {
           "label": "Sipur Pashut (Israeli bookshop): the English 'One Line a Day' five-year journal",
           "url": "https://www.sipurpashut.com/products/one-line-a-day"
+        },
+        {
+          "label": "Fashionsnap (Japanese): diary sales at Hobonichi, Hands and Muji, 19 Dec 2025",
+          "url": "https://www.fashionsnap.com/article/2025-12-19/diary-2025/"
         }
       ],
       "demand_evidence": [
@@ -5266,6 +5307,11 @@
           "metric": "Competition in Israel: three Hebrew searches by a research agent on 13 Dec 2026 found no Hebrew book of this kind. Claude's own search did not run (the run's search limit was reached). A thin search through a US-based tool, not proof that none exists",
           "value": "",
           "source_url": null
+        },
+        {
+          "metric": "Added 16 Dec 2026: Japan's paper diaries are growing, not shrinking: Hobonichi sold a record 960,000 planners in the year to August 2025, 52.5% of them abroad; Hands says its 2026 diary sales run about 10% ahead of last year and its undated 'log notebooks' about 20% ahead; Muji reports diaries up 10% (Fashionsnap, 19 Dec 2025, the companies' own statements). The article says diaries are moving from scheduling to 'life logging'. A year old, and about planners and log notebooks, not a blank book of the year",
+          "value": "",
+          "source_url": "https://www.fashionsnap.com/article/2025-12-19/diary-2025/"
         }
       ],
       "trend_data": [],
@@ -5433,8 +5479,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 41,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A long-running Japanese category with a 1.6-million-copy series and small shops selling sets at ¥1,100 to ¥2,600, and nothing like it found in Hebrew, but the sales figure is from 2023, the rest are review counts, the price is low, and nobody has shown that Israeli parents want it.",
       "take": [
@@ -5545,8 +5591,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 42,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-10T12:43:39Z",
       "hero_image_url": "images/printable-elf-trend.png",
@@ -5658,8 +5704,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 43,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "first_seen": "2026-12-09",
       "hero_image_url": "images/meme-shirts-riveroftees.jpg",
       "image_credit": "Product images from riveroftees.com: 'Beer calling...' and 'LOCK IN LIVER DADDY HAD A TOUGH WEEK', two designs the store published on 7 Dec 2026.",
@@ -5756,8 +5802,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 44,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "The format has real reach (5.7M, 4.3M and 1.4M-view reels on one account) and Valentin can make it with tools he already pays for, but Fiverr sellers start at $15 to $125, Israeli studios already list prices, and no revenue for the 'app call-to-action' model was verified.",
       "take": [
@@ -5887,8 +5933,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 45,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "It costs almost nothing to start and public retainers run from hundreds to thousands of dollars a month, but the only income figure is one writer's own claim, no Israeli demand signal was found, and AI writing tools squeeze the low end.",
       "take": [
@@ -5981,8 +6027,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 46,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Proven in the UK since 1994 and no specialist turned up in a Hebrew search, but it is physical work that sells your own hours.",
       "take": [
@@ -6158,8 +6204,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 47,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Israelis already pay for it at public prices and the kit is a squeegee, a knife and film, but fitters already sell it, demand rises and falls with the war, and the margin per metre is not confirmed.",
       "take": [
@@ -6267,8 +6313,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 48,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Standard kit in schools abroad, and Israel's primary schools banned phones in February 2026, but the ministry lets phones stay in the bag, schools buy slowly and the leading maker holds patents.",
       "take": [
@@ -6421,8 +6467,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 49,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A US company sells exactly this at $39 a box plus $75 and up a book, and Hebrew searches found no Israeli service, but the only sales figures are the brand's own, every book is hand work, and do-it-yourself photo albums cap the price.",
       "take": [
@@ -6645,6 +6691,114 @@
       ]
     },
     {
+      "id": "birth-weight-keepsake-bear",
+      "title": "Teddy bear made to the baby's exact birth weight",
+      "one_line_pitch": "A soft bear filled to a newborn's birth weight, with name and date embroidered, for parents and grandparents.",
+      "why_its_hot": "One Japanese shop says it has passed 200,000 birth-weight bears, from ¥13,980 each (Kumasan Kobo's own Rakuten page, updated 16 Oct 2026)",
+      "category": "physical product",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 51,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Two Japanese specialists have each sold birth-weight bears for more than 20 years and state 200,000 and 110,000 sold, at about ¥14,000 a bear, and no Hebrew seller was found; but both totals are the sellers' own, toys sold in Israel must by law meet standard 562, every bear is hand work, and nothing shows that Israelis would pay.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: sell it to grandparents, not to the parents. 'Hold your grandchild's first weight' is a gift for the relative who lives far away or abroad and cannot pick the baby up, and grandparents are the ones who spend on a keepsake. Send a photo of the finished bear on a scale showing the exact grams with every order; that photo is the proof and the thing people share. Untested: all of it."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: Hebrew is the product. Embroider the Hebrew name and the Hebrew date of birth, and time the offer to the brit or the simchat bat, when the name becomes public and relatives are looking for a gift. Sell inside Israel only: exporting a soft toy means duty-paid shipping and foreign toy rules. Untested: whether Israelis pay keepsake prices for a bear, and the Japanese custom of giving your parents a bear of your own birth weight on your wedding day has no Israeli equivalent that I know of."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Valentin makes one sample himself from a plain bear bought locally, filled to a real birth weight from his own family, with the name embroidered by a local shop, and photographs it on a kitchen scale. He posts the photos himself in one parents' group with a price and an order-by date. Five paid orders from strangers in three weeks is a pass. Before taking any money he asks the Standards Institution himself whether a weighted keepsake bear counts as a toy under standard 562."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: the grown-up version. An adult gives a parent a bear at the giver's own birth weight for a 60th birthday or on the day their own first child is born ('this is how heavy I was when you first held me'); the Japanese shops list such a 'reverse present'. Or a 'first year box' that bundles the bear with the Hebrew wooden name puzzle and the kids' artwork book on this dashboard, sold again at the first birthday. A business version: newborn photographers offer the bear as an add-on to a shoot. It needs no characters or brands. Untested: every one of these, and whether a second purchase a year later ever happens."
+        }
+      ],
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16T00:43:11Z",
+      "hero_image_url": "images/birth-weight-keepsake-bear-concept.jpg",
+      "image_credit": "Concept illustration drawn by Claude on 16 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Kumasan Kobo on Rakuten (Japanese): '200,000 bears' anniversary page with prices, updated 16 Oct 2026",
+          "url": "https://www.rakuten.co.jp/thanksteddybear/contents/info/20th-anniversary/"
+        },
+        {
+          "label": "Teddy Bear Time (Japanese): press release on 110,000 bears sold since 2002, 27 Jan 2026 (PR TIMES copy on Resemom)",
+          "url": "https://resemom.jp/release/prtimes/20260127/169462.html"
+        },
+        {
+          "label": "Standards Institution of Israel (Hebrew): toys must meet standard 562",
+          "url": "https://www.sii.org.il/lobby/information/children/toys/"
+        },
+        {
+          "label": "Etsy: MakingitBearable, a memory-bear shop a research agent cited (not a birth-weight seller)",
+          "url": "https://www.etsy.com/uk/shop/MakingitBearable"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Kumasan Kobo (Japan), a shop that sells teddy bears made to a baby's birth weight: its own Rakuten page (published 24 Mar 2026, updated 16 Oct 2026) is headed 'cumulative 200,000 bears passed' and says it has sold the standard bear since 2001. The seller's own total, with no audit, no yearly figure, and it covers several products",
+          "value": "",
+          "source_url": "https://www.rakuten.co.jp/thanksteddybear/contents/info/20th-anniversary/"
+        },
+        {
+          "metric": "Prices on the same page: the standard bear from ¥13,980, a set of two from ¥27,960, wedding pair sets ¥29,980 to ¥32,980 and a smaller 'baby first bear' from ¥9,980. The weight is set in 1 g steps and the name goes on the sole of the foot. Occasions listed: a wedding-day gift to parents, birth gifts, first birthdays and coming-of-age",
+          "value": "",
+          "source_url": "https://www.rakuten.co.jp/thanksteddybear/contents/info/20th-anniversary/"
+        },
+        {
+          "metric": "A second specialist, Teddy Bear Time (Babylog Inc., Tokyo): its press release of 27 Jan 2026 says cumulative sales have passed 110,000 bears since it opened in 2002, sold as a wedding gift to parents, a birth gift and a coming-of-age 'reverse present'. Again the company's own figure; the release gives no price",
+          "value": "",
+          "source_url": "https://resemom.jp/release/prtimes/20260127/169462.html"
+        },
+        {
+          "metric": "Outside Japan no sales figure for birth-weight bears was found. The one Etsy shop a research agent brought back, MakingitBearable (California), turned out to sell memory bears sewn from a relative's clothes at £132 to £142, a different product, with 81 sales since 2013 (copy of the page from 30 Sep 2026). So the proof is Japanese only",
+          "value": "",
+          "source_url": "https://www.etsy.com/uk/shop/MakingitBearable"
+        },
+        {
+          "metric": "Israel: a research agent's three Hebrew searches found no seller of birth-weight bears. Claude's own search did not run (the run's search limit was reached), and the agent's searches went through a US-based tool, so this is a thin check and not proof that none exists",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "No quote. Japanese retail starts at ¥13,980 a bear. What a plain bear, the filling, the embroidery and any standard-562 test cost in Israel was not checked.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "JP"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP or licensing: a bear filled to a weight is a generic idea, but do not copy the Japanese shops' bear designs, product names, photos or page wording, and use a plain bear with no character, brand or logo. Whether anyone has registered a design or a trade mark for such a bear in Israel was not checked.",
+        "Israel, toy standard: the Standards Institution's consumer page says standard 562 for toys is official and that it is 'mandatory by law to import, export and market only toys' that meet it; toys for under-3s must have no small or detachable parts, and the packaging must show the importer's name and address, country of origin, warnings and the age range. A weighted bear is full of pellets or beads, exactly what the small-parts rule is about if a seam opens. Whether a 'keepsake, not a toy' label takes it outside the standard, and what a test costs a one-person maker, were not checked.",
+        "Safety: this is a shelf keepsake, not something for the cot. Safe-sleep advice generally says to keep soft objects out of a baby's bed, so say so on the product page and the label; the exact Israeli guidance was not checked.",
+        "Hand work and supply: every order means opening a bear, weighing the filling to the gram, closing it neatly and getting embroidery done. Valentin would need a supplier of plain bears with an openable seam and an embroidery shop; prices, minimum orders, customs and VAT on imported bears were not checked. A wrong name or weight cannot be resold.",
+        "Demand in Israel not shown: the only figures are two Japanese sellers' own totals, built over more than 20 years in a country more than ten times Israel's size, and part of that demand is a wedding custom Israel does not have. One bear per baby, so no repeat buyers.",
+        "Personal details: each order carries a baby's name, birth date and weight. Keep them only as long as the order needs; what Israel's privacy law asks of a small seller here was not checked."
+      ],
+      "how_to_launch": [
+        "One sample this week: Valentin buys one plain soft bear locally, opens a seam, fills it to a real birth weight from his own family and photographs it on a kitchen scale.",
+        "Two prices and one question: he asks a local embroidery shop himself what a name and date on the foot cost, prices ten plain bears, and asks the Standards Institution himself whether a weighted keepsake bear falls under toy standard 562.",
+        "Show it: he posts the sample photos himself in one parents' or grandparents' group with a price and an order-by date, and counts paid orders, not likes.",
+        "First five orders by hand: the buyer sends the name, date and weight in writing; he sends back a photo of the finished bear on the scale before delivery.",
+        "Measure before spending more: cost and minutes per bear, who paid (parents, grandparents or friends) and for what occasion. Under five paid orders from strangers in three weeks, drop it."
+      ]
+    },
+    {
       "id": "padel-gifts-club-merch",
       "title": "Padel gifts and club merchandise (print on demand)",
       "one_line_pitch": "Funny and personalised padel gifts, plus small-run kit for clubs, printed on demand near the buyer.",
@@ -6653,7 +6807,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 51,
+      "rank": 52,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -6802,7 +6956,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 52,
+      "rank": 53,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -6924,7 +7078,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 53,
+      "rank": 54,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7025,7 +7179,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 54,
+      "rank": 55,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-10",
@@ -7118,6 +7272,10 @@
         {
           "label": "Search Engine Roundtable: Google's 2026 trending searches, with a list of squishy types, 9 Dec 2026 (added by Claude)",
           "url": "https://seroundtable.com/google-search-trends-2026-42723.html"
+        },
+        {
+          "label": "Webtan (Japanese): SHIBUYA109 lab. trend ranking 2026, squishies first in 'experience', 17 Nov 2026",
+          "url": "https://webtan.impress.co.jp/n/2026/11/17/53603"
         }
       ],
       "demand_evidence": [
@@ -7235,6 +7393,11 @@
           "metric": "Added by Claude on 15 Dec 2026: Google's 2026 trending-search lists include one titled 'Top Trending Types of Squishys': dumpling squishy first, then butter, cheese, crunchy and coconut-oil squishy, with mystery, glitter and giant dumpling squishies, a highland-cow squishy and a crunchy butter squishy completing the ten (Search Engine Roundtable, 9 Dec 2026). The article names no country and gives no volumes, and Google's own list page was not opened. It shows which types people search for, not sales",
           "value": "",
           "source_url": "https://seroundtable.com/google-search-trends-2026-42723.html"
+        },
+        {
+          "metric": "Added by Claude on 16 Dec 2026: Japan, a third list saying the same thing: SHIBUYA109 lab.'s trend ranking for 2026 (a web survey of 676 women aged 15 to 24, September to October 2026; Webtan, 17 Nov 2026) puts squishies first in its 'experience' category. A popularity ranking, not sales",
+          "value": "",
+          "source_url": "https://webtan.impress.co.jp/n/2026/11/17/53603"
         }
       ],
       "trend_data": [],
@@ -7267,7 +7430,7 @@
         "Build on TikTok and Instagram: both Israeli leaders grew through unboxing and squeeze videos.",
         "Add a physical touchpoint: mall stands and events drive sales for Kiki."
       ],
-      "last_updated": "2026-12-15T18:44:54Z"
+      "last_updated": "2026-12-16T00:43:11Z"
     },
     {
       "id": "proven-niche-app-clone-solo",
@@ -7278,7 +7441,7 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 55,
+      "rank": 56,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-10",
@@ -7546,7 +7709,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 56,
+      "rank": 57,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7640,7 +7803,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 57,
+      "rank": 58,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7737,7 +7900,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 58,
+      "rank": 59,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7820,7 +7983,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 59,
+      "rank": 60,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7929,7 +8092,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 60,
+      "rank": 61,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8038,7 +8201,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 61,
+      "rank": 62,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -8153,7 +8316,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 62,
+      "rank": 63,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8261,7 +8424,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 63,
+      "rank": 64,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8377,7 +8540,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 64,
+      "rank": 65,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8549,7 +8712,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 65,
+      "rank": 66,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8658,7 +8821,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 66,
+      "rank": 67,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8776,7 +8939,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 67,
+      "rank": 68,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -8882,7 +9045,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 68,
+      "rank": 69,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8965,7 +9128,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 69,
+      "rank": 70,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9152,7 +9315,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 70,
+      "rank": 71,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9176,7 +9339,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-15T18:44:54Z",
+      "last_updated": "2026-12-16T00:43:11Z",
       "hero_image_url": "images/ai-search-visibility-audits-grok.jpg",
       "image_credit": "AI concept images generated by Idea Hunter on 10 Dec 2026 from the idea's description. They show the idea, not real product, seller or source.",
       "extra_images": [
@@ -9202,6 +9365,10 @@
         {
           "label": "TrustMRR home page: search-visibility.ai for sale at $12k (15 Dec 2026)",
           "url": "https://www.trustmrr.com/"
+        },
+        {
+          "label": "Coconala (Japanese): campaign note naming 'AI search optimisation' as a service category, 5 Aug 2026",
+          "url": "https://coconala.com/news/1366"
         }
       ],
       "demand_evidence": [
@@ -9234,6 +9401,11 @@
           "metric": "A caution from the tool side (TrustMRR, opened 15 Dec 2026): a newly listed AI-visibility tracker, Citemark, shows $19 of revenue, and search-visibility.ai is offered for sale at $12k on revenue of $346 (shown with a 2.9x multiple) on the site's home page. Next to Mentions.so above, it suggests a few early tools take the money and newcomers earn almost nothing. These are software tools, not a hand-made audit service. Added 15 Dec 2026",
           "value": "",
           "source_url": "https://www.trustmrr.com/recent"
+        },
+        {
+          "metric": "Added 16 Dec 2026: Japan: the freelance marketplace Coconala names 'AIO / AI search optimisation' as one of its AI service categories and says AI-category transactions are about 1.8 times their level at the start of 2026, with the money spent more than doubling, while listings 'are still few' (its own campaign announcement, 5 Aug 2026). The growth is for the whole AI category, not for this service, and it is the platform's own marketing claim",
+          "value": "",
+          "source_url": "https://coconala.com/news/1366"
         }
       ],
       "trend_data": [],
@@ -9269,7 +9441,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 71,
+      "rank": 72,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9422,7 +9594,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 72,
+      "rank": 73,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9567,7 +9739,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 73,
+      "rank": 74,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9659,7 +9831,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 74,
+      "rank": 75,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9750,7 +9922,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 75,
+      "rank": 76,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9916,7 +10088,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 76,
+      "rank": 77,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9940,7 +10112,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-15T00:44:37Z",
+      "last_updated": "2026-12-16T00:43:11Z",
       "hero_image_url": "images/puffy-sticker-swap-albums-grok.jpg",
       "image_credit": "AI concept images generated by Idea Hunter on 10 Dec 2026 from the idea's description. They show the idea, not real product, seller or source.",
       "extra_images": [
@@ -9978,6 +10150,18 @@
         {
           "label": "Webtan (Japanese): Simeji's Gen-Z trend ranking for 2026, sticker albums third, 1 Dec 2026",
           "url": "https://webtan.impress.co.jp/n/2026/12/01/53682"
+        },
+        {
+          "label": "Huxiu (Chinese): scene stickers, 1.19 billion Xiaohongshu views, 10 Nov 2026",
+          "url": "https://m.huxiu.com/article/4904407.html"
+        },
+        {
+          "label": "36Kr (Chinese): one scene-sticker design selling 40,000 to 50,000 sets a year, 25 Mar 2026",
+          "url": "https://www.36kr.com/p/3736953788645384"
+        },
+        {
+          "label": "Abrams Books: 'Cute 'n' Cozy Sticker Therapy', $18.99",
+          "url": "https://www.abramsbooks.com/product/cutencozy-sticker-therapy_9781837760985/"
         }
       ],
       "demand_evidence": [
@@ -10020,6 +10204,16 @@
           "metric": "Update, 15 Dec 2026: Simeji's 'Gen-Z Trend Award 2026' (Webtan, 1 Dec 2026; 11,443 valid answers from 13-to-29-year-olds, 15 Oct to 8 Nov 2026) ranks 'sticker albums' (シール帳) third and Bonbon Drop stickers fourth among the year's viral items. A popularity survey of one app's users, not sales, but it names the album itself and not only the stickers",
           "value": "",
           "source_url": "https://webtan.impress.co.jp/n/2026/12/01/53682"
+        },
+        {
+          "metric": "Added 16 Dec 2026: a neighbouring sticker format for adults, 'scene stickers' (造景贴纸: layered die-cut stickers placed on a printed base sheet to build a small room or street). Huxiu (10 Nov 2026) reports more than 1.19 billion views of the Xiaohongshu topic and 3.04 billion plays of related Douyin videos, over 350 sellers listed on one review mini-program, and purchases usually of 10 to 50 yuan. Artists quoted there say they earn from 1,000 to 'several thousand' yuan a month, in their own words. Views and anecdotes, not sales",
+          "value": "",
+          "source_url": "https://m.huxiu.com/article/4904407.html"
+        },
+        {
+          "metric": "The sales side of scene stickers: an article by Tianxia Wangshang carried by 36Kr (byline 25 Mar 2026) says one Taobao brand's 'three-storey house' design sells 40,000 to 50,000 sets a year, that many sellers expect the craze to last another one to two years, and that copying 'cannot be avoided' and has started a price war. In the US, Abrams sells a six-title 'Cute 'n' Cozy Sticker Therapy' series at $18.99 a book (published 3 Mar 2026; no sales figure on its page). A research agent's two Hebrew searches found only children's sticker books in Israel; Claude did not search",
+          "value": "",
+          "source_url": "https://www.36kr.com/p/3736953788645384"
         }
       ],
       "trend_data": [],
@@ -10038,7 +10232,8 @@
         "Israel: the toy-safety standard and import rules for children's products were not checked.",
         "Fad risk, and no evidence yet that the craze has reached Israeli children.",
         "A manufacturer minimum order means money up front.",
-        "Scene-building stickers: the Chinese brand interviewed says copying is routine and starts price wars, and it answers with at least five new designs a week, a pace one person cannot match. No sales figure outside China was found."
+        "Scene-building stickers: the Chinese brand interviewed says copying is routine and starts price wars, and it answers with at least five new designs a week, a pace one person cannot match. No sales figure outside China was found.",
+        "Added 16 Dec 2026, on scene-sticker kits: every design needs commissioned original artwork (one Chinese artist's price list runs 1,500 to 8,000 yuan a scene, per the article on 36Kr), sellers there launch at least five new designs a week to stay ahead of copies, and Chinese sets often lean on game artwork that cannot be used. A poor fit for one person who does not draw; printing minimums and import VAT were not checked."
       ],
       "how_to_launch": [
         "Design three sheets this week: original characters, Hebrew letters, no brands.",
@@ -10056,7 +10251,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 77,
+      "rank": 78,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -10143,7 +10338,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 78,
+      "rank": 79,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -10234,7 +10429,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 79,
+      "rank": 80,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -10303,7 +10498,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 80,
+      "rank": 81,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -10381,7 +10576,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 81,
+      "rank": 82,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -10455,7 +10650,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 82,
+      "rank": 83,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -10524,7 +10719,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 83,
+      "rank": 84,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -10580,7 +10775,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 84,
+      "rank": 85,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -10649,7 +10844,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 85,
+      "rank": 86,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -10721,7 +10916,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 86,
+      "rank": 87,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -10789,7 +10984,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 87,
+      "rank": 88,
       "rank_change": -1,
       "status": "fading",
       "verdict": "skip",
@@ -10883,7 +11078,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 88,
+      "rank": 89,
       "rank_change": -1,
       "status": "fading",
       "verdict": "skip",
