@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-16T00:43:11Z",
-  "previous_scan_at": "2026-12-15T22:22:00Z",
-  "scan_id": "scan_20261216_0043_claude",
+  "generated_at": "2026-12-16T04:24:10Z",
+  "previous_scan_at": "2026-12-16T00:43:11Z",
+  "scan_id": "scan_20261216_0424_grok",
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
@@ -1667,6 +1667,173 @@
       ]
     },
     {
+      "id": "hebrew-sweary-desk-flip-chart",
+      "title": "Funny Hebrew desk flip chart: 52 weeks of blunt pep talk",
+      "one_line_pitch": "An undated stand-up desk flip chart with one cheeky Hebrew 'affirmation' a week, sold as an office and colleague gift in Israel.",
+      "why_its_hot": "One UK Etsy listing: about 2,630 sales in 14 days at $22.74 (eMarketInsight estimate, Dec 2026)",
+      "category": "physical product",
+      "found_by": "grok",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 13,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "For: one design is selling thousands a month on Etsy, it is undated (no calendar deadline), and it is pure writing plus local printing, which suits Valentin's humour; against: the hit is one shop's design already copied by many sellers, the evidence is US/UK/Etsy only, no Hebrew version or Israeli printing price has been checked, and Hebrew swearing may limit office buyers.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: do not copy the English 'sweary' card. Write 52 original Hebrew lines in Israeli office voice ('יהיה בסדר. כנראה.', 'עוד ישיבה שהייתה יכולה להיות מייל'), with a clean version for workplaces and a spicy version for friends. Price it as an impulse gift (around ₪69-89, an estimate based on the $16-27 Etsy range), not as stationery."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: Israeli companies buy holiday gifts for staff before Rosh Hashana and Pesach, and an undated 52-week chart works for either. A team version with the company's own inside jokes is a B2B order an Etsy seller abroad cannot write. Not checked: what Israeli HR teams spend per gift, and the printing price for 50-100 spiral-bound flip charts."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "No printing yet: Valentin posts three funny Reels or TikToks, each acting out one line at a desk ('Monday: I came, I saw, I opened a ticket'), and links a ₪79 pre-order form. 30 pre-orders in two weeks justifies a first print run. Claude can draft 150 candidate lines in both clean and spicy Hebrew and pick the best 52; Gemini can scan Hebrew office-humour pages for which jokes travel."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: a 'manager edition' and a 'reservist edition' (for people coming back from miluim to the office), or a personalised version where the 52nd page is a photo and a line about the recipient. It could be bundled with the funny Hebrew car air-freshener card on this dashboard as one 'Israeli humour' shop. Untested: whether reservist humour sells or offends."
+        }
+      ],
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16T04:24:10Z",
+      "hero_image_url": "images/hebrew-sweary-desk-flip-chart-etsy-bestsellers.jpg",
+      "image_credit": "Screenshot (cropped) of eMarketInsight's 'Best Selling Paper & Party Supplies on Etsy (December 2026)' page, 'Best-selling listings right now' card #2: allthingsnicegifting's Sweary Affirmation Desk Flip Chart, 2,630 sales in 14 days, 70,274 views, $22.74 (eMarketInsight estimates). Captured 16 Dec 2026 (Israel time). Competitor's product photo shown as evidence, not our design.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "eMarketInsight: Best Selling Paper & Party Supplies on Etsy, December 2026 (best-selling listings)",
+          "url": "https://emarketinsight.com/reports/best-selling-paper-and-party-supplies-on-etsy"
+        },
+        {
+          "label": "Etsy: Sweary Affirmation Desk Flip Chart by allthingsnicegifting (Norwich, UK)",
+          "url": "https://www.etsy.com/listing/4411823542/sweary-affirmation-desk-flip-chart-desk"
+        },
+        {
+          "label": "Etsy: a copy by CaDoKoShop (US), 623 favourites, listed 2 Dec 2026",
+          "url": "https://www.etsy.com/ca/listing/4426950289/sweary-affirmation-desk-flip-chart-desk"
+        },
+        {
+          "label": "RankHero: 'funny desk calendar' Etsy keyword data",
+          "url": "https://www.rankhero.com/keywords/funny-desk-calendar"
+        },
+        {
+          "label": "RankHero: 'desk calendar' Etsy keyword data",
+          "url": "https://www.rankhero.com/keywords/desk-calendar"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Etsy: allthingsnicegifting's 'Sweary Affirmation Desk Flip Chart | 52 Weeks of Positive F*cking Vibes' is #2 in Paper & Party Supplies by estimated sales: about 2,630 sales and 70,274 views in 14 days, at $22.74. eMarketInsight's estimate from Etsy listing data (data to 13 Dec 2026), page opened 16 Dec 2026",
+          "value": "2,630 est. sales/14d",
+          "source_url": "https://emarketinsight.com/reports/best-selling-paper-and-party-supplies-on-etsy"
+        },
+        {
+          "metric": "The same Etsy listing shows 'Bestseller', 'In demand. 236 people bought this in the last 24 hours', $27.15+ (sale $21.72), 1.1k item reviews averaging 4.9; the shop (Sophie Tweedy, Norwich, UK) shows 18.7k sales. Read in a search engine's copy of the Etsy page on 16 Dec 2026; Etsy returned 403 to a direct fetch, so not opened directly",
+          "value": "236 bought in 24h",
+          "source_url": "https://www.etsy.com/listing/4411823542/sweary-affirmation-desk-flip-chart-desk"
+        },
+        {
+          "metric": "Copies are spreading: the same title is sold by CaDoKoShop (US, 97.2k shop sales, listed 2 Dec 2026, 623 favourites, CA$26.01), harmoniecollectionBE (Belgium, listed 4 Dec 2026, $26.54), Imsoluc ($20.90, listed 13 Nov 2026) and WindmillDesignsStore (Türkiye, $18.00, 'In 20+ carts'). Read in a search engine's copy of the Etsy pages on 16 Dec 2026, not opened directly",
+          "value": "5+ copycat shops",
+          "source_url": "https://www.etsy.com/ca/listing/4426950289/sweary-affirmation-desk-flip-chart-desk"
+        },
+        {
+          "metric": "Etsy 'funny desk calendar': 720 average monthly searches, 2,622 listings; 1,900 in Nov 2026 and 2,900 in Dec 2025, so it is a year-end gift search. 'desk calendar': 27,100 a month, 74,000 in Dec 2025. 'sweary affirmations': 390 a month. RankHero estimates, opened 16 Dec 2026",
+          "value": "1,900 searches Nov 2026",
+          "source_url": "https://www.rankhero.com/keywords/funny-desk-calendar"
+        },
+        {
+          "metric": "X, 1 Jun to 16 Dec 2026: no post about sweary desk flip charts had real engagement (one seller's 2027 sweary wall-calendar post, 13 Dec 2026: 0 likes, 0 reposts, 5 views). No social proof on X",
+          "value": "weak",
+          "source_url": "https://x.com/TediashviliDito/status/2132205489228485081"
+        },
+        {
+          "metric": "Israel: a thin Hebrew search (16 Dec 2026) found no Hebrew undated funny desk flip chart; Amazon's Hebrew-interface search shows an English 30-message flip desk sign (Fancy Land, 1,386 ratings; seen in a search engine's copy of the page). Not a full market check",
+          "value": "no Hebrew seller found",
+          "source_url": "https://www.amazon.com/-/he/s?k=desk+signs+for+office"
+        }
+      ],
+      "trend_data": [
+        {
+          "date": "2025-12",
+          "value": 2900
+        },
+        {
+          "date": "2026-01",
+          "value": 590
+        },
+        {
+          "date": "2026-02",
+          "value": 260
+        },
+        {
+          "date": "2026-03",
+          "value": 210
+        },
+        {
+          "date": "2026-04",
+          "value": 140
+        },
+        {
+          "date": "2026-05",
+          "value": 140
+        },
+        {
+          "date": "2026-06",
+          "value": 110
+        },
+        {
+          "date": "2026-07",
+          "value": 210
+        },
+        {
+          "date": "2026-08",
+          "value": 260
+        },
+        {
+          "date": "2026-09",
+          "value": 260
+        },
+        {
+          "date": "2026-10",
+          "value": 590
+        },
+        {
+          "date": "2026-11",
+          "value": 1900
+        }
+      ],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Not quoted. Costs are writing (Valentin plus Claude), design, and printing a spiral-bound A5 or A6 stand-up flip chart in Israel; no Israeli print price for 50-100 units was found this run. Etsy prices for the English version run about $16-27.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "GB",
+        "US",
+        "BE",
+        "TR"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: the 'Positive F*cking Vibes' wording, layout and artwork are allthingsnicegifting's; copying them (as several shops seem to) invites an Etsy takedown. Write original Hebrew lines and original artwork, and avoid quoting songs, TV catchphrases or brands.",
+        "Israel-specific: Hebrew swearing may put off HR buyers, so a clean edition is needed for companies; Israeli printing price, spiral binding and VAT were not checked, and shipping single units abroad (DDP for US Etsy orders) makes export unattractive.",
+        "Copycat risk: the English hit already has many copies; a Hebrew version is easy to copy too, so speed and the writing voice are the only moat.",
+        "Demand evidence is from Etsy buyers in the US and UK at year end; whether Israelis buy funny desk items outside December is untested."
+      ],
+      "how_to_launch": [
+        "Write this week: Claude drafts 150 Hebrew lines (clean and spicy); Valentin picks 52 and tests the best 10 on friends.",
+        "Test demand: three funny Reels acting out single lines, with a ₪79 pre-order form; target 30 pre-orders in two weeks.",
+        "Print: Valentin asks two Israeli print shops for a price on 50 spiral-bound stand-up flip charts.",
+        "Sell: a simple Hebrew shop page plus Instagram; offer a company edition before Pesach with the team's own jokes.",
+        "Measure: cost per pre-order and repeat orders from companies before printing more."
+      ]
+    },
+    {
       "id": "coloring-blankets-pod",
       "title": "Coloring blankets (print on demand)",
       "one_line_pitch": "A blanket printed with a colour-in design and sold with fabric markers, made on demand with no inventory.",
@@ -1675,9 +1842,9 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 13,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 14,
+      "rank_change": -1,
+      "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-10T15:29:48Z",
       "hero_image_url": "images/coloring-blanket.jpg",
@@ -1795,9 +1962,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 14,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 15,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Israelis are ordering more event merchandise from abroad and the local sellers checked take 8 to 14 business days, so speed is a real gap, but kippot sell for about ₪5 each and AliExpress and SHEIN win on price, leaving little margin outside kits and rush orders.",
       "take": [
@@ -1971,9 +2138,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 15,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 16,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Europe's shops ran out of these before the August 2026 eclipse and the next one covers about 80% of the sun over Israel on a known date, but nobody has shown Israelis will pay for a partial eclipse, the import rule is not checked and unsold stock is worthless a day later.",
       "take": [
@@ -2126,9 +2293,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 16,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 17,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "One US company shows couples pay $729 and up for a film their guests shot, and it began with a single $680 camcorder, but that is one company's story, every film is hours of editing, and Israeli on-site wedding content creators already sell from ₪1,300.",
       "take": [
@@ -2264,9 +2431,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 17,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 18,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "People keep building this for themselves and no product turned up, but the evidence is hobby projects with single-digit stars, demand rises and falls with the war, and a missed alert is a serious liability.",
       "take": [
@@ -2382,9 +2549,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 18,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 19,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Businesses in Japan and the US pay per note for pen-written mail and one machine is listed under $1,000, but both proven sellers are companies rather than one person, a Hebrew pen font is not checked, and nobody has shown that Israeli businesses pay for it.",
       "take": [
@@ -2505,9 +2672,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 19,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 20,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Interest in running is at a record, the product is one design file printed per order and Tel Aviv's marathon is on 26 Feb 2027, but the UK shelf is crowded, one Etsy shop shows 34 sales in four years and there is no Israeli sales figure.",
       "take": [
@@ -2650,9 +2817,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 20,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 21,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A small, light, personalised gift with real sales abroad and no Hebrew seller found, but Etsy prices have fallen to $7 to $9, Shein's Israel site has a category for custom embossers, and nobody has shown that Israelis buy one.",
       "take": [
@@ -2794,9 +2961,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 21,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 22,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "One US shop has sold it for years and a Hebrew-letter mould costs about $22, with no Hebrew seller found, but every set is made by hand, Israel's safety rules for children's crayons are not checked, and nobody has shown that Israelis buy it.",
       "take": [
@@ -2900,6 +3067,176 @@
       ]
     },
     {
+      "id": "hebrew-name-clicker-keychain",
+      "title": "Hebrew name 'keyboard clicker' keychains (3D-printed)",
+      "one_line_pitch": "A 3D-printed keychain of clicky keyboard keys spelling a child's name in Hebrew, for school bags, class gifts and party favours.",
+      "why_its_hot": "'clicker keychain' Etsy searches up from 1,600 (Nov 2025) to 12,100 (Oct 2026) a month (RankHero)",
+      "category": "physical product",
+      "found_by": "grok",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 23,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "For: a fast-rising Etsy search and a top-selling listing, made on one desktop printer, with Hebrew letters as a real local edge; against: Etsy prices have collapsed to about $4, plain clickers already sell in Israeli toy shops for ₪5.90-15.90, and toy-safety rules for children's items in Israel were not checked.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: sell to Israeli parents, gan teachers and bar/bat-mitzvah planners, not to Etsy. Hebrew letter keys (with final letters ך ם ן ף ץ) plus one emoji key, at a gift price (around ₪29-39 a piece, ₪20 in class packs of 25; estimates, not tested). Class sets for the first day of school and end-of-year gifts are the volume."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: an Israeli keyboard already has Hebrew and English on each key, so a 'real keyboard' look with both scripts is a design foreign sellers will not bother with. Same-week delivery inside Israel beats AliExpress waits. Not checked: whether Israeli 3D-print shops already sell Hebrew name clickers (a thin search found only name keychains and plain clickers)."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Before buying a printer: order 3-5 Hebrew name clickers from a local 3D-print service or a friend's printer, then film a funny Reel ('my son's name is 7 letters, the keychain union is on strike'). Post a WhatsApp-group pre-order for one class (25 names). If two classes order, buy the printer. Claude can generate the Hebrew keycap files from a name list automatically; Gemini can check Hebrew parent groups for clicker crazes."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: a 'type your password' gag set for adults (keys spell 'ממש לא' or the office joke), or bundle with the Hebrew name crayons and the wooden name puzzle cards on this dashboard as one 'my name in Hebrew' kids' shop. Untested: whether adults buy clickers as office gifts in Israel."
+        }
+      ],
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16T04:24:10Z",
+      "hero_image_url": "images/hebrew-name-clicker-keychain-etsy-bestsellers.jpg",
+      "image_credit": "Screenshot (cropped) of eMarketInsight's 'Best Selling Accessories on Etsy (December 2026)' page, 'Best-selling listings right now': card #2 is 3DPrintedDelight's Custom Name Clicker Keychain, 2,597 sales in 14 days at $3.84 (eMarketInsight estimates). Captured 16 Dec 2026 (Israel time). Competitor's product photo shown as evidence, not our design.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "RankHero: 'clicker keychain' Etsy keyword data (5,400 a month on average; 12,100 in Oct 2026)",
+          "url": "https://www.rankhero.com/keywords/clicker-keychain"
+        },
+        {
+          "label": "eMarketInsight: Best Selling Accessories on Etsy, December 2026 (best-selling listings)",
+          "url": "https://emarketinsight.com/reports/best-selling-accessories-on-etsy"
+        },
+        {
+          "label": "Etsy search: 'custom name clicker keychain 3d printed' (5,000+ items)",
+          "url": "https://www.etsy.com/market/custom_name_clicker_keychain_3d_printed"
+        },
+        {
+          "label": "Party in a Box (Israel): glowing clicker keychain, ₪15.90",
+          "url": "https://www.partyinabox.co.il/%D7%9E%D7%97%D7%96%D7%99%D7%A7-%D7%9E%D7%A4%D7%AA%D7%97%D7%95%D7%AA-%D7%A7%D7%9C%D7%99%D7%A7%D7%A8-%D7%96%D7%95%D7%94%D7%A8.html"
+        },
+        {
+          "label": "Toys R Us Israel: dumpling clicker keychain, ₪5.90",
+          "url": "https://toysrus.co.il/products/%d7%a7%d7%9c%d7%99%d7%a7%d7%a8-%d7%93%d7%90%d7%9e%d7%a4%d7%9c%d7%99%d7%a0%d7%92-%d7%9e%d7%97%d7%96%d7%99%d7%a7-%d7%9e%d7%a4%d7%aa%d7%97%d7%95%d7%aa"
+        },
+        {
+          "label": "3DbotX (official Bambu Lab importer in Israel): A1 Mini Combo, ₪1,990",
+          "url": "https://www.3dbotx.co.il/product-page/bambulab-a1-mini-combo-3d-printer"
+        },
+        {
+          "label": "Wisebuy (Israel): Bambu Lab A1 Mini price comparison",
+          "url": "https://www.wisebuy.co.il/product.aspx?category=c-printer&productid=1243156"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "Etsy 'clicker keychain': 5,400 average monthly searches, rising every month from 1,600 in Nov 2025 to 12,100 in Oct 2026; 13,270 competing listings, keyword difficulty 34/100. 'keyboard keychain': 27,100 a month (45% from India), 1,191 listings. 'fidget keychain': 5,400 a month, 8,100 in Oct 2026. RankHero estimates, opened 16 Dec 2026",
+          "value": "12,100 searches Oct 2026",
+          "source_url": "https://www.rankhero.com/keywords/clicker-keychain"
+        },
+        {
+          "metric": "Etsy: 3DPrintedDelight's 'Custom Name Clicker Keychain - Personalized Keyboard Fidget - 3D Printed' is #2 in Accessories by estimated sales: about 2,597 sales and 32,316 views in 14 days at $3.84. eMarketInsight estimate (data to 13 Dec 2026), page opened 16 Dec 2026",
+          "value": "2,597 est. sales/14d",
+          "source_url": "https://emarketinsight.com/reports/best-selling-accessories-on-etsy"
+        },
+        {
+          "metric": "Prices have collapsed: Etsy's search page for custom name clicker keychains shows 5,000+ items, most at $3.37-9.59 on sale (shops with 1.4k-7.8k reviews); one seller with 35.7k shop sales lists it from $2.66. Read in a search engine's copy of the Etsy pages on 16 Dec 2026, not opened directly",
+          "value": "$2.66-9.59",
+          "source_url": "https://www.etsy.com/market/custom_name_clicker_keychain_3d_printed"
+        },
+        {
+          "metric": "X/Asia: in Thailand the bubble-tea chain BEARHOUSE sold a limited keycap-keychain 'Gacha BEAR' set through LINE MAN at ฿409 with a drink (LINE MAN post, 10 Oct 2026: 1 like, 0 reposts, 3,183 views); a K-pop fan keycap-keychain giveaway (@0BTXT1, 15 Oct 2026) had 39 likes, 17 reposts, 1,586 views. Small engagement; shows the craze in Asia, not demand in Israel",
+          "value": "3,183 views",
+          "source_url": "https://x.com/LINEMAN_TH/status/2108754392924946595"
+        },
+        {
+          "metric": "Israel: plain clicker keychains already sell in toy and party shops: Toys R Us dumpling clicker ₪5.90; Party in a Box glowing clicker ₪15.90 (ages 3+). No Hebrew name clicker found in a thin Hebrew search on 16 Dec 2026",
+          "value": "₪5.90-15.90",
+          "source_url": "https://www.partyinabox.co.il/%D7%9E%D7%97%D7%96%D7%99%D7%A7-%D7%9E%D7%A4%D7%AA%D7%97%D7%95%D7%AA-%D7%A7%D7%9C%D7%99%D7%A7%D7%A8-%D7%96%D7%95%D7%94%D7%A8.html"
+        }
+      ],
+      "trend_data": [
+        {
+          "date": "2025-11",
+          "value": 1600
+        },
+        {
+          "date": "2025-12",
+          "value": 2400
+        },
+        {
+          "date": "2026-01",
+          "value": 2400
+        },
+        {
+          "date": "2026-02",
+          "value": 2400
+        },
+        {
+          "date": "2026-03",
+          "value": 2900
+        },
+        {
+          "date": "2026-04",
+          "value": 2900
+        },
+        {
+          "date": "2026-05",
+          "value": 3600
+        },
+        {
+          "date": "2026-06",
+          "value": 4400
+        },
+        {
+          "date": "2026-07",
+          "value": 6600
+        },
+        {
+          "date": "2026-08",
+          "value": 8100
+        },
+        {
+          "date": "2026-09",
+          "value": 9900
+        },
+        {
+          "date": "2026-10",
+          "value": 12100
+        }
+      ],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Printer quoted in shekels, not USD: Wisebuy shows a Bambu Lab A1 Mini at ₪849 from one Israeli store on 16 Dec 2026 (₪719 Eilat-only offer); the official importer 3DbotX lists the multi-colour A1 Mini Combo at ₪1,990 (opened 16 Dec 2026). Filament, keyboard switches and keyrings were not priced.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US",
+        "TH",
+        "ID",
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP or licensing: many clicker and keycap 3D models on MakerWorld, Printables and Thingiverse are licensed for non-commercial use only, and character keycaps (Sanrio, K-pop, TMNT) are licensed goods. Design an original body and use only letters, numbers and own icons.",
+        "Israel-specific: a fidget keychain for children may count as a toy under Israeli standard 562 (small parts, choking for under-3s); not checked for a one-person maker. Payments by Bit or card through a simple shop are fine; export is weak because Etsy prices are about $4.",
+        "Price war: plain clickers sell for ₪5.90-15.90 in Israeli shops and from AliExpress, so the Hebrew name has to carry the price.",
+        "Fad risk: searches rose for a year; a craze can drop as fast, so do not buy more than one printer before class orders repeat."
+      ],
+      "how_to_launch": [
+        "This week: get 3-5 sample Hebrew name clickers made by a local 3D-print service or a friend's printer (Valentin makes the contact).",
+        "Film one funny Reel with the samples and post a pre-order form for one class set (25 names).",
+        "If two class sets sell, buy one multi-colour desktop printer (₪849-1,990 quotes above) and let Claude auto-generate keycap files from name lists.",
+        "Offer bar/bat-mitzvah and birthday favour packs with the event name or date on one key.",
+        "Measure: orders per Reel, cost per piece (filament, switch, ring, time) and failure rate before scaling."
+      ]
+    },
+    {
       "id": "hebrew-kids-routine-chore-charts",
       "title": "Hebrew kids' routine and chore charts (printable + magnetic)",
       "one_line_pitch": "Hebrew picture charts for morning, bedtime and chores, sold to Israeli parents and kindergarten teachers as printables and fridge boards.",
@@ -2908,9 +3245,9 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 22,
-      "rank_change": null,
-      "status": "new",
+      "rank": 24,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "For: steady, searchable demand with far fewer competing listings than most gift niches, near-zero cost as a printable, and no Hebrew-first seller found beyond one ₪149 board; against: the Hebrew market is small, prices are low (most Etsy listings about $5) and the English market is crowded.",
       "take": [
@@ -3077,7 +3414,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 23,
+      "rank": 25,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3250,7 +3587,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 24,
+      "rank": 26,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3416,7 +3753,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 25,
+      "rank": 27,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -3586,9 +3923,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 26,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 28,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Entry is cheap and Shopify bills merchants for you, but revenue is concentrated: the youngest fifth of apps has a median of about $190 a month (Barn2 estimate).",
       "take": [
@@ -3738,9 +4075,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 27,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 29,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A boxing version earns verified five figures a month within seven months and Krav Maga is an Israeli export with a credibility edge, but a Krav Maga AI app with Hebrew already exists, boxing clones are multiplying, and reliable camera scoring is hard for one person to build.",
       "take": [
@@ -3837,9 +4174,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 28,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 30,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Demand for fixing AI-built work is rising on three freelance platforms and Israeli builders have a specific payments gap, but the evidence is job-post and search growth rather than sales, it needs real coding skill, and Fiverr already has similar gigs.",
       "take": [
@@ -3994,9 +4331,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 29,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 31,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A dated legal duty forces covered businesses to act and the tooling is cheap, but phone-system providers already market their own systems for the law, its scope is a closed list of transactions, and the number of small businesses covered is unknown.",
       "take": [
@@ -4149,9 +4486,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 30,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 32,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A one-person maker shows fast, payment-verified sales, but it is real hardware plus an app to keep running, and shipping devices from Israel is costly.",
       "take": [
@@ -4232,9 +4569,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 31,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 33,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Israel's standard pre-purchase check leaves the battery out and Hebrew searches found no independent certificate provider, but whether a paid battery-only report needs the Transport Ministry's 'profession 180' licence and what the test equipment costs are both unchecked.",
       "take": [
@@ -4385,9 +4722,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 32,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 34,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "The machines are spreading across South-East Asia and no Israeli operator turned up, but the sales figures are founders' claims, Taiwanese riders say the effect fades within half an hour, and import approvals are not checked.",
       "take": [
@@ -4531,9 +4868,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 33,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 35,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "One list seller shows revenue recorded by its payment provider and the product costs almost nothing to build, but lists with personal contact details bring privacy and scraping problems, and which niche is still unserved was not checked.",
       "take": [
@@ -4629,9 +4966,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 34,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 36,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A one-person tool has Stripe-verified sales and neither tool found works in Hebrew, but the sales are small and WhatsApp now transcribes voice messages itself, so only the single dated record is left to sell.",
       "take": [
@@ -4744,9 +5081,9 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 35,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 37,
+      "rank_change": -2,
+      "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/gacha-japan.jpg",
@@ -4848,9 +5185,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 36,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 38,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A puzzle format that sells six figures in Spain and is out in 15 languages with no Hebrew edition listed or announced, but it means writing dozens of original puzzles, Hebrew book sales are small and a licensed Hebrew edition could appear at any time.",
       "take": [
@@ -4979,9 +5316,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 37,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 39,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Israelis are buying party games in volume and a reservist's home-made card game reached stores through crowdfunding, but the shelf is crowded, a print run costs money up front and a Hebrew-only game cannot be exported.",
       "take": [
@@ -5120,9 +5457,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 38,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 40,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A German firm has a price model that costs the club nothing and no Israeli provider turned up, but there is no sales figure for an amateur club's album, each project takes months, print is paid before sales and it uses children's photos.",
       "take": [
@@ -5240,9 +5577,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 39,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 41,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A ¥572 paperback with only dates in it has sold over 3 million copies in Japan and now sells in Korea and China, but every figure is the publisher's own, the January 2027 start is already missed and Israel's diary shelf is crowded.",
       "take": [
@@ -5351,9 +5688,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 40,
-      "rank_change": null,
-      "status": "new",
+      "rank": 42,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Copy-by-hand books sell in Korea (one title over 250,000 copies in six months), Japan (a 1.5-million-copy tracing series) and the US ($29 scripture journals), and one printed proof is all a test needs, but the Korean figures are from 2024 and 2025, Kyobo's 2026 bestseller report no longer mentions the genre, and nobody has shown that Israelis want one.",
       "take": [
@@ -5478,9 +5815,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 41,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 43,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A long-running Japanese category with a 1.6-million-copy series and small shops selling sets at ¥1,100 to ¥2,600, and nothing like it found in Hebrew, but the sales figure is from 2023, the rest are review counts, the price is low, and nobody has shown that Israeli parents want it.",
       "take": [
@@ -5590,9 +5927,9 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 42,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 44,
+      "rank_change": -2,
+      "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-10T12:43:39Z",
       "hero_image_url": "images/printable-elf-trend.png",
@@ -5703,9 +6040,9 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 43,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 45,
+      "rank_change": -2,
+      "status": "fading",
       "first_seen": "2026-12-09",
       "hero_image_url": "images/meme-shirts-riveroftees.jpg",
       "image_credit": "Product images from riveroftees.com: 'Beer calling...' and 'LOCK IN LIVER DADDY HAD A TOUGH WEEK', two designs the store published on 7 Dec 2026.",
@@ -5801,9 +6138,9 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 44,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 46,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "The format has real reach (5.7M, 4.3M and 1.4M-view reels on one account) and Valentin can make it with tools he already pays for, but Fiverr sellers start at $15 to $125, Israeli studios already list prices, and no revenue for the 'app call-to-action' model was verified.",
       "take": [
@@ -5932,9 +6269,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 45,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 47,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "It costs almost nothing to start and public retainers run from hundreds to thousands of dollars a month, but the only income figure is one writer's own claim, no Israeli demand signal was found, and AI writing tools squeeze the low end.",
       "take": [
@@ -6026,9 +6363,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 46,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 48,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Proven in the UK since 1994 and no specialist turned up in a Hebrew search, but it is physical work that sells your own hours.",
       "take": [
@@ -6203,9 +6540,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 47,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 49,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Israelis already pay for it at public prices and the kit is a squeegee, a knife and film, but fitters already sell it, demand rises and falls with the war, and the margin per metre is not confirmed.",
       "take": [
@@ -6312,9 +6649,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 48,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 50,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Standard kit in schools abroad, and Israel's primary schools banned phones in February 2026, but the ministry lets phones stay in the bag, schools buy slowly and the leading maker holds patents.",
       "take": [
@@ -6466,9 +6803,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 49,
-      "rank_change": 0,
-      "status": "stable",
+      "rank": 51,
+      "rank_change": -2,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A US company sells exactly this at $39 a box plus $75 and up a book, and Hebrew searches found no Israeli service, but the only sales figures are the brand's own, every book is hand work, and do-it-yourself photo albums cap the price.",
       "take": [
@@ -6567,7 +6904,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 50,
+      "rank": 52,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -6699,7 +7036,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 51,
+      "rank": 53,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -6807,8 +7144,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 52,
-      "rank_change": -1,
+      "rank": 54,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A fast-growing sport, in Israel too, with gifts on sale at £8 to £25, but no sales counts were found and the one padel store with public figures makes about $10,500 a year.",
@@ -6956,8 +7293,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 53,
-      "rank_change": -1,
+      "rank": 55,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A forced change on a known date, accountants charging ₪1,000 and up, and self-serve tools already selling at ₪89 to ₪119 for a neighbouring tax form, but paid help with tax documents may be reserved for licensed representatives and the free government system may be enough.",
@@ -7078,8 +7415,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 54,
-      "rank_change": -1,
+      "rank": 56,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "The free building blocks exist and a Fiverr installer shows people pay for setup, but the local market is small, support is ongoing, and the alert part must never be sold as a safety device.",
@@ -7179,8 +7516,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 55,
-      "rank_change": -1,
+      "rank": 57,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-10",
       "hero_image_url": "images/squishies-osher-ad-store.jpg",
@@ -7441,8 +7778,8 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 56,
-      "rank_change": -1,
+      "rank": 58,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-10",
       "last_updated": "2026-12-15T00:44:37Z",
@@ -7709,8 +8046,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 57,
-      "rank_change": -1,
+      "rank": 59,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A US company has sold the format for over a decade at about $9 a box and it suits funny short videos, but the only sales figure is the founders' own claim from early 2025 and the Israeli market is untested.",
@@ -7803,8 +8140,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 58,
-      "rank_change": -1,
+      "rank": 60,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Privacy-bound professions have a real reason to keep recordings off the cloud and the tools are free, but how well they handle Hebrew with several speakers is unproven and the buyers carry strict confidentiality duties.",
@@ -7900,8 +8237,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 59,
-      "rank_change": -1,
+      "rank": 61,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Arrivals are at a record and people already pay for this, but it sells your own hours and needs fluent English and bureaucracy know-how.",
@@ -7983,8 +8320,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 60,
-      "rank_change": -1,
+      "rank": 62,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "The traps are sold in Israel with no service attached and makers abroad run monthly service through local partners, but no price for such a plan was found anywhere and the pest-control licence question is open.",
@@ -8092,8 +8429,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 61,
-      "rank_change": -1,
+      "rank": 63,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "An established paid trade in Britain, and Israeli courts that decide deposit fights on photos and receipts, but no Israeli price or provider was found, nothing obliges anyone to buy a report and most people film the flat on their own phone.",
@@ -8201,7 +8538,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 62,
+      "rank": 64,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -8316,8 +8653,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 63,
-      "rank_change": -1,
+      "rank": 65,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "It costs a marker and paper to try and three US sellers publish prices, but there is no revenue figure anywhere, it depends on the performer being funny, and caricaturists already fill this slot at Israeli events.",
@@ -8424,8 +8761,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 64,
-      "rank_change": -1,
+      "rank": 66,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Sellers in the US and Canada publish prices of $185 to $400 an hour and one lists three gigs in the last month, but none shows revenue, it needs people who can write a good Hebrew poem in three minutes, and no Israeli buyer is shown.",
@@ -8540,8 +8877,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 65,
-      "rank_change": -1,
+      "rank": 67,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Steady December gift demand in English with a clear Hebrew gap (no Hebrew seller found), but the English market is crowded (413,379 Etsy listings) and nobody has shown that Israelis buy it at a gift price.",
@@ -8712,8 +9049,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 66,
-      "rank_change": -1,
+      "rank": 68,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Japan and Singapore show paying customers, public prices and waiting lists, and no Israeli provider turned up, but it is skilled hand work paid by the hour, the Israeli search was thin and the Singapore figures are from 2023.",
@@ -8821,8 +9158,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 67,
-      "rank_change": -1,
+      "rank": 69,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A two-person maker reports near six-figure sales, but it needs hands-on production and cheap items ship badly from Israel to the US.",
@@ -8939,7 +9276,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 68,
+      "rank": 70,
       "rank_change": null,
       "status": "new",
       "verdict": "maybe",
@@ -9045,8 +9382,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 69,
-      "rank_change": -1,
+      "rank": 71,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A proven chain model in Denmark, but the shop version needs a lease; only a pop-up is cheap, and free Facebook and Yad2 listings compete.",
@@ -9128,8 +9465,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 70,
-      "rank_change": -1,
+      "rank": 72,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Cheap parts and a documented craze in Korea, but crazes last months and Israeli demand is untested.",
@@ -9315,8 +9652,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 71,
-      "rank_change": -1,
+      "rank": 73,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Two surveys confirm demand, but the field is saturated, typical projects are $150-300 and results are hard to prove; worth it only with existing SEO skill.",
@@ -9441,8 +9778,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 72,
-      "rank_change": -1,
+      "rank": 74,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A fast-growing craft with a $7,000-to-$4.4M example, but the winners now have staff, and kits are bulky to ship from Israel.",
@@ -9594,8 +9931,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 73,
-      "rank_change": -1,
+      "rank": 75,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "No stock or shipping, and Etsy shops do sell these at about $10 to $13, but the sales seen are modest, Canva and WPS give templates away, and Hebrew demand is untested.",
@@ -9739,8 +10076,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 74,
-      "rank_change": -1,
+      "rank": 76,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Nothing to ship and a test costs a few listing fees, but about 28,000 listings compete at a $4.99 median and the best sellers lean on book fandoms that are not theirs to use.",
@@ -9831,8 +10168,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 75,
-      "rank_change": -1,
+      "rank": 77,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A long-ignored request and a sold-out reader prove a niche wants this, but it is small, the printer maker can lock it out at any time, and shipping from Israel adds cost.",
@@ -9922,8 +10259,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 76,
-      "rank_change": -1,
+      "rank": 78,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Real, fast-growing spending and mats selling at $60 to $130, but the demand is American, brands with thousands of shop doors are already in, and players in Israel were not checked.",
@@ -10088,8 +10425,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 77,
-      "rank_change": -1,
+      "rank": 79,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A large, documented craze in Japan with no sign of it in Israel yet, but the originals are a brand and original designs need a manufacturer and a minimum order.",
@@ -10251,8 +10588,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 78,
-      "rank_change": -1,
+      "rank": 80,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "The category earns verified money, but app stores treat it as crowded, the genre has a scam reputation and the Hebrew market is small.",
@@ -10338,8 +10675,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 79,
-      "rank_change": -1,
+      "rank": 81,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "A Japanese shop shows people rent suitcases in volume and a research agent's Hebrew searches found no general suitcase rental in Israel, but it needs stock, storage and two courier trips per order, and the one European example found is small.",
@@ -10429,8 +10766,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 80,
-      "rank_change": -1,
+      "rank": 82,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
@@ -10498,8 +10835,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 81,
-      "rank_change": -1,
+      "rank": 83,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-15T06:47:21Z",
@@ -10576,8 +10913,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 82,
-      "rank_change": -1,
+      "rank": 84,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-12T18:48:59Z",
@@ -10650,8 +10987,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 83,
-      "rank_change": -1,
+      "rank": 85,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
@@ -10719,8 +11056,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 84,
-      "rank_change": -1,
+      "rank": 86,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-10T00:18:55Z",
@@ -10775,8 +11112,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 85,
-      "rank_change": -1,
+      "rank": 87,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
@@ -10844,8 +11181,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 86,
-      "rank_change": -1,
+      "rank": 88,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-15T12:44:18Z",
@@ -10916,8 +11253,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 87,
-      "rank_change": -1,
+      "rank": 89,
+      "rank_change": -2,
       "status": "fading",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
@@ -10984,8 +11321,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 88,
-      "rank_change": -1,
+      "rank": 90,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "skip",
       "verdict_reason": "Widely promoted as a side hustle, but an Israel-based seller cannot open a US shop without a US company, tax number and bank account.",
@@ -11078,8 +11415,8 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 89,
-      "rank_change": -1,
+      "rank": 91,
+      "rank_change": -2,
       "status": "fading",
       "verdict": "skip",
       "verdict_reason": "Heavily promoted online, but YouTube removes whole channels under its inauthentic-content rules and no verified earnings were found.",
