@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-15T21:49:17Z",
-  "previous_scan_at": "2026-12-15T15:47:24Z",
-  "scan_id": "scifi_2026-12-15_2149_claude",
+  "generated_at": "2026-12-16T03:50:25Z",
+  "previous_scan_at": "2026-12-15T21:49:17Z",
+  "scan_id": "scifi_2026-12-16_0350_claude",
   "setups": [
     {
       "id": "robot-portrait-sketch-booth",
@@ -533,7 +533,7 @@
       "real_proof": "A French rental firm publishes day rates; marketplaces list the fans as ordinary stock items.",
       "price_note": "Fans listed from about $120 to $900 on Newegg. Rental seen at €300 to €500 a day in France; turnkey projects from €2,000.",
       "rank": 7,
-      "status": "fading",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "A fan costs about what one or two rental days bring in abroad (my arithmetic); anyone can buy the same fan, so content and service are the only edge.",
@@ -602,7 +602,7 @@
       "real_proof": "On sale as a catering package from the maker's own online shop, and rented by the day inside the EU by a German firm.",
       "price_note": "Maker's catering package from $2,785, plus a design plan at $360 a year; ink pods cost extra and their price is not shown. Day rental in Germany from €199, EU only. No Israeli price found.",
       "rank": 8,
-      "status": "fading",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "A German renter says its machine was booked more than 438 times in two months and a machine costs under $3,000; every demand figure comes from a seller, and no Israeli price or buyer was checked.",
@@ -753,7 +753,7 @@
       "real_proof": "A Decathlon mountain store in the French Alps rents one by the day through the Lokki platform.",
       "price_note": "Maker lists models at $999 to $1,999. Rental seen at €65 for up to 24 hours in France.",
       "rank": 10,
-      "status": "fading",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "A real store already rents it, and about 30 rental days at that rate equal the top model's list price (my arithmetic); liability is the hard part.",
@@ -817,7 +817,7 @@
       "real_proof": "Photo-booth companies in Canada, the US and the UK sell it as a standard package.",
       "price_note": "Hire seen at $3,499 plus HST from a Toronto firm and from $4,500 from a Vancouver vendor (both Canadian). One arm kit listed at $8,200.",
       "rank": 11,
-      "status": "fading",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Highest ticket per event on this page; a handful of bookings at foreign prices would cover the arm (my arithmetic, camera and lights extra), but it is the most capital up front.",
@@ -869,6 +869,143 @@
       "last_updated": "2026-12-13T02:54:19Z"
     },
     {
+      "id": "live-led-transit-map",
+      "title": "Wall map where tiny lights show every train, live",
+      "direction": "displays",
+      "one_line": "A framed circuit board shaped like a rail or metro map, with one small light per station that turns on as a real train arrives, fed over Wi-Fi.",
+      "scifi_feel": "A glowing wall map on which the whole city's trains move as points of light is the control-room board of a future transport authority, hung in a living room.",
+      "real_proof": "A UK company sells eight versions today from its own store and on Tindie, and a museum design store stocks its New York board; hobbyists in Sydney and Boston published their own builds in 2026.",
+      "price_note": "Maker's UK store, 15 Dec 2026: £99 for a single-line board to £249 for the large London board, with a 10% winter coupon. Tindie: $150 for the small London board. Hobby build in Boston: hardware \"between $50 and $180\" (the article's wording). Cost of making a board in small runs not checked. Aircraft version of the idea, one US-facing store (stored copy of 15 Dec 2026): $175.00 for a 320 × 160 mm display, on back order.",
+      "rank": 12,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "One small company sells eight boards at £99 to £249 and a museum store carries one; the only sales count seen is 10 orders on Tindie, and it takes circuit-board design plus a live train feed that this run could not confirm for Israel.",
+      "business_angle": "Opinion: an Israeli edition does not exist as far as one Hebrew search shows: the national rail map or one light-rail line, for rail fans, offices and commuters' gifts. A simpler first product is a board with no live feed at all, where the lights just run the timetable.",
+      "israel_note": "Opinion: the board is the easy part; the feed is the question. The unofficial Israel Railways package read in this run gives timetables and a delay figure, not train positions, and the open public-transport project pages read did not say whether trains are covered. Needs checking before any money is spent.",
+      "cheap_test": "Draw the Israeli rail map as a one-page picture of the board with a price on it, post it yourself in one Israeli rail-fan or maker group, and count how many people ask to buy.",
+      "evidence": [
+        {
+          "fact": "Traintrackr (RGTec Ltd, Tonbridge, England), own store opened 15 Dec 2026: eight boards at list prices of £99 (single London line) to £249 (large London board, large UK and Ireland map), with a 10% coupon; \"Ships from the US & UK\"",
+          "source_url": "https://www.traintrackr.co.uk",
+          "checked": "page"
+        },
+        {
+          "fact": "Same maker, earlier version of its large London board: 400 × 300 mm, 373 RGB LEDs, ESP32, \"Receives live data over WiFi\", \"Connects to our server every minute\"; reviews on the page dated March 2024 to December 2025; no operator licence is mentioned on the page",
+          "source_url": "https://www.traintrackr.co.uk/product/tfl5",
+          "checked": "page"
+        },
+        {
+          "fact": "Tindie, same maker: small London board (200 × 150 mm, 333 station lights) at $150, \"Only 10 left in stock\"; the seller shows 10 orders and 1 review in total on Tindie",
+          "source_url": "https://www.tindie.com/products/traintrackruk/london-underground-live-led-map/",
+          "checked": "page"
+        },
+        {
+          "fact": "MoMA Design Store lists the same maker's New York subway board (599 LEDs) as in stock, origin China, designed 2023 (stored copy, date unknown; price shown only in a local currency and not used here)",
+          "source_url": "https://store.moma.org/en-mu/products/traintrackr-nyc-subway-circuit-board-2",
+          "checked": "page"
+        },
+        {
+          "fact": "element14 community, 13 May 2026: a hobbyist's Sydney rail map on a 30 × 30 cm board with 291 LEDs and an ESP32, fed by the state's public live data; 1,464 views; a personal build, not for sale",
+          "source_url": "https://community.element14.com/challenges-projects/project14/spring-clean/b/spring-clean-projects-2026/posts/sydney-rail-network-live-map",
+          "checked": "page"
+        },
+        {
+          "fact": "Hackster (stored copy, undated, \"4 months ago\"): an open-source Boston line board by Thomas Underwood; \"total hardware costs typically fall between $50 and $180\"; design files published for others to make their own",
+          "source_url": "https://www.hackster.io/news/using-a-custom-pcb-as-a-live-transit-display-83bf1440e22f",
+          "checked": "page"
+        },
+        {
+          "fact": "PyPI, israel-rail-api 0.1.5 (24 Apr 2026): \"a unofficial wrapping of the API of Israeli Rail network\"; it returns scheduled times and a departure delay, not train positions",
+          "source_url": "https://pypi.org/project/israel-rail-api/",
+          "checked": "page"
+        },
+        {
+          "fact": "Search results also list two sellers of LED wall displays that name the aircraft overhead (one \"handmade in the UK\"); their pages were not opened in this run and no figure was checked",
+          "source_url": "https://nearestplane.com/",
+          "checked": "excerpt"
+        },
+        {
+          "fact": "TheFlightWall, own store (stored copy of 15 Dec 2026): a 128 × 64 pixel LED display, 320 × 160 × 40 mm, that names the aircraft overhead (airline, route, aircraft, altitude, speed), regular price $175.00; \"On back order: ships as soon as new stock arrives\" and \"New orders aren't guaranteed to arrive before Christmas\"; \"No subscription required\"; data described as \"ADS-B global flight data\"",
+          "source_url": "https://theflightwall.com/products/flightwall-mini-flight-tracking-led-display",
+          "checked": "page"
+        },
+        {
+          "fact": "Same page: 1,379 reviews on the seller's own store (1,195 five-star, 62 one-star), with review texts mentioning November 2026; a review count kept by the seller, not a sales figure",
+          "source_url": "https://theflightwall.com/products/flightwall-mini-flight-tracking-led-display",
+          "checked": "page"
+        },
+        {
+          "fact": "Etsy shop FlightRadarLED (Van Nuys, California), live page with activity to 14 Dec 2026: 79 sales, 5.0 stars from 24 reviews, on Etsy since 2024; its announcement of 9 Dec 2026 says the solid-maple model is out of stock until a batch in late February and a matte-black model is in stock; no item prices were on the page read",
+          "source_url": "https://www.etsy.com/shop/FlightRadarLED",
+          "checked": "page"
+        },
+        {
+          "fact": "GitHub, AxisNimble/TheFlightWall_OSS (stored copy of 31 Oct 2026): \"the open source version\" of the same display, Apache-2.0 licence, 556 stars and 72 forks; parts are 20 LED panels of 16 × 16, an ESP32 board and a 5 V supply; positions come from OpenSky and the route and airline lookup from a paid flight-data service, which the README calls \"typically the hardest / most expensive information to find\"; no hardware price given",
+          "source_url": "https://github.com/AxisNimble/TheFlightWall_OSS",
+          "checked": "page"
+        },
+        {
+          "fact": "Raspberry Pi news, 28 Feb 2023: a hobbyist, Colin Waddell, built a fridge-magnet aircraft display from a Raspberry Pi Zero 2 W and a 32 × 64 LED panel and published the code; a personal build, not for sale",
+          "source_url": "https://www.raspberrypi.com/news/giant-fridge-magnet-tracks-flights/",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Traintrackr: UK store",
+          "url": "https://www.traintrackr.co.uk"
+        },
+        {
+          "label": "Tindie: Traintrackr London board",
+          "url": "https://www.tindie.com/products/traintrackruk/london-underground-live-led-map/"
+        },
+        {
+          "label": "element14: Sydney rail live map build",
+          "url": "https://community.element14.com/challenges-projects/project14/spring-clean/b/spring-clean-projects-2026/posts/sydney-rail-network-live-map"
+        },
+        {
+          "label": "Hackster: open-source Boston transit board",
+          "url": "https://www.hackster.io/news/using-a-custom-pcb-as-a-live-transit-display-83bf1440e22f"
+        },
+        {
+          "label": "PyPI: israel-rail-api (unofficial)",
+          "url": "https://pypi.org/project/israel-rail-api/"
+        },
+        {
+          "label": "TheFlightWall: aircraft display, own store",
+          "url": "https://theflightwall.com/products/flightwall-mini-flight-tracking-led-display"
+        },
+        {
+          "label": "Etsy: FlightRadarLED shop",
+          "url": "https://www.etsy.com/shop/FlightRadarLED"
+        },
+        {
+          "label": "GitHub: TheFlightWall open-source version",
+          "url": "https://github.com/AxisNimble/TheFlightWall_OSS"
+        }
+      ],
+      "risks": [
+        "IP: an operator's map design, line colours as a set, logo and name can be protected, and none of the seller pages read says whether a licence was taken. Draw your own layout from geography, use no operator logo, and ask the operator before selling. Not checked with a lawyer.",
+        "Israel: no confirmed open feed of live train positions; an unofficial interface can be closed without notice, and its terms of use were not checked.",
+        "Running cost: the boards read above call the seller's own server every minute, so the seller has to keep a server alive for as long as buyers own the board.",
+        "Skill and stock: circuit-board design, small-run manufacturing and returns of faulty boards; minimum order sizes not checked.",
+        "Product rules: a mains adapter sold in Israel needs the right approval mark; not checked.",
+        "Data: for the aircraft version, the open-source project's own README calls the route and airline lookup the costly part; what that data costs per display, and whether the data providers' terms allow it inside a product sold to others, was not checked.",
+        "IP: airline names and logos shown on an aircraft display are the airlines' trademarks, and the open-source code carries its own licence terms; neither was checked beyond the licence name.",
+        "Israel: whether live aircraft positions over Israel are complete and reliable enough for such a display was not checked."
+      ],
+      "related_ideas": [
+        "race-finisher-route-prints",
+        "connected-family-message-box",
+        "home-red-alert-lamp"
+      ],
+      "image": "images/scifi/live-led-transit-map.svg",
+      "image_credit": "Concept illustration drawn by Claude, 15 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-16T03:50:25Z"
+    },
+    {
       "id": "sim-cockpit-switch-panel",
       "title": "Cockpit switch panels that plug into a home simulator",
       "direction": "desk & workspace",
@@ -876,7 +1013,7 @@
       "scifi_feel": "Flipping a row of guarded switches to start the engines is the launch sequence from every spaceship cockpit.",
       "real_proof": "Small Etsy shops in Canada and the US sell them today with visible sales counts; hobbyists also publish their own builds.",
       "price_note": "Etsy, 13 Dec 2026: single panels $45 to $179.75; a set of three flight panels $115; a two-screen cockpit module $778.50 (a pre-order ad). Parts cost not checked.",
-      "rank": 12,
+      "rank": 13,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -956,103 +1093,6 @@
       "last_updated": "2026-12-13T03:46:02Z"
     },
     {
-      "id": "live-led-transit-map",
-      "title": "Wall map where tiny lights show every train, live",
-      "direction": "displays",
-      "one_line": "A framed circuit board shaped like a rail or metro map, with one small light per station that turns on as a real train arrives, fed over Wi-Fi.",
-      "scifi_feel": "A glowing wall map on which the whole city's trains move as points of light is the control-room board of a future transport authority, hung in a living room.",
-      "real_proof": "A UK company sells eight versions today from its own store and on Tindie, and a museum design store stocks its New York board; hobbyists in Sydney and Boston published their own builds in 2026.",
-      "price_note": "Maker's UK store, 15 Dec 2026: £99 for a single-line board to £249 for the large London board, with a 10% winter coupon. Tindie: $150 for the small London board. Hobby build in Boston: hardware \"between $50 and $180\" (the article's wording). Cost of making a board in small runs not checked.",
-      "rank": 13,
-      "status": "new",
-      "found_by": "claude",
-      "verdict": "maybe",
-      "verdict_reason": "One small company sells eight boards at £99 to £249 and a museum store carries one; the only sales count seen is 10 orders on Tindie, and it takes circuit-board design plus a live train feed that this run could not confirm for Israel.",
-      "business_angle": "Opinion: an Israeli edition does not exist as far as one Hebrew search shows: the national rail map or one light-rail line, for rail fans, offices and commuters' gifts. A simpler first product is a board with no live feed at all, where the lights just run the timetable.",
-      "israel_note": "Opinion: the board is the easy part; the feed is the question. The unofficial Israel Railways package read in this run gives timetables and a delay figure, not train positions, and the open public-transport project pages read did not say whether trains are covered. Needs checking before any money is spent.",
-      "cheap_test": "Draw the Israeli rail map as a one-page picture of the board with a price on it, post it yourself in one Israeli rail-fan or maker group, and count how many people ask to buy.",
-      "evidence": [
-        {
-          "fact": "Traintrackr (RGTec Ltd, Tonbridge, England), own store opened 15 Dec 2026: eight boards at list prices of £99 (single London line) to £249 (large London board, large UK and Ireland map), with a 10% coupon; \"Ships from the US & UK\"",
-          "source_url": "https://www.traintrackr.co.uk",
-          "checked": "page"
-        },
-        {
-          "fact": "Same maker, earlier version of its large London board: 400 × 300 mm, 373 RGB LEDs, ESP32, \"Receives live data over WiFi\", \"Connects to our server every minute\"; reviews on the page dated March 2024 to December 2025; no operator licence is mentioned on the page",
-          "source_url": "https://www.traintrackr.co.uk/product/tfl5",
-          "checked": "page"
-        },
-        {
-          "fact": "Tindie, same maker: small London board (200 × 150 mm, 333 station lights) at $150, \"Only 10 left in stock\"; the seller shows 10 orders and 1 review in total on Tindie",
-          "source_url": "https://www.tindie.com/products/traintrackruk/london-underground-live-led-map/",
-          "checked": "page"
-        },
-        {
-          "fact": "MoMA Design Store lists the same maker's New York subway board (599 LEDs) as in stock, origin China, designed 2023 (stored copy, date unknown; price shown only in a local currency and not used here)",
-          "source_url": "https://store.moma.org/en-mu/products/traintrackr-nyc-subway-circuit-board-2",
-          "checked": "page"
-        },
-        {
-          "fact": "element14 community, 13 May 2026: a hobbyist's Sydney rail map on a 30 × 30 cm board with 291 LEDs and an ESP32, fed by the state's public live data; 1,464 views; a personal build, not for sale",
-          "source_url": "https://community.element14.com/challenges-projects/project14/spring-clean/b/spring-clean-projects-2026/posts/sydney-rail-network-live-map",
-          "checked": "page"
-        },
-        {
-          "fact": "Hackster (stored copy, undated, \"4 months ago\"): an open-source Boston line board by Thomas Underwood; \"total hardware costs typically fall between $50 and $180\"; design files published for others to make their own",
-          "source_url": "https://www.hackster.io/news/using-a-custom-pcb-as-a-live-transit-display-83bf1440e22f",
-          "checked": "page"
-        },
-        {
-          "fact": "PyPI, israel-rail-api 0.1.5 (24 Apr 2026): \"a unofficial wrapping of the API of Israeli Rail network\"; it returns scheduled times and a departure delay, not train positions",
-          "source_url": "https://pypi.org/project/israel-rail-api/",
-          "checked": "page"
-        },
-        {
-          "fact": "Search results also list two sellers of LED wall displays that name the aircraft overhead (one \"handmade in the UK\"); their pages were not opened in this run and no figure was checked",
-          "source_url": "https://nearestplane.com/",
-          "checked": "excerpt"
-        }
-      ],
-      "source_links": [
-        {
-          "label": "Traintrackr: UK store",
-          "url": "https://www.traintrackr.co.uk"
-        },
-        {
-          "label": "Tindie: Traintrackr London board",
-          "url": "https://www.tindie.com/products/traintrackruk/london-underground-live-led-map/"
-        },
-        {
-          "label": "element14: Sydney rail live map build",
-          "url": "https://community.element14.com/challenges-projects/project14/spring-clean/b/spring-clean-projects-2026/posts/sydney-rail-network-live-map"
-        },
-        {
-          "label": "Hackster: open-source Boston transit board",
-          "url": "https://www.hackster.io/news/using-a-custom-pcb-as-a-live-transit-display-83bf1440e22f"
-        },
-        {
-          "label": "PyPI: israel-rail-api (unofficial)",
-          "url": "https://pypi.org/project/israel-rail-api/"
-        }
-      ],
-      "risks": [
-        "IP: an operator's map design, line colours as a set, logo and name can be protected, and none of the seller pages read says whether a licence was taken. Draw your own layout from geography, use no operator logo, and ask the operator before selling. Not checked with a lawyer.",
-        "Israel: no confirmed open feed of live train positions; an unofficial interface can be closed without notice, and its terms of use were not checked.",
-        "Running cost: the boards read above call the seller's own server every minute, so the seller has to keep a server alive for as long as buyers own the board.",
-        "Skill and stock: circuit-board design, small-run manufacturing and returns of faulty boards; minimum order sizes not checked.",
-        "Product rules: a mains adapter sold in Israel needs the right approval mark; not checked."
-      ],
-      "related_ideas": [
-        "race-finisher-route-prints",
-        "connected-family-message-box",
-        "home-red-alert-lamp"
-      ],
-      "image": "images/scifi/live-led-transit-map.svg",
-      "image_credit": "Concept illustration drawn by Claude, 15 Dec 2026. Not a photo of a real product.",
-      "first_seen": "2026-12-15",
-      "last_updated": "2026-12-15T03:52:54Z"
-    },
-    {
       "id": "switchable-privacy-glass-film",
       "title": "Glass that turns from clear to frosted at a switch",
       "direction": "buildings & spaces",
@@ -1061,7 +1101,7 @@
       "real_proof": "Priced and fitted by window-film installers in the US and UK; a listed smart-glass maker's Tel Aviv page says it works across Israel through local installers.",
       "price_note": "US guides: film alone about $25 to $75 per square foot; fitted on existing glass about $70 to $175 per square foot. UK guide: film £350 to £600 per square metre. No Israeli price found; the maker's Tel Aviv page is quote-only.",
       "rank": 14,
-      "status": "fading",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "US pages price the film at $25 to $75 a square foot and the fitted job at $70 to $175, so the money is in the fitting; a maker already covers Israel through installers, and no Israeli price, factory film cost or paying customer was checked.",
@@ -1146,7 +1186,7 @@
       "real_proof": "Sold now by a major lighting brand in Europe (since June 2026) and by smart-light makers in the US, including on Amazon; reviewed hands-on by a Swiss shop and a German tech site in autumn 2026.",
       "price_note": "Europe: from €499.99. Switzerland: CHF 499 and CHF 699. US: $399.99 for a 21-inch round one, $249 for two cheaper models. A UK architectural panel is listed at £3,109.90. One Alibaba listing: $60 to $240 a piece, minimum 5, size and supplier not stated. No Israeli price checked.",
       "rank": 15,
-      "status": "fading",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Shop prices run about €400 to €700 while one Alibaba listing shows $60 to $240 a piece, so a supply-and-fit price has room (my arithmetic; the factory panel's look and quality are not checked); anyone can order the branded ones online, the wiring is electrician's work, and no Israeli buyer or price was checked.",
@@ -1232,7 +1272,7 @@
       "real_proof": "Home Assistant documents a fully local voice pipeline and sells a $59 voice puck; hobbyists post complete builds.",
       "price_note": "Voice puck $59 at launch. The AI model needs a spare PC or mini computer; cost depends on the build and was not quoted.",
       "rank": 16,
-      "status": "fading",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Parts are cheap and the demand is visible in the community; Hebrew voice quality is the unknown that decides it.",
@@ -1295,7 +1335,7 @@
       "real_proof": "Raspberry Pi publishes its own build guide; maker sites cover new builds regularly.",
       "price_note": "No standard price: builds range from a mint tin to a mini PC. Not quoted.",
       "rank": 17,
-      "status": "fading",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Clear hobby wave with official backing; buyers are builders who enjoy not buying finished things.",
@@ -1362,7 +1402,7 @@
       "real_proof": "Running as ticketed dinners in Los Angeles, New York, Dubai, Singapore and South Africa.",
       "price_note": "Tickets around $175 to $200 a head in the US. A full room is quoted at $50,000 to $150,000 by one studio guide.",
       "rank": 18,
-      "status": "fading",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "People pay several times a normal dinner for it; a full room is far out of budget, so only a one-table pop-up fits.",
@@ -1431,7 +1471,7 @@
       "real_proof": "Sold by the maker and through electronics retailers in the US, UK and Germany.",
       "price_note": "About $139 to $150 retail. The maker offers wholesale at $92 a unit for 150 or more.",
       "rank": 19,
-      "status": "fading",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Cheap, open to third-party plugins and already selling through retailers; the hardware itself is not yours to win.",
@@ -1488,7 +1528,7 @@
       "real_proof": "Sold directly by the maker in three sizes, from a pocket frame to a 27-inch studio display.",
       "price_note": "Pocket model $199 on the maker's product page (another page says from $225). The 16-inch model is $3,000.",
       "rank": 20,
-      "status": "fading",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Low price and a ready emotional use; the maker's own app already converts photos, so a service on top is thin.",
@@ -1541,7 +1581,7 @@
       "real_proof": "A US glass maker sells the mirror glass cut to size and complete framed mirrors, shipping worldwide; Chinese factories list finished touchscreen mirrors from one unit; the software is free and open source.",
       "price_note": "US maker: mirror glass alone from $23 (no size attached); one 'Custom Smart Mirror' line shows $9,351.93 with no size or spec; its complete-mirror page shows no real price. A trade site says $150 to over $5,000 and names no source. No Israeli price checked.",
       "rank": 21,
-      "status": "fading",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "The glass starts at $23 and the software is free, so a first build around a used monitor costs little; no page showed what a finished one actually sells for, factories sell finished units from one piece, and no Israeli buyer was checked.",
@@ -1622,7 +1662,7 @@
       "real_proof": "Bookable as desert rooms in Texas and in Wadi Rum, Jordan, and as a stay in Australia; a 10-foot party version is sold online in the US.",
       "price_note": "Stays: from $199 a night in Texas (2019); Wadi Rum from about $211 a night or $250 to $350 (one page gives both). A 10-foot party bubble is listed at $1,270 in the US. No Israeli stay or price found.",
       "rank": 22,
-      "status": "fading",
+      "status": "stable",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "People pay $199 a night and more to sleep in one and a party-size bubble costs about $1,270; a stay needs land and permits, and no price for renting a pop-up bubble was found anywhere.",
@@ -1692,6 +1732,82 @@
       "last_updated": "2026-12-13T16:24:40Z"
     },
     {
+      "id": "transparent-led-window-film",
+      "title": "See-through LED film that turns a shop window into a screen",
+      "direction": "displays",
+      "one_line": "A thin, clear adhesive sheet dotted with tiny LEDs is stuck to the inside of a window; switched on, video plays on the glass while you can still see through it.",
+      "scifi_feel": "Moving pictures hanging on clear glass, with the street still visible behind them, are the shop windows of a neon city of the future.",
+      "real_proof": "A large Korean electronics maker's UK business site lists a colour transparent LED film panel with a full specification sheet, and a US gadget site reported on a Shenzhen maker's film on 22 Sep 2026. No named installation was confirmed in this run.",
+      "price_note": "Not quoted. One maker's page shows no price and says an installation service is required; the other's price \"is not publicly listed and requires a direct quote\" (the gadget site's wording). A Shenzhen seller's blog gives 200 to 400 per square metre on one page and 3,200 to 3,800 on another, with no currency on either, so neither is used. A buying guide lists one film display at \"$1,000+\" without a size.",
+      "rank": 23,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "skip",
+      "verdict_reason": "A real product from large makers that would stop people in the street; no price could be confirmed, nobody was found being paid to fit it, and it needs controllers, power supplies and a professional fitter, which is neither cheap nor solo.",
+      "business_angle": "Opinion: the only solo role is the middleman: find the shop, order the film from a maker, hire an electrician and make the video. That is the hologram-fan business with a dearer product that is glued to the client's glass, so it cannot be rented out by the day. If a written quote comes back low this could become a Maybe; today nothing supports it.",
+      "israel_note": "Opinion: Israeli shop windows face strong sun, and the one specification sheet read gives just over 1,000 nit for indoor glass only, so daytime visibility is the first doubt. Israeli sellers, prices and municipal signage rules were not checked, and no Hebrew search was run for this setup.",
+      "cheap_test": "Fill in one film maker's sales form yourself and request a written quote per square metre for a 2 square metre window delivered to Israel, with controller and power supply; compare it with what a normal window screen of that size costs.",
+      "evidence": [
+        {
+          "fact": "LG UK business site (stored copy, date unknown): colour transparent LED film panel of 668 × 480 × 2.0 mm weighing 0.73 kg, pixel pitch 24 mm (28 × 20 pixels a panel), transmittance 73%, brightness \">1,000nit\", life 50,000 hours to half brightness, 2-year warranty; no price on the page",
+          "source_url": "https://www.lg.com/uk/business/information-display/led-signage/colour-transparent-led-film/lat240dt1/buy",
+          "checked": "page"
+        },
+        {
+          "fact": "Same page: \"Installation Service is required\"; \"Indoor Glass Installation Only\", operating at 0 to 45 °C; the film can be trimmed \"Parallel to the Bezel Side Only\"; each set-up needs unit controllers, a system controller and a 210 W power supply",
+          "source_url": "https://www.lg.com/uk/business/information-display/led-signage/colour-transparent-led-film/lat240dt1/buy",
+          "checked": "page"
+        },
+        {
+          "fact": "Gadget Review, 22 Sep 2026, on Shenzhen Filmbase Technology: film \"under 2mm\" thick; pricing \"is not publicly listed and requires a direct quote\"; the install needs \"dedicated power supplies, a controller box or media player, and careful panel tiling\"; a 10 to 15 year life and a 5-year warranty are the maker's own claims; no installation is named",
+          "source_url": "https://www.gadgetreview.com/?p=413432",
+          "checked": "page"
+        },
+        {
+          "fact": "Radiant, a Shenzhen seller, on its own blog: 200 to 400 per square metre at retail plus 50 to 125 per square metre for fitting (9 Jul 2025), but 3,200 to 3,800 per square metre on another of its pages (29 May 2025); no currency on either; the seller's own claims, which contradict each other and are not relied on",
+          "source_url": "https://szradiant.com/led-transparent-film-screen-cost-per-sqm-2025-retail-vs-bulk-savings.html",
+          "checked": "page"
+        },
+        {
+          "fact": "TechMoca buying guide, 28 Oct 2026 (a site that earns commission on shop links): lists a \"P6 Transparent Flexible LED Film Display\" at \"$1,000+\" with no size given, and warns \"Text looks coarse up close\"",
+          "source_url": "https://techmoca.com/transparent-display-guide/",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "LG UK: colour transparent LED film, specification",
+          "url": "https://www.lg.com/uk/business/information-display/led-signage/colour-transparent-led-film/lat240dt1/buy"
+        },
+        {
+          "label": "Gadget Review: Shenzhen LED film for windows, 22 Sep 2026",
+          "url": "https://www.gadgetreview.com/?p=413432"
+        },
+        {
+          "label": "Radiant: seller's own cost page",
+          "url": "https://szradiant.com/led-transparent-film-screen-cost-per-sqm-2025-retail-vs-bulk-savings.html"
+        },
+        {
+          "label": "TechMoca: transparent display guide, 28 Oct 2026",
+          "url": "https://techmoca.com/transparent-display-guide/"
+        }
+      ],
+      "risks": [
+        "IP: makers' product names, photos and demo videos are theirs, and any video shown on a client's window must be original or licensed. Patents on the film were not checked.",
+        "Israel: municipal rules for lit or moving signage in shop windows, electrical approval for the power supplies, and import duty were not checked.",
+        "Sun: the one specification sheet read is for indoor glass at just over 1,000 nit; whether that is readable on an Israeli street at midday was not checked.",
+        "Cost: no price could be confirmed; one seller's two pages differ by roughly ten times (my arithmetic).",
+        "After-sale: the film is glued to the client's glass; who pays when a panel fails or the shop moves was not checked."
+      ],
+      "related_ideas": [
+        "anti-shatter-window-film-fitting"
+      ],
+      "image": "images/scifi/transparent-led-window-film.svg",
+      "image_credit": "Concept illustration drawn by Claude, 16 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16T03:50:25Z"
+    },
+    {
       "id": "interactive-led-floor-game-room",
       "title": "Game room where the glowing floor tiles are the game",
       "direction": "events & venues",
@@ -1699,7 +1815,7 @@
       "scifi_feel": "Players dodging and chasing colours across a glowing grid look like contestants inside a training simulator of the future.",
       "real_proof": "Running as paid venues in the US and Israel today; one maker claims more than 400 locations in over 45 countries.",
       "price_note": "US: $29.99 for 2 players for 30 minutes on a Groupon deal (regular $39.98), $64.97 for 5 players. Israel: from ₪80 per player at a Kiryat Ata venue (promoted article). Buying the floor: not quoted. Interactive floor projectors, a cheaper cousin: from $2,888.88 to £8,495 (one vendor's comparison).",
-      "rank": 23,
+      "rank": 24,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -1768,7 +1884,7 @@
       "scifi_feel": "A sweet stall with nobody in it, only an arm working behind glass, is the automated street vendor of future-city stories.",
       "real_proof": "On sale from a US vending dealer and from Chinese factories; a 12-machine route in US malls is listed for sale.",
       "price_note": "About $4,600 to $5,800 factory-direct before freight and duty (a pricing site's tracking); $15,293.99 from a US dealer. A serving is S$3 on average in Singapore by the maker's own release. No Israeli price found.",
-      "rank": 24,
+      "rank": 25,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1845,7 +1961,7 @@
       "scifi_feel": "Retro-future: the mechanical wall of text from a 1970s space station.",
       "real_proof": "The maker reports $5 million in pre-orders for its smaller model and is shipping in the US and Europe.",
       "price_note": "Smaller model $1,099 from 1 Sep 2026 ($1,269 framed). The large one was listed at $3,499 in a March 2026 deal.",
-      "rank": 25,
+      "rank": 26,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1903,7 +2019,7 @@
       "scifi_feel": "Numerals glowing inside tiny glass tubes on your wrist is the instrument of an engineer from a future imagined in the 1960s.",
       "real_proof": "A maker in Ukraine sells them on Etsy today, with a visible sales count and reviews from this month.",
       "price_note": "Etsy, Ukraine, 15 Dec 2026: $317 to $755 a watch with free shipping across the shop's tube and retro-display watches, on the part of the page read; the nixie-tube models seen were $343 to $454. Parts cost not checked.",
-      "rank": 26,
+      "rank": 27,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -1955,7 +2071,7 @@
       "scifi_feel": "A screen only you can see, pinned in the air, is the heads-up display of every pilot film.",
       "real_proof": "On sale now from the maker and big electronics retailers.",
       "price_note": "$599 after a permanent $50 cut in April 2026.",
-      "rank": 27,
+      "rank": 28,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -1999,7 +2115,7 @@
       "scifi_feel": "Pieces gliding across the board with no hand touching them is the game table of every story about an invisible opponent.",
       "real_proof": "A maker sells it from its own web store today, with an add-to-cart button and 251 reviews.",
       "price_note": "Maker's store, read 15 Dec 2026: the wooden-piece version showed both $799.00 (sale) and $1,099.00 (regular), with a 15% storewide code and shipping worked out at checkout. A 2025 review quoted pre-order prices of $608 (wood) and $504 (plastic). No Israeli price checked.",
-      "rank": 28,
+      "rank": 29,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -2054,7 +2170,7 @@
       "scifi_feel": "Luggage that carries its owner, instead of the other way round, belongs in the spaceport concourse of a commuter future.",
       "real_proof": "A large US electronics retailer lists one in stock today with full specifications.",
       "price_note": "US (B&H), read 15 Dec 2026: $479.00, marked down from $879.00, in stock. Other US retailers list similar models; their pages were not opened. No Israeli price found.",
-      "rank": 29,
+      "rank": 30,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -2107,7 +2223,7 @@
       "scifi_feel": "A translator worn in the ear, so that two strangers simply talk, is the universal translator every starship crew takes for granted.",
       "real_proof": "A gift guide published on 7 Dec 2026 lists three earbud models with prices, from specialist makers and a major phone maker.",
       "price_note": "US, Dec 2026 (Android Authority gift guide): earbuds at $210, $279 and $359 (the last a holiday deal on a $449 model, in a sponsored slot); handheld translators $349 and $549. Israeli prices and Hebrew support not checked.",
-      "rank": 30,
+      "rank": 31,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -2164,7 +2280,7 @@
       "scifi_feel": "A far-away person standing in a glowing booth and talking to the room is the hologram call from every space saga.",
       "real_proof": "A Dutch maker publishes purchase prices; a French agency publishes rental rates; a Dutch booking site lists a one-hour act with the box.",
       "price_note": "To buy (Netherlands, before VAT and content): from €4,500 for a 22-inch tabletop to €25,000 for the 86-inch life-size. To rent (France): €1,500 to €5,000 per event. One-hour booked act (Netherlands): €2,250 before VAT. A US maker: $29,000 to $65,000 full-size, $5,900 tabletop (2024 article).",
-      "rank": 31,
+      "rank": 32,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2242,7 +2358,7 @@
       "scifi_feel": "A walking, waving android at a shop opening is the oldest robot dream there is.",
       "real_proof": "A whole rental market exists in China, with dedicated booking platforms.",
       "price_note": "China day rates fell from about 30,000 yuan in early 2025 to about 3,000 yuan by May 2026. The robot starts near 95,000 yuan there.",
-      "rank": 32,
+      "rank": 33,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2315,7 +2431,7 @@
       "scifi_feel": "Ordering from a machine that talks back and hands you a drink is the lounge deck of a space liner.",
       "real_proof": "Offered for event hire in the US, the UK and Germany; a unit by a company an Israeli paper calls Israeli was shown at a Jaffa event in 2021 and described as available to rent.",
       "price_note": "UK guide: a robot-arm bar hires at £2,000 to £5,000 a day. A New York service using a cocktail machine plus human bartenders charges $55 to $225 per guest, $1,500 minimum. No purchase price for any machine and no Israeli price found.",
-      "rank": 33,
+      "rank": 34,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2393,7 +2509,7 @@
       "scifi_feel": "Lights assembling into a figure overhead is the alien-arrival scene, booked for a wedding.",
       "real_proof": "Sold as fixed-price wedding packages in the UK and by many US operators.",
       "price_note": "UK wedding packages from £6,500. US guides put small shows at $200 to $500 per drone.",
-      "rank": 34,
+      "rank": 35,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2438,7 +2554,7 @@
       "scifi_feel": "Furniture that silently makes art by itself belongs in a starship lounge.",
       "real_proof": "Sold by the maker in sizes from a desktop piece to hardwood tables.",
       "price_note": "From $690 for the smallest desktop piece to $12,750 for a carved hardwood table.",
-      "rank": 35,
+      "rank": 36,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2482,7 +2598,7 @@
       "scifi_feel": "A small glowing figure that floats beside your screen and talks back is the ship's computer given a face.",
       "real_proof": "A US electronics chain lists one at $99, and two tech sites wrote about it in October and November 2025; one of them tested it. Whether it is in stock today is not shown on the listing.",
       "price_note": "$99 for the hardware in the US (store listing and two 2025 articles). The maker's AI subscription costs extra: \"as much as $49 a month\" per a Nov 2025 review. A larger 8-inch rival had no price announced in Jan 2026.",
-      "rank": 36,
+      "rank": 37,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2563,7 +2679,7 @@
       "scifi_feel": "A glowing three-dimensional object hanging inside a glass dome, seen from every side, is the tabletop star map of a starship bridge.",
       "real_proof": "Built by named makers: one published a new version in November 2026 with software and printable parts online, and another showed a version meant to cost under $50.",
       "price_note": "Not on sale anywhere this run looked. One hobby version was built to \"keep the cost under $50\" (the article's wording, no parts list). Parts cost of the larger build not quoted.",
-      "rank": 37,
+      "rank": 38,
       "status": "new",
       "found_by": "claude",
       "verdict": "skip",
@@ -2623,7 +2739,7 @@
       "scifi_feel": "The pilot couch from a deep-space cockpit, used for spreadsheets.",
       "real_proof": "Built to order by a US maker; a reviewer has used one daily for years.",
       "price_note": "$3,595 to $15,995 according to a review of the maker's range.",
-      "rank": 38,
+      "rank": 39,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2668,7 +2784,7 @@
       "scifi_feel": "Borrowing a robot body to go to work is pure science fiction, serving coffee in Tokyo.",
       "real_proof": "A permanent cafe in Nihonbashi, Tokyo, with more than 60 remote pilots according to one write-up.",
       "price_note": "A booking site shows ¥4,500; what that covers was not checked. Robot cost not published.",
-      "rank": 39,
+      "rank": 40,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2721,7 +2837,7 @@
       "scifi_feel": "The personal flying machine, finally delivered to actual garages.",
       "real_proof": "Deliveries began in autumn 2025 (Autoevolution); the maker reports more than 650 orders.",
       "price_note": "$148,000 before taxes; new orders are quoted for 2028.",
-      "rank": 40,
+      "rank": 41,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
