@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-16T10:17:17Z",
-  "previous_scan_at": "2026-12-16T06:51:20Z",
-  "scan_id": "scan_20261216_1017_grok",
+  "generated_at": "2026-12-16T12:44:17Z",
+  "previous_scan_at": "2026-12-16T10:17:17Z",
+  "scan_id": "scan_20261216_1244_claude",
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
@@ -3481,8 +3481,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 25,
-      "rank_change": null,
-      "status": "new",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "For: big, rising impulse-buy demand abroad, an Israeli print shop already quotes ₪3.50 a unit, and short funny videos are the natural way to sell jokes, which suits Valentin; against: low prices (Etsy listings mostly around $10.99), Israeli shops already print photo and logo fresheners, and the 1,000-unit minimum at that shop makes the cheapest route a bulk bet.",
       "take": [
@@ -4104,8 +4104,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 29,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Entry is cheap and Shopify bills merchants for you, but revenue is concentrated: the youngest fifth of apps has a median of about $190 a month (Barn2 estimate).",
       "take": [
@@ -4256,8 +4256,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 30,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A boxing version earns verified five figures a month within seven months and Krav Maga is an Israeli export with a credibility edge, but a Krav Maga AI app with Hebrew already exists, boxing clones are multiplying, and reliable camera scoring is hard for one person to build.",
       "take": [
@@ -4355,8 +4355,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 31,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Demand for fixing AI-built work is rising on three freelance platforms and Israeli builders have a specific payments gap, but the evidence is job-post and search growth rather than sales, it needs real coding skill, and Fiverr already has similar gigs.",
       "take": [
@@ -4512,8 +4512,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 32,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A dated legal duty forces covered businesses to act and the tooling is cheap, but phone-system providers already market their own systems for the law, its scope is a closed list of transactions, and the number of small businesses covered is unknown.",
       "take": [
@@ -4685,8 +4685,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 33,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A one-person maker shows fast, payment-verified sales, but it is real hardware plus an app to keep running, and shipping devices from Israel is costly.",
       "take": [
@@ -4768,8 +4768,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 34,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Israel's standard pre-purchase check leaves the battery out and Hebrew searches found no independent certificate provider, but whether a paid battery-only report needs the Transport Ministry's 'profession 180' licence and what the test equipment costs are both unchecked.",
       "take": [
@@ -4921,8 +4921,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 35,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "The machines are spreading across South-East Asia and no Israeli operator turned up, but the sales figures are founders' claims, Taiwanese riders say the effect fades within half an hour, and import approvals are not checked.",
       "take": [
@@ -5067,8 +5067,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 36,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "One list seller shows revenue recorded by its payment provider and the product costs almost nothing to build, but lists with personal contact details bring privacy and scraping problems, and which niche is still unserved was not checked.",
       "take": [
@@ -5165,8 +5165,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 37,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A one-person tool has Stripe-verified sales and neither tool found works in Hebrew, but the sales are small and WhatsApp now transcribes voice messages itself, so only the single dated record is left to sell.",
       "take": [
@@ -5280,8 +5280,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 38,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09T23:21:22Z",
       "hero_image_url": "images/gacha-japan.jpg",
@@ -5384,8 +5384,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 39,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A puzzle format that sells six figures in Spain and is out in 15 languages with no Hebrew edition listed or announced, but it means writing dozens of original puzzles, Hebrew book sales are small and a licensed Hebrew edition could appear at any time.",
       "take": [
@@ -5515,8 +5515,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 40,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Israelis are buying party games in volume and a reservist's home-made card game reached stores through crowdfunding, but the shelf is crowded, a print run costs money up front and a Hebrew-only game cannot be exported.",
       "take": [
@@ -5656,8 +5656,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 41,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A German firm has a price model that costs the club nothing and no Israeli provider turned up, but there is no sales figure for an amateur club's album, each project takes months, print is paid before sales and it uses children's photos.",
       "take": [
@@ -5776,8 +5776,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 42,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A ¥572 paperback with only dates in it has sold over 3 million copies in Japan and now sells in Korea and China, but every figure is the publisher's own, the January 2027 start is already missed and Israel's diary shelf is crowded.",
       "take": [
@@ -5887,8 +5887,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 43,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Copy-by-hand books sell in Korea (one title over 250,000 copies in six months), Japan (a 1.5-million-copy tracing series) and the US ($29 scripture journals), and one printed proof is all a test needs, but the Korean figures are from 2024 and 2025, Kyobo's 2026 bestseller report no longer mentions the genre, and nobody has shown that Israelis want one.",
       "take": [
@@ -5910,7 +5910,7 @@
         }
       ],
       "first_seen": "2026-12-15",
-      "last_updated": "2026-12-15T00:44:37Z",
+      "last_updated": "2026-12-16T12:44:17Z",
       "hero_image_url": "images/hebrew-hand-copy-book-concept.jpg",
       "image_credit": "Concept illustration drawn by Claude on 15 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
       "extra_images": [],
@@ -5942,6 +5942,10 @@
         {
           "label": "Amazon KDP help: supported languages (Hebrew is listed) and the note on right-to-left paperbacks",
           "url": "https://kdp.amazon.com/en_US/help/topic/G200673300"
+        },
+        {
+          "label": "mako (Hebrew): interview with the maker of a Hebrew guided sketchbook, 15 May 2026",
+          "url": "https://www.mako.co.il/finances-magazine/Article-f8221e343762e91027.htm"
         }
       ],
       "demand_evidence": [
@@ -5974,6 +5978,11 @@
           "metric": "Competition in Israel: five Hebrew searches on 15 Dec 2026 (two by research agents, three by me) for an adult copy-by-hand book, a Tehillim copying notebook and an adult handwriting workbook returned children's copybooks on Shein, school song sheets and English workbooks, and no Hebrew book of this kind. The search tool is US-based, so this is weak evidence that nobody sells one",
           "value": "",
           "source_url": null
+        },
+        {
+          "metric": "Added 16 Dec 2026: a small Israeli signal for a guided book that adults fill in by hand: the artist Adi Patri's 'guided sketchbook' (הסקצ'בוק המודרך) had a first edition of 200 copies in June 2024 that sold out within two months, by her own account in mako (15 May 2026). A drawing book, not a copy-by-hand book, and no price is given",
+          "value": "",
+          "source_url": "https://www.mako.co.il/finances-magazine/Article-f8221e343762e91027.htm"
         }
       ],
       "trend_data": [],
@@ -6014,8 +6023,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 44,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A long-running Japanese category with a 1.6-million-copy series and small shops selling sets at ¥1,100 to ¥2,600, and nothing like it found in Hebrew, but the sales figure is from 2023, the rest are review counts, the price is low, and nobody has shown that Israeli parents want it.",
       "take": [
@@ -6126,8 +6135,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 45,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-10T12:43:39Z",
       "hero_image_url": "images/printable-elf-trend.png",
@@ -6239,8 +6248,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 46,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "first_seen": "2026-12-09",
       "hero_image_url": "images/meme-shirts-riveroftees.jpg",
       "image_credit": "Product images from riveroftees.com: 'Beer calling...' and 'LOCK IN LIVER DADDY HAD A TOUGH WEEK', two designs the store published on 7 Dec 2026.",
@@ -6337,8 +6346,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 47,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "The format has real reach (5.7M, 4.3M and 1.4M-view reels on one account) and Valentin can make it with tools he already pays for, but Fiverr sellers start at $15 to $125, Israeli studios already list prices, and no revenue for the 'app call-to-action' model was verified.",
       "take": [
@@ -6468,8 +6477,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 48,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "It costs almost nothing to start and public retainers run from hundreds to thousands of dollars a month, but the only income figure is one writer's own claim, no Israeli demand signal was found, and AI writing tools squeeze the low end.",
       "take": [
@@ -6562,8 +6571,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 49,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Proven in the UK since 1994 and no specialist turned up in a Hebrew search, but it is physical work that sells your own hours.",
       "take": [
@@ -6758,8 +6767,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 50,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Israelis already pay for it at public prices and the kit is a squeegee, a knife and film, but fitters already sell it, demand rises and falls with the war, and the margin per metre is not confirmed.",
       "take": [
@@ -6867,8 +6876,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 51,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Standard kit in schools abroad, and Israel's primary schools banned phones in February 2026, but the ministry lets phones stay in the bag, schools buy slowly and the leading maker holds patents.",
       "take": [
@@ -7021,8 +7030,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 52,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A US company sells exactly this at $39 a box plus $75 and up a book, and Hebrew searches found no Israeli service, but the only sales figures are the brand's own, every book is hand work, and do-it-yourself photo albums cap the price.",
       "take": [
@@ -7362,8 +7371,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 55,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A fast-growing sport, in Israel too, with gifts on sale at £8 to £25, but no sales counts were found and the one padel store with public figures makes about $10,500 a year.",
       "take": [
@@ -7511,8 +7520,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 56,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A forced change on a known date, accountants charging ₪1,000 and up, and self-serve tools already selling at ₪89 to ₪119 for a neighbouring tax form, but paid help with tax documents may be reserved for licensed representatives and the free government system may be enough.",
       "take": [
@@ -7534,7 +7543,7 @@
         }
       ],
       "first_seen": "2026-12-12",
-      "last_updated": "2026-12-12T12:45:47Z",
+      "last_updated": "2026-12-16T12:44:17Z",
       "hero_image_url": "images/capital-declaration-prep-helper-concept.jpg",
       "image_credit": "Concept illustration drawn by Claude on 12 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
       "extra_images": [],
@@ -7558,6 +7567,14 @@
         {
           "label": "tax4broker.com (Hebrew): self-serve broker tax forms at ₪119 a report",
           "url": "https://tax4broker.com/"
+        },
+        {
+          "label": "Founder Reports: interview with the founder of Bank Statement Converter, written Feb 2024",
+          "url": "https://founderreports.com/interview/bank-statement-converter/"
+        },
+        {
+          "label": "Invoice Data Extraction: guide to converting Israeli bank statements to Excel, updated 4 Jul 2026",
+          "url": "https://invoicedataextraction.com/blog/israeli-bank-statement-to-excel"
         }
       ],
       "demand_evidence": [
@@ -7595,6 +7612,16 @@
           "metric": "Competition: four Hebrew searches by a research agent on 12 Dec 2026 found accountants and the free government system, and no self-serve helper for the capital declaration. A search result, not proof that none exists",
           "value": "",
           "source_url": null
+        },
+        {
+          "metric": "Added 16 Dec 2026: a neighbouring tool with a one-person precedent abroad: Bank Statement Converter (Angus Cheng, Hong Kong, no employees) turns bank-statement PDFs into spreadsheets for $30 a month to $599 a year, and he stated $16,000 of monthly recurring revenue in an interview written in February 2024. Self-reported and almost three years old; says nothing about Israel",
+          "value": "",
+          "source_url": "https://founderreports.com/interview/bank-statement-converter/"
+        },
+        {
+          "metric": "Added 16 Dec 2026: a foreign tool already aims at Israeli statements: Invoice Data Extraction published a guide to converting Israeli bank statements to Excel (8 Apr 2026, updated 4 Jul 2026), says its tool reads Hebrew statements, names Hapoalim, Leumi and Discount, and offers 50 free pages a month. Its paid price was not read. A statement converter as an add-on to this helper is therefore not an open gap",
+          "value": "",
+          "source_url": "https://invoicedataextraction.com/blog/israeli-bank-statement-to-excel"
         }
       ],
       "trend_data": [],
@@ -7633,8 +7660,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 57,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "The free building blocks exist and a Fiverr installer shows people pay for setup, but the local market is small, support is ongoing, and the alert part must never be sold as a safety device.",
       "take": [
@@ -7734,8 +7761,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 58,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "first_seen": "2026-12-10",
       "hero_image_url": "images/squishies-osher-ad-store.jpg",
       "image_credit": "Osher Ad store and shelves of its squishy sets at ₪19.90. Photo: Yossi Aloni / Flash 90, via ice.co.il, 12 Nov 2026.",
@@ -8005,8 +8032,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 59,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "first_seen": "2026-12-10",
       "last_updated": "2026-12-16T10:17:17Z",
       "hero_image_url": "images/app-clone-peak-games-stats.png",
@@ -8295,8 +8322,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 60,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "A US company has sold the format for over a decade at about $9 a box and it suits funny short videos, but the only sales figure is the founders' own claim from early 2025 and the Israeli market is untested.",
       "take": [
@@ -8389,8 +8416,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 61,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Privacy-bound professions have a real reason to keep recordings off the cloud and the tools are free, but how well they handle Hebrew with several speakers is unproven and the buyers carry strict confidentiality duties.",
       "take": [
@@ -8486,8 +8513,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 62,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "Arrivals are at a record and people already pay for this, but it sells your own hours and needs fluent English and bureaucracy know-how.",
       "take": [
@@ -8569,8 +8596,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 63,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "The traps are sold in Israel with no service attached and makers abroad run monthly service through local partners, but no price for such a plan was found anywhere and the pest-control licence question is open.",
       "take": [
@@ -8592,7 +8619,7 @@
         }
       ],
       "first_seen": "2026-12-12",
-      "last_updated": "2026-12-12T03:45:43Z",
+      "last_updated": "2026-12-16T12:44:17Z",
       "hero_image_url": "images/mosquito-trap-service-plan-concept.jpg",
       "image_credit": "Concept illustration drawn by Claude on 12 Dec 2026 from the idea's description. It shows the idea, not a real product, seller or source.",
       "extra_images": [],
@@ -8612,6 +8639,10 @@
         {
           "label": "Madbirim (Israel, Hebrew): pest-control prices for halls and event gardens",
           "url": "https://www.madbirim.net/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%94%D7%93%D7%91%D7%A8%D7%94/%D7%94%D7%93%D7%91%D7%A8%D7%94-%D7%9C%D7%90%D7%95%D7%9C%D7%9E%D7%95%D7%AA-%D7%95%D7%92%D7%A0%D7%99-%D7%90%D7%99%D7%A8%D7%95%D7%A2%D7%99%D7%9D/"
+        },
+        {
+          "label": "Sherut-Li (Hebrew): price list for mosquito-screen replacement in the north, updated 8 Nov 2026",
+          "url": "https://www.sherut-li.com/%D7%94%D7%97%D7%9C%D7%A4%D7%AA-%D7%A8%D7%A9%D7%AA-%D7%A0%D7%92%D7%93-%D7%99%D7%AA%D7%95%D7%A9%D7%99%D7%9D/"
         }
       ],
       "demand_evidence": [
@@ -8639,6 +8670,11 @@
           "metric": "One Hebrew search on 12 Dec 2026 found pest-control firms that fog and none that offers a trap service plan. A thin check, not proof that none exists",
           "value": "",
           "source_url": null
+        },
+        {
+          "metric": "Added 16 Dec 2026: a possible add-on with public prices: a handyman business serving Haifa and the north lists new mesh in an existing mosquito-screen frame at ₪160 for about 15 minutes' work, a full sliding screen at ₪370 and a whole-home bundle of five windows and a door at ₪1,890, all including VAT (Sherut-Li, page updated 8 Nov 2026). One provider's price list; many handymen do this work, so it is an upsell, not a gap",
+          "value": "",
+          "source_url": "https://www.sherut-li.com/%D7%94%D7%97%D7%9C%D7%A4%D7%AA-%D7%A8%D7%A9%D7%AA-%D7%A0%D7%92%D7%93-%D7%99%D7%AA%D7%95%D7%A9%D7%99%D7%9D/"
         }
       ],
       "trend_data": [],
@@ -8678,8 +8714,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 64,
-      "rank_change": -1,
-      "status": "fading",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "An established paid trade in Britain, and Israeli courts that decide deposit fights on photos and receipts, but no Israeli price or provider was found, nothing obliges anyone to buy a report and most people film the flat on their own phone.",
       "take": [
@@ -8893,6 +8929,161 @@
       ]
     },
     {
+      "id": "speed-puzzle-race-nights",
+      "title": "Speed-puzzle race nights in bars and offices",
+      "one_line_pitch": "Teams of four race to finish the same jigsaw at a bar or office, paying per team.",
+      "why_its_hot": "151% more puzzle competitions on Eventbrite from Aug 2024 to Jul 2025 than in the year before, and US organisers charge $40 to $50 a team (Axios, 20 Feb 2026; three ticket pages)",
+      "category": "local",
+      "found_by": "claude",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 66,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Several US organisers sell jigsaw races in breweries at $40 to $50 a team and a first night costs little more than a few boxes of puzzles, but every figure is American, no demand in Israel is shown, and any venue can copy the format once it works.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: sell the night to the venue and to companies, not to puzzle fans. A bar has dead weeknights and wants a reason for groups of four to come and stay two hours; a company wants a team activity that needs no guide, no bus and no sport. Offer the same 60-minute race to both: a ticket per team at a bar, a fixed price per group at an office. Untested: whether an Israeli bar will give up tables for it, and whether the teams keep the puzzle (as the US organisers do) or the puzzles are collected and used again, which decides the margin."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: run it in Hebrew on a Thursday evening or after Shabbat, and try a family version at a community centre, where a quiet, phone-free contest suits parents with children and religious families. A toy company's chief executive said in 2016 that puzzle sales in Israel rise around the holidays, mainly among religious buyers; that is one old claim, not checked. Untested: all of it. No organiser of jigsaw races was found in Israel in four thin searches, which may mean a gap or may mean nobody wants one."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Valentin prices eight identical 500-piece puzzles in Israeli shops himself and asks one bar or café owner himself for a quiet weeknight. He sells team tickets himself through a payment link, at a price that covers the puzzles. Six paying teams of strangers, and a venue that asks for a second date, is a pass. Fewer than four teams after two weeks of selling kills it."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: make the puzzle itself the personal part. For a wedding, a bat mitzvah or a company day, every table races to assemble the same custom-printed puzzle of the couple's or the team's own photo, and the finished picture is the reveal; it could be sold together with the Hebrew event merchandise and the game-show slide packs on this dashboard as one 'games for your event' package. A recurring version: a monthly league with a table of team times, so the same teams come back. Use only the client's own photos or original artwork, never a film, a brand or a character. Untested: the Israeli price of printing ten identical custom puzzles (not quoted), and whether guests at an event want to sit and puzzle at all."
+        }
+      ],
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16T12:44:17Z",
+      "hero_image_url": "images/speed-puzzle-race-nights-concept.jpg",
+      "image_credit": "Concept illustration drawn by Claude on 16 Dec 2026 from the idea's description. It shows the idea, not a real product, event or source.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "Axios San Antonio: speed puzzling as 'the new bar trivia', with the Eventbrite figure and one organiser's price, 20 Feb 2026",
+          "url": "https://www.axios.com/local/san-antonio/2026/02/20/speed-puzzling-san-antonio-events-ranger-creek-puzzle-buzz"
+        },
+        {
+          "label": "The Independent on AOL: entrants at the US jigsaw nationals, 2022 and 2026, 30 Mar 2026",
+          "url": "https://www.aol.com/articles/piece-piece-inside-rapid-rise-140501949.html"
+        },
+        {
+          "label": "Eventbrite: a team jigsaw contest at a Minneapolis brewery, $40 a team, 18 Mar 2026",
+          "url": "https://www.eventbrite.com/e/team-jigsaw-puzzle-contest-bricksworth-north-loop-march-2026-tickets-1975348720197"
+        },
+        {
+          "label": "Odell Brewing: speed puzzling night, $40 a team, 26 Mar 2026",
+          "url": "https://www.odellbrewing.com/wp-event/speed-puzzling"
+        },
+        {
+          "label": "TicketSignup: 'Puzzles and Pints' in Albuquerque, $50 a team, 9 Jan 2027",
+          "url": "https://runsignup.com/TicketEvent/taproompuzzlesandpints"
+        },
+        {
+          "label": "Euronews: about 1,700 people from 70 countries at the world championships, 21 Sep 2026",
+          "url": "https://www.euronews.com/2026/09/21/who-can-solve-it-fastest-speed-puzzlers-race-against-the-clock-at-world-championships"
+        },
+        {
+          "label": "Retail Insider: Faire's wholesale orders for puzzles up 40%, 18 Nov 2026",
+          "url": "https://retail-insider.com/retail-insider/2026/11/gen-z-and-millennials-drive-2026-holiday-retail-trends-as-crafts-games-and-grannycore-decor-surge-faire/"
+        },
+        {
+          "label": "Gadgety (Hebrew): Google's Year in Search 2026 for Israel, 9 Dec 2026",
+          "url": "https://www.gadgety.co.il/374497/google-year-in-search-2026/"
+        },
+        {
+          "label": "Israel Hayom (Hebrew): a 2016 buying guide to puzzles, with a toy company's claim about Israeli demand",
+          "url": "https://www.israelhayom.co.il/article/367775"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "US: 'There were 151% more puzzle competitions from August 2024 to July 2025, compared to the year prior', according to a report from Eventbrite, as quoted by Axios San Antonio (20 Feb 2026). Eventbrite's own report was not opened, and the figure counts events listed, not tickets sold",
+          "value": "",
+          "source_url": "https://www.axios.com/local/san-antonio/2026/02/20/speed-puzzling-san-antonio-events-ranger-creek-puzzle-buzz"
+        },
+        {
+          "metric": "One organiser's price: Puzzle Buzz runs speed-puzzling events across the US, including a monthly one at a San Antonio brewery, at $40 for a team of four; every team gets the same mystery puzzle in a sealed bag and the winners get a gift card. The owner says the competitions 'sell out every time': his own claim, with no attendance figure (Axios, 20 Feb 2026)",
+          "value": "",
+          "source_url": "https://www.axios.com/local/san-antonio/2026/02/20/speed-puzzling-san-antonio-events-ranger-creek-puzzle-buzz"
+        },
+        {
+          "metric": "A second organiser: 'Sarah Does Puzzles - Minnesota' listed a team contest at a Minneapolis brewery on 18 Mar 2026 at $40 a team of up to four, with a 500-piece puzzle that every team keeps, no refunds and over-21s only (Eventbrite page, stored copy; whether it sold out is not shown)",
+          "value": "",
+          "source_url": "https://www.eventbrite.com/e/team-jigsaw-puzzle-contest-bricksworth-north-loop-march-2026-tickets-1975348720197"
+        },
+        {
+          "metric": "A third and a fourth: a Colorado brewery's own speed-puzzling night on 26 Mar 2026 at $40 a team of up to four, puzzle kept, prizes for the top three (Odell Brewing's event page); and 'Puzzles and Pints' in Albuquerque on 9 Jan 2027 at $50 a team of two to four, the same 500-piece puzzle for every team, in beginner and advanced divisions (TicketSignup page). Neither page shows how many teams sign up",
+          "value": "",
+          "source_url": "https://runsignup.com/TicketEvent/taproompuzzlesandpints"
+        },
+        {
+          "metric": "The competitive end is growing: the US national championship had 33 teams of four, 93 pairs and 99 individual entrants at its first edition in 2022, and 200 teams, 400 pairs and 800 individuals in 2026 (The Independent, 30 Mar 2026, carried by AOL)",
+          "value": "",
+          "source_url": "https://www.aol.com/articles/piece-piece-inside-rapid-rise-140501949.html"
+        },
+        {
+          "metric": "Worldwide: the 2026 world championships in Valladolid, Spain 'drew around 1,700 people from 70 countries' (Euronews, 21 Sep 2026). The report does not mention Israel",
+          "value": "",
+          "source_url": "https://www.euronews.com/2026/09/21/who-can-solve-it-fastest-speed-puzzlers-race-against-the-clock-at-world-championships"
+        },
+        {
+          "metric": "US wholesale, for context only: orders for puzzles on Faire are up 40% for 1 Jun to 30 Sep 2026 against 2025, Faire's own data on what shops order, not what people buy (Retail Insider, 18 Nov 2026)",
+          "value": "",
+          "source_url": "https://retail-insider.com/retail-insider/2026/11/gen-z-and-millennials-drive-2026-holiday-retail-trends-as-crafts-games-and-grannycore-decor-surge-faire/"
+        },
+        {
+          "metric": "Israel, weak: the top 'how' question in Google's Year in Search 2026 for Israel was 'how do you say puzzle in Hebrew' (Gadgety, 9 Dec 2026). A language question ranked by growth, not a measure of demand for puzzles or events",
+          "value": "",
+          "source_url": "https://www.gadgety.co.il/374497/google-year-in-search-2026/"
+        },
+        {
+          "metric": "Israel, old and unverified: in a 2016 buying guide the chief executive of the toy company Shachak-Na said Israel is 'in third place in puzzle consumption relative to the world' and that sales rise around the holidays, mainly among religious buyers (Israel Hayom, 25 Mar 2016). One company's ten-year-old claim",
+          "value": "",
+          "source_url": "https://www.israelhayom.co.il/article/367775"
+        },
+        {
+          "metric": "Competition in Israel: four searches on 16 Dec 2026 (two by a research agent, one in Hebrew and one in English by me) found speed-cubing competitions and a free puzzle-swap site but no organiser of jigsaw race nights. Search here returns few Hebrew results, so this is a thin check, not proof that none exists",
+          "value": "",
+          "source_url": null
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Not quoted. A first night needs one identical 500-piece puzzle per team (about eight), a timer and a venue that gives the space free. The Israeli shop price of the puzzles was not checked, and it matters: the US organisers let each team keep its puzzle inside a $40 to $50 ticket.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US",
+        "ES",
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP: the picture on a puzzle belongs to its artist or maker. Racing shop-bought puzzles is what the US organisers do, but whether a paid public event needs the maker's permission in Israel was not checked. Keep puzzle brands and their artwork out of the adverts, never use film, game or character puzzles as the draw, and do not use the names or rules of the national and world federations. A custom-printed puzzle needs your own or the client's picture.",
+        "Israel: no local demand is shown; every paid example is American. The market is small, an evening event stops when the security situation closes venues, and the usual bar nights fall around Shabbat. Selling tickets needs an Israeli payment processor and a registered business; neither was checked.",
+        "Prizes: a contest of skill with a prize is not a raffle, but whether Israel's rules on prize contests apply to a paid entry was not checked. Keep the prize small or symbolic until it is.",
+        "The margin may be thin: if each team keeps a puzzle, most of the ticket can go on the puzzle. Collecting the puzzles and using them again fixes that but takes away the gift. Not costed.",
+        "Easy to copy and capped by hours: a venue that sees a full night can run its own, and one person can host only a few nights a week.",
+        "It may be an American fashion: the growth figures are for the US in 2024 to 2026, and nothing shows the format travels to Israeli bars."
+      ],
+      "how_to_launch": [
+        "Price the kit this week: Valentin checks in two or three Israeli shops what eight identical 500-piece puzzles cost, and whether a shop gives a price for eight boxes of one design.",
+        "Book one quiet night: he asks one bar or café owner himself for a weeknight with eight tables, in exchange for the drinks the teams will buy.",
+        "Sell eight team tickets: he sets a price per team of four that covers the puzzles, opens a payment link himself and posts the night himself in local groups.",
+        "Run it and write down the numbers: teams that paid, teams that came, finishing times, what the venue took, and how many teams ask for the next date.",
+        "Decide on the numbers: go monthly, or offer the fixed-price company version, only if strangers paid and the venue wants another night. Otherwise stop."
+      ]
+    },
+    {
       "id": "bad-portrait-event-booth",
       "title": "Deliberately bad five-minute portraits at events",
       "one_line_pitch": "A comedy portrait act for weddings and company events: quick, terrible drawings, made badly on purpose.",
@@ -8901,7 +9092,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 66,
+      "rank": 67,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9009,7 +9200,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 67,
+      "rank": 68,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9125,7 +9316,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 68,
+      "rank": 69,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9297,7 +9488,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 69,
+      "rank": 70,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9406,7 +9597,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 70,
+      "rank": 71,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9524,7 +9715,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 71,
+      "rank": 72,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9630,7 +9821,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 72,
+      "rank": 73,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9713,7 +9904,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 73,
+      "rank": 74,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9900,7 +10091,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 74,
+      "rank": 75,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9924,7 +10115,7 @@
         }
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-16T00:43:11Z",
+      "last_updated": "2026-12-16T12:44:17Z",
       "hero_image_url": "images/ai-search-visibility-audits-grok.jpg",
       "image_credit": "AI concept images generated by Idea Hunter on 10 Dec 2026 from the idea's description. They show the idea, not real product, seller or source.",
       "extra_images": [
@@ -9954,6 +10145,10 @@
         {
           "label": "Coconala (Japanese): campaign note naming 'AI search optimisation' as a service category, 5 Aug 2026",
           "url": "https://coconala.com/news/1366"
+        },
+        {
+          "label": "mako (Hebrew): interview with the founder of ReddGrow AI, 16 Oct 2026",
+          "url": "https://www.mako.co.il/nexter-news/Article-f7d81f5ec3a31a1026.htm"
         }
       ],
       "demand_evidence": [
@@ -9991,6 +10186,11 @@
           "metric": "Added 16 Dec 2026: Japan: the freelance marketplace Coconala names 'AIO / AI search optimisation' as one of its AI service categories and says AI-category transactions are about 1.8 times their level at the start of 2026, with the money spent more than doubling, while listings 'are still few' (its own campaign announcement, 5 Aug 2026). The growth is for the whole AI category, not for this service, and it is the platform's own marketing claim",
           "value": "",
           "source_url": "https://coconala.com/news/1366"
+        },
+        {
+          "metric": "Added 16 Dec 2026: Israel: ReddGrow AI, founded in February 2026 by Yahav Fox as a company with no employees and no investors, sells brand presence in AI answers (its first agent works on Reddit) and, by his account in a mako interview of 16 Oct 2026, has more than 400 customers, annual recurring revenue above $1M and is profitable. The founder's own figures, not verified; no price and no customer countries are given",
+          "value": "",
+          "source_url": "https://www.mako.co.il/nexter-news/Article-f7d81f5ec3a31a1026.htm"
         }
       ],
       "trend_data": [],
@@ -10008,7 +10208,8 @@
         "Israel: Hebrew-language demand and local competitors were not checked. Invoice foreign clients directly; Stripe is not open to Israeli businesses per the note on idea no. 2.",
         "Saturated and price-pressured (Fiverr survey above).",
         "Hard to prove: the Fiverr survey itself does not test whether the work improves results.",
-        "Crowding: new AI-visibility tools keep launching and most show almost no revenue (TrustMRR, 15 Dec 2026), so small businesses will soon be offered cheap or free checkers. The service has to sell the fixing, not the report. Added 15 Dec 2026."
+        "Crowding: new AI-visibility tools keep launching and most show almost no revenue (TrustMRR, 15 Dec 2026), so small businesses will soon be offered cheap or free checkers. The service has to sell the fixing, not the report. Added 15 Dec 2026.",
+        "Added 16 Dec 2026: an Israeli one-person company already sells this as software (ReddGrow AI, mako, 16 Oct 2026), so a hand-made audit competes with a product at home as well as abroad."
       ],
       "how_to_launch": [
         "Run five free audits this week: record what three AI assistants say about five local businesses.",
@@ -10026,7 +10227,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 75,
+      "rank": 76,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -10188,7 +10389,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 76,
+      "rank": 77,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -10333,7 +10534,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 77,
+      "rank": 78,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -10425,7 +10626,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 78,
+      "rank": 79,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -10516,7 +10717,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 79,
+      "rank": 80,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -10682,7 +10883,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 80,
+      "rank": 81,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -10845,7 +11046,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 81,
+      "rank": 82,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -10932,7 +11133,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 82,
+      "rank": 83,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -11023,7 +11224,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 83,
+      "rank": 84,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -11092,7 +11293,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 84,
+      "rank": 85,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -11170,7 +11371,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 85,
+      "rank": 86,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -11244,7 +11445,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 86,
+      "rank": 87,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -11313,7 +11514,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 87,
+      "rank": 88,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -11369,7 +11570,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 88,
+      "rank": 89,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -11438,7 +11639,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 89,
+      "rank": 90,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -11510,7 +11711,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 90,
+      "rank": 91,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -11578,7 +11779,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 91,
+      "rank": 92,
       "rank_change": -1,
       "status": "fading",
       "verdict": "skip",
@@ -11672,7 +11873,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 92,
+      "rank": 93,
       "rank_change": -1,
       "status": "fading",
       "verdict": "skip",
