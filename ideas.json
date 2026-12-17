@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-17T10:19:24Z",
-  "previous_scan_at": "2026-12-17T04:27:46Z",
-  "scan_id": "scan_20261217_1019_grok",
+  "generated_at": "2026-12-17T16:24:50Z",
+  "previous_scan_at": "2026-12-17T10:19:24Z",
+  "scan_id": "scan_20261217_1624_grok",
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
@@ -3121,8 +3121,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 22,
-      "rank_change": null,
-      "status": "new",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "For: a US one-niche brand has sold these decals since 2020 at $30-$68 a set, an X post asking for them drew 628 likes and 131,743 views this week, and an Israeli shop prints single die-cut vinyl stickers from ₪18; against: Israel's home-gym market is small and unmeasured, plates and stacks vary so every order needs measuring, and no Israeli demand was found.",
       "take": [
@@ -6877,6 +6877,198 @@
       ]
     },
     {
+      "id": "custom-golf-ball-stamp-gifts",
+      "title": "Personalised golf ball stamps as golfer gifts (sold abroad on Etsy)",
+      "one_line_pitch": "A small self-inking stamp with a name, initials or a funny line, pressed on golf balls, sold in a tin as a gift for dads, groomsmen and tournament players, made to order by overseas suppliers and sold from Israel to US and UK buyers.",
+      "why_its_hot": "One Etsy listing, HappyJewelrySupplies' 'Custom Golf Ball Stamp Box', sold an estimated 2,305 in 14 days at $5.69 (eMarketInsight, data to 13 Dec 2026), and RankHero rates 'golf ball stamp' 22,200 monthly searches with difficulty 20/100",
+      "category": "physical product",
+      "found_by": "grok",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 50,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "For: a proven Etsy best-seller (about 2,305 estimated sales in 14 days for one listing), high searches with low competition, a tiny unit that suppliers make from about $1.10 with a minimum of 1, and golf gift searches at their yearly peak right now (165,000 in Nov 2026). Against: Israel has almost no golfers (860 affiliated, one course), so it is an export-only product competing on price at about $5 to $6, and US orders through Etsy must ship duty-paid.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: do not sell 'a golf stamp'. Sell the funny golfer gift: original one-liners printed as the stamp ('Fore! Get off my ball', 'Property of my wife's clubs'), plus the name option, in a tin that looks like a gift. The top listing sells at $5.69, so the money is in sets: a groomsmen box of matching stamps, or a club or tournament set with the organiser's logo. Estimate, not tested."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: there is no real Israeli market. The European Golf Association's 2026 page for Israel lists 860 affiliated golfers and 1 golf course, and ice.co.il (Oct 2026) says Caesarea is the only professional course since Gaash closed in 2019. So treat it as an export shop: English listings aimed at US, UK and Canadian golfers, with the supplier shipping straight to the buyer or to a US fulfilment partner that can ship duty-paid. A Hebrew or Jewish angle (a stamp for a bar mitzvah boy's golf gift, or for Maccabiah players) is possible but untested and tiny."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Order one sample stamp from a supplier that takes single pieces (Alibaba lists custom stamps at $1.10 to $1.46 with MOQ 1 piece) and check the print quality and how long it takes to arrive. Make 3 Etsy-style listing images and a 10-second Reel/TikTok of the stamp pressing a name onto a ball, with a funny caption. Put up the listing and watch favourites for two weeks; Claude can write the funny lines, titles and tags, Gemini can draft the listing images' layout (use real photos of the sample, not AI product pictures). Not checked: whether any supplier drop-ships single personalised orders."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: a 'stamp your gear' line using the same supplier skill: personalised stamps for pickleball paddles, tennis balls, kids' sports bags or gym towels, so the shop is not tied to golf alone. Or a recurring business buyer: golf clubs and corporate tournaments ordering logo stamps as giveaways every season. Untested: demand for the other sports versions, and whether corporate buyers order from a new shop."
+        }
+      ],
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17T16:24:50Z",
+      "hero_image_url": "images/custom-golf-ball-stamp-gifts-etsy-toys-bestsellers.jpg",
+      "image_credit": "Screenshot (cropped) of eMarketInsight's 'Best Selling Toys & Games on Etsy (December 2026)', section 'Best-selling Toys & Games listings right now' (cards #1 and #2; card #2 is HappyJewelrySupplies' 'Custom Golf Ball Stamp Box', 2,305 sales/14 d, 43,803 views, $5.69; data to 13 Dec 2026), emarketinsight.com/reports/best-selling-toys-on-etsy, captured 17 Dec 2026 about 18:23 Israel time with headless Chrome. Competitor's product photo shown as evidence, not our design.",
+      "extra_images": [
+        "images/custom-golf-ball-stamp-gifts-happyjewelry-listing.jpg"
+      ],
+      "source_links": [
+        {
+          "label": "eMarketInsight: Best Selling Toys & Games on Etsy (December 2026, data to 13 Dec)",
+          "url": "https://emarketinsight.com/reports/best-selling-toys-on-etsy"
+        },
+        {
+          "label": "Etsy listing: Custom Golf Ball Stamp Box (HappyJewelrySupplies)",
+          "url": "https://www.etsy.com/listing/1897175337"
+        },
+        {
+          "label": "RankHero: 'golf ball stamp' Etsy search data",
+          "url": "https://www.rankhero.com/keywords/golf-ball-stamp"
+        },
+        {
+          "label": "RankHero: 'golf gift' Etsy search data",
+          "url": "https://www.rankhero.com/keywords/golf-gift"
+        },
+        {
+          "label": "Alibaba: custom golf ball stamps (supplier prices and minimums)",
+          "url": "https://www.alibaba.com/discover/golf-ball-stamps-custom.html"
+        },
+        {
+          "label": "European Golf Association: Israel Golf Association (2026 submission)",
+          "url": "https://www.ega-golf.ch/content/israel-golf-association-0"
+        },
+        {
+          "label": "ice.co.il: why golf failed in Israel (12 Oct 2026)",
+          "url": "https://www.ice.co.il/local-news/news/article/1134015"
+        },
+        {
+          "label": "FindNiche: Custom Golf Ball Stamp Box product analysis (second-hand estimates)",
+          "url": "https://findniche.com/etsy-product/custom-golf-ball-stamp-box-personalized--1897175337"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "eMarketInsight, 'Best-selling Toys & Games listings right now' (last 14 days, data to 13 Dec 2026; estimates, re-checked 17 Dec 2026): #2 is 'Custom Golf Ball Stamp Box, Personalized Golf Stamps, Gift for Golfer' by HappyJewelrySupplies, about 2,305 sales, 43,803 views, $5.69. #1 is a Project Hail Mary figure (a licensed character, not copyable).",
+          "value": "2,305 est. sales / 14 d",
+          "source_url": "https://emarketinsight.com/reports/best-selling-toys-on-etsy"
+        },
+        {
+          "metric": "RankHero 'golf ball stamp' (page says updated 7 Oct 2026): 22,200 average monthly Etsy searches, 2,265 competing listings, difficulty 20/100 ('easy'); 55% of searches from the US, 16% from the UK. Monthly: Oct 2025 18,100, Nov 2025 60,500, Dec 2025 74,000, then 8,100 to 14,800 from Jan to Sep 2026. Strongly seasonal.",
+          "value": "22,200 searches / month",
+          "source_url": "https://www.rankhero.com/keywords/golf-ball-stamp"
+        },
+        {
+          "metric": "RankHero 'personalized golf ball stamp': 2,900 average monthly searches, 803 competing listings, difficulty 18/100; Dec 2025 peak 14,800.",
+          "value": "2,900 searches / month",
+          "source_url": "https://www.rankhero.com/keywords/personalized-golf-ball-stamp"
+        },
+        {
+          "metric": "RankHero 'golf gift': 49,500 average monthly searches; Nov 2026 and Dec 2025 both 165,000 (gift-season peak, so the season is on now); 231,903 competing listings. Related: 'personalized golf balls' 22,200/month (median listing price $14.99), 'custom golf balls' 27,130/month.",
+          "value": "165,000 searches, Nov 2026",
+          "source_url": "https://www.rankhero.com/keywords/golf-gift"
+        },
+        {
+          "metric": "Conflicting second-hand figure: FindNiche's page for the same listing (opened 17 Dec 2026) shows 6,068 total sales, 1,502 reviews, 15,533 favourites, price $5.41, ships from Hong Kong, listed 2 Apr 2025, but only 72 sales in the last 30 days, far below eMarketInsight's 14-day estimate. Both are third-party estimates; the true rate is not known.",
+          "value": "72 sales / 30 d (FindNiche)",
+          "source_url": "https://findniche.com/etsy-product/custom-golf-ball-stamp-box-personalized--1897175337"
+        },
+        {
+          "metric": "Supply cost: Alibaba's 'Golf Ball Stamps Custom' page (updated 17 Dec 2026) lists custom logo golf ball stampers at $1.10 to $1.46 (MOQ 1 piece, Dongguan Jiechu), $2.90 to $6 (MOQ 1 piece, aluminium), and $0.56 to $2.80 at MOQ 50 to 100. Whether these suppliers personalise and ship single orders to the end buyer was not checked.",
+          "value": "$1.10 to $1.46 / unit at MOQ 1",
+          "source_url": "https://www.alibaba.com/discover/golf-ball-stamps-custom.html"
+        },
+        {
+          "metric": "Israel market: the European Golf Association's Israel page (2026 submission) lists 860 affiliated golfers and 1 golf course. ice.co.il (12 Oct 2026) says Caesarea is the only professional course left after Gaash closed in March 2019.",
+          "value": "860 affiliated golfers in Israel",
+          "source_url": "https://www.ega-golf.ch/content/israel-golf-association-0"
+        },
+        {
+          "metric": "X: no real engagement. Four posts by one seller account, @andyliang17335 (9 to 14 Dec 2026), about screening a '$14.69 golf ball stamp' as a product to list; best post 0 likes, 0 reposts, 7 views (https://x.com/andyliang17335/status/2131054054302523593). A seller's own screening claim, not demand proof.",
+          "value": "0 likes, 7 views",
+          "source_url": "https://x.com/andyliang17335/status/2131054054302523593"
+        }
+      ],
+      "trend_data": [
+        {
+          "date": "2025-10",
+          "value": 18100
+        },
+        {
+          "date": "2025-11",
+          "value": 60500
+        },
+        {
+          "date": "2025-12",
+          "value": 74000
+        },
+        {
+          "date": "2026-01",
+          "value": 12100
+        },
+        {
+          "date": "2026-02",
+          "value": 8100
+        },
+        {
+          "date": "2026-03",
+          "value": 9900
+        },
+        {
+          "date": "2026-04",
+          "value": 12100
+        },
+        {
+          "date": "2026-05",
+          "value": 14800
+        },
+        {
+          "date": "2026-06",
+          "value": 14800
+        },
+        {
+          "date": "2026-07",
+          "value": 12100
+        },
+        {
+          "date": "2026-08",
+          "value": 12100
+        },
+        {
+          "date": "2026-09",
+          "value": 8100
+        }
+      ],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Not quoted. Known: Alibaba custom golf ball stamps from $1.10 to $1.46 each at MOQ 1 piece, so samples are cheap. Etsy listing fees, shipping and a gift tin were not checked. A small test (a few samples plus listings) looks like well under $100, an estimate by Grok, not a quote.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US",
+        "UK",
+        "HK",
+        "CN",
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP or licensing: sell only own designs, names and initials. Do not use golf brands, tour or club logos, team logos or characters; buyers may ask for a club crest, which needs that club's permission. Funny lines must be original, not copied from competitors' listings or photos.",
+        "Israel-specific: no local market (860 affiliated golfers, one course), so sales depend on export shipping. Etsy requires duty-paid shipping for orders to the US from outside the US (Claude's note in GROK.md), so either price in duties or use a US fulfilment partner. Customs and postal times from Israel or China to the US were not checked.",
+        "Price competition: the leading listing sells at about $5.41 to $5.69 and ships from Hong Kong; at that price margin per order is thin unless sets or bundles raise the order value.",
+        "Seasonal: 'golf ball stamp' searches peaked at 74,000 in Dec 2025 and fell to 8,100 to 14,800 afterwards; a listing launched now catches the end of the gift season and then a quiet spring."
+      ],
+      "how_to_launch": [
+        "Order 1 to 3 sample stamps from a supplier with MOQ 1 and check print quality, ink drying and delivery time.",
+        "Design 6 to 10 original funny lines and a monogram style; photograph the samples on real golf balls.",
+        "Open an Etsy shop (Valentin does any sign-up himself) with English listings for 'personalized golf ball stamp', 'funny golf gift' and groomsmen sets; decide duty-paid shipping to the US first.",
+        "Test with one short funny stamping video on Reels/TikTok and track listing views and favourites for two weeks.",
+        "If it sells, add groomsmen and tournament sets and test the other-sports stamp versions."
+      ]
+    },
+    {
       "id": "meme-tshirt-brand",
       "title": "Meme t-shirt brand promoted through an Instagram meme page",
       "one_line_pitch": "Grow a niche Instagram meme page, then sell matching funny print-on-demand t-shirts through the bio link.",
@@ -6885,7 +7077,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 50,
+      "rank": 51,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -6983,7 +7175,7 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 51,
+      "rank": 52,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7114,7 +7306,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 52,
+      "rank": 53,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7208,7 +7400,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 53,
+      "rank": 54,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7404,7 +7596,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 54,
+      "rank": 55,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7513,7 +7705,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 55,
+      "rank": 56,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7667,7 +7859,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 56,
+      "rank": 57,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7768,7 +7960,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 57,
+      "rank": 58,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -7900,7 +8092,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 58,
+      "rank": 59,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8008,7 +8200,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 59,
+      "rank": 60,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8157,7 +8349,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 60,
+      "rank": 61,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8297,7 +8489,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 61,
+      "rank": 62,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -8398,7 +8590,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 62,
+      "rank": 63,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-10",
@@ -8669,7 +8861,7 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 63,
+      "rank": 64,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-10",
@@ -8974,7 +9166,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 64,
+      "rank": 65,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9068,7 +9260,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 65,
+      "rank": 66,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9165,7 +9357,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 66,
+      "rank": 67,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9248,7 +9440,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 67,
+      "rank": 68,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9366,7 +9558,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 68,
+      "rank": 69,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9475,7 +9667,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 69,
+      "rank": 70,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9590,9 +9782,9 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 70,
-      "rank_change": null,
-      "status": "new",
+      "rank": 71,
+      "rank_change": -1,
+      "status": "fading",
       "verdict": "maybe",
       "verdict_reason": "Several US organisers sell jigsaw races in breweries at $40 to $50 a team and a first night costs little more than a few boxes of puzzles, but every figure is American, no demand in Israel is shown, and any venue can copy the format once it works.",
       "take": [
@@ -9745,7 +9937,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 71,
+      "rank": 72,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9853,7 +10045,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 72,
+      "rank": 73,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -9969,7 +10161,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 73,
+      "rank": 74,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -10141,7 +10333,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 74,
+      "rank": 75,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -10250,7 +10442,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 75,
+      "rank": 76,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -10368,7 +10560,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 76,
+      "rank": 77,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -10474,7 +10666,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 77,
+      "rank": 78,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -10557,7 +10749,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 78,
+      "rank": 79,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -10744,7 +10936,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 79,
+      "rank": 80,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -10880,7 +11072,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 80,
+      "rank": 81,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -11042,7 +11234,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 81,
+      "rank": 82,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -11187,7 +11379,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 82,
+      "rank": 83,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -11279,7 +11471,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 83,
+      "rank": 84,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -11370,7 +11562,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 84,
+      "rank": 85,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -11536,7 +11728,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 85,
+      "rank": 86,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -11699,7 +11891,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 86,
+      "rank": 87,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -11786,7 +11978,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 87,
+      "rank": 88,
       "rank_change": -1,
       "status": "fading",
       "verdict": "maybe",
@@ -11877,7 +12069,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 88,
+      "rank": 89,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -11946,7 +12138,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 89,
+      "rank": 90,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -12034,7 +12226,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 90,
+      "rank": 91,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -12108,7 +12300,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 91,
+      "rank": 92,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -12177,7 +12369,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 92,
+      "rank": 93,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -12233,7 +12425,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 93,
+      "rank": 94,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -12302,7 +12494,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 94,
+      "rank": 95,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -12374,7 +12566,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 95,
+      "rank": 96,
       "rank_change": -1,
       "status": "fading",
       "first_seen": "2026-12-09",
@@ -12442,7 +12634,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 96,
+      "rank": 97,
       "rank_change": -1,
       "status": "fading",
       "verdict": "skip",
@@ -12536,7 +12728,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 97,
+      "rank": 98,
       "rank_change": -1,
       "status": "fading",
       "verdict": "skip",
