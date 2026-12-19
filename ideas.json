@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-19T10:21:18Z",
-  "previous_scan_at": "2026-12-19T04:30:09Z",
-  "scan_id": "scan_20261219_1021_grok",
+  "generated_at": "2026-12-19T16:25:25Z",
+  "previous_scan_at": "2026-12-19T10:21:18Z",
+  "scan_id": "scan_20261219_1625_grok",
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
@@ -2998,8 +2998,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 21,
-      "rank_change": null,
-      "status": "new",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "For: a growing base of rooftop systems, a real problem with public prices in Israel, the UK, the US and Australia, materials that cost little, and a yearly re-check that can recur. Against: it is physical roof work that legally needs a work-at-height course, Israeli pest-control and pigeon companies already sell it, and Valentin's own appetite for roof jobs is untested.",
       "take": [
@@ -7262,8 +7262,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 53,
-      "rank_change": null,
-      "status": "new",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "For: the US model has payment-verified revenue, it is digital and cheap to run, and Claude Code could build the scoring. Against: Yad2 already offers free saved-search alerts and blocks automated access with Radware's bot manager, free open-source Yad2 Telegram bots exist, and scraping marketplaces is a legal and technical risk.",
       "take": [
