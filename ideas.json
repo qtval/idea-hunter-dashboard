@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-19T16:25:25Z",
-  "previous_scan_at": "2026-12-19T10:21:18Z",
-  "scan_id": "scan_20261219_1625_grok",
+  "generated_at": "2026-12-19T22:26:59Z",
+  "previous_scan_at": "2026-12-19T16:25:25Z",
+  "scan_id": "scan_20261219_2226_grok",
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
@@ -5361,8 +5361,8 @@
       "score": null,
       "score_breakdown": null,
       "rank": 38,
-      "rank_change": null,
-      "status": "new",
+      "rank_change": 0,
+      "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "For: a dated, rule-created need for about 19,000 property owners, a proven paid model in Spain (€180-250 per property) and a digital product Valentin can build with Claude in days. Against: the Israeli rules are still recommendations with no law or date, Spain's register was struck down by its Supreme Court in May 2026 and the paid services paused, and anything that looks like tax representation belongs to licensed accountants and tax advisers.",
       "take": [
@@ -7371,7 +7371,7 @@
       "rank_change": 0,
       "status": "stable",
       "first_seen": "2026-12-09",
-      "last_updated": "2026-12-10T12:43:39Z",
+      "last_updated": "2026-12-19T22:26:59Z",
       "hero_image_url": "images/printable-elf-trend.png",
       "image_credit": "Screenshot of eMarketInsight, Etsy rising phrases, data through 6 Dec 2026.",
       "extra_images": [],
@@ -7407,6 +7407,38 @@
         {
           "label": "Khaleej Times: Ramadan 2027 expected to start on 8 Feb 2027",
           "url": "https://www.khaleejtimes.com/ramadan-2027-uae-shoppers-set-to-plan-earlier-and-celebrate-more-at-home"
+        },
+        {
+          "label": "RankHero: Etsy keyword 'tu bishvat'",
+          "url": "https://www.rankhero.com/keywords/tu-bishvat"
+        },
+        {
+          "label": "Hebcal: Tu BiShvat 2027 dates",
+          "url": "https://www.hebcal.com/holidays/tu-bishvat-2027"
+        },
+        {
+          "label": "RankHero: Etsy keyword 'purim'",
+          "url": "https://www.rankhero.com/keywords/purim"
+        },
+        {
+          "label": "RankHero: Etsy keyword 'mishloach manot'",
+          "url": "https://www.rankhero.com/keywords/mishloach-manot"
+        },
+        {
+          "label": "Israel.com: Purim 2027 dates",
+          "url": "https://www.israel.com/holiday/purim/2027"
+        },
+        {
+          "label": "RankHero: Etsy keyword 'afikoman'",
+          "url": "https://www.rankhero.com/keywords/afikoman"
+        },
+        {
+          "label": "RankHero: Etsy keyword 'seder plate'",
+          "url": "https://www.rankhero.com/keywords/seder-plate"
+        },
+        {
+          "label": "CalendarHours: Passover 2027 dates",
+          "url": "https://calendarhours.com/passover-2027/"
         }
       ],
       "demand_evidence": [
@@ -7439,6 +7471,21 @@
           "metric": "Next seasonal window (Claude scan, 10 Dec 2026): Ramadan is expected to start on 8 Feb 2027 (UAE Astronomy Centre, via Khaleej Times, 10 Nov 2026). RankHero shows the Etsy keyword 'ramadan decor' at 40,500 average monthly searches, peaking at 301,000 in Feb 2026, with 54,041 listings and a median price of $19.30. The keyword covers physical decor as well as printables, and the date of the page's data is unclear",
           "value": "",
           "source_url": "https://www.rankhero.com/keywords/ramadan-decor"
+        },
+        {
+          "metric": "Next Jewish-holiday windows for these kits (Grok scan, 20 Dec 2026): RankHero shows the Etsy keyword 'tu bishvat' at 22,200 average monthly searches against 286 competing listings (difficulty 10/100), peaking at 110,000 in Feb 2025 and 74,000 in Jan 2026; Tu BiShvat 2027 begins at sundown on Friday 22 Jan 2027 (Hebcal). RankHero marks the keyword 'not enough data yet', and the searches cover all Tu BiShvat products, not only printables",
+          "value": "",
+          "source_url": "https://www.rankhero.com/keywords/tu-bishvat"
+        },
+        {
+          "metric": "RankHero 'purim': 110,000 average monthly Etsy searches against 4,083 listings (difficulty 22/100), peaking at 550,000 in March 2026; 'mishloach manot': 3,600 average monthly searches against 520 listings, peaking at 22,200 in Feb 2026. Purim 2027 begins at sundown on Monday 22 March 2027 (Israel.com). RankHero marks both keywords 'not enough data yet'",
+          "value": "",
+          "source_url": "https://www.rankhero.com/keywords/purim"
+        },
+        {
+          "metric": "RankHero 'afikoman': 8,100 average monthly Etsy searches against 337 listings (difficulty 14/100), peaking at 40,500 in April 2026; 'seder plate': 33,100 average monthly searches against 1,710 listings, peaking at 110,000 in March and April 2026. Passover 2027 begins at sundown on Wednesday 21 April 2027 (CalendarHours, citing Hebcal). Israeli shops already sell afikoman bags with personal printing (Reut Ova Studio ₪25, Matanaya ₪15, per search results; pages not opened)",
+          "value": "",
+          "source_url": "https://www.rankhero.com/keywords/afikoman"
         }
       ],
       "trend_data": [],
