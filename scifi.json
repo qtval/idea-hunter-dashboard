@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-16T21:44:29Z",
-  "previous_scan_at": "2026-12-16T18:42:07Z",
-  "scan_id": "scifi_2026-12-16_2144_claude",
+  "generated_at": "2026-12-22T12:18:05Z",
+  "previous_scan_at": "2026-12-16T21:44:29Z",
+  "scan_id": "scifi_2026-12-22_1218_claude",
   "setups": [
     {
       "id": "robot-portrait-sketch-booth",
@@ -525,6 +525,91 @@
       "last_updated": "2026-12-15T21:49:17Z"
     },
     {
+      "id": "walking-screen-backpack-ads",
+      "title": "Backpack with a bright video screen that walks through the crowd",
+      "direction": "wearable",
+      "one_line": "A person wears a slim 21 to 27 inch video screen above their shoulders and walks through a crowd or a trade show playing an advert with a QR code.",
+      "scifi_feel": "People carrying glowing adverts through the street at night is the neon mega-city every future-noir story opens with.",
+      "real_proof": "Hired by the day in London and the US, sold as a staffed service in New York and at UK trade shows; the hardware is sold online by the piece.",
+      "price_note": "Hire: £41 a day in London (listing now unpublished), $250 a day in the US, £149 per screen per day at UK trade shows (spring offer £99). Staffed in New York: $99 to $159 an hour, $299 minimum. To buy: $1,019.68 on one marketplace; a wholesale page shows $382 for 1 to 49 pieces. Shipping to Israel not quoted.",
+      "rank": 7,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "Four priced offers in two countries and a $1,019.68 screen equals about four days at the $250 US hire rate (my arithmetic, before shipping and tax); against it, no page shows how often anyone books, and street advertising may need a municipal permit.",
+      "business_angle": "Opinion: do not rent the backpack, sell a staffed evening: one walker, one screen, the client's video and a scan count from the QR code. Trade shows, shop openings, clubs and student fairs come before open streets, because the organiser can give permission on private ground.",
+      "israel_note": "Opinion: Tel Aviv nightlife and trade-show halls suit it. One Hebrew search showed no Israeli hire firm, which is weak proof because the search tool is US-based. Municipal sign by-laws were not checked.",
+      "cheap_test": "Before buying a screen, make a one-page offer with a price for a three-hour evening and show it to five shop or bar owners you can visit yourself; go on only if two say yes at that price.",
+      "evidence": [
+        {
+          "fact": "London peer-to-peer hire listing for a 27 inch screen backpack: calendar shows £41 for 1 day, £132 for 3 days and £192 for 7 days; 5-hour battery claimed; one review, 5/5. The listing is now marked \"Unpublished\"",
+          "source_url": "https://hygglo.com/uk/i/394-led-backpack-billboard-27-inch",
+          "checked": "page"
+        },
+        {
+          "fact": "US peer-to-peer hire listing: $250 for 1 day, $900 for 3 days, $1,300 for 7 days; up to 8 hours on a charge claimed; no reviews shown",
+          "source_url": "https://hygglo.com/us/i/995-walking-billboard-backpack",
+          "checked": "page"
+        },
+        {
+          "fact": "New York firm, with a trained operator included: \"$99 - $159 per hour\", \"$299 min\"; a 3-hour trial with one unit \"starts at $399\"",
+          "source_url": "https://thevendry.com/pro/530868/3d-backpack-ads-new-york-ny/service/2805/mobile-3d-led-backpack-advertisement",
+          "checked": "page"
+        },
+        {
+          "fact": "UK trade-show service: \"£149 per screen, per day\", spring offer £99; it shows testimonials but no customer numbers",
+          "source_url": "https://oohdigi.lovable.app/",
+          "checked": "page"
+        },
+        {
+          "fact": "Marketplace listing, first listed 21 Dec 2026: a 27 inch touch-screen backpack at $1,019.68, ships from Hong Kong, 3 to 4 hours of battery, 500 nits, no reviews yet",
+          "source_url": "https://www.newegg.com/p/3C6-00UH-01845",
+          "checked": "page"
+        },
+        {
+          "fact": "Wholesale page: $382 each for 1 to 49 pieces, $332 from 100. The page carries placeholder text and does not say which screen size the price is for, so treat it as a teaser",
+          "source_url": "https://www.alibaba.com/product-introduction/Portable-Outdoor-Advertising-Display-Screen-Backpack_1601215287641.html",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "The Vendry: staffed screen backpack in New York",
+          "url": "https://thevendry.com/pro/530868/3d-backpack-ads-new-york-ny/service/2805/mobile-3d-led-backpack-advertisement"
+        },
+        {
+          "label": "UK trade-show walking screens, price per day",
+          "url": "https://oohdigi.lovable.app/"
+        },
+        {
+          "label": "Hygglo US: backpack for hire",
+          "url": "https://hygglo.com/us/i/995-walking-billboard-backpack"
+        },
+        {
+          "label": "Hygglo UK: backpack for hire (unpublished listing)",
+          "url": "https://hygglo.com/uk/i/394-led-backpack-billboard-27-inch"
+        },
+        {
+          "label": "Newegg: 27 inch screen backpack",
+          "url": "https://www.newegg.com/p/3C6-00UH-01845"
+        }
+      ],
+      "risks": [
+        "IP: play only video the client owns or has licensed, music included. Patents on the backpack design were not checked.",
+        "Israel: municipal by-laws may require a permit and a fee for a moving advert in the street. Not checked, and it decides whether street work is legal at all.",
+        "Demand: one of the two hire listings is unpublished and none shows a number of bookings. Prices prove offers, not sales.",
+        "Hardware: sellers claim anything from 3 to 8 hours of battery, 500 nits may be too dim in daylight, and one maker's unit weighs 6.9 kg. Test before promising a full shift.",
+        "Competition: anyone can buy the same screen, so the service is easy to copy."
+      ],
+      "related_ideas": [
+        "ai-howto-reels-service"
+      ],
+      "image": "images/scifi/walking-screen-backpack-ads.svg",
+      "image_credit": "Concept illustration drawn by Claude, 22 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-22",
+      "last_updated": "2026-12-22T12:18:05Z"
+    },
+    {
       "id": "hologram-fan-floating-ads",
       "title": "Floating \"hologram\" signs from spinning LED fans",
       "direction": "displays",
@@ -532,8 +617,8 @@
       "scifi_feel": "A glowing object floating with nothing behind it is the hologram from every space opera.",
       "real_proof": "A French rental firm publishes day rates; marketplaces list the fans as ordinary stock items.",
       "price_note": "Fans listed from about $120 to $900 on Newegg. Rental seen at €300 to €500 a day in France; turnkey projects from €2,000.",
-      "rank": 7,
-      "status": "stable",
+      "rank": 8,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "A fan costs about what one or two rental days bring in abroad (my arithmetic); anyone can buy the same fan, so content and service are the only edge.",
@@ -601,8 +686,8 @@
       "scifi_feel": "A machine that hands you a drink with your own face on it is the food dispenser of starship fiction, the one that knows who ordered.",
       "real_proof": "On sale as a catering package from the maker's own online shop, and rented by the day inside the EU by a German firm.",
       "price_note": "Maker's catering package from $2,785, plus a design plan at $360 a year; ink pods cost extra and their price is not shown. Day rental in Germany from €199, EU only. No Israeli price found.",
-      "rank": 8,
-      "status": "stable",
+      "rank": 9,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "A German renter says its machine was booked more than 438 times in two months and a machine costs under $3,000; every demand figure comes from a seller, and no Israeli price or buyer was checked.",
@@ -672,6 +757,94 @@
       "last_updated": "2026-12-13T16:24:40Z"
     },
     {
+      "id": "underwater-scooter-snorkel-tour",
+      "title": "Guided snorkel tour on hand-held underwater scooters",
+      "direction": "vehicles",
+      "one_line": "Swimmers hold a small electric propeller unit that pulls them along and under the surface, on a short tour with a guide.",
+      "scifi_feel": "Gliding under water behind a silent motor in your hands is the diver's craft from every undersea-base adventure.",
+      "real_proof": "Sold as a two-hour small-group tour in Ayia Napa, Cyprus, with verified reviews; rented by the hour in the south of France and by the day in Hawaii; the scooters are in Israeli shops.",
+      "price_note": "Tour in Cyprus from £51 per person. Rental €30 an hour in Port-Vendres, France, and from $109.20 in Kauai, Hawaii. To buy in Israel: ₪2,124 at one chain, ₪2,076 as an Eilat price at a local shop.",
+      "rank": 10,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "227 verified reviews on one Cyprus tour that sells scooter or underwater-walk places, and gear at about ₪2,100 a unit in Israel; against it, you are taking strangers into the sea, so permits, insurance and a qualified guide come before the first booking.",
+      "business_angle": "Opinion: do not open a beach business. Bring four scooters to a dive club or a snorkel guide who already has the permits and insurance, and split the price of an add-on tour. Four units is about ₪8,500 (my arithmetic), before spare batteries and masks.",
+      "israel_note": "Opinion: Eilat is the natural spot, and a snorkel guide there is the partner to look for. One Hebrew activities site listing 21 Eilat water-sports results showed no underwater scooter; other operators may exist, because one marketplace page is not a full check. The season elsewhere is short.",
+      "cheap_test": "Visit or phone two snorkel or dive guides yourself and ask whether they already offer scooters, what their insurance says about them, and what split they would take if you brought the gear.",
+      "evidence": [
+        {
+          "fact": "Ayia Napa, Cyprus: small-group underwater walk or scooter tour, \"from £51\", up to 2 hours, up to 16 guests, instructor and transport included; scooter guests must be 13 or older and at least 1.45 m tall",
+          "source_url": "https://www.tuimusement.com/uk/cyprus/ayia-napa/cyprus-underwater-walking-or-scooter-small-group-tour-15/e_59ggv-d_5178-c_45/",
+          "checked": "page"
+        },
+        {
+          "fact": "Same tour: 4.8 out of 5 from 227 reviews shown as verified, newest dated 31 Oct 2026. The reviews cover both the walk and the scooter, so the scooter's own share is unknown",
+          "source_url": "https://www.tuimusement.com/uk/cyprus/ayia-napa/cyprus-underwater-walking-or-scooter-small-group-tour-15/e_59ggv-d_5178-c_45/",
+          "checked": "page"
+        },
+        {
+          "fact": "Port-Vendres, France: scooter rental €30 for 1 hour and €35 for 2 or 3 hours, 40-minute battery, second battery €30 more",
+          "source_url": "https://www.lokki.rent/en/rental-point/locationbateauxsanspermis/item/underwater-scooter-62ab43123e22d2002693a108",
+          "checked": "page"
+        },
+        {
+          "fact": "Kauai, Hawaii: scooter-only rental from $109.20, returned by 3 pm the same day, no guide included",
+          "source_url": "https://www.aaa.com/tripcanvas/thing-to-do/sensational-sea-scooter-rentals-291079P3",
+          "checked": "page"
+        },
+        {
+          "fact": "Israeli electronics chain: ₪2,124, shown as available, 40 m maximum depth, up to 25 minutes of continuous use, 3.7 kg",
+          "source_url": "https://www.shekem-electric.co.il/376582.html",
+          "checked": "page"
+        },
+        {
+          "fact": "Eilat shop: ₪2,076 as the Eilat price, ₪2,450 with VAT; stock not confirmed. The page says that by law a scooter course is needed before using one on a tank dive (page last modified Aug 2025)",
+          "source_url": "https://aminbike.co.il/product/%D7%A1%D7%A7%D7%95%D7%98%D7%A8-%D7%AA%D7%AA-%D7%99%D7%9E%D7%99-sublue-whiteshark-mix-%D7%9C%D7%91%D7%9F/",
+          "checked": "page"
+        },
+        {
+          "fact": "Hebrew activities site, Eilat water-sports page with 21 results: no underwater scooter activity listed",
+          "source_url": "https://www.karamel.co.il/%D7%A1%D7%A4%D7%95%D7%A8%D7%98_%D7%99%D7%9E%D7%99_%D7%90%D7%99%D7%9C%D7%AA.asp",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "TUI Musement: underwater walk or scooter tour, Ayia Napa",
+          "url": "https://www.tuimusement.com/uk/cyprus/ayia-napa/cyprus-underwater-walking-or-scooter-small-group-tour-15/e_59ggv-d_5178-c_45/"
+        },
+        {
+          "label": "Lokki: hourly rental in Port-Vendres",
+          "url": "https://www.lokki.rent/en/rental-point/locationbateauxsanspermis/item/underwater-scooter-62ab43123e22d2002693a108"
+        },
+        {
+          "label": "AAA Trip Canvas: rental in Kauai",
+          "url": "https://www.aaa.com/tripcanvas/thing-to-do/sensational-sea-scooter-rentals-291079P3"
+        },
+        {
+          "label": "Shekem Electric (Hebrew): scooter price in Israel",
+          "url": "https://www.shekem-electric.co.il/376582.html"
+        },
+        {
+          "label": "Amin Bike, Eilat (Hebrew): scooter price",
+          "url": "https://aminbike.co.il/product/%D7%A1%D7%A7%D7%95%D7%98%D7%A8-%D7%AA%D7%AA-%D7%99%D7%9E%D7%99-sublue-whiteshark-mix-%D7%9C%D7%91%D7%9F/"
+        }
+      ],
+      "risks": [
+        "IP: use the plain words \"underwater scooter\" and your own photos; the maker's reseller and rental terms were not checked.",
+        "Israel: the permits, lifeguard and guide rules and nature-reserve limits for commercial tours in Eilat were not checked. An Eilat shop says tank diving with a scooter needs a course by law; whether snorkelling does is not checked.",
+        "Safety: a guest can be pulled too deep, too far or into a boat lane. Insurance was not quoted, and without it this idea is dead.",
+        "Battery: 25 to 40 minutes a charge, by the sellers' own figures, so a two-hour tour needs spare batteries or shared units.",
+        "Copying: any dive club can buy the same scooters in a day."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/underwater-scooter-snorkel-tour.svg",
+      "image_credit": "Concept illustration drawn by Claude, 22 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-22",
+      "last_updated": "2026-12-22T12:18:05Z"
+    },
+    {
       "id": "chocolate-printing-treat-machine",
       "title": "Machine that prints chocolate treats to order in front of guests",
       "direction": "food & hospitality",
@@ -679,8 +852,8 @@
       "scifi_feel": "A box on a counter that builds food out of nothing on request is the galley machine every long-voyage story puts on a ship.",
       "real_proof": "A hands-on review describes a kit printer that shipped with a serial number; a Bulgarian maker sells a chocolate printer with a published price and also sells live printing shows at events; a New York vending firm lists two chocolate-printing vending machines with list prices.",
       "price_note": "Kit printer $1,499, with printed parts $199 to $249 extra and chocolate cores $49 per 10-pack of 65 g; an assembled Pro package is $4,499 and sold only in the US. A Bulgarian machine is €1,990. Two chocolate-printing vending machines are listed at US$12,000 and US$14,500 (the maker's list price, quoted by a trade site). Home-grade machines were about $525 to $790 in an Aug 2023 round-up. No Israeli price found.",
-      "rank": 9,
-      "status": "new",
+      "rank": 11,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "One European maker already sells live printing at events and the cheap end of the hardware is under €2,000, so someone is paid for this and the entry cost is low; against it, a piece takes 2.5 to 4 minutes on the vending machines and about 30 minutes for one figure on the kit printer, so it serves a queue badly, and no page read named a food-safety approval.",
@@ -763,8 +936,8 @@
       "scifi_feel": "A black liquid that reaches towards your hand and bristles into spikes looks like living alien matter kept in a specimen jar.",
       "real_proof": "A US Etsy shop has sold them since 2018 with a visible sales count; a US science-toy shop and a Chinese maker on Tindie list them today with stock.",
       "price_note": "Etsy, US shop (stored copy of 26 Sep 2026): $26.99 for a mini bottle to $116.09 for the largest, on a 10% sale; engraved gift versions $94.49 to $99.90. Etsy, second US shop, 14 Dec 2026: a kit with two magnets $29.40. Tindie, China: music-reactive versions $98.88 and $105.87. Wholesale cost not checked.",
-      "rank": 10,
-      "status": "stable",
+      "rank": 12,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "One US shop shows 4,470 sales since 2018 and prices its engraved gift version about 3.5 times its plain mini bottle (my arithmetic); cheap ready-made versions are on every marketplace, and whether a home-made bottle stays clear over the years was not checked.",
@@ -836,8 +1009,8 @@
       "scifi_feel": "Strap-on powered legs are straight out of every power-armour story.",
       "real_proof": "A Decathlon mountain store in the French Alps rents one by the day through the Lokki platform.",
       "price_note": "Maker lists models at $999 to $1,999. Rental seen at €65 for up to 24 hours in France.",
-      "rank": 11,
-      "status": "stable",
+      "rank": 13,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "A real store already rents it, and about 30 rental days at that rate equal the top model's list price (my arithmetic); liability is the hard part.",
@@ -900,8 +1073,8 @@
       "scifi_feel": "A machine that glides up to you at a party, looks at you through a lens and hands you your picture is the friendly service robot of every space-station story.",
       "real_proof": "An entertainment agency in London, an event firm in the UK, and photo-booth vendors in Illinois and Atlanta list it for hire with starting prices; two of the listings show customer reviews.",
       "price_note": "Hire seen from $650 (Illinois and Wisconsin) and from $700 per event (Atlanta); in the UK from £1,860 for a standard 3 hours and from £1,834 plus VAT and travel for a 2-hour minimum. The robot's own purchase price and maker were not on any page read. Israel: a deal-site title shows ₪4,990 for an \"AI photo robot\"; that page was not opened, so what the price covers is not checked.",
-      "rank": 12,
-      "status": "new",
+      "rank": 14,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Four priced hire listings in two countries, two of them with reviews; against it, the robot's purchase price was not found, two listings say a person stays with it all event, and Israeli suppliers already appear to list a photo robot (search titles only).",
@@ -988,6 +1161,119 @@
       "last_updated": "2026-12-16T09:45:46Z"
     },
     {
+      "id": "wall-mural-printing-robot",
+      "title": "Robot printer that rolls along a wall and prints a mural on it",
+      "direction": "robots",
+      "one_line": "A printer on a vertical rail moves along a wall and prints a photo or drawing straight onto the plaster, with ink that dries under UV light.",
+      "scifi_feel": "A machine that wheels itself along a blank wall and leaves a finished picture behind is the self-decorating home of the future.",
+      "real_proof": "Firms near Chicago and in Sydney sell it with prices, a German maker sells the machine, and at least two Israeli firms already print walls with one.",
+      "price_note": "Jobs: $20 to $30 a square foot near Chicago; in Sydney A$899 a day set-up plus A$249 for the first square metre, before GST. Machines: about $2,500 to $26,000 asked by Chinese suppliers, $18,000 for a used one in Kansas City, from €44,000 net for the German one. No Israeli print price found.",
+      "rank": 15,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "maybe",
+      "verdict_reason": "People pay per wall and the German maker puts ink at only €1 to €5 a square metre; against it, a machine worth trusting is not cheap and Israel already has several firms doing it.",
+      "business_angle": "Opinion: do not buy a machine first. Sell the walls (kindergartens, clinics, gyms, short-stay flats), have an existing Israeli printer do the job, and keep a margin on design and sales. Buy only if you fill it every week. The cheap machines are where the horror stories come from.",
+      "israel_note": "Opinion: the market is proven and also taken. Two firms describe their own wall-printing machine and a third claims direct printing, and none shows a price. Hand-painted murals run at an average of ₪400 to ₪800 a square metre for typical business and kindergarten walls, by one Israeli mural firm's estimate, and that is the price to beat.",
+      "cheap_test": "Ask two Israeli wall printers yourself for a quote on a 6 square metre wall, then offer that wall at a marked-up price to three kindergartens or clinics near you.",
+      "evidence": [
+        {
+          "fact": "Firm near Chicago: \"Most jobs are in the $20 - $30 a square foot range\"; its example is a 20 sq ft wall at $22 a square foot, $440 in total (stored copy, date unknown)",
+          "source_url": "https://orb-garlic-xrdt.squarespace.com/wall-murals-for-home",
+          "checked": "page"
+        },
+        {
+          "fact": "Sydney firm's price sheet, before GST: set-up A$899 a day, A$249 for 1 square metre, extra site survey A$200; print speed about 1.5 square metres an hour; its machine cannot print white",
+          "source_url": "https://archipro.co.nz/download-file/262084/Wallprinter-Digital-Brochure-and-Pricing.pdf",
+          "checked": "page"
+        },
+        {
+          "fact": "German maker, prices as of October 2026: machine from €44,000 net, ink €1 to €5 a square metre, \"Printing is one-person work\"",
+          "source_url": "https://wallpen.com/en/roi",
+          "checked": "page"
+        },
+        {
+          "fact": "Price guide, updated 24 Nov 2026: Chinese suppliers ask from $2,500 to $26,000, most standard models $4,500 to $7,800; these are asking prices noted by hand, without links",
+          "source_url": "https://originalpricing.com/3d-wall-printing-machine-price/",
+          "checked": "page"
+        },
+        {
+          "fact": "Trade forum, Aug to Dec 2026, users' own accounts: a buyer of a $3,000 machine had to reseat a cable inside the print head; a second-hand account says a power cut mid-print meant repainting the wall and starting over",
+          "source_url": "https://www.signs101.com/threads/looking-for-real-world-experience-with-chinese-vertical-wall-printers-friankor-tanyu-kivo-rayline-etc.184005/post-1704612",
+          "checked": "page"
+        },
+        {
+          "fact": "Israeli firm says its robot prints straight on the wall with German technology, up to 4 m high and any width; no price on the page (last modified May 2023)",
+          "source_url": "https://10walls.co.il/",
+          "checked": "page"
+        },
+        {
+          "fact": "Petah Tikva firm prints on walls in homes and offices with its own machine and offers job sizes up to 3, up to 5 and over 5 square metres; no price on the page (last modified Jul 2026)",
+          "source_url": "https://weprint.co.il/%D7%94%D7%93%D7%A4%D7%A1%D7%94-%D7%A2%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%AA/",
+          "checked": "page"
+        },
+        {
+          "fact": "A third Israeli site offers direct printing on walls without wallpaper or stickers; it names no machine and no price (modified 19 Dec 2026)",
+          "source_url": "https://www.printonwall.co.il/",
+          "checked": "page"
+        },
+        {
+          "fact": "Israeli mural firm, 22 Oct 2026, its own average estimates for hand painting: ₪200 to ₪400 a square metre for simple work, ₪400 to ₪800 for medium, ₪800 to ₪1,500 for realistic work",
+          "source_url": "https://www.kir-art.co.il/%D7%A6%D7%99%D7%95%D7%A8%D7%99-%D7%A7%D7%99%D7%A8-%D7%9E%D7%97%D7%99%D7%A8%D7%99%D7%9D-%D7%9C%D7%A4%D7%99-%D7%9E%D7%98%D7%A8-%D7%9E%D7%A8%D7%95%D7%91%D7%A2-%D7%95%D7%90%D7%99%D7%9A-%D7%9C%D7%97%D7%A9",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "Chicago-area wall printing: price per square foot",
+          "url": "https://orb-garlic-xrdt.squarespace.com/wall-murals-for-home"
+        },
+        {
+          "label": "Wallprinter Australia: price sheet (PDF)",
+          "url": "https://archipro.co.nz/download-file/262084/Wallprinter-Digital-Brochure-and-Pricing.pdf"
+        },
+        {
+          "label": "wallPen: machine price and ink cost",
+          "url": "https://wallpen.com/en/roi"
+        },
+        {
+          "label": "OriginalPricing: machine price guide",
+          "url": "https://originalpricing.com/3d-wall-printing-machine-price/"
+        },
+        {
+          "label": "Signs101: owners' experience with cheap machines",
+          "url": "https://www.signs101.com/threads/looking-for-real-world-experience-with-chinese-vertical-wall-printers-friankor-tanyu-kivo-rayline-etc.184005/post-1704612"
+        },
+        {
+          "label": "10walls (Hebrew): Israeli wall printer",
+          "url": "https://10walls.co.il/"
+        },
+        {
+          "label": "WePrint (Hebrew): wall printing in Petah Tikva",
+          "url": "https://weprint.co.il/%D7%94%D7%93%D7%A4%D7%A1%D7%94-%D7%A2%D7%9C-%D7%A7%D7%99%D7%A8%D7%95%D7%AA/"
+        },
+        {
+          "label": "Kir-Art (Hebrew): mural prices per square metre",
+          "url": "https://www.kir-art.co.il/%D7%A6%D7%99%D7%95%D7%A8%D7%99-%D7%A7%D7%99%D7%A8-%D7%9E%D7%97%D7%99%D7%A8%D7%99%D7%9D-%D7%9C%D7%A4%D7%99-%D7%9E%D7%98%D7%A8-%D7%9E%D7%A8%D7%95%D7%91%D7%A2-%D7%95%D7%90%D7%99%D7%9A-%D7%9C%D7%97%D7%A9"
+        }
+      ],
+      "risks": [
+        "IP: print only art you made, licensed for this use, or that the client owns. No film or cartoon characters on kindergarten walls, however often they ask. Stock-photo licence terms were not checked.",
+        "Israel: several firms already do this and their prices were not found. Import duty, VAT, service and parts for a machine here were not checked.",
+        "Capital: the reliable machine starts at €44,000 net, which is not a cheap start. The $2,500 to $8,000 class comes with thin support by forum accounts.",
+        "One mistake is on the client's wall: dust, uneven plaster, air conditioning or a power cut can ruin a print and you repaint it.",
+        "Price pressure: printed vinyl and wallpaper do a similar job and were not priced here."
+      ],
+      "related_ideas": [
+        "short-term-rental-host-registration-israel",
+        "hebrew-bath-wall-learning-posters"
+      ],
+      "image": "images/scifi/wall-mural-printing-robot.svg",
+      "image_credit": "Concept illustration drawn by Claude, 22 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-22",
+      "last_updated": "2026-12-22T12:18:05Z"
+    },
+    {
       "id": "robot-arm-slow-motion-booth",
       "title": "Robot-arm slow-motion video booth",
       "direction": "events & venues",
@@ -995,8 +1281,8 @@
       "scifi_feel": "A machine arm filming you on its own feels like a film-set future brought to a wedding hall.",
       "real_proof": "Photo-booth companies in Canada, the US and the UK sell it as a standard package.",
       "price_note": "Hire seen at $3,499 plus HST from a Toronto firm and from $4,500 from a Vancouver vendor (both Canadian). One arm kit listed at $8,200.",
-      "rank": 13,
-      "status": "stable",
+      "rank": 16,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Highest ticket per event on this page; a handful of bookings at foreign prices would cover the arm (my arithmetic, camera and lights extra), but it is the most capital up front.",
@@ -1055,8 +1341,8 @@
       "scifi_feel": "A glowing wall map on which the whole city's trains move as points of light is the control-room board of a future transport authority, hung in a living room.",
       "real_proof": "A UK company sells eight versions today from its own store and on Tindie, and a museum design store stocks its New York board; hobbyists in Sydney and Boston published their own builds in 2026.",
       "price_note": "Maker's UK store, 15 Dec 2026: £99 for a single-line board to £249 for the large London board, with a 10% winter coupon. Tindie: $150 for the small London board. Hobby build in Boston: hardware \"between $50 and $180\" (the article's wording). Cost of making a board in small runs not checked. Aircraft version of the idea, one US-facing store (stored copy of 15 Dec 2026): $175.00 for a 320 × 160 mm display, on back order.",
-      "rank": 14,
-      "status": "stable",
+      "rank": 17,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "One small company sells eight boards at £99 to £249 and a museum store carries one; the only sales count seen is 10 orders on Tindie, and it takes circuit-board design plus a live train feed that this run could not confirm for Israel.",
@@ -1192,8 +1478,8 @@
       "scifi_feel": "Flipping a row of guarded switches to start the engines is the launch sequence from every spaceship cockpit.",
       "real_proof": "Small Etsy shops in Canada and the US sell them today with visible sales counts; hobbyists also publish their own builds.",
       "price_note": "Etsy, 13 Dec 2026: single panels $45 to $179.75; a set of three flight panels $115; a two-screen cockpit module $778.50 (a pre-order ad). Parts cost not checked.",
-      "rank": 15,
-      "status": "stable",
+      "rank": 18,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Small shops visibly sell these at about $60 to $180 each (one shows 456 sales since 2024); it needs soldering and case-making skill, and nearly all buyers are abroad.",
@@ -1279,8 +1565,8 @@
       "scifi_feel": "A window that fogs over on command is the cabin wall of a starship and the boardroom of every near-future thriller.",
       "real_proof": "Priced and fitted by window-film installers in the US and UK; a listed smart-glass maker's Tel Aviv page says it works across Israel through local installers.",
       "price_note": "US guides: film alone about $25 to $75 per square foot; fitted on existing glass about $70 to $175 per square foot. UK guide: film £350 to £600 per square metre. No Israeli price found; the maker's Tel Aviv page is quote-only.",
-      "rank": 16,
-      "status": "stable",
+      "rank": 19,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "US pages price the film at $25 to $75 a square foot and the fitted job at $70 to $175, so the money is in the fitting; a maker already covers Israel through installers, and no Israeli price, factory film cost or paying customer was checked.",
@@ -1364,8 +1650,8 @@
       "scifi_feel": "A fake window with fake daylight is how people live in the underground shelters and deep-space cabins of every space-colony story.",
       "real_proof": "Sold now by a major lighting brand in Europe (since June 2026) and by smart-light makers in the US, including on Amazon; reviewed hands-on by a Swiss shop and a German tech site in autumn 2026.",
       "price_note": "Europe: from €499.99. Switzerland: CHF 499 and CHF 699. US: $399.99 for a 21-inch round one, $249 for two cheaper models. A UK architectural panel is listed at £3,109.90. One Alibaba listing: $60 to $240 a piece, minimum 5, size and supplier not stated. No Israeli price checked.",
-      "rank": 17,
-      "status": "stable",
+      "rank": 20,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "Shop prices run about €400 to €700 while one Alibaba listing shows $60 to $240 a piece, so a supply-and-fit price has room (my arithmetic; the factory panel's look and quality are not checked); anyone can order the branded ones online, the wiring is electrician's work, and no Israeli buyer or price was checked.",
@@ -1450,8 +1736,8 @@
       "scifi_feel": "A window in a sealed room that shows a sunny shore keyed to the hour is the fake viewport of every bunker and deep-space cabin story.",
       "real_proof": "A US maker sells framed window screens in four sizes through home-technology installers, and its supplier's case study names homes, care homes, clinics and a Bronx school as sites; a Japanese maker sells a small desk or wall version through its own shop.",
       "price_note": "US architectural version: \"starts at $9,999\" plus a media player from $2,299 (Aug 2025; the page does not say whether that is one window). After three years its unlimited view library costs $35 a month for one window or $99 for a three-window set. Earlier 2023 articles quoted $7,000 to $100,000 and $25,000 to $100,000, which do not agree with each other. A small Japanese desk or wall window was listed at $549 on a gadget catalogue page first posted in Jan 2017; its current shop price was not checked. No Israeli price found.",
-      "rank": 18,
-      "status": "new",
+      "rank": 21,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
       "verdict_reason": "The US maker says it sold about 100 windows in a year at prices starting at $9,999, and the hardware is an ordinary commercial screen hung in portrait, so someone is paid well for a simple object; against it, the product is really the footage (30-plus hours filmed per view and cut to a 24-hour loop), which cannot be copied, anyone can play a free scenery video on a spare TV, and no Israeli buyer or price was checked.",
@@ -1550,7 +1836,7 @@
       "scifi_feel": "Talking to your house and having it reason back is the ship's computer, in a flat.",
       "real_proof": "Home Assistant documents a fully local voice pipeline and sells a $59 voice puck; hobbyists post complete builds.",
       "price_note": "Voice puck $59 at launch. The AI model needs a spare PC or mini computer; cost depends on the build and was not quoted.",
-      "rank": 19,
+      "rank": 22,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -1613,7 +1899,7 @@
       "scifi_feel": "The portable hacker terminal from cyberpunk novels, sitting on a kitchen table.",
       "real_proof": "Raspberry Pi publishes its own build guide; maker sites cover new builds regularly.",
       "price_note": "No standard price: builds range from a mint tin to a mini PC. Not quoted.",
-      "rank": 20,
+      "rank": 23,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -1680,7 +1966,7 @@
       "scifi_feel": "Your plate becoming a moving world is the simulation room of space fiction, with cutlery.",
       "real_proof": "Running as ticketed dinners in Los Angeles, New York, Dubai, Singapore and South Africa.",
       "price_note": "Tickets around $175 to $200 a head in the US. A full room is quoted at $50,000 to $150,000 by one studio guide.",
-      "rank": 21,
+      "rank": 24,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -1749,7 +2035,7 @@
       "scifi_feel": "A sheet of \"paper\" that rewrites itself is the smart paper from near-future films.",
       "real_proof": "Sold by the maker and through electronics retailers in the US, UK and Germany.",
       "price_note": "About $139 to $150 retail. The maker offers wholesale at $92 a unit for 150 or more.",
-      "rank": 22,
+      "rank": 25,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -1806,7 +2092,7 @@
       "scifi_feel": "A memory you can peer into from the side is the hologram keepsake of film.",
       "real_proof": "Sold directly by the maker in three sizes, from a pocket frame to a 27-inch studio display.",
       "price_note": "Pocket model $199 on the maker's product page (another page says from $225). The 16-inch model is $3,000.",
-      "rank": 23,
+      "rank": 26,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -1859,7 +2145,7 @@
       "scifi_feel": "A bathroom mirror that briefs you on your day while you brush your teeth is the morning routine of every near-future story.",
       "real_proof": "A US glass maker sells the mirror glass cut to size and complete framed mirrors, shipping worldwide; Chinese factories list finished touchscreen mirrors from one unit; the software is free and open source.",
       "price_note": "US maker: mirror glass alone from $23 (no size attached); one 'Custom Smart Mirror' line shows $9,351.93 with no size or spec; its complete-mirror page shows no real price. A trade site says $150 to over $5,000 and names no source. No Israeli price checked.",
-      "rank": 24,
+      "rank": 27,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -1940,7 +2226,7 @@
       "scifi_feel": "A clear dome standing on bare desert is the first habitat of every off-world colony story.",
       "real_proof": "Bookable as desert rooms in Texas and in Wadi Rum, Jordan, and as a stay in Australia; a 10-foot party version is sold online in the US.",
       "price_note": "Stays: from $199 a night in Texas (2019); Wadi Rum from about $211 a night or $250 to $350 (one page gives both). A 10-foot party bubble is listed at $1,270 in the US. No Israeli stay or price found.",
-      "rank": 25,
+      "rank": 28,
       "status": "fading",
       "found_by": "claude",
       "verdict": "maybe",
@@ -2018,8 +2304,8 @@
       "scifi_feel": "A wall of lit pods with one person sealed inside each is the sleeping deck of a long voyage, dropped into a city centre.",
       "real_proof": "A Tel Aviv capsule hotel with 119 rooms is listed and scored on a booking site; Jerusalem got a capsule hotel in January 2020; prefab capsule cabins are sold by Chinese suppliers, and one finished pod was reported set up in New York as a short-stay rental.",
       "price_note": "Tel Aviv: \"As of Jul 12, 2025, prices ... start from $60.31, excluding taxes and fees\" on a booking site, with 18% VAT possibly charged at the property; the current nightly price is not shown. Jerusalem: no price in the article read. To buy a pod: one Chinese B2B listing shows \"US$ 900 / 1 Piece\" FOB Tianjin, a figure far too low for a finished unit and not confirmed with the supplier; one finished pod in New York is reported at US$70,000 before shipping, power and land.",
-      "rank": 26,
-      "status": "new",
+      "rank": 29,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
       "verdict_reason": "Two Israeli capsule hotels show people will pay to sleep in a pod and one is still listed with a high score; against it, this is a property business with a lease, licences, cleaning and fire rules, so there is no cheap solo entry, and no current shekel price was found anywhere.",
@@ -2097,8 +2383,8 @@
       "scifi_feel": "Moving pictures hanging on clear glass, with the street still visible behind them, are the shop windows of a neon city of the future.",
       "real_proof": "A large Korean electronics maker's UK business site lists a colour transparent LED film panel with a full specification sheet, and a US gadget site reported on a Shenzhen maker's film on 22 Sep 2026. No named installation was confirmed in this run.",
       "price_note": "Not quoted. One maker's page shows no price and says an installation service is required; the other's price \"is not publicly listed and requires a direct quote\" (the gadget site's wording). A Shenzhen seller's blog gives 200 to 400 per square metre on one page and 3,200 to 3,800 on another, with no currency on either, so neither is used. A buying guide lists one film display at \"$1,000+\" without a size.",
-      "rank": 27,
-      "status": "new",
+      "rank": 30,
+      "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
       "verdict_reason": "A real product from large makers that would stop people in the street; no price could be confirmed, nobody was found being paid to fit it, and it needs controllers, power supplies and a professional fitter, which is neither cheap nor solo.",
@@ -2173,7 +2459,7 @@
       "scifi_feel": "Players dodging and chasing colours across a glowing grid look like contestants inside a training simulator of the future.",
       "real_proof": "Running as paid venues in the US and Israel today; one maker claims more than 400 locations in over 45 countries.",
       "price_note": "US: $29.99 for 2 players for 30 minutes on a Groupon deal (regular $39.98), $64.97 for 5 players. Israel: from ₪80 per player at a Kiryat Ata venue (promoted article). Buying the floor: not quoted. Interactive floor projectors, a cheaper cousin: from $2,888.88 to £8,495 (one vendor's comparison). A US retailer lists a ready-made mobile interactive floor-and-wall unit at $6,999.99 to $15,999.99 by model (16 Dec 2026).",
-      "rank": 28,
+      "rank": 31,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2252,7 +2538,7 @@
       "scifi_feel": "A sweet stall with nobody in it, only an arm working behind glass, is the automated street vendor of future-city stories.",
       "real_proof": "On sale from a US vending dealer and from Chinese factories; a 12-machine route in US malls is listed for sale.",
       "price_note": "About $4,600 to $5,800 factory-direct before freight and duty (a pricing site's tracking); $15,293.99 from a US dealer. A serving is S$3 on average in Singapore by the maker's own release. No Israeli price found.",
-      "rank": 29,
+      "rank": 32,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2329,7 +2615,7 @@
       "scifi_feel": "Retro-future: the mechanical wall of text from a 1970s space station.",
       "real_proof": "The maker reports $5 million in pre-orders for its smaller model and is shipping in the US and Europe.",
       "price_note": "Smaller model $1,099 from 1 Sep 2026 ($1,269 framed). The large one was listed at $3,499 in a March 2026 deal.",
-      "rank": 30,
+      "rank": 33,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2380,6 +2666,79 @@
       "last_updated": "2026-12-13T02:54:19Z"
     },
     {
+      "id": "app-colour-changing-nails",
+      "title": "Press-on nails that change colour from a phone app",
+      "direction": "wearable",
+      "one_line": "Press-on nails that switch to any of several hundred shades in seconds when touched with a small charged wand, chosen in a phone app.",
+      "scifi_feel": "Picking a new nail colour on a screen and watching it appear is the instant wardrobe of every glossy future.",
+      "real_proof": "A Florida company sells the kit from its own shop and says it is now shipping US pre-orders placed between 1 January and 5 December 2026.",
+      "price_note": "Starter kit $95 with 24 nails and the wand; refills $6.50 for two nails, so $32.50 for ten. Not sold to Israel yet.",
+      "rank": 34,
+      "status": "new",
+      "found_by": "claude",
+      "verdict": "skip",
+      "verdict_reason": "Real, on sale and now shipping by the maker's own account; against it, one company controls the patents, the app and the refills, it does not ship to Israel yet, and no customer review was found.",
+      "business_angle": "Opinion: there is nothing to build here, because a small seller could only be a reseller of someone else's closed system. The one opening is a nail salon demo after an official Israeli launch, and that would be the salon's business.",
+      "israel_note": "Opinion: the maker lists Israel among countries \"coming later in 2026/2027\", so there is nothing to sell today. Importer terms and any approval needed for the nails, glue and wand in Israel were not checked.",
+      "cheap_test": "Spend nothing. Look at the maker's shipping page once in March 2027 to see whether Israel has opened and whether real customer reviews have appeared.",
+      "evidence": [
+        {
+          "fact": "Maker's shop: starter kit $95.00, with 24 press-on nails, the wand, glue, top coat and 30 days of app use",
+          "source_url": "https://ipolish.fashion/collections/starter-kits",
+          "checked": "page"
+        },
+        {
+          "fact": "Maker's shop: refills $6.50 for two nails",
+          "source_url": "https://ipolish.fashion/collections/refills",
+          "checked": "page"
+        },
+        {
+          "fact": "Maker's shipping page (stored copy of 8 Dec 2026): US pre-orders placed 1 Jan to 5 Dec 2026 ship \"NOW THROUGH Jan. 15, 2027\"; new orders estimated for Feb 2027; Canada, the UK and four EU countries are on hold for certification until January 2027",
+          "source_url": "https://ipolish.fashion/pages/shipping-status",
+          "checked": "page"
+        },
+        {
+          "fact": "Maker's FAQ: Israel is on the \"Coming later in 2026/2027\" list; the nails are \"NOT currently designed to be re-usable\" and carry a 7-day warranty",
+          "source_url": "https://ipolish.fashion/pages/faq",
+          "checked": "page"
+        },
+        {
+          "fact": "Gadget Review, 7 Jan 2026: 400+ shades, about five seconds a nail, 23 patents since 2023; shipping was then planned to start in June 2026",
+          "source_url": "https://www.gadgetreview.com/one-manicure-400-colors-ipolish-changes-your-nail-color-with-a-tap-of-your-phone-at-ces",
+          "checked": "page"
+        }
+      ],
+      "source_links": [
+        {
+          "label": "iPolish: starter kits",
+          "url": "https://ipolish.fashion/collections/starter-kits"
+        },
+        {
+          "label": "iPolish: shipping status",
+          "url": "https://ipolish.fashion/pages/shipping-status"
+        },
+        {
+          "label": "iPolish: FAQ and countries",
+          "url": "https://ipolish.fashion/pages/faq"
+        },
+        {
+          "label": "Gadget Review: launch report",
+          "url": "https://www.gadgetreview.com/one-manicure-400-colors-ipolish-changes-your-nail-color-with-a-tap-of-your-phone-at-ces"
+        }
+      ],
+      "risks": [
+        "IP: the maker is reported to hold 23 patents, so a copy or a look-alike is not an option.",
+        "Israel: the maker does not ship here yet, and import approval for the nails, glue and electronic wand was not checked.",
+        "Lock-in: the app, the wand and the refills all come from one small company; if it stops, the kit is dead.",
+        "Trust: shipping was planned to start in June 2026, the maker was still working through pre-orders in December, and no customer review was found."
+      ],
+      "related_ideas": [],
+      "image": "images/scifi/app-colour-changing-nails.svg",
+      "image_credit": "Concept illustration drawn by Claude, 22 Dec 2026. Not a photo of a real product.",
+      "first_seen": "2026-12-22",
+      "last_updated": "2026-12-22T12:18:05Z"
+    },
+    {
       "id": "nixie-tube-wristwatch",
       "title": "Wristwatch that shows the time on glowing glass tubes",
       "direction": "wearable",
@@ -2387,7 +2746,7 @@
       "scifi_feel": "Numerals glowing inside tiny glass tubes on your wrist is the instrument of an engineer from a future imagined in the 1960s.",
       "real_proof": "A maker in Ukraine sells them on Etsy today, with a visible sales count and reviews from this month.",
       "price_note": "Etsy, Ukraine, 15 Dec 2026: $317 to $755 a watch with free shipping across the shop's tube and retro-display watches, on the part of the page read; the nixie-tube models seen were $343 to $454. Parts cost not checked.",
-      "rank": 31,
+      "rank": 35,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2439,7 +2798,7 @@
       "scifi_feel": "A screen only you can see, pinned in the air, is the heads-up display of every pilot film.",
       "real_proof": "On sale now from the maker and big electronics retailers.",
       "price_note": "$599 after a permanent $50 cut in April 2026.",
-      "rank": 32,
+      "rank": 36,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2483,7 +2842,7 @@
       "scifi_feel": "Pieces gliding across the board with no hand touching them is the game table of every story about an invisible opponent.",
       "real_proof": "A maker sells it from its own web store today, with an add-to-cart button and 251 reviews.",
       "price_note": "Maker's store, read 15 Dec 2026: the wooden-piece version showed both $799.00 (sale) and $1,099.00 (regular), with a 15% storewide code and shipping worked out at checkout. A 2025 review quoted pre-order prices of $608 (wood) and $504 (plastic). No Israeli price checked.",
-      "rank": 33,
+      "rank": 37,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2538,7 +2897,7 @@
       "scifi_feel": "Luggage that carries its owner, instead of the other way round, belongs in the spaceport concourse of a commuter future.",
       "real_proof": "A large US electronics retailer lists one in stock today with full specifications.",
       "price_note": "US (B&H), read 15 Dec 2026: $479.00, marked down from $879.00, in stock. Other US retailers list similar models; their pages were not opened. No Israeli price found.",
-      "rank": 34,
+      "rank": 38,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2591,7 +2950,7 @@
       "scifi_feel": "A translator worn in the ear, so that two strangers simply talk, is the universal translator every starship crew takes for granted.",
       "real_proof": "A gift guide published on 7 Dec 2026 lists three earbud models with prices, from specialist makers and a major phone maker.",
       "price_note": "US, Dec 2026 (Android Authority gift guide): earbuds at $210, $279 and $359 (the last a holiday deal on a $449 model, in a sponsored slot); handheld translators $349 and $549. Israeli prices and Hebrew support not checked.",
-      "rank": 35,
+      "rank": 39,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2648,7 +3007,7 @@
       "scifi_feel": "A far-away person standing in a glowing booth and talking to the room is the hologram call from every space saga.",
       "real_proof": "A Dutch maker publishes purchase prices; a French agency publishes rental rates; a Dutch booking site lists a one-hour act with the box.",
       "price_note": "To buy (Netherlands, before VAT and content): from €4,500 for a 22-inch tabletop to €25,000 for the 86-inch life-size. To rent (France): €1,500 to €5,000 per event. One-hour booked act (Netherlands): €2,250 before VAT. A US maker: $29,000 to $65,000 full-size, $5,900 tabletop (2024 article).",
-      "rank": 36,
+      "rank": 40,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2726,7 +3085,7 @@
       "scifi_feel": "A walking, waving android at a shop opening is the oldest robot dream there is.",
       "real_proof": "A whole rental market exists in China, with dedicated booking platforms.",
       "price_note": "China day rates fell from about 30,000 yuan in early 2025 to about 3,000 yuan by May 2026. The robot starts near 95,000 yuan there.",
-      "rank": 37,
+      "rank": 41,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2809,7 +3168,7 @@
       "scifi_feel": "Ordering from a machine that talks back and hands you a drink is the lounge deck of a space liner.",
       "real_proof": "Offered for event hire in the US, the UK and Germany; a unit by a company an Israeli paper calls Israeli was shown at a Jaffa event in 2021 and described as available to rent.",
       "price_note": "UK guide: a robot-arm bar hires at £2,000 to £5,000 a day. A New York service using a cocktail machine plus human bartenders charges $55 to $225 per guest, $1,500 minimum. No purchase price for any machine and no Israeli price found.",
-      "rank": 38,
+      "rank": 42,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2887,7 +3246,7 @@
       "scifi_feel": "Lights assembling into a figure overhead is the alien-arrival scene, booked for a wedding.",
       "real_proof": "Sold as fixed-price wedding packages in the UK and by many US operators.",
       "price_note": "UK wedding packages from £6,500. US guides put small shows at $200 to $500 per drone.",
-      "rank": 39,
+      "rank": 43,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2932,7 +3291,7 @@
       "scifi_feel": "Furniture that silently makes art by itself belongs in a starship lounge.",
       "real_proof": "Sold by the maker in sizes from a desktop piece to hardwood tables.",
       "price_note": "From $690 for the smallest desktop piece to $12,750 for a carved hardwood table.",
-      "rank": 40,
+      "rank": 44,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -2976,7 +3335,7 @@
       "scifi_feel": "A small glowing figure that floats beside your screen and talks back is the ship's computer given a face.",
       "real_proof": "A US electronics chain lists one at $99, and two tech sites wrote about it in October and November 2025; one of them tested it. Whether it is in stock today is not shown on the listing.",
       "price_note": "$99 for the hardware in the US (store listing and two 2025 articles). The maker's AI subscription costs extra: \"as much as $49 a month\" per a Nov 2025 review. A larger 8-inch rival had no price announced in Jan 2026.",
-      "rank": 41,
+      "rank": 45,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -3057,7 +3416,7 @@
       "scifi_feel": "A glowing three-dimensional object hanging inside a glass dome, seen from every side, is the tabletop star map of a starship bridge.",
       "real_proof": "Built by named makers: one published a new version in November 2026 with software and printable parts online, and another showed a version meant to cost under $50.",
       "price_note": "Not on sale anywhere this run looked. One hobby version was built to \"keep the cost under $50\" (the article's wording, no parts list). Parts cost of the larger build not quoted.",
-      "rank": 42,
+      "rank": 46,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -3117,7 +3476,7 @@
       "scifi_feel": "The pilot couch from a deep-space cockpit, used for spreadsheets.",
       "real_proof": "Built to order by a US maker; a reviewer has used one daily for years.",
       "price_note": "$3,595 to $15,995 according to a review of the maker's range.",
-      "rank": 43,
+      "rank": 47,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -3162,7 +3521,7 @@
       "scifi_feel": "Borrowing a robot body to go to work is pure science fiction, serving coffee in Tokyo.",
       "real_proof": "A permanent cafe in Nihonbashi, Tokyo, with more than 60 remote pilots according to one write-up.",
       "price_note": "A booking site shows ¥4,500; what that covers was not checked. Robot cost not published.",
-      "rank": 44,
+      "rank": 48,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
@@ -3215,7 +3574,7 @@
       "scifi_feel": "The personal flying machine, finally delivered to actual garages.",
       "real_proof": "Deliveries began in autumn 2025 (Autoevolution); the maker reports more than 650 orders.",
       "price_note": "$148,000 before taxes; new orders are quoted for 2028.",
-      "rank": 45,
+      "rank": 49,
       "status": "fading",
       "found_by": "claude",
       "verdict": "skip",
