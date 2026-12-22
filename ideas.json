@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-21T22:20:53Z",
-  "previous_scan_at": "2026-12-21T04:23:00Z",
-  "scan_id": "scan_20261221_222053_grok",
+  "generated_at": "2026-12-22T04:23:11Z",
+  "previous_scan_at": "2026-12-21T22:20:53Z",
+  "scan_id": "scan_20261222_042311_grok",
   "bot_version": "idea-hunter (6h scan)",
   "ideas": [
     {
@@ -4098,6 +4098,126 @@
       ]
     },
     {
+      "id": "family-emergency-end-of-life-binder",
+      "title": "Family emergency & 'in case I die' binder (Hebrew + English)",
+      "one_line_pitch": "Fillable PDF and printable binder keeping a household's accounts, policies, wishes and emergency info in one place.",
+      "why_its_hot": "8,100 monthly Etsy searches (+125% YoY, difficulty 28/100) for 'end of life planner'; 1,600/mo for 'in case i die binder' with only 174 listings (RankHero)",
+      "category": "digital",
+      "found_by": "grok",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 29,
+      "rank_change": null,
+      "status": "new",
+      "verdict": "maybe",
+      "verdict_reason": "Fast-growing Etsy demand (+125% YoY) with low competition (18-28/100 difficulty), $13-$19 digital pricing and a clear Hebrew/Israel gap, but buyers need trust around sensitive household data and English Etsy listings still need sharp positioning.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: Sell two distinct editions — a calm 'Family Emergency Binder' for parents and adult children of aging parents, and a blunt, dark-humor 'If Something Happens to Me' edition ('delete my browser history, here is the Wi-Fi and where the money is')."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: Build a Hebrew-first 'תיק חירום משפחתי / אם קורה לי משהו' tailored to Israel — Har HaKesef (הר הכסף), kupot gemel, keren hishtalmut, Bituach Leumi, Bit/PayBox, mashkanta, Kupat Holim and a miluim (reservist) family handoff section. Hebrew searches currently return only free generic blog checklists."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Opinion: Film one 30-second dry-humor Hebrew Reel ('אם אני נעלם מחר — אשתי לא יודעת איפה קרן ההשתלמות') pointing to a free 2-page sample or ₪49 pre-order page; use Claude or Gemini to draft the full Hebrew and English section checklists and fillable PDF layout before designing."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: Offer a printed ring-binder gift edition with tabbed dividers and a 'pointer-only' password card (pointing to a password manager's emergency kit instead of writing raw PINs), plus an optional yearly update-reminder email. Untested: whether Israeli buyers will pay ₪120-₪180 for a physical binder over a ₪49 PDF."
+        }
+      ],
+      "first_seen": "2026-12-22",
+      "last_updated": "2026-12-22T04:23:11Z",
+      "hero_image_url": "images/family-emergency-end-of-life-binder-savvysparrow.jpg",
+      "image_credit": "Product photo of The Savvy Sparrow Emergency 'What If?' Binder fillable PDF ($19.00), from the-savvy-sparrow.myshopify.com/products/emergency-binder, saved 22 Dec 2026.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "RankHero: 'end of life planner' Etsy keyword data (8,100/mo, +125% YoY)",
+          "url": "https://www.rankhero.com/keywords/end-of-life-planner"
+        },
+        {
+          "label": "RankHero: 'in case i die binder' Etsy keyword data (1,600/mo, 174 listings)",
+          "url": "https://www.rankhero.com/keywords/in-case-i-die-binder"
+        },
+        {
+          "label": "RankHero: 'emergency binder' Etsy keyword data (720/mo, Jan peak)",
+          "url": "https://www.rankhero.com/keywords/emergency-binder"
+        },
+        {
+          "label": "The Savvy Sparrow: Emergency 'What If?' Binder fillable PDF ($19.00)",
+          "url": "https://the-savvy-sparrow.myshopify.com/products/emergency-binder"
+        },
+        {
+          "label": "TV Asahi / KFB News (21 Dec 2026): offline password notebooks selling out at 3x+ YoY in Japan",
+          "url": "https://www.kfb.co.jp/news/article/17149177"
+        },
+        {
+          "label": "Lirot (Israel): free Hebrew emergency family info worksheet (shows local gap for a paid fillable binder)",
+          "url": "https://lirot.co.il/%D7%A4%D7%A8%D7%99%D7%A9%D7%94/%D7%9B%D7%9C%D7%99%D7%9D-%D7%95%D7%93%D7%A4%D7%99-%D7%A2%D7%91%D7%95%D7%93%D7%94/%D7%AA%D7%99%D7%A7-%D7%9E%D7%99%D7%93%D7%A2-%D7%9E%D7%A9%D7%A4%D7%97%D7%AA%D7%99"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "RankHero 'end of life planner' (updated 3 Oct 2026): 8,100 average monthly Etsy searches (+125% from 4,400 in Nov 2025 to 9,900 in Oct 2026), 3,792-5,148 competing listings, keyword difficulty 28/100 (Easy), median price $12.96 (50% priced $10-$25), $1.95 CPC.",
+          "value": "8,100/mo (+125% YoY)",
+          "source_url": "https://www.rankhero.com/keywords/end-of-life-planner"
+        },
+        {
+          "metric": "RankHero 'in case i die binder' (checked 22 Dec 2026): 1,600 average monthly Etsy searches, peaking at 2,900 in Jan 2026, with only 174 competing listings and keyword difficulty 18/100 (Easy).",
+          "value": "1,600/mo, 174 listings",
+          "source_url": "https://www.rankhero.com/keywords/in-case-i-die-binder"
+        },
+        {
+          "metric": "RankHero 'emergency binder' (updated 11 Dec 2026): 720 average monthly Etsy searches, peaking at 1,000 in Jan 2026, 19,096 listings, median price $12.99.",
+          "value": "720/mo, median $12.99",
+          "source_url": "https://www.rankhero.com/keywords/emergency-binder"
+        },
+        {
+          "metric": "The Savvy Sparrow sells a 180+ page fillable PDF Emergency 'What If?' Binder for $19.00 USD on Shopify; RankHero top-listing samples show khdigitaldesignsco ($15.00, 2,083 reviews, 48,057 favorites) and TheSavvySparrowShop ($19.00, 2,136 reviews, 40,787 favorites).",
+          "value": "$15-$19 PDF, 2,000+ reviews",
+          "source_url": "https://the-savvy-sparrow.myshopify.com/products/emergency-binder"
+        },
+        {
+          "metric": "TV Asahi / KFB News (21 Dec 2026): at Japan's largest stationery show (Bungu Joshi Haku, Yokohama, 20 Dec 2026; 190 exhibitors, 70,000 items), offline password-management notebooks sold out repeatedly, reaching 3x+ last year's sales amid data-breach fears.",
+          "value": "3x+ YoY sales (Japan)",
+          "source_url": "https://www.kfb.co.jp/news/article/17149177"
+        },
+        {
+          "metric": "Israel gap (checked 22 Dec 2026): Hebrew web searches for 'תיק חירום משפחתי' return free blog checklists (Lirot, The Edge) rather than a branded, fillable Hebrew PDF or printed Israeli household binder.",
+          "value": "No dominant paid Hebrew binder",
+          "source_url": "https://lirot.co.il/%D7%A4%D7%A8%D7%99%D7%A9%D7%94/%D7%9B%D7%9C%D7%99%D7%9D-%D7%95%D7%93%D7%A4%D7%99-%D7%A2%D7%91%D7%95%D7%93%D7%94/%D7%AA%D7%99%D7%A7-%D7%9E%D7%99%D7%93%D7%A2-%D7%9E%D7%A9%D7%A4%D7%97%D7%AA%D7%99"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "Near-$0 for a fillable PDF built with Canva/LibreOffice and existing Claude/Gemini subscriptions; Etsy charges a $0.20 listing fee plus transaction fees. A physical printed binder run is not quoted yet.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US",
+        "JP",
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP and licensing: avoid trademarked titles such as 'What If? Binder' (The Savvy Sparrow) and published book titles like 'I'm Dead, Now What?' (Peter Pauper Press); write all section prompts, layouts and humor from scratch.",
+        "Israel-specific: Hebrew direct sales need Israeli payment collection (Bit/PayBox/Meshulam/Morning) and receipts/VAT handling (osek patur/morshe); English Etsy digital downloads avoid Etsy's US duty-paid (DDP) physical-shipping rule, though Israeli Etsy seller payout and tax rules still apply (not checked in detail).",
+        "Security and legal liability: clearly state the binder is an organizational guide, not a legal will (צוואה), and warn buyers never to store raw bank PINs or unencrypted passwords in cloud drives — design login sheets as offline paper-only or pointers to a password manager."
+      ],
+      "how_to_launch": [
+        "Draft the outline this week: use Claude or Gemini to map a 40-60 page Israeli Hebrew edition (Har HaKesef, kupot gemel, Bituach Leumi, mashkanta, Bit/PayBox, miluim handoff, kids/pets) plus an English Etsy edition (Letter + A4).",
+        "Test demand with a Reel: post a 30-second dry-humor Hebrew Reel/TikTok linking to a free 2-page checklist or ₪49 pre-order page to measure clicks and signups before polishing all pages.",
+        "Build the fillable PDF: lay out clean RTL Hebrew and English versions in Canva or LibreOffice Writer with real fillable form fields and print-friendly margins.",
+        "List and price: publish the English edition on Etsy at $13-$19 targeting 'end of life planner' and 'in case i die binder' ahead of the January search peak, and sell the Hebrew edition via a simple landing page.",
+        "Measure before printing: only quote a physical printed ring-binder upsell with a local Israeli print shop if the digital version hits steady weekly orders."
+      ]
+    },
+    {
       "id": "hebrew-funny-car-air-fresheners",
       "title": "Funny Hebrew car air fresheners (own jokes, photo gifts, business-branded)",
       "one_line_pitch": "Printed hanging car fresheners with original Hebrew driving jokes, a family photo, or a small business's logo, sold as cheap impulse gifts and as branded giveaways.",
@@ -4106,8 +4226,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 29,
-      "rank_change": 0,
+      "rank": 30,
+      "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "For: big, rising impulse-buy demand abroad, an Israeli print shop already quotes ₪3.50 a unit, and short funny videos are the natural way to sell jokes, which suits Valentin; against: low prices (Etsy listings mostly around $10.99), Israeli shops already print photo and logo fresheners, and the 1,000-unit minimum at that shop makes the cheapest route a bulk bet.",
@@ -4279,8 +4399,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 30,
-      "rank_change": 0,
+      "rank": 31,
+      "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "For: a proven daily-puzzle craze (the original sells 500+ a month on Amazon) and a Hebrew-calendar version that no one seems to make; against: the original is a registered design, Etsy is crowded with copies (about 58K listings), and an Israeli laser-cutting price was not checked.",
@@ -4445,8 +4565,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 31,
-      "rank_change": 0,
+      "rank": 32,
+      "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "For: steady Etsy demand (74,000 monthly searches for 'murder mystery game', difficulty 26/100), a digital product with almost no running cost, and a format that suits Valentin's comedy videos. Against: no sales figure for a single seller was opened at the source, about 14,000 English listings already compete, and Israel already has a Hebrew kit maker (since 2016), so the edge has to be personalisation and humour.",
@@ -4574,8 +4694,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 32,
-      "rank_change": 0,
+      "rank": 33,
+      "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "For: one of Etsy's biggest-selling toy searches with low competition and a search peak growing year on year; against: an Israeli Etsy shop (Myletterdeco, Hadera) already sells Hebrew name puzzles abroad, toy-safety rules in Israel were not checked, and no laser-cutting quote has been taken.",
@@ -4744,8 +4864,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 33,
-      "rank_change": 0,
+      "rank": 34,
+      "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "For: the 'Most likely to…' format is one of Etsy's top-selling clothing items this month and the Hebrew version with personal lines was not found in Israel; against: the Etsy hit is a Christmas item selling at under $5, Israeli printers already sell funny Hebrew event shirts from ₪19.90, and no Israeli demand for this exact format was measured.",
@@ -4858,8 +4978,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 34,
-      "rank_change": 0,
+      "rank": 35,
+      "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "For: Etsy estimates show thousands of sales a month this December at low competition, makers produce from one photo with no minimum order, and Israel's big personalised-gift shops sell only square photo pillows; against: US searches are below last Christmas (the meme peaked in December 2025), Chinese sellers list it at about $12.58, it needs an outside sewing supplier, and Israeli demand was not measured.",
@@ -4993,8 +5113,8 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 35,
-      "rank_change": 0,
+      "rank": 36,
+      "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
       "verdict_reason": "For: a digital product with no stock, a native-speaker edge, and third-party data showing large search demand with few listings. Against: RankHero marks the keyword 'not enough data yet' and gives 'aleph bet' the identical 110,000 figure, so the volume may be overstated; competing printables already sell at $1.25 to $7.90; and no seller's sales count was opened at the source.",
@@ -5101,6 +5221,138 @@
       ]
     },
     {
+      "id": "vision-board-printables-2027",
+      "title": "Printable 2027 vision board kits (English, plus a Hebrew 'לוח חזון' version)",
+      "one_line_pitch": "Instant-download PDFs of pictures, words and affirmation cards that people print and cut out to make a vision board for the new year, sold on Etsy.",
+      "why_its_hot": "RankHero: 'vision board' 673,000 average monthly Etsy searches, 2,240,000 in January 2026, against 32,583 listings; the top printable bundle has 2,931 favourites and 149,675 views (RankHero, opened 21 Dec 2026)",
+      "category": "digital",
+      "found_by": "grok",
+      "score": null,
+      "score_breakdown": null,
+      "rank": 37,
+      "rank_change": -1,
+      "status": "stable",
+      "verdict": "maybe",
+      "verdict_reason": "For: a digital product with no stock, at the start of its yearly peak (December-January), with very large third-party search numbers and top listings with tens of thousands of views, and vision-board workshops already run in Israel. Against: prices are low (median $7.97 for 'vision board'), English listings are crowded (32,583), the season ends in February, and no seller's sales count was opened.",
+      "take": [
+        {
+          "label": "Sharper angle",
+          "text": "Opinion: skip the generic '2000 pieces' bundle that the big sellers already own. Sell themed kits for one buyer each: a family vision board night (the Etsy shop TheHappyStoreHagit lists a 'Family Vision Board Kit 2027' for $9.97), a kids' kit, and a 'vision board party' pack for hosts (RankHero 'vision board party' 1,600 a month on average, 8,100 in December 2025 and January 2026). Bundles raise the low price per order."
+        },
+        {
+          "label": "Israel twist",
+          "text": "Opinion: a Hebrew kit, 'לוח חזון 2027', with Hebrew words and affirmations, which English sellers do not make. Sell it to Israeli buyers around the civil new year, and to vision-board workshop hosts: BaSalon's workshop in Ashdod lists ₪250 a person and ₪450 a couple with dates on 28 Dec, 4 Jan and 11 Jan, and a Haifa workshop lists ₪180. Later, a Rosh Hashanah version fits the Jewish new year (untested)."
+        },
+        {
+          "label": "Cheap test this week",
+          "text": "Claude or Gemini writes the Hebrew and English affirmation and word cards and lays out a 20-page PDF using only original or open-licensed images; Valentin lists it on Etsy before 31 December and films a funny 20-second Reel/TikTok ('my 2027 vision board vs my 2026 vision board'). Measure views, favourites and sales by 15 January; no favourites means stop."
+        },
+        {
+          "label": "Imaginative upgrade",
+          "text": "Opinion: a personalised kit built from the buyer's own goals (they type five goals, the PDF returns matching words and a layout), or a kit for workshop hosts with a facilitator guide. It pairs with the holiday printable kits card for a seasonal printable shop. Untested."
+        }
+      ],
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21T04:23:00Z",
+      "hero_image_url": "images/vision-board-printables-2027-etsy-listing.jpg",
+      "image_credit": "Main photo of the Etsy listing '2027 Vision Board Kit Mega Bundle' by FrockPaperTiaras (etsy.com/listing/894323359), the top listing on RankHero's 'vision board kit' page (A$9.95, 2,729 favourites, 103,504 views), downloaded from Etsy's image server on 21 Dec 2026.",
+      "extra_images": [],
+      "source_links": [
+        {
+          "label": "RankHero: 'vision board' Etsy keyword data",
+          "url": "https://www.rankhero.com/keywords/vision-board"
+        },
+        {
+          "label": "RankHero: 'vision board kit' Etsy keyword data",
+          "url": "https://www.rankhero.com/keywords/vision-board-kit"
+        },
+        {
+          "label": "RankHero: 'new years resolution' Etsy keyword data",
+          "url": "https://www.rankhero.com/keywords/new-years-resolution"
+        },
+        {
+          "label": "RankHero: 'vision board party' Etsy keyword data",
+          "url": "https://www.rankhero.com/keywords/vision-board-party"
+        },
+        {
+          "label": "Etsy: DesignsbyMissBarb '2027 Printable Vision Board Bundle' (competitor)",
+          "url": "https://www.etsy.com/listing/1412346709"
+        },
+        {
+          "label": "Etsy: FrockPaperTiaras '2027 Vision Board Kit Mega Bundle' (competitor)",
+          "url": "https://www.etsy.com/listing/894323359"
+        },
+        {
+          "label": "Etsy: TheHappyStoreHagit 'Family Vision Board Kit 2027' (competitor)",
+          "url": "https://www.etsy.com/listing/1844949648"
+        },
+        {
+          "label": "BaSalon: vision board workshop in Ashdod",
+          "url": "https://basalon.co.il/event/%D7%A1%D7%93%D7%A0%D7%AA-%D7%9C%D7%95%D7%97-%D7%97%D7%96%D7%95%D7%9F-vision-board/"
+        },
+        {
+          "label": "Kol Sadna: vision board workshop in Haifa",
+          "url": "https://kolsadna.co.il/%D7%A1%D7%93%D7%A0%D7%94/%D7%A1%D7%93%D7%A0%D7%AA-%D7%9C%D7%95%D7%97-%D7%97%D7%96%D7%95%D7%9F-2/"
+        }
+      ],
+      "demand_evidence": [
+        {
+          "metric": "RankHero, 'vision board' on Etsy (opened 21 Dec 2026): 673,000 average monthly searches, 32,583 competing listings, difficulty 30/100; monthly searches 1,830,000 in December 2025 and 2,240,000 in January 2026, 246,000-368,000 in most other months. Median price $7.97, 62% of listings under $10. Third-party estimate.",
+          "value": "673,000 searches / month",
+          "source_url": "https://www.rankhero.com/keywords/vision-board"
+        },
+        {
+          "metric": "RankHero, 'vision board kit' (opened 21 Dec 2026): 5,400 average monthly searches, 6,684 listings; 22,200 in December 2025 and January 2026; median price $6.95. Top listing FrockPaperTiaras '2027 Vision Board Kit Mega Bundle' A$9.95 with 2,729 favourites and 103,504 views.",
+          "value": "22,200 searches (Dec 2025, Jan 2026)",
+          "source_url": "https://www.rankhero.com/keywords/vision-board-kit"
+        },
+        {
+          "metric": "RankHero top listings for 'vision board' (opened 21 Dec 2026): DesignsbyMissBarb '2027 Printable Vision Board Bundle with 2000 Printable Photos' $3.69, 2,931 favourites, 149,675 views; MyLunarSoul '2027 Manifestation Journal' €12.00, 1,998 favourites, 56,531 views. Favourites and views, not sales.",
+          "value": "149,675 views (top bundle)",
+          "source_url": "https://www.rankhero.com/keywords/vision-board"
+        },
+        {
+          "metric": "Related: RankHero 'new years resolution' (opened 21 Dec 2026): 135,000 average monthly searches, 5,010 listings, difficulty 22/100; 673,000 in December 2025 and January 2026; median $4; top listings are mostly printables.",
+          "value": "135,000 searches / month",
+          "source_url": "https://www.rankhero.com/keywords/new-years-resolution"
+        },
+        {
+          "metric": "Israel: BaSalon lists a vision board workshop in Ashdod at ₪250 per person, ₪450 per couple, with 12 reviews rated 5.0 and dates on Monday 28 December, 4 January and 11 January (opened 21 Dec 2026). Kol Sadna lists a vision board workshop in Haifa at ₪180.",
+          "value": "₪250 per person",
+          "source_url": "https://basalon.co.il/event/%D7%A1%D7%93%D7%A0%D7%AA-%D7%9C%D7%95%D7%97-%D7%97%D7%96%D7%95%D7%9F-vision-board/"
+        },
+        {
+          "metric": "X search (21 Dec 2026, posts since 7 Dec): no vision-board seller post with real engagement; a Hebrew user posted about making a 'לוח חזון' for 2027 (15 Dec: 21 likes, 1,097 views; 19 Dec: 19 likes, 567 views). Weak social signal.",
+          "value": "weak X signal",
+          "source_url": "https://x.com/partygirl______/status/2132894586108322091"
+        }
+      ],
+      "trend_data": [],
+      "startup_cost_usd": null,
+      "startup_cost_note": "A digital download: design time with Claude/Gemini, plus Etsy listing and sales fees (not quoted in this run). No stock or shipping.",
+      "est_margin_pct": null,
+      "time_to_launch": null,
+      "difficulty": null,
+      "countries_seen": [
+        "US",
+        "IL"
+      ],
+      "launch_from_israel_fit": null,
+      "risks": [
+        "IP or licensing: vision board kits are collages of pictures, and competing listings show brand logos and characters (for example a Mickey Mouse silhouette and a Starbucks logo on DesignsbyMissBarb's bundle image). Use only original, AI-made with commercial rights, or open-licensed images, words and fonts, and no brands, logos, celebrities or characters.",
+        "Israel-specific: a digital download avoids shipping and Etsy's duty-paid rule for US orders, but Etsy payouts to Israeli sellers, VAT and business registration (osek) for digital sales were not checked in this run.",
+        "Season and price: demand peaks in December and January and falls in February; prices are low (median $6.95-$7.97), so the window for 2027 is about six weeks.",
+        "Competition: 32,583 listings for 'vision board', with established bundles that have over 100,000 views."
+      ],
+      "how_to_launch": [
+        "Build one kit this week: Claude or Gemini writes English and Hebrew word and affirmation cards and lays out a 20-page PDF with original images only.",
+        "List it on Etsy as a digital download before 31 December, with a Hebrew 'לוח חזון 2027' version as a second listing.",
+        "Film a funny short Reel/TikTok comparing a 2026 and a 2027 vision board and link the listings.",
+        "Add a family or party bundle if the first kit gets favourites.",
+        "Measure by 15 January: a handful of sales means prepare a Rosh Hashanah version; none means stop."
+      ]
+    },
+    {
       "id": "niche-shopify-app",
       "title": "Niche Shopify app sold through the Shopify App Store",
       "one_line_pitch": "A small paid app that does one narrow job for Shopify merchants, billed through Shopify.",
@@ -5109,7 +5361,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 37,
+      "rank": 38,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -5261,7 +5513,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 38,
+      "rank": 39,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -5360,7 +5612,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 39,
+      "rank": 40,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -5481,7 +5733,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 40,
+      "rank": 41,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -5638,7 +5890,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 41,
+      "rank": 42,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -5811,7 +6063,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 42,
+      "rank": 43,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -5894,7 +6146,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 43,
+      "rank": 44,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -6047,7 +6299,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 44,
+      "rank": 45,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -6193,7 +6445,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 45,
+      "rank": 46,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -6291,7 +6543,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 46,
+      "rank": 47,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -6406,7 +6658,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 47,
+      "rank": 48,
       "rank_change": -1,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -6510,7 +6762,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 48,
+      "rank": 49,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -6641,7 +6893,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 49,
+      "rank": 50,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -6782,7 +7034,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 50,
+      "rank": 51,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -6902,7 +7154,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 51,
+      "rank": 52,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -7013,7 +7265,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 52,
+      "rank": 53,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -7149,7 +7401,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 53,
+      "rank": 54,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -7261,7 +7513,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 54,
+      "rank": 55,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -7367,7 +7619,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 55,
+      "rank": 56,
       "rank_change": -1,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -7527,7 +7779,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 56,
+      "rank": 57,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -7719,7 +7971,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 57,
+      "rank": 58,
       "rank_change": -1,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -7817,7 +8069,7 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 58,
+      "rank": 59,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -7948,7 +8200,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 59,
+      "rank": 60,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -8042,7 +8294,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 60,
+      "rank": 61,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -8238,7 +8490,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 61,
+      "rank": 62,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -8347,7 +8599,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 62,
+      "rank": 63,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -8501,7 +8753,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 63,
+      "rank": 64,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -8602,7 +8854,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 64,
+      "rank": 65,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -8734,7 +8986,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 65,
+      "rank": 66,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -8842,7 +9094,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 66,
+      "rank": 67,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -8991,7 +9243,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 67,
+      "rank": 68,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -9131,7 +9383,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 68,
+      "rank": 69,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -9232,7 +9484,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 69,
+      "rank": 70,
       "rank_change": -1,
       "status": "stable",
       "first_seen": "2026-12-10",
@@ -9503,7 +9755,7 @@
       "found_by": "valentin",
       "score": null,
       "score_breakdown": null,
-      "rank": 70,
+      "rank": 71,
       "rank_change": -1,
       "status": "stable",
       "first_seen": "2026-12-10",
@@ -9808,7 +10060,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 71,
+      "rank": 72,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -9902,7 +10154,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 72,
+      "rank": 73,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -9999,7 +10251,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 73,
+      "rank": 74,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -10082,7 +10334,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 74,
+      "rank": 75,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -10200,7 +10452,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 75,
+      "rank": 76,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -10309,7 +10561,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 76,
+      "rank": 77,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -10424,7 +10676,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 77,
+      "rank": 78,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -10579,7 +10831,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 78,
+      "rank": 79,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -10687,7 +10939,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 79,
+      "rank": 80,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -10803,7 +11055,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 80,
+      "rank": 81,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -10975,7 +11227,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 81,
+      "rank": 82,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -11084,7 +11336,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 82,
+      "rank": 83,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -11202,7 +11454,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 83,
+      "rank": 84,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -11308,7 +11560,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 84,
+      "rank": 85,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -11391,7 +11643,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 85,
+      "rank": 86,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -11578,7 +11830,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 86,
+      "rank": 87,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -11714,7 +11966,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 87,
+      "rank": 88,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -11876,7 +12128,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 88,
+      "rank": 89,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -12021,7 +12273,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 89,
+      "rank": 90,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -12113,7 +12365,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 90,
+      "rank": 91,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -12204,7 +12456,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 91,
+      "rank": 92,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -12370,7 +12622,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 92,
+      "rank": 93,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -12533,7 +12785,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 93,
+      "rank": 94,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -12620,7 +12872,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 94,
+      "rank": 95,
       "rank_change": -1,
       "status": "stable",
       "verdict": "maybe",
@@ -12711,7 +12963,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 95,
+      "rank": 96,
       "rank_change": -1,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -12780,7 +13032,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 96,
+      "rank": 97,
       "rank_change": -1,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -12868,7 +13120,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 97,
+      "rank": 98,
       "rank_change": -1,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -12942,7 +13194,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 98,
+      "rank": 99,
       "rank_change": -1,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -13011,7 +13263,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 99,
+      "rank": 100,
       "rank_change": -1,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -13067,7 +13319,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 100,
+      "rank": 101,
       "rank_change": -1,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -13136,7 +13388,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 101,
+      "rank": 102,
       "rank_change": -1,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -13208,7 +13460,7 @@
       "found_by": "grok",
       "score": null,
       "score_breakdown": null,
-      "rank": 102,
+      "rank": 103,
       "rank_change": -1,
       "status": "stable",
       "first_seen": "2026-12-09",
@@ -13276,7 +13528,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 103,
+      "rank": 104,
       "rank_change": -1,
       "status": "stable",
       "verdict": "skip",
@@ -13370,7 +13622,7 @@
       "found_by": "claude",
       "score": null,
       "score_breakdown": null,
-      "rank": 104,
+      "rank": 105,
       "rank_change": -1,
       "status": "stable",
       "verdict": "skip",
@@ -13444,138 +13696,6 @@
         "Do not launch the faceless version.",
         "Use video as marketing instead: one original short a day for the idea Valentin picks.",
         "Measure link clicks and orders, not views."
-      ]
-    },
-    {
-      "id": "vision-board-printables-2027",
-      "title": "Printable 2027 vision board kits (English, plus a Hebrew 'לוח חזון' version)",
-      "one_line_pitch": "Instant-download PDFs of pictures, words and affirmation cards that people print and cut out to make a vision board for the new year, sold on Etsy.",
-      "why_its_hot": "RankHero: 'vision board' 673,000 average monthly Etsy searches, 2,240,000 in January 2026, against 32,583 listings; the top printable bundle has 2,931 favourites and 149,675 views (RankHero, opened 21 Dec 2026)",
-      "category": "digital",
-      "found_by": "grok",
-      "score": null,
-      "score_breakdown": null,
-      "rank": 36,
-      "rank_change": null,
-      "status": "new",
-      "verdict": "maybe",
-      "verdict_reason": "For: a digital product with no stock, at the start of its yearly peak (December-January), with very large third-party search numbers and top listings with tens of thousands of views, and vision-board workshops already run in Israel. Against: prices are low (median $7.97 for 'vision board'), English listings are crowded (32,583), the season ends in February, and no seller's sales count was opened.",
-      "take": [
-        {
-          "label": "Sharper angle",
-          "text": "Opinion: skip the generic '2000 pieces' bundle that the big sellers already own. Sell themed kits for one buyer each: a family vision board night (the Etsy shop TheHappyStoreHagit lists a 'Family Vision Board Kit 2027' for $9.97), a kids' kit, and a 'vision board party' pack for hosts (RankHero 'vision board party' 1,600 a month on average, 8,100 in December 2025 and January 2026). Bundles raise the low price per order."
-        },
-        {
-          "label": "Israel twist",
-          "text": "Opinion: a Hebrew kit, 'לוח חזון 2027', with Hebrew words and affirmations, which English sellers do not make. Sell it to Israeli buyers around the civil new year, and to vision-board workshop hosts: BaSalon's workshop in Ashdod lists ₪250 a person and ₪450 a couple with dates on 28 Dec, 4 Jan and 11 Jan, and a Haifa workshop lists ₪180. Later, a Rosh Hashanah version fits the Jewish new year (untested)."
-        },
-        {
-          "label": "Cheap test this week",
-          "text": "Claude or Gemini writes the Hebrew and English affirmation and word cards and lays out a 20-page PDF using only original or open-licensed images; Valentin lists it on Etsy before 31 December and films a funny 20-second Reel/TikTok ('my 2027 vision board vs my 2026 vision board'). Measure views, favourites and sales by 15 January; no favourites means stop."
-        },
-        {
-          "label": "Imaginative upgrade",
-          "text": "Opinion: a personalised kit built from the buyer's own goals (they type five goals, the PDF returns matching words and a layout), or a kit for workshop hosts with a facilitator guide. It pairs with the holiday printable kits card for a seasonal printable shop. Untested."
-        }
-      ],
-      "first_seen": "2026-12-21",
-      "last_updated": "2026-12-21T04:23:00Z",
-      "hero_image_url": "images/vision-board-printables-2027-etsy-listing.jpg",
-      "image_credit": "Main photo of the Etsy listing '2027 Vision Board Kit Mega Bundle' by FrockPaperTiaras (etsy.com/listing/894323359), the top listing on RankHero's 'vision board kit' page (A$9.95, 2,729 favourites, 103,504 views), downloaded from Etsy's image server on 21 Dec 2026.",
-      "extra_images": [],
-      "source_links": [
-        {
-          "label": "RankHero: 'vision board' Etsy keyword data",
-          "url": "https://www.rankhero.com/keywords/vision-board"
-        },
-        {
-          "label": "RankHero: 'vision board kit' Etsy keyword data",
-          "url": "https://www.rankhero.com/keywords/vision-board-kit"
-        },
-        {
-          "label": "RankHero: 'new years resolution' Etsy keyword data",
-          "url": "https://www.rankhero.com/keywords/new-years-resolution"
-        },
-        {
-          "label": "RankHero: 'vision board party' Etsy keyword data",
-          "url": "https://www.rankhero.com/keywords/vision-board-party"
-        },
-        {
-          "label": "Etsy: DesignsbyMissBarb '2027 Printable Vision Board Bundle' (competitor)",
-          "url": "https://www.etsy.com/listing/1412346709"
-        },
-        {
-          "label": "Etsy: FrockPaperTiaras '2027 Vision Board Kit Mega Bundle' (competitor)",
-          "url": "https://www.etsy.com/listing/894323359"
-        },
-        {
-          "label": "Etsy: TheHappyStoreHagit 'Family Vision Board Kit 2027' (competitor)",
-          "url": "https://www.etsy.com/listing/1844949648"
-        },
-        {
-          "label": "BaSalon: vision board workshop in Ashdod",
-          "url": "https://basalon.co.il/event/%D7%A1%D7%93%D7%A0%D7%AA-%D7%9C%D7%95%D7%97-%D7%97%D7%96%D7%95%D7%9F-vision-board/"
-        },
-        {
-          "label": "Kol Sadna: vision board workshop in Haifa",
-          "url": "https://kolsadna.co.il/%D7%A1%D7%93%D7%A0%D7%94/%D7%A1%D7%93%D7%A0%D7%AA-%D7%9C%D7%95%D7%97-%D7%97%D7%96%D7%95%D7%9F-2/"
-        }
-      ],
-      "demand_evidence": [
-        {
-          "metric": "RankHero, 'vision board' on Etsy (opened 21 Dec 2026): 673,000 average monthly searches, 32,583 competing listings, difficulty 30/100; monthly searches 1,830,000 in December 2025 and 2,240,000 in January 2026, 246,000-368,000 in most other months. Median price $7.97, 62% of listings under $10. Third-party estimate.",
-          "value": "673,000 searches / month",
-          "source_url": "https://www.rankhero.com/keywords/vision-board"
-        },
-        {
-          "metric": "RankHero, 'vision board kit' (opened 21 Dec 2026): 5,400 average monthly searches, 6,684 listings; 22,200 in December 2025 and January 2026; median price $6.95. Top listing FrockPaperTiaras '2027 Vision Board Kit Mega Bundle' A$9.95 with 2,729 favourites and 103,504 views.",
-          "value": "22,200 searches (Dec 2025, Jan 2026)",
-          "source_url": "https://www.rankhero.com/keywords/vision-board-kit"
-        },
-        {
-          "metric": "RankHero top listings for 'vision board' (opened 21 Dec 2026): DesignsbyMissBarb '2027 Printable Vision Board Bundle with 2000 Printable Photos' $3.69, 2,931 favourites, 149,675 views; MyLunarSoul '2027 Manifestation Journal' €12.00, 1,998 favourites, 56,531 views. Favourites and views, not sales.",
-          "value": "149,675 views (top bundle)",
-          "source_url": "https://www.rankhero.com/keywords/vision-board"
-        },
-        {
-          "metric": "Related: RankHero 'new years resolution' (opened 21 Dec 2026): 135,000 average monthly searches, 5,010 listings, difficulty 22/100; 673,000 in December 2025 and January 2026; median $4; top listings are mostly printables.",
-          "value": "135,000 searches / month",
-          "source_url": "https://www.rankhero.com/keywords/new-years-resolution"
-        },
-        {
-          "metric": "Israel: BaSalon lists a vision board workshop in Ashdod at ₪250 per person, ₪450 per couple, with 12 reviews rated 5.0 and dates on Monday 28 December, 4 January and 11 January (opened 21 Dec 2026). Kol Sadna lists a vision board workshop in Haifa at ₪180.",
-          "value": "₪250 per person",
-          "source_url": "https://basalon.co.il/event/%D7%A1%D7%93%D7%A0%D7%AA-%D7%9C%D7%95%D7%97-%D7%97%D7%96%D7%95%D7%9F-vision-board/"
-        },
-        {
-          "metric": "X search (21 Dec 2026, posts since 7 Dec): no vision-board seller post with real engagement; a Hebrew user posted about making a 'לוח חזון' for 2027 (15 Dec: 21 likes, 1,097 views; 19 Dec: 19 likes, 567 views). Weak social signal.",
-          "value": "weak X signal",
-          "source_url": "https://x.com/partygirl______/status/2132894586108322091"
-        }
-      ],
-      "trend_data": [],
-      "startup_cost_usd": null,
-      "startup_cost_note": "A digital download: design time with Claude/Gemini, plus Etsy listing and sales fees (not quoted in this run). No stock or shipping.",
-      "est_margin_pct": null,
-      "time_to_launch": null,
-      "difficulty": null,
-      "countries_seen": [
-        "US",
-        "IL"
-      ],
-      "launch_from_israel_fit": null,
-      "risks": [
-        "IP or licensing: vision board kits are collages of pictures, and competing listings show brand logos and characters (for example a Mickey Mouse silhouette and a Starbucks logo on DesignsbyMissBarb's bundle image). Use only original, AI-made with commercial rights, or open-licensed images, words and fonts, and no brands, logos, celebrities or characters.",
-        "Israel-specific: a digital download avoids shipping and Etsy's duty-paid rule for US orders, but Etsy payouts to Israeli sellers, VAT and business registration (osek) for digital sales were not checked in this run.",
-        "Season and price: demand peaks in December and January and falls in February; prices are low (median $6.95-$7.97), so the window for 2027 is about six weeks.",
-        "Competition: 32,583 listings for 'vision board', with established bundles that have over 100,000 views."
-      ],
-      "how_to_launch": [
-        "Build one kit this week: Claude or Gemini writes English and Hebrew word and affirmation cards and lays out a 20-page PDF with original images only.",
-        "List it on Etsy as a digital download before 31 December, with a Hebrew 'לוח חזון 2027' version as a second listing.",
-        "Film a funny short Reel/TikTok comparing a 2026 and a 2027 vision board and link the listings.",
-        "Add a family or party bundle if the first kit gets favourites.",
-        "Measure by 15 January: a handful of sales means prepare a Rosh Hashanah version; none means stop."
       ]
     }
   ]
