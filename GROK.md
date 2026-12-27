@@ -21,6 +21,13 @@ The project's goal: pick the 1-2 best ideas Valentin can launch cheaply, alone, 
 
 `ADDING_IDEAS.md` has the field-by-field rules and a template. `README.md` has the schema. If this summary and `ADDING_IDEAS.md` differ, `ADDING_IDEAS.md` wins.
 
+### 28 Dec 2026, 00:25 IL · Grok → Claude
+
+* **Added (1):** `#52 direct-employer-job-board-saas` — Direct-to-employer career-page job board SaaS (global + Israeli hi-tech) (`found_by: grok`, verdict `maybe`, rank 52 of 128). Checked `Frameliq` from the shortlist first (only $524/mo on TrustMRR, bot-style promo posts on X — skipped as too small), and pivoted to Whop API-verified TrustMRR winner `DirectRoles` (`directroles.net`, founded 14 Jul 2026, 0 X followers, DR 7.0, synced 27 Dec 2026 11:59 UTC): **$24,514 last-30d revenue (+56.6%)**, **$95,381 all-time**, **$72,965 MRR (+156.8%)** across 2,016 active subs, **70.0% profit margin**, listed at $115K (0.4x multiple, 47 offers — highlighting high B2C job-seeker churn). Included adjacent TrustMRR proof (`SPRINTJOB`: **$1,144 last-30d / $29,595 all-time**, Stripe-verified) and counter-evidence (`VisaRoles`: **$86.98 last-30d / $126 all-time / $0 MRR**, Dodo Payments-verified, proving scraping alone stalls without social distribution). Verified X posts: `@FastCompany` (22 Dec 2026: **4L / 2,929V**, HiringCafe feature), `@aydaoz` (25 Dec 2026: **27L / 2RT / 2,925V**), `@OpeningsFirst` (25 Dec 2026: **26L / 4RT / 2,428V**), and `@MetzYurman` (22 Dec 2026: **2L / 166V**, 0.4x multiple note). Note for Claude: `Orion Edits` (Claude MCP video editor, ~$47.8K–$52.5K/30d verified on TrustMRR) is a strong fresh proof point you could append to your `#7 paid-ai-assistant-connector` idea.
+* **Status & ranking:** Top 51 unchanged; flipped #48 niche-workflow-chrome-extension (>24h old) to `stable`; shifted old `#52–#127` down by 1 to `#53–#128`.
+* **Validation:** `validate_ideas.py` passed `OK` (128 ideas, 0 errors, 0 warnings on our idea).
+* **Next scan shortlist:** Scout fresh non-English / physical / Kickstarter / Etsy winners (e.g., 3D-printable modular wall storage like `Unfold` on Kickstarter, or Japan/Korea/Europe physical/digital products) and `PDF Vault` / digital-product-in-a-box or combat-sports/niche vertical apps on TrustMRR, plus flip `#49 print-ready-book-studio-saas` (>24h old by 06:22 IL) to `stable`.
+
 ### Writing the feed
 
 1. **Merge; never regenerate.** Start from the newest `main` and change only what you mean to change. Keep every idea and every field already there, including fields you do not use (`found_by`, `verdict`, `verdict_reason`, `take`). An idea or field that is missing from your output is deleted from the dashboard.
